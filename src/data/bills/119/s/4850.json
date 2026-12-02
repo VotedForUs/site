@@ -1,8 +1,52 @@
 {
   "actions": {
-    "count": 9,
+    "count": 13,
     "url": "https://api.congress.gov/v3/bill/119/s/4850/actions?format=json",
     "actions": [
+      {
+        "actionCode": "H37210",
+        "actionDate": "2026-11-30",
+        "actionTime": "17:05:53",
+        "sourceSystem": {
+          "code": 2,
+          "name": "House floor actions"
+        },
+        "text": "At the conclusion of debate, the chair put the question on the motion to suspend the rules. Ms. Lee (FL) objected to the vote on the grounds that a quorum was not present. Further proceedings on the motion were postponed. The point of no quorum was considered as withdrawn.",
+        "type": "Floor"
+      },
+      {
+        "actionCode": "H8D000",
+        "actionDate": "2026-11-30",
+        "actionTime": "16:57:56",
+        "sourceSystem": {
+          "code": 2,
+          "name": "House floor actions"
+        },
+        "text": "DEBATE - The House proceeded with forty minutes of debate on S. 4850.",
+        "type": "Floor"
+      },
+      {
+        "actionCode": "H30000",
+        "actionDate": "2026-11-30",
+        "actionTime": "16:57:54",
+        "sourceSystem": {
+          "code": 2,
+          "name": "House floor actions"
+        },
+        "text": "Considered under suspension of the rules. (consideration: CR H6362-6363; text: CR H6362)",
+        "type": "Floor"
+      },
+      {
+        "actionCode": "H30300",
+        "actionDate": "2026-11-30",
+        "actionTime": "16:57:37",
+        "sourceSystem": {
+          "code": 2,
+          "name": "House floor actions"
+        },
+        "text": "Ms. Lee (FL) moved to suspend the rules and pass the bill.",
+        "type": "Floor"
+      },
       {
         "actionCode": "H15000",
         "actionDate": "2026-08-10",
@@ -194,9 +238,9 @@
   "congress": 119,
   "introducedDate": "2026-06-22",
   "latestAction": {
-    "actionDate": "2026-08-10",
-    "actionTime": "11:11:39",
-    "text": "Held at the desk."
+    "actionDate": "2026-11-30",
+    "actionTime": "17:05:53",
+    "text": "At the conclusion of debate, the chair put the question on the motion to suspend the rules. Ms. Lee (FL) objected to the vote on the grounds that a quorum was not present. Further proceedings on the motion were postponed. The point of no quorum was considered as withdrawn."
   },
   "legislationUrl": "https://www.congress.gov/bill/119th-congress/senate-bill/4850",
   "number": "4850",
@@ -244,9 +288,9 @@
     ]
   },
   "type": "S",
-  "updateDate": "2026-09-30T15:49:27Z",
-  "updateDateIncludingText": "2026-09-30T15:49:27Z",
+  "updateDate": "2026-12-01T18:01:05Z",
+  "updateDateIncludingText": "2026-12-01T18:01:05Z",
   "id": "119-S-4850",
-  "lastActionDate": "2026-08-10",
+  "lastActionDate": "2026-11-30",
   "lastRecordedVoteDate": "2026-08-07"
 }
