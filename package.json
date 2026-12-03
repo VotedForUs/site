@@ -9,7 +9,7 @@
     "build": "npm run finder:index && tsx scripts/incremental-check.ts && astro build && npm run _cache:merge && npm run share:stubs && npm run _cache:save",
     "build:test": "BILLS_PER_TYPE_LIMIT=40 npm run build",
     "build:full": "npm run finder:index && FORCE_FULL_REBUILD=true astro build && npm run share:stubs && npm run _cache:save && npm run _check:no-legacy-v",
-    "_cache:merge": "[ \"${FORCE_FULL_REBUILD}\" != \"true\" ] && [ -d dist-cache ] && rsync -a --ignore-existing dist-cache/ dist/ || true",
+    "_cache:merge": "[ \"${FORCE_FULL_REBUILD}\" = \"true\" ] || [ ! -d dist-cache ] || { command -v rsync >/dev/null || { echo '_cache:merge needs rsync: without it the build ships only the pages that changed' >&2; exit 1; }; rsync -a --ignore-existing dist-cache/ dist/; }",
     "_cache:save": "rm -rf dist-cache && mkdir -p dist-cache && (cp -al dist/. dist-cache/ || cp -a dist/. dist-cache/) && [ -f .current-digests.json ] && cp .current-digests.json dist-cache/.astro-manifest.json || true",
     "_check:no-legacy-v": "test ! -d dist/v && test ! -d dist-cache/v",
     "preview": "astro preview --port 4322",

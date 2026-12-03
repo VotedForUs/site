@@ -223,6 +223,11 @@ rsync -a --ignore-existing dist-cache/ dist/
 `--ignore-existing` means freshly-built pages in `dist/` are never overwritten
 by older cached versions. Only pages absent from the new build are restored.
 
+The step needs `rsync` and fails the build when it is missing. It used to end
+in `|| true`, which also swallowed "rsync: not found": the merge was skipped,
+`dist/` held only the changed pages, and `_cache:save` then replaced the cache
+with that partial output — so every later build was missing pages too.
+
 **2. Save cache and manifest (`_cache:save`):**
 ```bash
 rm -rf dist-cache
@@ -236,7 +241,10 @@ incremental `_cache:merge` would put them back. The manifest is promoted so
 the next run can diff against it.
 
 `_cache:merge` is a no-op when `FORCE_FULL_REBUILD=true`, so a full rebuild
-cannot copy leftover `/v/` pages back in. `_cache:save` hard-links on Linux
+cannot copy leftover `/v/` pages back in. For the same flag, `getBuildManifest()`
+ignores any `src/data/.build-manifest.json` an earlier incremental build left:
+`build:full` does not run `incremental-check.ts`, which is what deletes it, and
+with the merge skipped a stale manifest would ship only the changed pages. `_cache:save` hard-links on Linux
 (`cp -al`) so the replace does not need a second copy of the site on disk.
 
 `build:full` also runs `_check:no-legacy-v` so a leftover `dist/v` or
