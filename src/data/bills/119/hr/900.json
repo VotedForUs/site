@@ -1,8 +1,23 @@
 {
   "actions": {
-    "count": 16,
+    "count": 17,
     "url": "https://api.congress.gov/v3/bill/119/hr/900/actions?format=json",
     "actions": [
+      {
+        "actionDate": "2026-12-01",
+        "committees": [
+          {
+            "name": "Energy and Natural Resources Committee",
+            "systemCode": "sseg00",
+            "url": "https://api.congress.gov/v3/committee/senate/sseg00?format=json"
+          }
+        ],
+        "sourceSystem": {
+          "name": "Senate"
+        },
+        "text": "Committee on Energy and Natural Resources. Ordered to be reported without amendment favorably.",
+        "type": "Committee"
+      },
       {
         "actionDate": "2026-09-16",
         "committees": [
@@ -630,8 +645,8 @@
   "congress": 119,
   "introducedDate": "2025-01-31",
   "latestAction": {
-    "actionDate": "2026-09-16",
-    "text": "Committee on Energy and Natural Resources. Hearings held."
+    "actionDate": "2026-12-01",
+    "text": "Committee on Energy and Natural Resources. Ordered to be reported without amendment favorably."
   },
   "legislationUrl": "https://www.congress.gov/bill/119th-congress/house-bill/900",
   "number": "900",
@@ -709,9 +724,9 @@
     ]
   },
   "type": "HR",
-  "updateDate": "2026-09-17T10:56:44Z",
-  "updateDateIncludingText": "2026-09-17T10:56:44Z",
+  "updateDate": "2026-12-02T11:56:41Z",
+  "updateDateIncludingText": "2026-12-02T11:56:41Z",
   "id": "119-HR-900",
-  "lastActionDate": "2026-09-16",
+  "lastActionDate": "2026-12-01",
   "lastRecordedVoteDate": "2025-07-14"
 }

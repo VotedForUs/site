@@ -1,8 +1,38 @@
 {
   "actions": {
-    "count": 17,
+    "count": 19,
     "url": "https://api.congress.gov/v3/bill/119/hr/2317/actions?format=json",
     "actions": [
+      {
+        "actionDate": "2026-12-01",
+        "committees": [
+          {
+            "name": "Energy and Natural Resources Committee",
+            "systemCode": "sseg00",
+            "url": "https://api.congress.gov/v3/committee/senate/sseg00?format=json"
+          }
+        ],
+        "sourceSystem": {
+          "name": "Senate"
+        },
+        "text": "Committee on Energy and Natural Resources. Ordered to be reported with an amendment in the nature of a substitute favorably.",
+        "type": "Committee"
+      },
+      {
+        "actionDate": "2026-09-15",
+        "committees": [
+          {
+            "name": "Energy and Natural Resources Committee",
+            "systemCode": "sseg00",
+            "url": "https://api.congress.gov/v3/committee/senate/sseg00?format=json"
+          }
+        ],
+        "sourceSystem": {
+          "name": "Senate"
+        },
+        "text": "Received in the Senate and Read twice and referred to the Committee on Energy and Natural Resources.",
+        "type": "IntroReferral"
+      },
       {
         "actionCode": "H38310",
         "actionDate": "2026-09-14",
@@ -22,7 +52,7 @@
           "code": 2,
           "name": "House floor actions"
         },
-        "text": "On motion to suspend the rules and pass the bill, as amended Agreed to by voice vote.",
+        "text": "On motion to suspend the rules and pass the bill, as amended Agreed to by voice vote. (text: CR H5586-5596)",
         "type": "Floor",
         "recordedVotes": [
           {
@@ -500,7 +530,7 @@
           "code": 2,
           "name": "House floor actions"
         },
-        "text": "Considered under suspension of the rules.",
+        "text": "Considered under suspension of the rules. (consideration: CR H5586-5598)",
         "type": "Floor"
       },
       {
@@ -634,9 +664,8 @@
   "congress": 119,
   "introducedDate": "2025-03-25",
   "latestAction": {
-    "actionDate": "2026-09-14",
-    "actionTime": "18:04:45",
-    "text": "Motion to reconsider laid on the table Agreed to without objection."
+    "actionDate": "2026-12-01",
+    "text": "Committee on Energy and Natural Resources. Ordered to be reported with an amendment in the nature of a substitute favorably."
   },
   "legislationUrl": "https://www.congress.gov/bill/119th-congress/house-bill/2317",
   "number": "2317",
@@ -649,6 +678,56 @@
   "title": "Northern Nevada Economic Development and Conservation Act of 2026",
   "titles": {
     "titles": [
+      {
+        "billTextVersionCode": "RFS",
+        "billTextVersionName": "Referred in Senate",
+        "chamberCode": "S",
+        "chamberName": "Senate",
+        "title": "Northern Nevada Economic Development and Conservation Act of 2026",
+        "titleType": "Short Titles from RFS (Referred to Senate) bill text",
+        "titleTypeCode": 255,
+        "updateDate": "2026-09-17T04:38:38Z"
+      },
+      {
+        "billTextVersionCode": "RFS",
+        "billTextVersionName": "Referred in Senate",
+        "chamberCode": "S",
+        "chamberName": "Senate",
+        "title": "Pershing County Economic Development and Conservation Act",
+        "titleType": "Short Title(s) for portions of this bill from RFS (Referred to Senate) bill text",
+        "titleTypeCode": 256,
+        "updateDate": "2026-09-17T04:38:38Z"
+      },
+      {
+        "billTextVersionCode": "RFS",
+        "billTextVersionName": "Referred in Senate",
+        "chamberCode": "S",
+        "chamberName": "Senate",
+        "title": "Elko Economic Development Act",
+        "titleType": "Short Title(s) for portions of this bill from RFS (Referred to Senate) bill text",
+        "titleTypeCode": 256,
+        "updateDate": "2026-09-17T04:38:38Z"
+      },
+      {
+        "billTextVersionCode": "RFS",
+        "billTextVersionName": "Referred in Senate",
+        "chamberCode": "S",
+        "chamberName": "Senate",
+        "title": "Fernley Economic Development Act",
+        "titleType": "Short Title(s) for portions of this bill from RFS (Referred to Senate) bill text",
+        "titleTypeCode": 256,
+        "updateDate": "2026-09-17T04:38:38Z"
+      },
+      {
+        "billTextVersionCode": "EH",
+        "billTextVersionName": "Engrossed in House",
+        "chamberCode": "H",
+        "chamberName": "House",
+        "title": "To provide for transfer of ownership of certain Federal lands in northern Nevada, to authorize the disposal of certain Federal lands in northern Nevada for economic development, to promote conservation in northern Nevada, and for other purposes.",
+        "titleType": "Official Title from EH (Engrossed in House) bill text",
+        "titleTypeCode": 259,
+        "updateDate": "2026-09-16T06:08:23Z"
+      },
       {
         "billTextVersionCode": "EH",
         "billTextVersionName": "Engrossed in House",
@@ -690,16 +769,6 @@
         "updateDate": "2026-09-16T06:08:23Z"
       },
       {
-        "billTextVersionCode": "EH",
-        "billTextVersionName": "Engrossed in House",
-        "chamberCode": "H",
-        "chamberName": "House",
-        "title": "To provide for transfer of ownership of certain Federal lands in northern Nevada, to authorize the disposal of certain Federal lands in northern Nevada for economic development, to promote conservation in northern Nevada, and for other purposes.",
-        "titleType": "Official Titles from EH (Engrossed in House) bill text",
-        "titleTypeCode": 259,
-        "updateDate": "2026-09-16T06:08:23Z"
-      },
-      {
         "title": "Northern Nevada Economic Development and Conservation Act of 2026",
         "titleType": "Display Title",
         "titleTypeCode": 45,
@@ -720,7 +789,7 @@
         "billTextVersionName": "Reported in House",
         "chamberCode": "H",
         "chamberName": "House",
-        "title": "Fernley Economic Development Act",
+        "title": "Pershing County Economic Development and Conservation Act",
         "titleType": "Short Title(s) as Reported to House for portions of this bill",
         "titleTypeCode": 107,
         "updateDate": "2026-09-11T04:08:22Z"
@@ -740,7 +809,7 @@
         "billTextVersionName": "Reported in House",
         "chamberCode": "H",
         "chamberName": "House",
-        "title": "Pershing County Economic Development and Conservation Act",
+        "title": "Fernley Economic Development Act",
         "titleType": "Short Title(s) as Reported to House for portions of this bill",
         "titleTypeCode": 107,
         "updateDate": "2026-09-11T04:08:22Z"
@@ -788,9 +857,9 @@
     ]
   },
   "type": "HR",
-  "updateDate": "2026-09-16T06:08:24Z",
-  "updateDateIncludingText": "2026-09-16T10:33:31Z",
+  "updateDate": "2026-12-02T11:56:39Z",
+  "updateDateIncludingText": "2026-12-02T11:56:39Z",
   "id": "119-HR-2317",
-  "lastActionDate": "2026-09-14",
+  "lastActionDate": "2026-12-01",
   "lastRecordedVoteDate": "2026-09-14"
 }
