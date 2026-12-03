@@ -1,255 +1,135 @@
 ---
+/**
+ * One data update: what it changed, a group per kind of change, most
+ * newsworthy first, with links to the updates either side of it.
+ * URL: /changelog/[date]-[runId]
+ *
+ * Bills and members are the finder's own rows, so a bill reads here as it
+ * does everywhere else. A bill the finder does not hold still gets a row:
+ * linked if it has a page, named but unlinked if the site no longer has it.
+ *
+ * Only updates that changed something get a page — see `changelog.astro`.
+ */
 import { getCollection, type CollectionEntry } from 'astro:content';
-import type { ChangelogBillRef } from '../../types.zod';
 import Layout from '../../layouts/Layout.astro';
+import ResultGroup from '../../components/ResultGroup.astro';
+import ResultRow from '../../components/ResultRow.astro';
+import BillResultRow from '../../components/BillResultRow.astro';
+import MemberResultRow from '../../components/MemberResultRow.astro';
 import {
-  buildLegislatorLookup,
-  buildBillLookup,
-  resolveLegislatorLine,
-  resolveBillLine,
-} from '../../utils/changelogResolve';
+  changeGroups, changeTotal, orderEntries, resolveBill, resolveMember, summaryLine, updateNumbers,
+} from '../../utils/changelogView.js';
+import { getBestBillTitle } from '../../utils/billTitle.js';
+import { readFinderIndex } from '../../utils/finderIndex';
+import { formatDate } from '../../utils/formatDate';
+import { withBaseUrl } from '../../utils/withBaseUrl';
+
+type Entry = CollectionEntry<'changelog'>;
+type Neighbour = { id: string; date: string } | null;
 
 export async function getStaticPaths() {
-  const entries = await getCollection('changelog');
-  return entries.map((entry) => ({
+  const entries = orderEntries(await getCollection('changelog')).filter((entry) => changeTotal(entry.data) > 0);
+  const numbers = updateNumbers(entries);
+  const link = (entry: Entry | undefined): Neighbour => (entry ? { id: entry.id, date: entry.data.date } : null);
+  return entries.map((entry, i) => ({
     params: { id: entry.id },
-    props: { entry },
+    props: { entry, number: numbers.get(entry.id) ?? null, newer: link(entries[i - 1]), older: link(entries[i + 1]) },
   }));
 }
 
-type Props = { entry: CollectionEntry<'changelog'> };
-const { entry } = Astro.props;
-const { date, runId, legislators, bills } = entry.data;
-
+type Props = { entry: Entry; number: { n: number; of: number } | null; newer: Neighbour; older: Neighbour };
+const { entry, number, newer, older } = Astro.props;
 const base = import.meta.env.BASE_URL;
 
-const [legislatorEntries, billEntries] = await Promise.all([
-  getCollection('legislators'),
-  getCollection('bills'),
-]);
-const legLookup = buildLegislatorLookup(legislatorEntries);
-const billLookup = buildBillLookup(billEntries);
+const index = readFinderIndex();
+const billRows = new Map((index.bills ?? []).map((row) => [row.i, row]));
+const memberRows = new Map((index.members ?? []).map((row) => [row.b, row]));
+const billPages = new Map((await getCollection('bills')).map((bill) => [bill.id, getBestBillTitle(bill.data)]));
 
-const hasLegislatorChanges =
-  legislators.added.length > 0 ||
-  legislators.updated.length > 0 ||
-  legislators.removed.length > 0;
-
-const hasBillChanges =
-  bills.added.length > 0 ||
-  bills.updated.length > 0 ||
-  bills.newLaws.length > 0 ||
-  bills.withNewVotes.length > 0;
+const day = formatDate(entry.data.date);
+const heading = number ? `${day}, update ${number.n} of ${number.of}` : day;
+const groups = changeGroups(entry.data);
+const total = changeTotal(entry.data);
 ---
 
 <Layout
-  title={`Data Update ${date} — Changelog`}
-  description={`Congressional data update on ${date}: legislator and bill changes`}
+  title={`Data update, ${heading}`}
+  description={`What the ${day} data update changed: ${summaryLine(entry.data)}.`}
+  breadcrumbLabels={{ [entry.id]: heading }}
 >
-  <div class="changelog-detail">
-    <div class="detail-header">
-      <h2>Data Update — {date}</h2>
-      <span class="run-id">Run ID: {runId}</span>
+  <header class="record-head">
+    <div class="record-main">
+      <h1>Data update, {heading}</h1>
+      <p class="record-meta">{summaryLine(entry.data)}</p>
     </div>
+    <p class="record-count">{`${total} ${total === 1 ? 'change' : 'changes'}`}</p>
+  </header>
 
-    <p class="back-link"><a href={`${base}changelog`}>&larr; Back to Changelog</a></p>
+  {groups.map((group) => (
+    <ResultGroup label={group.label} count={group.ids.length}>
+      {group.side === 'bills'
+        ? group.ids.map((id) => {
+          const bill = resolveBill(id, billRows, billPages, base);
+          if (bill.kind === 'indexed') return <BillResultRow row={bill.row} base={base} />;
+          return (
+            <ResultRow href={bill.kind === 'page' ? bill.href : undefined}>
+              <Fragment slot="lead"><span class="row-id">{bill.identifier}</span></Fragment>
+              <Fragment slot="title">{bill.title ?? bill.identifier}</Fragment>
+              <Fragment slot="meta">{bill.kind === 'page' ? 'no recorded vote listed' : 'no longer on this site'}</Fragment>
+            </ResultRow>
+          );
+        })
+        : group.ids.map((id) => {
+          const member = resolveMember(id, memberRows);
+          if (!('missing' in member)) return <MemberResultRow row={member} base={base} />;
+          return (
+            <ResultRow>
+              <Fragment slot="lead"><span class="row-headshot" data-blank /></Fragment>
+              <Fragment slot="title">{member.b}</Fragment>
+              <Fragment slot="meta">no longer on this site</Fragment>
+            </ResultRow>
+          );
+        })}
+    </ResultGroup>
+  ))}
 
-    {!hasLegislatorChanges && !hasBillChanges && (
-      <p><em>No changes recorded in this update.</em></p>
-    )}
-
-    {legislators.added.length > 0 && (
-      <section>
-        <h3>New Legislators ({legislators.added.length})</h3>
-        <ul class="change-list">
-          {legislators.added.map((bioguideId: string) => {
-            const row = resolveLegislatorLine(bioguideId, legLookup, base);
-            const meta = [row.party, row.state].filter(Boolean).join(' · ');
-            return (
-              <li>
-                {row.href ? <a href={row.href}>{row.label}</a> : <span>{row.label}</span>}
-                {meta && <span class="meta">{meta}</span>}
-              </li>
-            );
-          })}
-        </ul>
-      </section>
-    )}
-
-    {legislators.updated.length > 0 && (
-      <section>
-        <h3>Updated Legislators ({legislators.updated.length})</h3>
-        <ul class="change-list">
-          {legislators.updated.map((bioguideId: string) => {
-            const row = resolveLegislatorLine(bioguideId, legLookup, base);
-            const meta = [row.party, row.state].filter(Boolean).join(' · ');
-            return (
-              <li>
-                {row.href ? <a href={row.href}>{row.label}</a> : <span>{row.label}</span>}
-                {meta && <span class="meta">{meta}</span>}
-              </li>
-            );
-          })}
-        </ul>
-      </section>
-    )}
-
-    {legislators.removed.length > 0 && (
-      <section>
-        <h3>Removed Legislators ({legislators.removed.length})</h3>
-        <ul class="change-list">
-          {legislators.removed.map((bioguideId: string) => {
-            const row = resolveLegislatorLine(bioguideId, legLookup, base);
-            const meta = [row.party, row.state].filter(Boolean).join(' · ');
-            return (
-              <li>
-                <span>{row.label}</span>
-                {meta && <span class="meta">{meta}</span>}
-              </li>
-            );
-          })}
-        </ul>
-      </section>
-    )}
-
-    {bills.newLaws.length > 0 && (
-      <section>
-        <h3>Bills That Became Law ({bills.newLaws.length})</h3>
-        <ul class="change-list">
-          {bills.newLaws.map((billRef: ChangelogBillRef) => {
-            const row = resolveBillLine(billRef, billLookup, base);
-            return (
-              <li>
-                <a href={row.href}>{row.label}</a>
-                <span class="meta">{row.meta}</span>
-              </li>
-            );
-          })}
-        </ul>
-      </section>
-    )}
-
-    {bills.withNewVotes.length > 0 && (
-      <section>
-        <h3>Bills With New Recorded Votes ({bills.withNewVotes.length})</h3>
-        <ul class="change-list">
-          {bills.withNewVotes.map((billRef: ChangelogBillRef) => {
-            const row = resolveBillLine(billRef, billLookup, base);
-            return (
-              <li>
-                <a href={row.href}>{row.label}</a>
-                <span class="meta">{row.meta}</span>
-              </li>
-            );
-          })}
-        </ul>
-      </section>
-    )}
-
-    {bills.added.length > 0 && (
-      <section>
-        <h3>Newly Voted-on Bills ({bills.added.length})</h3>
-        <ul class="change-list">
-          {bills.added.map((billRef: ChangelogBillRef) => {
-            const row = resolveBillLine(billRef, billLookup, base);
-            return (
-              <li>
-                <a href={row.href}>{row.label}</a>
-                <span class="meta">{row.meta}</span>
-              </li>
-            );
-          })}
-        </ul>
-      </section>
-    )}
-
-    {bills.updated.length > 0 && (
-      <section>
-        <h3>Updated Bills ({bills.updated.length})</h3>
-        <ul class="change-list">
-          {bills.updated.map((billRef: ChangelogBillRef) => {
-            const row = resolveBillLine(billRef, billLookup, base);
-            return (
-              <li>
-                <a href={row.href}>{row.label}</a>
-                <span class="meta">{row.meta}</span>
-              </li>
-            );
-          })}
-        </ul>
-      </section>
-    )}
-
-    <p class="back-link back-link-bottom"><a href={`${base}changelog`}>&larr; Back to Changelog</a></p>
-  </div>
+  <nav class="update-nav" aria-label="Other updates">
+    {newer
+      ? <a href={withBaseUrl(`/changelog/${newer.id}`, base)} rel="prev">← Newer: {formatDate(newer.date)}</a>
+      : <span />}
+    <a href={withBaseUrl('/changelog', base)}>All updates</a>
+    {older
+      ? <a href={withBaseUrl(`/changelog/${older.id}`, base)} rel="next">Older: {formatDate(older.date)} →</a>
+      : <span />}
+  </nav>
 </Layout>
 
 <style>
-  .changelog-detail {
-    max-width: 860px;
+  .update-nav {
+    display: grid;
+    grid-template-columns: 1fr auto 1fr;
+    gap: var(--pad-m);
+    margin-block-start: var(--vs-m);
+    padding-block-start: var(--pad-m);
+    border-block-start: 1px solid var(--border-1);
+    font-family: var(--font-mono);
+    font-size: 0.75rem;
   }
 
-  .detail-header {
-    display: flex;
-    align-items: baseline;
-    gap: 1rem;
-    flex-wrap: wrap;
+  .update-nav > :last-child {
+    text-align: end;
   }
 
-  .detail-header h2 {
-    margin: 0;
-  }
+  @media (max-width: 560px) {
+    .update-nav {
+      grid-template-columns: 1fr 1fr;
+    }
 
-  .run-id {
-    font-size: 0.8rem;
-    color: #888;
-    font-family: monospace;
-  }
-
-  .back-link {
-    margin: 0.5rem 0 1.5rem;
-    font-size: 0.9rem;
-  }
-
-  .back-link-bottom {
-    margin-top: 2rem;
-  }
-
-  section {
-    margin-bottom: 2rem;
-  }
-
-  section h3 {
-    margin-bottom: 0.5rem;
-    font-size: 1rem;
-    font-weight: 700;
-    border-bottom: 1px solid #ddd;
-    padding-bottom: 0.25rem;
-  }
-
-  .change-list {
-    list-style: none;
-    padding: 0;
-    display: flex;
-    flex-direction: column;
-    gap: 0.4rem;
-  }
-
-  .change-list li {
-    display: flex;
-    align-items: baseline;
-    gap: 0.6rem;
-    flex-wrap: wrap;
-    padding: 0.35rem 0;
-    border-bottom: 1px solid #f0f0f0;
-  }
-
-  .change-list li:last-child {
-    border-bottom: none;
-  }
-
-  .meta {
-    font-size: 0.8rem;
-    color: #666;
+    /* "All updates" takes its own line under the two directions. */
+    .update-nav > :nth-child(2) {
+      grid-column: 1 / -1;
+      grid-row: 2;
+      text-align: center;
+    }
   }
 </style>

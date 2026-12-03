@@ -49,6 +49,11 @@
   background: var(--bg-1);
 }
 
+/* A row with nothing to open — a bill the site no longer has. */
+.result-row:not([href]):hover {
+  background: none;
+}
+
 .result-row .row-headshot {
   inline-size: 2.5rem;
   block-size: 2.5rem;

@@ -56,7 +56,8 @@ Vote content selection and synthesis live in the votes package (`CongressApi`, C
 | `/` | `index.astro` | Home |
 | `/about` | `about.astro` | Stub |
 | `/404` | `404.astro` | Not found (`disableIndexing`) |
-| `/bills/[term]` | `bills/[term]/index.astro` | Term bill list |
+| `/bills` | `bills/index.astro` | Congresses with bills (the "Bills" crumb's target) |
+| `/bills/[term]` | `bills/[term]/index.astro` | Term bill list, grouped by status |
 | `/bills/[term]/[billType]` | `…/[billType]/index.astro` | Bills of that type |
 | `/bills/[term]/[billType]/[billNumber]` | `…/[billNumber]/index.astro` | Bill detail + votes + actions |
 | `/bills/…/[voteId]` | `…/[voteId]/index.astro` | Single recorded vote + `VoteRoll`; `?member=` opens that member's card in place |
@@ -65,8 +66,8 @@ Vote content selection and synthesis live in the votes package (`CongressApi`, C
 | `/members/senate` | `members/senate.astro` | Senate roster |
 | `/members/house` | `members/house.astro` | House roster |
 | `/members/[bioguideid]` | `members/[bioguideid].astro` | Member record; `?bill=` and `&vote=` open in place |
-| `/changelog` | `changelog.astro` | Data-update index |
-| `/changelog/[id]` | `changelog/[id].astro` | One update |
+| `/changelog` | `changelog.astro` | Data updates that changed something, by month (`changelogView.ts`) |
+| `/changelog/[id]` | `changelog/[id].astro` | One update: finder rows per kind of change, newer/older links; not built for runs with no changes |
 
 ### WIP / non-product
 

@@ -113,3 +113,25 @@
 	 */
 	--highlighter: oklch(0.9 0.15 92);
 }
+
+/* ── Links ──────────────────────────────────────────────────────────────
+ * Graffiti styles neither the colour of a link nor its size in text: it
+ * leaves the colour to the browser (#00e, then visited purple), and gives
+ * every <a> the body size of its own, so a link inside small type — a footer
+ * note, a meta line — jumps back up to 16px. A link in running text takes
+ * the size of the text it sits in, and every link is the site blue.
+ * Element selectors only, so any component's own link rule still wins.
+ */
+a,
+a:visited {
+	color: var(--primary);
+}
+
+a:hover {
+	color: var(--fg);
+}
+
+:is(p, li, dd, dt, figcaption, small, td, th) a {
+	font-size: inherit;
+	line-height: inherit;
+}
