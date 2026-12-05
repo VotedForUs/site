@@ -162,7 +162,8 @@ vfu-votes-list .chips {
 }
 
 .vote-row .vote-question {
-  font-weight: 600;
+  color: var(--fg-muted);
+  font-size: 0.875rem;
 }
 
 .vote-row .vote-result {
@@ -182,8 +183,8 @@ vfu-votes-list .chips {
 }
 
 .vote-row .vote-bill {
-  color: var(--fg-muted);
-  font-size: 0.875rem;
+  color: var(--fg);
+  font-weight: 600;
   /* A rule's title runs to a paragraph; the panel and the bill page have it whole. */
   display: -webkit-box;
   -webkit-box-orient: vertical;
@@ -198,6 +199,8 @@ vfu-votes-list .chips {
 }
 
 .vote-row .row-id {
+  font-weight: 400;
+  vertical-align: 0.1em;
   font-family: var(--font-mono);
   font-size: 0.6875rem;
   padding: 0 var(--pad-xs);
@@ -239,18 +242,23 @@ vfu-votes-list .chips {
 }
 
 @media (max-width: 40rem) {
-  .vote-toggle {
-    grid-template-columns: 1fr auto;
-  }
-
   .vote-row .vote-lead {
     grid-column: 1 / -1;
     flex-direction: row;
     gap: var(--pad-s);
   }
 
-  .vote-row .vote-split {
-    white-space: normal;
+  /* The bill title gets the full width; the count follows on its own line. */
+  .vote-toggle {
+    grid-template-columns: 1fr;
+  }
+
+  .vote-row .vote-side {
+    flex-direction: row;
+    flex-wrap: wrap;
+    align-items: baseline;
+    gap: 0 var(--pad-s);
+    text-align: start;
   }
 }
 

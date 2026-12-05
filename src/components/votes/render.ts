@@ -80,13 +80,14 @@ export function renderVoteRow(row: VoteListRow, bill: BillRow | undefined, base 
         `<span class="vote-chamber" data-chamber="${row.c}">${esc(chamberLabel(row.c))}</span>` +
         (time ? `<span class="vote-time">${esc(time)}</span>` : '') +
       `</span>` +
+      // The bill leads: a reader scans for what was voted on, then how.
       `<span class="vote-main">` +
-        `<span class="vote-question">${esc(row.q)}` +
-          (result ? ` <span class="vote-result" data-result="${esc((row.s ?? '').toLowerCase())}">${esc(result)}</span>` : '') +
-        `</span>` +
         `<span class="vote-bill">` +
           `<span class="row-id">${esc(bill?.t ?? row.b)}</span> ` +
           `<span class="vote-bill-title">${esc(bill?.h ?? '')}</span>` +
+        `</span>` +
+        `<span class="vote-question">${esc(row.q)}` +
+          (result ? ` <span class="vote-result" data-result="${esc((row.s ?? '').toLowerCase())}">${esc(result)}</span>` : '') +
         `</span>` +
         (final ? `<span class="final-tag">${esc(final)}</span>` : '') +
       `</span>` +

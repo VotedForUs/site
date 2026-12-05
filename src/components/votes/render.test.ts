@@ -44,6 +44,11 @@ describe('renderVoteRow', () => {
     assert.ok(!html.includes('final-tag'));
   });
 
+  it('leads with the bill, then the question', () => {
+    const html = renderVoteRow(row(), bill, '/');
+    assert.ok(html.indexOf('vote-bill-title') < html.indexOf('vote-question'));
+  });
+
   it('marks a final chamber vote', () => {
     const html = renderVoteRow(row({ c: 'senate', f: 1 }), bill);
     assert.match(html, /data-final/);
