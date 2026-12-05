@@ -1,8 +1,28 @@
 {
   "actions": {
-    "count": 35,
+    "count": 37,
     "url": "https://api.congress.gov/v3/bill/119/hr/2400/actions?format=json",
     "actions": [
+      {
+        "actionCode": "E40000",
+        "actionDate": "2026-12-02",
+        "sourceSystem": {
+          "code": 9,
+          "name": "Library of Congress"
+        },
+        "text": "Became Public Law No: 119-151.",
+        "type": "President"
+      },
+      {
+        "actionCode": "36000",
+        "actionDate": "2026-12-02",
+        "sourceSystem": {
+          "code": 9,
+          "name": "Library of Congress"
+        },
+        "text": "Became Public Law No: 119-151.",
+        "type": "BecameLaw"
+      },
       {
         "actionCode": "E30000",
         "actionDate": "2026-12-02",
@@ -821,8 +841,14 @@
   "introducedDate": "2025-03-27",
   "latestAction": {
     "actionDate": "2026-12-02",
-    "text": "Signed by President."
+    "text": "Became Public Law No: 119-151."
   },
+  "laws": [
+    {
+      "number": "119-151",
+      "type": "Public Law"
+    }
+  ],
   "legislationUrl": "https://www.congress.gov/bill/119th-congress/house-bill/2400",
   "number": "2400",
   "originChamber": "House",
@@ -927,8 +953,8 @@
     ]
   },
   "type": "HR",
-  "updateDate": "2026-12-03T14:03:03Z",
-  "updateDateIncludingText": "2026-12-03T14:03:03Z",
+  "updateDate": "2026-12-04T15:11:31Z",
+  "updateDateIncludingText": "2026-12-04T15:11:31Z",
   "id": "119-HR-2400",
   "lastActionDate": "2026-12-02",
   "lastRecordedVoteDate": "2025-12-15"
