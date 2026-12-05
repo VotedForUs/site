@@ -4,7 +4,7 @@
  * the panel treatments, the custom element and the tests all read one copy.
  */
 import { normalise, searchBills, type BillRow } from './finderMatch/index.js';
-import type { VoteListRow, VoteMember, VoteTally, PartySplit } from './votesList.js';
+import { comparePartyLetters, type VoteListRow, type VoteMember, type VoteTally, type PartySplit } from './votesList.js';
 
 /** The day headings and times read in Washington's zone. */
 export const LIST_TIME_ZONE = 'America/New_York';
@@ -191,12 +191,12 @@ export function panelEntries(casts: Array<[string, string]>, members: Record<str
 /** The order casts are shown in. */
 export const CAST_ORDER = ['Yea', 'Nay', 'Present', 'Not Voting'] as const;
 
-/** Entries by cast, in {@link CAST_ORDER}, empty casts left out; each sorted by party then surname. */
+/** Entries by cast, in {@link CAST_ORDER}, empty casts left out; each sorted by party (D, R, I) then surname. */
 export function byCast(entries: PanelEntry[]): Array<{ cast: string; entries: PanelEntry[] }> {
   return CAST_ORDER
     .map(cast => ({
       cast,
-      entries: entries.filter(e => e.cast === cast).sort((a, b) => a.p.localeCompare(b.p) || a.last.localeCompare(b.last)),
+      entries: entries.filter(e => e.cast === cast).sort((a, b) => comparePartyLetters(a.p, b.p) || a.last.localeCompare(b.last)),
     }))
     .filter(group => group.entries.length > 0);
 }
@@ -211,29 +211,16 @@ export function byState(entries: PanelEntry[]): Array<{ state: string; entries: 
   }));
 }
 
-/**
- * Entries by party, largest first, each split by cast — with the members who
- * voted against most of their party picked out, since that is usually what a
- * reader opens a party-line vote to find.
- */
+/** Entries by party in the fixed D, R, I order, each split by cast. */
 export function byParty(entries: PanelEntry[]): Array<{
   party: string;
-  majority: string | null;
   casts: Array<{ cast: string; entries: PanelEntry[] }>;
-  against: PanelEntry[];
 }> {
   const map = new Map<string, PanelEntry[]>();
   for (const e of entries) map.set(e.p, [...(map.get(e.p) ?? []), e]);
   return [...map]
-    .sort(([pa, a], [pb, b]) => b.length - a.length || pa.localeCompare(pb))
-    .map(([party, list]) => {
-      const casts = byCast(list);
-      const yea = list.filter(e => e.cast === 'Yea').length;
-      const nay = list.filter(e => e.cast === 'Nay').length;
-      const majority = yea > nay ? 'Yea' : nay > yea ? 'Nay' : null;
-      const minority = majority === 'Yea' ? 'Nay' : majority === 'Nay' ? 'Yea' : null;
-      return { party, majority, casts, against: minority ? list.filter(e => e.cast === minority) : [] };
-    });
+    .sort(([a], [b]) => comparePartyLetters(a, b))
+    .map(([party, list]) => ({ party, casts: byCast(list) }));
 }
 
 /** States present on a vote, A–Z — the panel's chips. */

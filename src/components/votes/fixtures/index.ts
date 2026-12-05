@@ -1,7 +1,8 @@
 /**
- * Story fixtures for the votes list, taken from real data: a House roll and a
- * Senate roll on which some members broke with their party, and a voice vote.
- * Regenerate from `public/votes/` if the shapes change.
+ * Story fixtures for the votes list, taken from real data with no selection
+ * beyond recency: the newest roll call in each chamber and the newest voice
+ * vote in `public/votes/` when they were taken. Regenerate the same way if the
+ * shapes change.
  */
 import data from './panels.json';
 import type { BillRow } from '../../../utils/finderMatch/index.js';

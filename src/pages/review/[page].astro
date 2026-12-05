@@ -22,8 +22,8 @@ export function getStaticPaths() {
 }
 
 const treatments = [
-  { name: 'By vote', component: VotePanelCast, note: 'Yea · Nay · Not voting as columns, each by party then surname.' },
-  { name: 'By party', component: VotePanelParty, note: 'A lane per party; who voted against most of their party comes first.' },
+  { name: 'By vote', component: VotePanelCast, note: 'Yea · Nay · Not voting as columns, each by party (D, R, I) then surname.' },
+  { name: 'By party', component: VotePanelParty, note: 'A lane per party, D, R, I, with its members by cast.' },
   { name: 'By state', component: VotePanelState, note: 'A line per delegation, A–Z, each name with its cast.' },
   { name: 'Seats', component: VotePanelSeats, note: 'A square per member by party, coloured by cast; choose one to name it.' },
 ];

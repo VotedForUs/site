@@ -30,6 +30,7 @@ import { displayName, normalizeLegislatorForCollection } from '../src/utils/norm
 import {
   DAYS_PER_WEEK,
   castCode,
+  comparePartyLetters,
   type PartySplit,
   type VoteListKind,
   type VoteListRow,
@@ -113,7 +114,7 @@ export function tallyOf(rv: TalliedVote): VoteTally {
 }
 
 /**
- * Yea and nay per party, largest party first. The House carries official
+ * Yea and nay per party, in the fixed D, R, I order. The House carries official
  * party totals; elsewhere they are counted off the roll with each member's
  * party, and a member with no known party is left out of the split (the tally
  * still counts them).
@@ -143,7 +144,7 @@ export function partySplitOf(rv: TalliedVote, parties: ReadonlyMap<string, strin
   const split: PartySplit = [...byParty]
     .map(([party, [yea, nay]]): [string, number, number] => [party, yea, nay])
     .filter(([, yea, nay]) => yea + nay > 0)
-    .sort((a, b) => b[1] + b[2] - (a[1] + a[2]) || a[0].localeCompare(b[0]));
+    .sort((a, b) => comparePartyLetters(a[0], b[0]));
   return split.length ? split : undefined;
 }
 

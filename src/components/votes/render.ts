@@ -132,14 +132,11 @@ export function renderByCast(model: PanelModel): string {
     `</section>`).join('') + `</div>`;
 }
 
-/** Each party, largest first: who broke with the party, then everyone by cast. */
+/** Each party, in the fixed D, R, I order, with its members by cast. */
 export function renderByParty(model: PanelModel): string {
   return `<div class="panel-party">` + byParty(model.entries).map(group =>
     `<section class="party-lane" data-group data-party="${esc(group.party)}">` +
       `<h4>${esc(partyHeading(group.party))} <span class="count">${group.casts.map(c => `${esc(c.cast)} ${c.entries.length}`).join(' · ')}</span></h4>` +
-      (group.against.length
-        ? `<div class="party-against" data-group><p class="lane-label">Voted against most of their party</p>${chipList(group.against, model, true)}</div>`
-        : '') +
       group.casts.map(c =>
         `<div class="lane-cast" data-group><p class="lane-label">${esc(c.cast)}</p>${chipList(c.entries, model, false)}</div>`,
       ).join('') +
@@ -156,7 +153,7 @@ export function renderByState(model: PanelModel): string {
 }
 
 /**
- * A seat per member, grouped by party and coloured by cast. A seat is a
+ * A seat per member, grouped by party (D, R, I) and coloured by cast. A seat is a
  * button; choosing one names the member in the readout below.
  */
 export function renderSeats(model: PanelModel): string {

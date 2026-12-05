@@ -82,11 +82,11 @@ describe('panel treatments', () => {
     assert.match(html, /href="\/members\/R000579\?bill=119-hr-26&amp;vote=1"/);
   });
 
-  it('by party: names each party and picks out who voted against most of it', () => {
+  it('by party: each party D, R, I with its members by cast, and nothing else', () => {
     const html = renderByParty(model);
     assert.match(html, /<h4>Republicans <span class="count">Yea 2 · Nay 1</);
-    assert.match(html, /<h4>Democrats </);
-    assert.match(html, /Voted against most of their party<\/p><div class="member-chips"><span class="member-chip" data-member="X000001"/);
+    assert.ok(html.indexOf('Democrats') < html.indexOf('Republicans'));
+    assert.ok(!/against|majority/i.test(html));
   });
 
   it('by state: a line per delegation with cast badges', () => {

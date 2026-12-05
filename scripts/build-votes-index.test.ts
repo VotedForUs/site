@@ -69,7 +69,7 @@ describe('tallyOf', () => {
 });
 
 describe('partySplitOf', () => {
-  it('uses official party totals, largest party first', () => {
+  it('uses official party totals, in the fixed D, R, I order whatever their size', () => {
     const vote = {
       votePartyTotal: [
         { voteParty: 'D', yeaTotal: 0, nayTotal: 44 },
@@ -77,7 +77,7 @@ describe('partySplitOf', () => {
         { voteParty: 'R', yeaTotal: 51, nayTotal: 2 },
       ],
     };
-    assert.deepEqual(partySplitOf(vote, new Map()), [['R', 51, 2], ['D', 0, 44], ['I', 0, 2]]);
+    assert.deepEqual(partySplitOf(vote, new Map()), [['D', 0, 44], ['R', 51, 2], ['I', 0, 2]]);
   });
 
   it('counts the roll by member party otherwise, skipping unknown members and non-votes', () => {
@@ -102,7 +102,6 @@ describe('toVotesList', () => {
     assert.equal(voice.r, undefined);
     assert.equal(casts.has(voice.i), false);
     assert.deepEqual(roll.y, [2, 1, 0, 0]);
-    // A tie in size falls back to the party letter.
     assert.deepEqual(roll.p, [['D', 0, 1], ['R', 1, 0]]);
     assert.equal(roll.r, 40);
     assert.equal(roll.d, '2025-02-12');

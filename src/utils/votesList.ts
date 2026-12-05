@@ -15,8 +15,20 @@ export type VoteListKind = 'unanimous-consent' | 'voice';
 /** `[yea, nay, present, not voting]`. */
 export type VoteTally = [number, number, number, number];
 
-/** `[party letter, yea, nay]`, largest party first. */
+/** `[party letter, yea, nay]`, in {@link comparePartyLetters} order. */
 export type PartySplit = Array<[string, number, number]>;
+
+/** The fixed order parties are listed in: Democrats, Republicans, Independents, then any other letter A–Z. */
+export const PARTY_ORDER = ['D', 'R', 'I'] as const;
+
+/** Sort comparator for party letters in {@link PARTY_ORDER}. A fixed order, never by size. */
+export function comparePartyLetters(a: string, b: string): number {
+  const rank = (p: string) => {
+    const i = (PARTY_ORDER as readonly string[]).indexOf(p);
+    return i < 0 ? PARTY_ORDER.length : i;
+  };
+  return rank(a) - rank(b) || a.localeCompare(b);
+}
 
 /** One recorded vote in the list. Bill titles and ids join from the finder's `bills.json`. */
 export type VoteListRow = {

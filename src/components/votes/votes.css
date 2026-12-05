@@ -427,12 +427,6 @@ vfu-votes-list .chips {
   gap: var(--pad-xs);
 }
 
-.party-against {
-  padding: var(--pad-xs) var(--pad-s);
-  border-inline-start: 3px solid var(--error);
-  background: var(--surface);
-}
-
 .lane-label {
   margin: 0;
   font-family: var(--font-mono);

@@ -1,7 +1,7 @@
 import { describe, it } from 'node:test';
 import { strict as assert } from 'node:assert';
 import type { BillRow } from './finderMatch/index.js';
-import type { VoteListRow } from './votesList.js';
+import { comparePartyLetters, type VoteListRow } from './votesList.js';
 import {
   byCast, byParty, byState, chamberLabel, dateQuery, dayLabel, filterVotes, finalLabel, groupByDay,
   hasFilters, isMine, panelEntries, parseMyMembers, partySplitLabel, partyState, resultLabel,
@@ -145,7 +145,7 @@ describe('panel entries', () => {
 
   it('groups by cast in cast order, each by party then surname', () => {
     assert.deepEqual(byCast(entries).map(g => [g.cast, g.entries.map(e => e.last)]), [
-      ['Yea', ['Ryan', 'Sanders', 'Cole']],
+      ['Yea', ['Ryan', 'Cole', 'Sanders']],
       ['Nay', ['Aderholt']],
       ['Not Voting', ['Z999999']],
     ]);
@@ -156,17 +156,11 @@ describe('panel entries', () => {
     assert.deepEqual(statesOn(entries), ['AL', 'NY', 'OK', 'VT']);
   });
 
-  it('groups by party and picks out who voted against most of their party', () => {
+  it('groups by party in the fixed D, R, I order, each by cast', () => {
     const parties = byParty(entries);
-    const r = parties.find(p => p.party === 'R');
-    assert.equal(parties[0].party, 'R');
-    assert.equal(r?.majority, null); // 1 Yea, 1 Nay: no majority, no one against it
-    assert.deepEqual(r?.against, []);
-    const lopsided = byParty(panelEntries([['A000055', 'Nay'], ['C000001', 'Yea'], ['X1', 'Yea']], {
-      ...members, X1: ['Xavier', 'X Xavier', 'R', 'TX', 1],
-    }));
-    assert.equal(lopsided[0].majority, 'Yea');
-    assert.deepEqual(lopsided[0].against.map(e => e.last), ['Aderholt']);
+    assert.deepEqual(parties.map(p => p.party), ['D', 'R', 'I', '']);
+    assert.deepEqual(parties[1].casts.map(c => [c.cast, c.entries.map(e => e.last)]), [['Yea', ['Cole']], ['Nay', ['Aderholt']]]);
+    assert.deepEqual(Object.keys(parties[0]).sort(), ['casts', 'party']);
   });
 });
 
@@ -182,5 +176,11 @@ describe('my members', () => {
     assert.deepEqual(parseMyMembers('not json'), { members: [] });
     assert.deepEqual(parseMyMembers('{"state":"NY","members":["A",3]}'), { state: 'NY', members: ['A'] });
     assert.deepEqual(parseMyMembers('{"state":"New York"}'), { members: [] });
+  });
+});
+
+describe('comparePartyLetters', () => {
+  it('lists D, R, I first, then any other letter A–Z', () => {
+    assert.deepEqual(['L', 'I', 'R', 'G', 'D'].sort(comparePartyLetters), ['D', 'R', 'I', 'G', 'L']);
   });
 });
