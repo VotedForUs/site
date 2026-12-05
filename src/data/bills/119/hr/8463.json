@@ -1,14 +1,30 @@
 {
   "actions": {
-    "count": 18,
+    "count": 21,
     "url": "https://api.congress.gov/v3/bill/119/hr/8463/actions?format=json",
     "actions": [
+      {
+        "actionDate": "2026-12-03",
+        "sourceSystem": {
+          "name": "Senate"
+        },
+        "text": "Passed Senate with an amendment by Unanimous Consent.",
+        "type": "Floor"
+      },
+      {
+        "actionDate": "2026-12-03",
+        "sourceSystem": {
+          "name": "Senate"
+        },
+        "text": "Measure laid before Senate by unanimous consent. (consideration: CR S6003)",
+        "type": "Floor"
+      },
       {
         "actionDate": "2026-06-09",
         "sourceSystem": {
           "name": "Senate"
         },
-        "text": "Received in the Senate.",
+        "text": "Received in the Senate, read twice.",
         "type": "IntroReferral"
       },
       {
@@ -642,8 +658,8 @@
   "congress": 119,
   "introducedDate": "2026-04-23",
   "latestAction": {
-    "actionDate": "2026-06-09",
-    "text": "Received in the Senate."
+    "actionDate": "2026-12-03",
+    "text": "Passed Senate with an amendment by Unanimous Consent."
   },
   "legislationUrl": "https://www.congress.gov/bill/119th-congress/house-bill/8463",
   "number": "8463",
@@ -656,6 +672,14 @@
   "title": "Pre-Payment Fraud Prevention and Treasury Data Access Act",
   "titles": {
     "titles": [
+      {
+        "billTextVersionCode": "EAS",
+        "billTextVersionName": "Engrossed Amendment Senate",
+        "title": "Pre-Payment Fraud Prevention and Treasury Data Access Act",
+        "titleType": "Short Title(s) from Engrossed Amendment Senate bill text",
+        "titleTypeCode": 250,
+        "updateDate": "2026-12-04T06:23:29Z"
+      },
       {
         "title": "Pre-Payment Fraud Prevention and Treasury Data Access Act",
         "titleType": "Display Title",
@@ -711,9 +735,9 @@
     ]
   },
   "type": "HR",
-  "updateDate": "2026-09-24T23:41:16Z",
-  "updateDateIncludingText": "2026-09-24T23:41:16Z",
+  "updateDate": "2026-12-05T12:08:28Z",
+  "updateDateIncludingText": "2026-12-05T12:08:28Z",
   "id": "119-HR-8463",
-  "lastActionDate": "2026-06-09",
+  "lastActionDate": "2026-12-03",
   "lastRecordedVoteDate": "2026-06-08"
 }

@@ -1,8 +1,28 @@
 {
   "actions": {
-    "count": 29,
+    "count": 31,
     "url": "https://api.congress.gov/v3/bill/119/hr/4624/actions?format=json",
     "actions": [
+      {
+        "actionCode": "E20000",
+        "actionDate": "2026-12-03",
+        "sourceSystem": {
+          "code": 2,
+          "name": "House floor actions"
+        },
+        "text": "Presented to President.",
+        "type": "Floor"
+      },
+      {
+        "actionCode": "28000",
+        "actionDate": "2026-12-03",
+        "sourceSystem": {
+          "code": 9,
+          "name": "Library of Congress"
+        },
+        "text": "Presented to President.",
+        "type": "President"
+      },
       {
         "actionCode": "H41931",
         "actionDate": "2026-11-30",
@@ -732,9 +752,8 @@
   "congress": 119,
   "introducedDate": "2025-07-23",
   "latestAction": {
-    "actionDate": "2026-11-30",
-    "actionTime": "16:41:52",
-    "text": "Motion to reconsider laid on the table Agreed to without objection."
+    "actionDate": "2026-12-03",
+    "text": "Presented to President."
   },
   "legislationUrl": "https://www.congress.gov/bill/119th-congress/house-bill/4624",
   "number": "4624",
@@ -830,9 +849,9 @@
     ]
   },
   "type": "HR",
-  "updateDate": "2026-12-03T06:08:25Z",
-  "updateDateIncludingText": "2026-12-03T06:08:25Z",
+  "updateDate": "2026-12-04T12:23:18Z",
+  "updateDateIncludingText": "2026-12-04T12:23:18Z",
   "id": "119-HR-4624",
-  "lastActionDate": "2026-11-30",
+  "lastActionDate": "2026-12-03",
   "lastRecordedVoteDate": "2026-03-24"
 }
