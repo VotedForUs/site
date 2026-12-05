@@ -44,8 +44,14 @@ least one vote, so a recess never gives an empty chunk); a button adds the next 
 - "My members": a reader picks their state or members once; it is kept in the browser,
   and those members show first in every vote they open.
 - Voice and UC votes show the result only.
-- **The panel's organization is open.** Build 3–4 treatments as separate Astro components,
-  each with its own Storybook stories, and choose between them.
+- **The panel's organization is open.** Four treatments are built, each an Astro component
+  with its own stories under `Votes/Panel` (`src/components/votes/panels/`): **By vote**
+  (Yea · Nay · Not voting columns), **By party** (who broke with their party first),
+  **By state** (a line per delegation) and **Seats** (a square per member; tap to name).
+  Until one is chosen, every panel carries a switcher between them (remembered per browser;
+  `?panel=cast|party|state|seats` picks one in a link). Choosing one means deleting the
+  other three and the switcher. On a PR preview, `/review/vote-panels` shows all four side
+  by side (a static Storybook build does not render Astro stories).
 
 ## Data
 

@@ -53,7 +53,7 @@ Vote content selection and synthesis live in the votes package (`CongressApi`, C
 
 | Route | File | Role |
 |-------|------|------|
-| `/` | `index.astro` | Home |
+| `/` | `index.astro` | Votes list: every vote newest first, seven voting days at a time; rows open in place (`vfu-votes-list`); `?vote=` opens one, `?q=` searches |
 | `/about` | `about.astro` | Stub |
 | `/404` | `404.astro` | Not found (`disableIndexing`) |
 | `/bills` | `bills/index.astro` | Congresses with bills (the "Bills" crumb's target) |
@@ -62,9 +62,9 @@ Vote content selection and synthesis live in the votes package (`CongressApi`, C
 | `/bills/[term]/[billType]/[billNumber]` | `…/[billNumber]/index.astro` | Bill detail + votes + actions |
 | `/bills/…/[voteId]` | `…/[voteId]/index.astro` | Single recorded vote + `VoteRoll`; `?member=` opens that member's card in place |
 | `/bills/…/[voteId]/[bioguide]` | *(no route)* — `scripts/build-share-stubs.ts` | Share stub: preview tags + hand-off to `?member=` |
-| `/members` | `members.astro` | Hub |
-| `/members/senate` | `members/senate.astro` | Senate roster |
-| `/members/house` | `members/house.astro` | House roster |
+| `/members` | `members.astro` | Members finder (`MembersFinder`): search every member; House / Senate chips link to the chamber pages |
+| `/members/senate` | `members/senate.astro` | Members finder over senators only |
+| `/members/house` | `members/house.astro` | Members finder over representatives only |
 | `/members/[bioguideid]` | `members/[bioguideid].astro` | Member record; `?bill=` and `&vote=` open in place |
 | `/changelog` | `changelog.astro` | Data updates that changed something, by month (`changelogView.ts`) |
 | `/changelog/[id]` | `changelog/[id].astro` | One update: finder rows per kind of change, newer/older links; not built for runs with no changes |
@@ -74,6 +74,7 @@ Vote content selection and synthesis live in the votes package (`CongressApi`, C
 | Route | Notes |
 |-------|--------|
 | `/social-card-design` | OG design playground (`noindex`). Not the Puppeteer capture URL. See `.cursor/social-cards.md`. |
+| `/review/vote-panels` | The four votes-list panel treatments side by side (`noindex`). Built only for PR previews (`SITE_NOINDEX=true`) and dev — no file in production. |
 
 **Do not expect:** `/congress/…`, root `/house`/`/senate`, `/v/…`, `/legislators/…`, or any social-card route in a build (`/social-card-capture` exists under `astro dev` only).
 
