@@ -13,7 +13,8 @@ import {
   VotesIndexError,
   formatVotesReport,
   partySplitOf,
-  readParties,
+  partiesOf,
+  readVoteMembers,
   tallyOf,
   toVoteWeeks,
   toVotesList,
@@ -187,21 +188,36 @@ describe('toVoteWeeks', () => {
   });
 });
 
-describe('readParties', () => {
-  it('reads one party letter per legislator file', () => {
+describe('readVoteMembers', () => {
+  it('names each legislator by surname, with party, state and a representative\'s district', () => {
     const { dataDir, cleanup } = makeDataDir();
     try {
-      const parties = readParties(dataDir);
-      assert.equal(parties.get('A000055'), 'R');
-      assert.equal(parties.get('R000579'), 'D');
-      assert.equal(parties.get('S000033'), 'I');
+      const members = readVoteMembers(dataDir);
+      assert.deepEqual(members.A000055, ['Aderholt', 'Robert B. Aderholt', 'R', 'AL', 4]);
+      assert.deepEqual(members.S000033, ['Sanders', 'Bernard Sanders', 'I', 'VT']);
+      assert.deepEqual([...partiesOf(members)].find(([id]) => id === 'R000579'), ['R000579', 'D']);
+    } finally {
+      cleanup();
+    }
+  });
+
+  it('falls back to name.last, then the last word of the display name', () => {
+    const { dataDir, cleanup } = makeDataDir([], {
+      X000001: { name: { official_full: 'Jane Q. Public', last: 'Public' }, latest_term: { type: 'sen', state: 'OH', party: 'Republican' } },
+      X000002: { name: 'John Doe', latest_term: { type: 'sen', state: 'OH' } },
+    });
+    try {
+      const members = readVoteMembers(dataDir);
+      assert.equal(members.X000001[0], 'Public');
+      assert.deepEqual(members.X000002, ['Doe', 'John Doe', '', 'OH']);
+      assert.equal(partiesOf(members).has('X000002'), false);
     } finally {
       cleanup();
     }
   });
 
   it('is empty with no legislators directory', () => {
-    assert.equal(readParties(path.join(fs.realpathSync('/'), 'vfu-no-such-dir')).size, 0);
+    assert.deepEqual(readVoteMembers(path.join(fs.realpathSync('/'), 'vfu-no-such-dir')), {});
   });
 });
 
@@ -217,6 +233,9 @@ describe('writeVotesIndex', () => {
       const rows = JSON.parse(fs.readFileSync(path.join(outDir, 'index.json'), 'utf8'));
       assert.equal(rows.length, 2);
       assert.ok(fs.existsSync(path.join(outDir, 'weeks', '0.json')));
+      // Only members on a roll: Sanders is on a voice vote, the other file on none.
+      const members = JSON.parse(fs.readFileSync(path.join(outDir, 'members.json'), 'utf8'));
+      assert.deepEqual(Object.keys(members).sort(), ['A000055', 'R000579']);
       assert.match(formatVotesReport(report), /2 votes \(1 roll calls\)/);
     } finally {
       cleanup();

@@ -9,6 +9,8 @@
  *
  * - `index.json` — one row per vote, newest first. Loaded with the page; the
  *   search reads every row.
+ * - `members.json` — surname, name, party, state (and district) of everyone
+ *   on a roll, so the panel can name them.
  * - `weeks/{n}.json` — member positions for week `n`, where a week is seven
  *   voting days (days with at least one vote) and week 0 is the newest. Loaded
  *   up front with each week the page shows.
@@ -24,18 +26,19 @@ import { fileURLToPath } from 'node:url';
 import { readBills, type RawBill, type RawRecordedVote } from './build-finder-index.js';
 import { getEditorialVoteAction } from '../src/utils/editorial.js';
 import { billHasFinalDisposition, finalChamberVoteFlags } from '../src/utils/finalChamberVote.js';
-import { normalizeLegislatorForCollection } from '../src/utils/normalizeLegislatorForCollection.js';
+import { displayName, normalizeLegislatorForCollection } from '../src/utils/normalizeLegislatorForCollection.js';
 import {
+  DAYS_PER_WEEK,
   castCode,
   type PartySplit,
   type VoteListKind,
   type VoteListRow,
+  type VoteMember,
   type VoteTally,
   type VoteWeek,
 } from '../src/utils/votesList.js';
 
-/** Voting days per week file — and per press of "show more". */
-export const DAYS_PER_WEEK = 7;
+export { DAYS_PER_WEEK };
 
 /** `index.json` gzipped: the whole list ships with the page. */
 export const VOTES_INDEX_BUDGET_GZIP_BYTES = 48 * 1024;
@@ -144,18 +147,40 @@ export function partySplitOf(rv: TalliedVote, parties: ReadonlyMap<string, strin
   return split.length ? split : undefined;
 }
 
-/** Bioguide id → party letter, from the legislator files. */
-export function readParties(dataDir = DATA_DIR): Map<string, string> {
-  const parties = new Map<string, string>();
+/**
+ * Everyone who appears on a roll, as the panel names them: surname, full
+ * name, party letter, state, and district for a representative.
+ *
+ * @param dataDir - `src/data`
+ * @returns Bioguide id → member
+ */
+export function readVoteMembers(dataDir = DATA_DIR): Record<string, VoteMember> {
+  const members: Record<string, VoteMember> = {};
   const dir = path.join(dataDir, 'legislators');
-  if (!fs.existsSync(dir)) return parties;
-  for (const file of fs.readdirSync(dir).filter(f => f.endsWith('.json'))) {
+  if (!fs.existsSync(dir)) return members;
+  for (const file of fs.readdirSync(dir).filter(f => f.endsWith('.json')).sort()) {
     const fromFile = path.basename(file, '.json');
     const raw = JSON.parse(fs.readFileSync(path.join(dir, file), 'utf8')) as Record<string, unknown>;
-    const party = normalizeLegislatorForCollection(raw, fromFile).party;
-    if (typeof party === 'string' && party.trim()) parties.set(fromFile, party.trim().charAt(0).toUpperCase());
+    const leg = normalizeLegislatorForCollection(raw, fromFile);
+    const full = displayName(raw).trim();
+    const nameField = raw.name as { last?: unknown } | undefined;
+    const last = typeof raw.lastName === 'string' && raw.lastName.trim()
+      ? raw.lastName.trim()
+      : typeof nameField?.last === 'string' && nameField.last.trim()
+        ? nameField.last.trim()
+        : full.split(' ').pop() ?? fromFile;
+    const party = typeof leg.party === 'string' ? leg.party.trim().charAt(0).toUpperCase() : '';
+    const state = typeof leg.state === 'string' ? leg.state.toUpperCase() : '';
+    const member: VoteMember = [last, full || last, party, state];
+    if (leg.type === 'rep' && typeof leg.district === 'number') member.push(leg.district);
+    members[fromFile] = member;
   }
-  return parties;
+  return members;
+}
+
+/** Bioguide id → party letter, for party splits the data does not carry. */
+export function partiesOf(members: Record<string, VoteMember>): Map<string, string> {
+  return new Map(Object.entries(members).filter(([, m]) => m[2]).map(([id, m]) => [id, m[2]]));
 }
 
 /** Newest first: by day, then time (a timed vote before an untimed one), then roll. */
@@ -273,6 +298,8 @@ export type VotesIndexReport = {
   /** Week 0 gzipped — what the first screen loads beside the index. */
   firstWeekGzip: number;
   largestWeekGzip: number;
+  /** `members.json` gzipped — loaded with the page, beside the first week. */
+  membersGzip: number;
 };
 
 /**
@@ -293,12 +320,19 @@ export function writeVotesIndex(options: {
 } = {}): VotesIndexReport {
   const dataDir = options.dataDir ?? DATA_DIR;
   const outDir = options.outDir ?? OUT_DIR;
-  const { rows, casts } = toVotesList(readBills(dataDir), readParties(dataDir));
+  const voteMembers = readVoteMembers(dataDir);
+  const { rows, casts } = toVotesList(readBills(dataDir), partiesOf(voteMembers));
   const weeks = toVoteWeeks(rows, casts);
+  // Only members on some roll: the panel never names anyone else.
+  const onRolls = new Set<string>();
+  for (const roll of casts.values()) for (const id of Object.keys(roll)) onRolls.add(id);
+  const members = Object.fromEntries(Object.entries(voteMembers).filter(([id]) => onRolls.has(id)));
 
   fs.mkdirSync(outDir, { recursive: true });
   const indexJson = JSON.stringify(rows);
   fs.writeFileSync(path.join(outDir, 'index.json'), indexJson);
+  const membersJson = JSON.stringify(members);
+  fs.writeFileSync(path.join(outDir, 'members.json'), membersJson);
 
   const weeksDir = path.join(outDir, 'weeks');
   fs.rmSync(weeksDir, { recursive: true, force: true });
@@ -317,6 +351,7 @@ export function writeVotesIndex(options: {
     indexGzip: gzipSync(indexJson).length,
     firstWeekGzip: weekGzips[0] ?? 0,
     largestWeekGzip: Math.max(0, ...weekGzips),
+    membersGzip: gzipSync(membersJson).length,
   };
 
   const indexBudget = options.indexBudget ?? VOTES_INDEX_BUDGET_GZIP_BYTES;
@@ -337,6 +372,7 @@ export function formatVotesReport(report: VotesIndexReport): string {
       ` (${kb(report.indexGzip)} gzipped), budget ${kb(VOTES_INDEX_BUDGET_GZIP_BYTES)}`,
     `votes index: ${report.weeks} week files, first ${kb(report.firstWeekGzip)}, largest ${kb(report.largestWeekGzip)}` +
       ` gzipped, budget ${kb(VOTES_WEEK_BUDGET_GZIP_BYTES)}`,
+    `votes index: members.json — ${kb(report.membersGzip)} gzipped`,
   ].join('\n');
 }
 

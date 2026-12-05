@@ -6,6 +6,9 @@
  * reader of the home page, and search covers all of it.
  */
 
+/** Voting days per week file — and per press of "show more". */
+export const DAYS_PER_WEEK = 7;
+
 /** Package `recordType` values that have no per-member roll. */
 export type VoteListKind = 'unanimous-consent' | 'voice';
 
@@ -31,6 +34,9 @@ export type VoteListRow = {
   p?: PartySplit; // roll calls only
   w: number;   // which `weeks/{w}.json` holds its member positions
 };
+
+/** `[surname, full name, party letter, state, district?]` — `members.json`. */
+export type VoteMember = [string, string, string, string, number?];
 
 /** One cast code per roster seat. */
 export type CastCode = 'Y' | 'N' | 'P' | 'V' | '-';
