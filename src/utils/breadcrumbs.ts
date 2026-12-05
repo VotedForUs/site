@@ -36,7 +36,7 @@ export function getBreadcrumbsFromPath(
   const base = (options?.base ?? '/').replace(/\/+$/, '');
   const within = base && (pathname === base || pathname.startsWith(`${base}/`)) ? pathname.slice(base.length) : pathname;
   const segments = within.split('/').filter(Boolean);
-  const home = { label: 'Home', href: `${base}/` };
+  const home = { label: 'Votes', href: `${base}/` };
   if (segments.length === 0) {
     return [home];
   }

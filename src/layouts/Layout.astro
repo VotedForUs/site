@@ -62,12 +62,13 @@ const base = import.meta.env.BASE_URL;
 // The section a page belongs to is the first segment of its path.
 const section = Astro.url.pathname.slice(base.replace(/\/$/, '').length).split('/').filter(Boolean)[0] ?? '';
 const navLinks = [
-  { label: 'Home', href: base, current: section === '' },
+  { label: 'Votes', href: base, current: section === '' },
   { label: 'Bills', href: withBaseUrl('/bills/119', base), current: section === 'bills' },
   { label: 'Members', href: withBaseUrl('/members', base), current: section === 'members' },
   { label: 'About', href: withBaseUrl('/about', base), current: section === 'about' },
 ];
 const footerLinks = [
+  { label: 'Votes', href: base },
   { label: 'Bills', href: withBaseUrl('/bills/119', base) },
   { label: 'Members', href: withBaseUrl('/members', base) },
   { label: 'Changelog', href: withBaseUrl('/changelog', base) },

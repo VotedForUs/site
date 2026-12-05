@@ -1,0 +1,494 @@
+/**
+ * The votes list and the panel a row opens into. Loaded by every component in
+ * `src/components/votes/`, so a story gets the same styles as the page.
+ */
+
+/* ── Search and toggles ───────────────────────────────────────────────────*/
+vfu-votes-list {
+  display: block;
+}
+
+vfu-votes-list .votes-form {
+  display: flex;
+  flex-direction: column;
+  gap: var(--vs-s);
+}
+
+vfu-votes-list .field-group {
+  display: flex;
+  border: 2px solid var(--primary);
+  background: var(--surface);
+}
+
+vfu-votes-list .field-group:focus-within {
+  outline: var(--focus-ring);
+  outline-offset: var(--focus-ring-offset);
+}
+
+vfu-votes-list .field-input {
+  flex: 1 1 auto;
+  min-width: 0;
+  border: 0;
+  background: none;
+  font-family: var(--font-mono);
+  color: var(--fg);
+  padding: var(--pad-s) var(--pad-m);
+  font-size: 1rem;
+}
+
+vfu-votes-list .field-input:focus {
+  outline: none;
+}
+
+vfu-votes-list .field-input::placeholder {
+  color: var(--fg-subtle);
+}
+
+vfu-votes-list .field-submit {
+  flex: 0 0 auto;
+  border: 0;
+  border-inline-start: 1px solid var(--border-2);
+  background: var(--primary-opaque-1, var(--bg-2));
+  color: var(--primary);
+  font-family: var(--font-sans);
+  font-weight: 800;
+  padding: var(--pad-s) var(--pad-l);
+  cursor: pointer;
+}
+
+vfu-votes-list .votes-filters {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--pad-s) var(--pad-m);
+}
+
+vfu-votes-list .chips {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--pad-xs);
+}
+
+.votes-status {
+  margin: var(--vs-s) 0 0;
+  font-family: var(--font-mono);
+  font-size: 0.6875rem;
+  color: var(--fg-muted);
+}
+
+.votes-more {
+  margin-block-start: var(--vs-m);
+}
+
+/* ── Days ─────────────────────────────────────────────────────────────────*/
+.vote-day-group {
+  margin-block-start: var(--vs-m);
+}
+
+.vote-day {
+  position: sticky;
+  top: 0;
+  z-index: 1;
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+  gap: var(--pad-s);
+  margin: 0;
+  padding: var(--pad-s) 0;
+  background: var(--bg);
+  border-block-end: 2px solid var(--fg);
+  font-size: 1rem;
+}
+
+.vote-day-count {
+  font-family: var(--font-mono);
+  font-size: 0.6875rem;
+  font-weight: 400;
+  color: var(--fg-muted);
+}
+
+/* ── Rows ─────────────────────────────────────────────────────────────────*/
+.vote-row {
+  border-block-end: 1px solid var(--border-1);
+}
+
+.vote-row[data-final] {
+  border-inline-start: 4px solid var(--primary);
+}
+
+.vote-toggle {
+  display: grid;
+  grid-template-columns: 4.5rem 1fr auto;
+  gap: var(--pad-xs) var(--pad-m);
+  align-items: start;
+  padding: var(--pad-s);
+  color: inherit;
+  text-decoration: none;
+}
+
+.vote-toggle:hover,
+.vote-toggle:focus-visible,
+.vote-row[data-open] > .vote-toggle {
+  background: var(--bg-1);
+}
+
+.vote-row .vote-lead {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+}
+
+.vote-row .vote-chamber {
+  color: var(--primary);
+  font-weight: 700;
+  font-size: 0.8125rem;
+}
+
+.vote-row .vote-chamber[data-chamber='senate'] {
+  color: var(--error);
+}
+
+.vote-row .vote-time,
+.vote-row .vote-roll {
+  font-family: var(--font-mono);
+  font-size: 0.6875rem;
+  color: var(--fg-muted);
+}
+
+.vote-row .vote-main {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+  min-width: 0;
+}
+
+.vote-row .vote-question {
+  font-weight: 600;
+}
+
+.vote-row .vote-result {
+  display: inline-block; /* results.css makes a .vote-result a block of its own */
+  vertical-align: 0.1em;
+  font-weight: 400;
+  font-family: var(--font-mono);
+  font-size: 0.6875rem;
+  text-transform: uppercase;
+  padding: 0 var(--pad-xs);
+  border: 1px solid currentColor;
+  white-space: nowrap;
+}
+
+.vote-row .vote-result[data-result='rejected'] {
+  color: var(--error);
+}
+
+.vote-row .vote-bill {
+  color: var(--fg-muted);
+  font-size: 0.875rem;
+  /* A rule's title runs to a paragraph; the panel and the bill page have it whole. */
+  display: -webkit-box;
+  -webkit-box-orient: vertical;
+  -webkit-line-clamp: 2;
+  line-clamp: 2;
+  overflow: hidden;
+}
+
+.vote-row[data-open] .vote-bill {
+  -webkit-line-clamp: unset;
+  line-clamp: unset;
+}
+
+.vote-row .row-id {
+  font-family: var(--font-mono);
+  font-size: 0.6875rem;
+  padding: 0 var(--pad-xs);
+  border: 1px solid var(--fg-2);
+  color: var(--fg-strong);
+  white-space: nowrap;
+}
+
+.vote-row .final-tag {
+  align-self: flex-start;
+  font-family: var(--font-mono);
+  font-size: 0.625rem;
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+  padding: 1px var(--pad-xs);
+  background: var(--primary);
+  color: var(--bg);
+}
+
+.vote-row .vote-side {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-end;
+  gap: 2px;
+  text-align: end;
+}
+
+.vote-row .vote-tally {
+  font-family: var(--font-mono);
+  font-weight: 700;
+}
+
+.vote-row .vote-split,
+.vote-row .vote-kind {
+  font-family: var(--font-mono);
+  font-size: 0.6875rem;
+  color: var(--fg-muted);
+  white-space: nowrap;
+}
+
+@media (max-width: 40rem) {
+  .vote-toggle {
+    grid-template-columns: 1fr auto;
+  }
+
+  .vote-row .vote-lead {
+    grid-column: 1 / -1;
+    flex-direction: row;
+    gap: var(--pad-s);
+  }
+
+  .vote-row .vote-split {
+    white-space: normal;
+  }
+}
+
+/* ── Panel ────────────────────────────────────────────────────────────────
+   Compact on purpose: names, not cards. It pushes the rows below it down. */
+.vote-panel {
+  padding: var(--pad-s) var(--pad-s) var(--pad-m);
+  background: var(--bg-1);
+  font-size: 0.8125rem;
+}
+
+.vote-panel[hidden] {
+  display: none;
+}
+
+.panel-inner {
+  display: flex;
+  flex-direction: column;
+  gap: var(--pad-s);
+}
+
+.panel-head {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  gap: var(--pad-s);
+}
+
+.panel-links {
+  display: flex;
+  gap: var(--pad-m);
+  margin: 0;
+  font-weight: 600;
+}
+
+.panel-layouts,
+.panel-states {
+  display: flex;
+  gap: var(--pad-xs);
+}
+
+.panel-states {
+  overflow-x: auto;
+  padding-block-end: 2px;
+  scrollbar-width: thin;
+}
+
+.panel-states .finder-chip {
+  flex: 0 0 auto;
+}
+
+.panel-save {
+  align-self: flex-start;
+  background: none;
+  border: 1px dashed var(--fg-2);
+  font-family: var(--font-mono);
+  font-size: 0.6875rem;
+  padding: var(--pad-xs) var(--pad-s);
+  cursor: pointer;
+  color: var(--fg-strong);
+}
+
+.panel-hint {
+  margin: 0;
+  color: var(--fg-muted);
+}
+
+.vote-panel h4 {
+  display: flex;
+  align-items: baseline;
+  gap: var(--pad-xs);
+  margin: 0 0 var(--pad-xs);
+  font-size: 0.75rem;
+  font-family: var(--font-mono);
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+}
+
+.vote-panel .count {
+  color: var(--fg-muted);
+  font-weight: 400;
+  text-transform: none;
+  letter-spacing: 0;
+}
+
+.panel-mine {
+  padding: var(--pad-s);
+  background: var(--surface);
+  border: 1px solid var(--border-2);
+}
+
+/* Member chips: "☆ Ryan D-NY". */
+.member-chips {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 2px var(--pad-s);
+}
+
+.member-chip {
+  display: inline-flex;
+  align-items: baseline;
+  gap: 2px;
+  white-space: nowrap;
+}
+
+.member-chip a {
+  color: var(--fg);
+  text-decoration: none;
+}
+
+.member-chip a:hover,
+.member-chip a:focus-visible {
+  text-decoration: underline;
+}
+
+.member-ps {
+  font-family: var(--font-mono);
+  font-size: 0.6875rem;
+  color: var(--fg-muted);
+}
+
+.member-pin {
+  background: none;
+  border: 0;
+  padding: 0 2px;
+  cursor: pointer;
+  color: var(--fg-subtle);
+  font-size: 0.8125rem;
+  line-height: 1;
+}
+
+.member-pin[aria-pressed='true'] {
+  color: var(--primary);
+}
+
+.cast-badge {
+  font-family: var(--font-mono);
+  font-size: 0.625rem;
+  font-weight: 700;
+  padding: 0 3px;
+  border: 1px solid currentColor;
+}
+
+.cast-badge[data-cast='Yea'] { color: var(--primary); }
+.cast-badge[data-cast='Nay'] { color: var(--error); }
+.cast-badge[data-cast='Present'],
+.cast-badge[data-cast='Not Voting'] { color: var(--fg-muted); }
+
+/* By vote: columns that wrap to one per line on a phone. */
+.panel-cast {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(14rem, 1fr));
+  gap: var(--pad-m);
+}
+
+/* By party: a lane per party. */
+.panel-party {
+  display: flex;
+  flex-direction: column;
+  gap: var(--pad-m);
+}
+
+.party-lane {
+  display: flex;
+  flex-direction: column;
+  gap: var(--pad-xs);
+}
+
+.party-against {
+  padding: var(--pad-xs) var(--pad-s);
+  border-inline-start: 3px solid var(--error);
+  background: var(--surface);
+}
+
+.lane-label {
+  margin: 0;
+  font-family: var(--font-mono);
+  font-size: 0.625rem;
+  text-transform: uppercase;
+  color: var(--fg-muted);
+}
+
+/* By state: a line per delegation. */
+.panel-state {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(16rem, 1fr));
+  gap: var(--pad-xs) var(--pad-m);
+}
+
+.state-row {
+  display: grid;
+  grid-template-columns: 2.25rem 1fr;
+  align-items: baseline;
+}
+
+.state-row h4 {
+  margin: 0;
+}
+
+/* Seats: one square per member. */
+.panel-seats {
+  display: flex;
+  flex-direction: column;
+  gap: var(--pad-m);
+}
+
+.seat-grid {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 3px;
+}
+
+.seat {
+  inline-size: 0.875rem;
+  block-size: 0.875rem;
+  padding: 0;
+  border: 1px solid var(--fg-2);
+  background: var(--surface);
+  cursor: pointer;
+}
+
+.seat[data-cast='Yea'] { background: var(--primary); border-color: var(--primary); }
+.seat[data-cast='Nay'] { background: var(--error); border-color: var(--error); }
+.seat[data-cast='Present'] { background: var(--fg-subtle); }
+.seat[aria-pressed='true'] {
+  outline: 2px solid var(--fg);
+  outline-offset: 1px;
+}
+
+@media (pointer: coarse) {
+  .seat {
+    inline-size: 1.125rem;
+    block-size: 1.125rem;
+  }
+}
+
+.seat-readout {
+  margin: 0;
+  font-family: var(--font-mono);
+  min-block-size: 1.5em;
+}

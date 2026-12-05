@@ -5,12 +5,12 @@ import { getBreadcrumbsFromPath } from './breadcrumbs.js';
 
 describe('getBreadcrumbsFromPath', () => {
   it('is Home alone on the landing page', () => {
-    assert.deepEqual(getBreadcrumbsFromPath('/'), [{ label: 'Home', href: '/' }]);
+    assert.deepEqual(getBreadcrumbsFromPath('/'), [{ label: 'Votes', href: '/' }]);
   });
 
   it('labels each level of a vote page', () => {
     assert.deepEqual(getBreadcrumbsFromPath('/bills/119/hr/1/3'), [
-      { label: 'Home', href: '/' },
+      { label: 'Votes', href: '/' },
       { label: 'Bills', href: '/bills' },
       { label: '119th Congress', href: '/bills/119' },
       { label: 'HR', href: '/bills/119/hr' },
@@ -36,12 +36,12 @@ describe('getBreadcrumbsFromPath', () => {
   it('leaves the deployment base out of the trail and puts every link under it', () => {
     const base = '/site-previews/pr-preview/pr-7/';
     assert.deepEqual(getBreadcrumbsFromPath('/site-previews/pr-preview/pr-7/bills/119', { base }), [
-      { label: 'Home', href: '/site-previews/pr-preview/pr-7/' },
+      { label: 'Votes', href: '/site-previews/pr-preview/pr-7/' },
       { label: 'Bills', href: '/site-previews/pr-preview/pr-7/bills' },
       { label: '119th Congress', href: '/site-previews/pr-preview/pr-7/bills/119' },
     ]);
     assert.deepEqual(getBreadcrumbsFromPath('/site-previews/pr-preview/pr-7/', { base }), [
-      { label: 'Home', href: '/site-previews/pr-preview/pr-7/' },
+      { label: 'Votes', href: '/site-previews/pr-preview/pr-7/' },
     ]);
     assert.deepEqual(getBreadcrumbsFromPath('/site-previews/pr-preview/pr-7', { base }).length, 1);
   });
