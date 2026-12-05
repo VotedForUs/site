@@ -11,6 +11,7 @@ import * as path from 'path';
 import { legislatorSmallSchema, billWithActionsSchema, recordedVoteWithVotesSchema, recordedVoteSchema, changelogEntrySchema } from './types.zod';
 import { getBestBillTitle } from './utils/billTitle.js';
 import { memberCastsForDisplay } from './utils/memberCastsForDisplay.js';
+import { billHasFinalDisposition, finalChamberVoteFlags } from './utils/finalChamberVote.js';
 import { normalizeLegislatorForCollection } from './utils/normalizeLegislatorForCollection.js';
 
 
@@ -214,23 +215,16 @@ function loadAllBills(): { bills: Array<{ id: string; [key: string]: unknown }>;
             new Date(b.vote.date || b.actionDate).getTime()
           );
 
-          const billHasFinalDisposition = (bill.actions?.actions ?? []).some((a: { type?: string }) => {
-            const t = (a.type ?? '').toLowerCase();
-            return t === 'becamelaw' || t === 'president';
-          });
-          let lastHouseIndex = -1;
-          let lastSenateIndex = -1;
-          for (let i = billVotes.length - 1; i >= 0; i--) {
-            const ch = (billVotes[i].vote.chamber ?? '').toLowerCase();
-            if (ch === 'house' && lastHouseIndex < 0) lastHouseIndex = i;
-            if (ch === 'senate' && lastSenateIndex < 0) lastSenateIndex = i;
-          }
+          const finalFlags = finalChamberVoteFlags(
+            billHasFinalDisposition(bill),
+            billVotes.map((item) => item.vote.chamber),
+          );
 
           billVotes.forEach((item, index) => {
             const idSuffix = item.vote.id?.split('-').pop();
             const voteNumber = idSuffix != null && Number(idSuffix) ? Number(idSuffix) : index + 1;
             const voteId = item.vote.id ?? `${billId}-${voteNumber}`;
-            const finalChamberVote = billHasFinalDisposition && (index === lastHouseIndex || index === lastSenateIndex);
+            const finalChamberVote = finalFlags[index];
             allVotes.push({
               id: voteId,
               voteNumber,

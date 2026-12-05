@@ -22,15 +22,31 @@ let _manifest: BuildManifest | null | undefined;
 
 export function getBuildManifest(): BuildManifest | null {
   if (_manifest !== undefined) return _manifest;
+  return (_manifest = readBuildManifest(process.cwd()));
+}
+
+/**
+ * The manifest under `root`, or null when every page should be built: in dev,
+ * on a forced full build, or when there is no readable manifest.
+ *
+ * Uncached, so it can be tested; pages go through {@link getBuildManifest}.
+ */
+export function readBuildManifest(root: string): BuildManifest | null {
   // In `astro dev`, always behave like a full build:
   // - `getStaticPaths()` must include *all* bills/terms that exist on disk
   // - otherwise routes (e.g. `/bills/119/`) can 404 if the manifest has empty `changedIds`
   const isDev = Boolean((import.meta as unknown as { env?: { DEV?: boolean } }).env?.DEV);
-  if (isDev) return (_manifest = null);
+  if (isDev) return null;
+  // A forced full build builds everything, whatever manifest an earlier
+  // incremental build left behind. `build:full` sets the flag without running
+  // the incremental check that would delete the file, and it skips the cache
+  // merge too — so honouring a stale manifest there ships a site missing
+  // every page that had not changed.
+  if (process.env.FORCE_FULL_REBUILD === 'true') return null;
   // Use process.cwd() (project root) — import.meta.url is unreliable in
   // Astro's Vite build context where files are compiled to temp paths.
-  const manifestPath = join(process.cwd(), 'src', 'data', '.build-manifest.json');
-  if (!existsSync(manifestPath)) return (_manifest = null);
+  const manifestPath = join(root, 'src', 'data', '.build-manifest.json');
+  if (!existsSync(manifestPath)) return null;
   try {
     const raw = JSON.parse(readFileSync(manifestPath, 'utf-8')) as RawBuildManifest;
     // Convert arrays → Sets so shouldBuildPage is O(1) per call
@@ -38,9 +54,9 @@ export function getBuildManifest(): BuildManifest | null {
     for (const [collection, ids] of Object.entries(raw.changedIds)) {
       changedIds[collection] = new Set(ids);
     }
-    return (_manifest = { changedIds });
+    return { changedIds };
   } catch {
-    return (_manifest = null);
+    return null;
   }
 }
 

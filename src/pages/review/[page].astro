@@ -1,0 +1,79 @@
+---
+/**
+ * Review pages: built for a PR preview (`SITE_NOINDEX=true`) and in dev, never
+ * for production — `getStaticPaths` returns nothing there, so no file is
+ * written. Storybook owns the same cases, but a static Storybook build does
+ * not render Astro stories, so this is how a design gets looked at on a
+ * deployed preview.
+ *
+ *   /review/vote-panels — the four votes-list panel treatments, side by side,
+ *                         on the same House and Senate rolls the stories use
+ */
+import Layout from '../../layouts/Layout.astro';
+import VotePanelCast from '../../components/votes/panels/VotePanelCast.astro';
+import VotePanelParty from '../../components/votes/panels/VotePanelParty.astro';
+import VotePanelState from '../../components/votes/panels/VotePanelState.astro';
+import VotePanelSeats from '../../components/votes/panels/VotePanelSeats.astro';
+import { houseVote, savedMine, senateVote } from '../../components/votes/fixtures';
+
+export function getStaticPaths() {
+  const reviewable = import.meta.env.DEV || process.env.SITE_NOINDEX === 'true';
+  return reviewable ? [{ params: { page: 'vote-panels' } }] : [];
+}
+
+const treatments = [
+  { name: 'By vote', component: VotePanelCast, note: 'Yea · Nay · Not voting as columns, each by party (D, R, I) then surname.' },
+  { name: 'By party', component: VotePanelParty, note: 'A lane per party, D, R, I, with its members by cast.' },
+  { name: 'By state', component: VotePanelState, note: 'A line per delegation, A–Z, each name with its cast.' },
+  { name: 'Seats', component: VotePanelSeats, note: 'A square per member by party, coloured by cast; choose one to name it.' },
+];
+const rolls = [
+  { label: 'House', vote: houseVote },
+  { label: 'Senate', vote: senateVote },
+];
+---
+
+<Layout title="Vote panel treatments — review" disableIndexing>
+  <section class="section stack">
+    <h1>Vote panel treatments</h1>
+    <p>
+      Four ways an opened row in the votes list can lay out its roll, on the same two
+      real votes. The live list has a switcher in every panel until one is chosen; the
+      same cases are under “Votes/Panel” in Storybook. Each panel here shows a reader
+      who saved New York and pinned two members.
+    </p>
+    {treatments.map((t) => (
+      <section class="review-treatment">
+        <h2>{t.name}</h2>
+        <p>{t.note}</p>
+        {rolls.map((roll) => (
+          <Fragment>
+            <h3>{roll.label} — {roll.vote.row.q}</h3>
+            <t.component row={roll.vote.row} entries={roll.vote.entries} mine={savedMine} />
+          </Fragment>
+        ))}
+      </section>
+    ))}
+  </section>
+</Layout>
+
+<script>
+  // Seats name a member when chosen; the list does this in vfu-votes-list.
+  document.addEventListener('click', (event) => {
+    const seat = (event.target as HTMLElement).closest<HTMLButtonElement>('.seat');
+    if (!seat) return;
+    const panel = seat.closest('[data-vote-panel]');
+    panel?.querySelectorAll('.seat[aria-pressed="true"]').forEach((s) => s.setAttribute('aria-pressed', 'false'));
+    seat.setAttribute('aria-pressed', 'true');
+    const readout = panel?.querySelector('[data-seat-readout]');
+    if (readout) readout.textContent = seat.dataset.seatLabel ?? '';
+  });
+</script>
+
+<style>
+  .review-treatment {
+    border-block-start: 2px solid var(--fg);
+    padding-block-start: var(--vs-s);
+    margin-block-start: var(--vs-l);
+  }
+</style>

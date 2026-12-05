@@ -1,0 +1,28 @@
+---
+/**
+ * Vote panel, "party" treatment — one of four under review for how an opened
+ * row lays out its roll. Each party, in the fixed D, R, I order, with its members by cast.
+ *
+ * The markup is `renderPanel` with this layout, the same function the list
+ * calls when a reader opens a row, so the story is the panel.
+ */
+import '../../finder/finder.css';
+import '../votes.css';
+import { renderPanel } from '../render';
+import type { PanelEntry, MyMembers } from '../../../utils/votesListView.js';
+import type { VoteListRow } from '../../../utils/votesList.js';
+
+interface Props {
+  row: VoteListRow;
+  entries: PanelEntry[];
+  mine?: MyMembers;
+  /** A state chip that is on. */
+  state?: string;
+}
+
+const { row, entries, mine = { members: [] }, state } = Astro.props;
+---
+
+<div class="vote-panel" data-vote-panel>
+  <Fragment set:html={renderPanel({ row, entries, mine, state, layout: 'party', base: import.meta.env.BASE_URL })} />
+</div>

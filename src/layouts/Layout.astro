@@ -1,47 +1,79 @@
 ---
 import { SEO } from 'astro-seo';
+import { ClientRouter } from 'astro:transitions';
 import { getBreadcrumbsFromPath } from '../utils/breadcrumbs';
 import { seoConfig } from '../../utils/seoConfig';
+import { withBaseUrl } from '../utils/withBaseUrl.js';
 import PageError from '../components/PageError.astro';
 import SiteName from '../components/SiteName.astro';
+import './global.css';
 
 export interface Props {
   title: string;
   description?: string;
   ogTitle?: string;
-  image?: { url: string; alt: string };
   disableIndexing?: boolean;
-  /** Path to social card image (e.g. /social-cards/v/119-HR-4405-1/B000944.png). When set, used as og:image with 1200×628. */
+  /** Path to social card image (e.g. /social-cards/119-HR-4405-1/B000944.png). When set, used as og:image at 1200×630. */
   socialCardPath?: string;
-  /** When set, adds a meta-refresh redirect to this URL. Use with disableIndexing=true. */
-  redirect?: string;
   /** When set (e.g. in dev after a caught error), main content shows this instead of the slot. */
   error?: Error | null;
   /** Optional heading for the error view (e.g. "Bill page error"). Default: "Page error" */
   errorTitle?: string;
+  /** Absolute or root-relative canonical URL for this page. */
+  canonical?: string;
+  /**
+   * Labels for path segments only this page can name — a bioguide id is not a
+   * member's name until something looks it up. Keyed by the segment itself.
+   */
+  breadcrumbLabels?: Record<string, string>;
 }
 
 const {
   title,
   description,
   ogTitle,
-  image,
-  disableIndexing = false,
+  // A PR preview is a copy of the site: SITE_NOINDEX keeps it out of search.
+  disableIndexing = process.env.SITE_NOINDEX === 'true',
   socialCardPath,
-  redirect,
   error = null,
   errorTitle,
+  breadcrumbLabels,
+  canonical,
 } = Astro.props;
 
 const descriptionResolved = description ?? seoConfig.description;
-const breadcrumbs = getBreadcrumbsFromPath(Astro.url.pathname, { pageTitle: title });
+const breadcrumbs = getBreadcrumbsFromPath(Astro.url.pathname, {
+  pageTitle: title,
+  labels: breadcrumbLabels,
+  base: import.meta.env.BASE_URL,
+});
 
-const ogImageUrl = socialCardPath
-  ? `${seoConfig.baseURL}${socialCardPath}`
-  : image?.url ?? seoConfig.image.url;
+// Always absolute: a link preview is fetched by another site's crawler, which
+// has nothing to resolve a relative path against. Root-relative paths are
+// this site's own, so they sit under its deployment base.
+const absolute = (url: string) =>
+  /^https?:\/\//.test(url) ? url : `${seoConfig.baseURL}${withBaseUrl(url, import.meta.env.BASE_URL)}`;
+const ogImageUrl = absolute(socialCardPath ?? seoConfig.image.url);
 const ogImageWidth = socialCardPath ? 1200 : seoConfig.image.width;
-const ogImageHeight = socialCardPath ? 628 : seoConfig.image.height;
-const ogImageAlt = socialCardPath ? `${title} social card` : (image?.alt ?? seoConfig.image.alt);
+const ogImageHeight = socialCardPath ? 630 : seoConfig.image.height;
+const ogImageAlt = socialCardPath ? `${title} social card` : seoConfig.image.alt;
+const base = import.meta.env.BASE_URL;
+
+// The section a page belongs to is the first segment of its path.
+const section = Astro.url.pathname.slice(base.replace(/\/$/, '').length).split('/').filter(Boolean)[0] ?? '';
+const navLinks = [
+  { label: 'Votes', href: base, current: section === '' },
+  { label: 'Bills', href: withBaseUrl('/bills/119', base), current: section === 'bills' },
+  { label: 'Members', href: withBaseUrl('/members', base), current: section === 'members' },
+  { label: 'About', href: withBaseUrl('/about', base), current: section === 'about' },
+];
+const footerLinks = [
+  { label: 'Votes', href: base },
+  { label: 'Bills', href: withBaseUrl('/bills/119', base) },
+  { label: 'Members', href: withBaseUrl('/members', base) },
+  { label: 'Changelog', href: withBaseUrl('/changelog', base) },
+  { label: 'About', href: withBaseUrl('/about', base) },
+];
 ---
 
 <!DOCTYPE html>
@@ -49,7 +81,15 @@ const ogImageAlt = socialCardPath ? `${title} social card` : (image?.alt ?? seoC
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <link rel="icon" type="image/svg+xml" href={`${import.meta.env.BASE_URL}favicon.svg`} />
+    <link rel="icon" type="image/svg+xml" href={withBaseUrl('/favicon.svg', base)} />
+    {/*
+      Every destination on this site is a prerendered document, and every
+      drill-down is a navigation to one. ClientRouter fetches that document and
+      swaps in the part that differs, so picking a member changes the URL and
+      the record below it without reloading the page — no partial routes, no
+      second renderer, and the server stays the only thing that renders a page.
+    */}
+    <ClientRouter />
     <SEO
       title={title.replace('"', '')}
       description={descriptionResolved}
@@ -77,114 +117,82 @@ const ogImageAlt = socialCardPath ? `${title} social card` : (image?.alt ?? seoC
     />
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    {redirect && <meta http-equiv="refresh" content={`0; url=${redirect}`} />}
-    <link href="https://fonts.googleapis.com/css2?family=Source+Sans+3:wght@400;600;700&display=swap" rel="stylesheet">
-    <script type="module" defer src="https://unpkg.com/@colinaut/action-table/dist/index.js"></script>
-    <link rel="stylesheet" href="https://unpkg.com/@colinaut/action-table/dist/action-table.css" />
-    <style is:global>
-      /* action-table overrides (single place). If overrides don't apply, use a linked CSS file after the library link instead. */
-      action-table { --td-options-bg: transparent; }
-      action-table td span {
-        padding: 0 !important;
-        margin: 0 !important;
-        background-color: transparent !important;
-        border: none !important;
-      }
-      .bill-title-link {
-        text-wrap: balance;
-        display: inline-block;
-        width: 90%;
-      }
-    </style>
+    {canonical && (
+      <link rel="canonical" href={absolute(canonical)} />
+    )}
+    <link href="https://fonts.googleapis.com/css2?family=Public+Sans:wght@400;600;700;900&family=JetBrains+Mono:wght@400;500;700&family=Playfair+Display:wght@700&display=swap" rel="stylesheet">
     <style>
-      :root {
-        --primary-color: #2E5090;
-        --secondary-color: #1C89D1;
-        --primary-opposite: oklch(from var(--primary-color) clamp(0, (0.6 - l) * 1000, 1) 0 h);
-        --secondary-opposite: oklch(from var(--secondary-color) clamp(0, (0.6 - l) * 1000, 1) 0 h);
+      /* Site chrome only. Astro scopes this block to the layout's own markup:
+         pages and components style themselves, from the theme tokens. */
+
+      /* Header and footer are the same white band, ruled off from the page. */
+      .site-header,
+      .site-footer {
+        background: var(--surface);
+        padding: var(--pad-m);
       }
-      @import './global.css';
-      
- 
-      @import url('https://fonts.googleapis.com/css2?family=Noto+Sans:ital,wght@0,100..900;1,100..900&display=swap');
-      .noto-sans-vfu {
-        font-family: "Noto Sans", sans-serif;
-        font-optical-sizing: auto;
-        font-weight: 900;
-        font-style: normal;
-        font-variation-settings:
-          "wdth" 100;
+
+      .site-header {
+        border-block-end: 3px solid var(--fg);
       }
+
+      .site-footer {
+        border-block-start: 3px solid var(--fg);
+        margin-block-start: var(--vs-l);
+      }
+
+      /* Short pages keep the footer at the bottom of the window. */
       body {
-        font-family: "Noto Sans", sans-serif;
-        margin: 0;
-        padding: 0;
-        background: #fafafa;
-        color: var(--primary-color);
-        line-height: 1.6;
+        display: flex;
+        flex-direction: column;
+        min-block-size: 100dvh;
       }
 
-      header {
-        background: #0a3161;
-        color: white;
-        padding: 1rem;
-      }
-      
       .header-title {
-        display: flex;
-        align-items: center;
-        gap: 0.75rem;
-        margin-bottom: 0.5rem;
+        margin-block-end: var(--pad-s);
       }
 
-      .header-logo {
-        height: 2.5rem;
-        width: auto;
+      .header-title a {
+        text-decoration: none;
       }
 
-      header h1 {
-        margin: 0;
-        font-size: 1.5rem;
-      }
-      
-      header p {
-        margin: 0 0 1rem 0;
-        opacity: 0.9;
-        font-size: 0.9rem;
-      }
-      
-      header nav {
+      .site-nav {
         display: flex;
-        gap: 1rem;
+        gap: var(--pad-xs) var(--pad-m);
         flex-wrap: wrap;
       }
-      
-      header nav a {
-        color: var(--primary-opposite);
+
+      .site-nav a {
+        color: var(--primary);
         text-decoration: none;
-        padding: 0.25rem 0.5rem;
-        border-radius: 4px;
+        padding: var(--pad-xs) var(--pad-s);
         transition: background-color 0.2s;
       }
-      
-      header nav a:hover {
-        background: rgba(255, 255, 255, 0.1);
-        backdrop-filter: sepia(90%);
+
+      .site-nav a:hover,
+      .site-nav a:focus-visible {
+        background: var(--primary-opaque-1);
       }
-      
+
+      .site-nav a[aria-current='page'] {
+        box-shadow: inset 0 -2px 0 0 var(--primary);
+      }
+
       main {
+        flex: 1 0 auto;
+        inline-size: 100%;
         max-width: 1200px;
         margin: 0 auto;
-        padding: 1rem;
+        padding: var(--pad-m);
       }
-      
+
       .breadcrumbs {
-        margin-bottom: 1rem;
-        font-size: 0.9rem;
+        margin-block-end: var(--pad-m);
+        font-size: 0.875rem;
       }
 
       .breadcrumbs a {
-        color: #1a5fb4;
+        color: var(--primary);
         text-decoration: none;
       }
 
@@ -193,66 +201,60 @@ const ogImageAlt = socialCardPath ? `${title} social card` : (image?.alt ?? seoC
       }
 
       .breadcrumbs span {
-        color: #5e5c64;
+        color: var(--fg-muted);
       }
 
-      footer {
-        background: var(--primary-color);
-        color: var(--primary-opposite);
-        padding: 1rem;
-        text-align: center;
-        margin-top: 2rem;
+      /* The footer's content sits on the page's measure, not the band's. */
+      .footer-inner {
+        max-width: 1200px;
+        margin: 0 auto;
+        display: grid;
+        grid-template-columns: auto 1fr;
+        gap: var(--pad-s) var(--pad-l);
+        align-items: baseline;
       }
-      
-      footer p {
-        margin: 0;
-        opacity: 0.9;
+
+      .footer-inner .site-nav {
+        justify-content: flex-end;
+      }
+
+      .footer-inner .site-nav a {
         font-size: 0.875rem;
       }
-      
-      /* Global link styles */
-      a {
-        color: #1a5fb4;
+
+      .footer-note {
+        grid-column: 1 / -1;
+        margin: 0;
+        font-family: var(--font-mono);
+        font-size: 0.6875rem;
+        color: var(--fg-muted);
       }
-      
-      a:hover {
-        color: #0d3a7a;
+
+      .footer-note a {
+        color: var(--fg-strong);
       }
-      
-      /* Table styles */
-      table {
-        border-collapse: collapse;
-        width: 100%;
-        margin: 1rem 0;
-      }
-      
-      th, td {
-        text-align: left;
-        padding: 0.5rem;
-        border: 1px solid #ddd;
-      }
-      
-      th {
-        background: #f5f5f5;
-        font-weight: 600;
-      }
-      
-      tr:hover {
-        background: #f9f9f9;
+
+      @media (max-width: 560px) {
+        .footer-inner {
+          grid-template-columns: 1fr;
+        }
+
+        .footer-inner .site-nav {
+          justify-content: flex-start;
+          margin-inline-start: calc(-1 * var(--pad-s));
+        }
       }
     </style>
   </head>
   <body>
-    <header>
+    <header class="site-header">
       <div class="header-title">
-        <SiteName />
+        <a href={base} aria-label="VotedFor.Us home"><SiteName /></a>
       </div>
-      <p>{descriptionResolved}</p>
-      <nav>
-        <a href={import.meta.env.BASE_URL}>Home</a>
-        <a href={`${import.meta.env.BASE_URL}bills/119`}>Bills</a>
-        <a href={`${import.meta.env.BASE_URL}legislators`}>Legislators</a>
-        <a href={`${import.meta.env.BASE_URL}about`}>About</a>
+      <nav class="site-nav" aria-label="Site">
+        {navLinks.map((link) => (
+          <a href={link.href} aria-current={link.current ? 'page' : undefined}>{link.label}</a>
+        ))}
       </nav>
     </header>
 
@@ -274,8 +276,24 @@ const ogImageAlt = socialCardPath ? `${title} social card` : (image?.alt ?? seoC
       {error ? <PageError error={error} title={errorTitle} /> : <slot />}
     </main>
 
-    <footer>
-      <p>Voted For Us - Data from Congress.gov</p>
+    {/*
+      No "last updated" date here, though it would be the obvious thing to put
+      in a footer: the incremental build copies unchanged pages from the last
+      build, so a date in the chrome would differ page to page. The changelog
+      is where the date lives.
+    */}
+    <footer class="site-footer">
+      <div class="footer-inner">
+        <SiteName />
+        <nav class="site-nav" aria-label="Site, again">
+          {footerLinks.map((link) => <a href={link.href}>{link.label}</a>)}
+        </nav>
+        <p class="footer-note">
+          Every recorded vote of the 119th Congress, from <a href="https://www.congress.gov" rel="noopener">Congress.gov</a>,
+          checked daily — see the <a href={withBaseUrl('/changelog', base)}>changelog</a>.
+          Open source on <a href="https://github.com/VotedForUs/site" rel="noopener">GitHub</a>.
+        </p>
+      </div>
     </footer>
   </body>
 </html>

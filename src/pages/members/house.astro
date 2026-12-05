@@ -1,0 +1,14 @@
+---
+/**
+ * The House: the members finder over this chamber's members only. The rows are
+ * the finder's own, read from the index it is built from, so a member appears
+ * here exactly when the finder can find them, and says current or former in
+ * both places.
+ */
+import Layout from '../../layouts/Layout.astro';
+import MembersFinder from '../../components/MembersFinder.astro';
+---
+
+<Layout title="House — VotedFor.Us" description="Representatives of the 119th Congress who have a recorded vote on this site">
+  <MembersFinder chamber="house" />
+</Layout>
