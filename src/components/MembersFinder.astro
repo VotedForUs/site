@@ -1,0 +1,99 @@
+---
+/**
+ * The members section: the finder over every member, or over one chamber.
+ *
+ * `/members`, `/members/house` and `/members/senate` all render this. The
+ * chamber chips are links between those three pages rather than a filter in
+ * place, so each chamber keeps its own address; on a chamber page the finder's
+ * member side is that chamber's members only. The bill side is the same on
+ * all three.
+ */
+import VfuFinder from './finder/VfuFinder.astro';
+import { readFinderIndex, type FinderIndex } from '../utils/finderIndex';
+import { memberStatus } from '../utils/finderMatch/index.js';
+import { withBaseUrl } from '../utils/withBaseUrl';
+
+export type Chamber = 'house' | 'senate';
+
+interface Props {
+  /** Narrow the member side to one chamber. */
+  chamber?: Chamber;
+  /** An index in place of the built one — Storybook. */
+  index?: FinderIndex;
+}
+
+const { chamber, index } = Astro.props;
+const base = import.meta.env.BASE_URL;
+const built = index ?? readFinderIndex();
+const all = built.members ?? [];
+const members = chamber ? all.filter((row) => row.c === chamber) : all;
+const former = members.filter((row) => memberStatus(row) === 'former').length;
+
+const HEADINGS: Record<'all' | Chamber, string> = {
+  all: 'Members',
+  house: 'United States House of Representatives',
+  senate: 'United States Senate',
+};
+const NOUNS: Record<'all' | Chamber, string> = {
+  all: 'members',
+  house: 'representatives',
+  senate: 'senators',
+};
+const key = chamber ?? 'all';
+
+const chips = [
+  { label: 'All', href: withBaseUrl('/members', base), current: !chamber, count: all.length },
+  { label: 'House', href: withBaseUrl('/members/house', base), current: chamber === 'house', count: all.filter((r) => r.c === 'house').length },
+  { label: 'Senate', href: withBaseUrl('/members/senate', base), current: chamber === 'senate', count: all.filter((r) => r.c === 'senate').length },
+];
+---
+
+<section class="section stack members-finder">
+  <h1>{HEADINGS[key]}</h1>
+  <nav class="chamber-chips" aria-label="Chamber">
+    {chips.map((chip) => (
+      <a class="finder-chip" href={chip.href} aria-current={chip.current ? 'page' : undefined}>
+        {chip.label} <span class="chip-count">{chip.count}</span>
+      </a>
+    ))}
+  </nav>
+  {members.length > 0 ? (
+    <Fragment>
+      <p class="members-corpus">
+        {members.length} {NOUNS[key]} with a recorded vote in the 119th Congress{former > 0 && `, ${former} of whom no longer hold a seat`}.
+        Each name opens that member’s record.
+      </p>
+      <VfuFinder urlState members={members} index={index} />
+    </Fragment>
+  ) : (
+    <p>The member list is unavailable right now. <a href={withBaseUrl('/bills/119', base)}>Browse the bills</a> instead.</p>
+  )}
+</section>
+
+<style>
+  .chamber-chips {
+    display: flex;
+    flex-wrap: wrap;
+    gap: var(--pad-xs);
+  }
+
+  .chamber-chips a {
+    text-decoration: none;
+  }
+
+  .chamber-chips a[aria-current='page'] {
+    background: var(--fg);
+    border-color: var(--fg);
+    color: var(--bg);
+  }
+
+  .chip-count {
+    font-family: var(--font-mono);
+    opacity: 0.7;
+  }
+
+  .members-corpus {
+    margin: 0;
+    color: var(--fg-muted);
+  }
+</style>

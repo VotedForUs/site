@@ -25,6 +25,7 @@ import {
   allGroupLabel, footerLine, statusChips, stateChips, type Mode,
 } from './finderView';
 import { readFinderIndex, type FinderIndex } from '../../utils/finderIndex';
+import type { MemberRow } from '../../utils/finderMatch/index.js';
 import { withBaseUrl } from '../../utils/withBaseUrl';
 
 interface Props {
@@ -39,14 +40,17 @@ interface Props {
   index?: FinderIndex;
   /** Where `bills.json` lives. Overridden only to test the failure path. */
   indexBase?: string;
+  /** The members to search, in place of the whole index — one chamber's page.
+   *  Bills still come from `bills.json`. */
+  members?: MemberRow[];
 }
 
-const { mode = 'members', query = '', urlState = false, autofocus = false, index, indexBase } = Astro.props;
+const { mode = 'members', query = '', urlState = false, autofocus = false, index, indexBase, members: onlyMembers } = Astro.props;
 
 const base = import.meta.env.BASE_URL;
 // Either half may be missing on disk, and neither depends on the other.
 const built = readFinderIndex();
-const members = index?.members ?? built.members;
+const members = onlyMembers ?? index?.members ?? built.members;
 const bills = index?.bills ?? built.bills;
 // The opening view: every member, in the group the element would have built.
 const initial = mode === 'members' && !query ? members ?? [] : [];

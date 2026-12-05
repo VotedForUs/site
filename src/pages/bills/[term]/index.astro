@@ -44,7 +44,7 @@ const rows = billsOfTerm(readFinderIndex().bills ?? [], term);
     ) : (
       <div class="form-actions">
         <p>No bills of the {congress}th have a recorded vote yet.</p>
-        <a href={base}>Search bills</a>
+        <a href={`${base}members?type=bills`}>Search bills</a>
       </div>
     )}
   </section>
