@@ -91,6 +91,11 @@ src/data/
 
 **Collections** (`src/content.config.ts`): `bills`, `recordedVotes`, `legislatorVotes`, `legislators`, `senators`, `representatives`, `changelog`.
 
+**Generated indexes** (`npm run finder:index`, before `astro build`; not committed):
+
+- `public/finder/` — `scripts/build-finder-index.ts`: finder rows (`members.json`, `bills.json`), the shared `votes.json` and per-member casts.
+- `public/votes/` — `scripts/build-votes-index.ts`: the votes list (`index.json`, every vote newest first with tally, party split and final-chamber flag) and `weeks/{n}.json` (member positions per seven voting days). Shapes and readers in `src/utils/votesList.ts`; plan in `VOTES-SPEC.md`.
+
 **Editorial overlays** (`src/content/editorial/`): `bill-titles/`, `vote-actions/`, `acronyms.json` — preferred titles/actions for display.
 
 **Images:** canonical local headshots at `public/images/legislators/{BIOGUIDE}.jpg` (matches `legislators:generate --images`). Daily data PRs include this folder. Portraits re-download when the Congress.gov member `updateDate` changes (`vfu` + `.cache/congress/memberImageDates-*.json`).
