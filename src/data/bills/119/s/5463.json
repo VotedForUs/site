@@ -1,8 +1,38 @@
 {
   "actions": {
-    "count": 6,
+    "count": 9,
     "url": "https://api.congress.gov/v3/bill/119/s/5463/actions?format=json",
     "actions": [
+      {
+        "actionCode": "H15000",
+        "actionDate": "2026-12-03",
+        "actionTime": "10:28:09",
+        "sourceSystem": {
+          "code": 2,
+          "name": "House floor actions"
+        },
+        "text": "Held at the desk.",
+        "type": "Floor"
+      },
+      {
+        "actionCode": "H14000",
+        "actionDate": "2026-12-03",
+        "actionTime": "10:19:03",
+        "sourceSystem": {
+          "code": 2,
+          "name": "House floor actions"
+        },
+        "text": "Received in the House.",
+        "type": "Floor"
+      },
+      {
+        "actionDate": "2026-12-03",
+        "sourceSystem": {
+          "name": "Senate"
+        },
+        "text": "Message on Senate action sent to the House.",
+        "type": "Floor"
+      },
       {
         "actionDate": "2026-12-02",
         "sourceSystem": {
@@ -162,8 +192,9 @@
   "congress": 119,
   "introducedDate": "2026-09-23",
   "latestAction": {
-    "actionDate": "2026-12-02",
-    "text": "Passed Senate without amendment by Unanimous Consent. (consideration: CR S5930; text: CR S5930)"
+    "actionDate": "2026-12-03",
+    "actionTime": "10:28:09",
+    "text": "Held at the desk."
   },
   "legislationUrl": "https://www.congress.gov/bill/119th-congress/senate-bill/5463",
   "number": "5463",
@@ -176,7 +207,7 @@
         "title": "National American History and Founders Month Act",
         "titleType": "Display Title",
         "titleTypeCode": 45,
-        "updateDate": "2026-12-03T11:58:28Z"
+        "updateDate": "2026-12-04T12:03:28Z"
       },
       {
         "billTextVersionCode": "ES",
@@ -207,9 +238,9 @@
     ]
   },
   "type": "S",
-  "updateDate": "2026-12-03T18:38:17Z",
-  "updateDateIncludingText": "2026-12-03T18:38:17Z",
+  "updateDate": "2026-12-04T12:30:37Z",
+  "updateDateIncludingText": "2026-12-04T12:30:37Z",
   "id": "119-S-5463",
-  "lastActionDate": "2026-12-02",
+  "lastActionDate": "2026-12-03",
   "lastRecordedVoteDate": "2026-12-02"
 }

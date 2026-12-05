@@ -1,8 +1,24 @@
 {
   "actions": {
-    "count": 9,
+    "count": 12,
     "url": "https://api.congress.gov/v3/bill/119/sjres/209/actions?format=json",
     "actions": [
+      {
+        "actionDate": "2026-12-03",
+        "sourceSystem": {
+          "name": "Senate"
+        },
+        "text": "Indefinitely postponed by Senate by Unanimous Consent.",
+        "type": "Floor"
+      },
+      {
+        "actionDate": "2026-12-03",
+        "sourceSystem": {
+          "name": "Senate"
+        },
+        "text": "Considered by Senate. (consideration: CR S5936-5939)",
+        "type": "Floor"
+      },
       {
         "actionDate": "2026-12-02",
         "sourceSystem": {
@@ -312,7 +328,7 @@
         "sourceSystem": {
           "name": "Senate"
         },
-        "text": "Motion to table point of order by Senator Padilla that the measure is not entitled to expedited procedures under section 802 of the Congressional Review Act agreed to in Senate by Yea-Nay Vote. 52 - 47. Record Vote Number: 286.",
+        "text": "Motion to table point of order by Senator Padilla that the motion to proceed to the measure is not entitled to expedited procedures under section 802 of the Congressional Review Act agreed to in Senate by Yea-Nay Vote. 52 - 47. Record Vote Number: 286.",
         "type": "Floor"
       },
       {
@@ -320,7 +336,15 @@
         "sourceSystem": {
           "name": "Senate"
         },
-        "text": "Point of order by Senator Padilla that the measure is not entitled to expedited procedures under section 802 of the Congressional Review Act raised against the measure in Senate.",
+        "text": "Point of order by Senator Padilla that the motion to proceed to the measure is not entitled to expedited procedures under section 802 of the Congressional Review Act raised against the measure in Senate.",
+        "type": "Floor"
+      },
+      {
+        "actionDate": "2026-12-02",
+        "sourceSystem": {
+          "name": "Senate"
+        },
+        "text": "Motion to proceed to consideration of measure made in Senate.",
         "type": "Floor"
       },
       {
@@ -366,8 +390,8 @@
   "congress": 119,
   "introducedDate": "2026-08-06",
   "latestAction": {
-    "actionDate": "2026-12-02",
-    "text": "Measure laid before Senate by motion. (consideration: CR S5910)"
+    "actionDate": "2026-12-03",
+    "text": "Indefinitely postponed by Senate by Unanimous Consent."
   },
   "legislationUrl": "https://www.congress.gov/bill/119th-congress/senate-joint-resolution/209",
   "number": "209",
@@ -393,9 +417,9 @@
     ]
   },
   "type": "SJRES",
-  "updateDate": "2026-12-03T15:12:45Z",
-  "updateDateIncludingText": "2026-12-03T15:18:27Z",
+  "updateDate": "2026-12-04T15:41:04Z",
+  "updateDateIncludingText": "2026-12-04T15:41:04Z",
   "id": "119-SJRES-209",
-  "lastActionDate": "2026-12-02",
+  "lastActionDate": "2026-12-03",
   "lastRecordedVoteDate": "2026-12-02T21:28:22Z"
 }
