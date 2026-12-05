@@ -4,9 +4,17 @@
  * Open and close are native (`showModal` / `command="close"`). The element
  * that opened it — `vfu-member-record` or `vfu-vote-roll` — fills the card and
  * owns the address bar; this one reports close and prev/next as events.
+ *
+ * Previous and next answer the arrow keys and a horizontal swipe as well as a
+ * click, so a reader can move through a member's votes without aiming for the
+ * links.
  */
+
+import { keyDirection, swipeDirection } from '../utils/cardStep.js';
+
 export class VfuVoteCard extends HTMLElement {
   #dialog: HTMLDialogElement | null = null;
+  #touch: { x: number; y: number } | null = null;
 
   /**
    * @returns Share URL for this member×vote
@@ -32,6 +40,9 @@ export class VfuVoteCard extends HTMLElement {
     dialog.addEventListener('close', this.#onClose);
     this.querySelector('[data-copy]')?.addEventListener('click', this.#onCopy);
     this.addEventListener('click', this.#onStep);
+    dialog.addEventListener('keydown', this.#onKey);
+    dialog.addEventListener('touchstart', this.#onTouchStart, { passive: true });
+    dialog.addEventListener('touchend', this.#onTouchEnd, { passive: true });
     if (this.hasAttribute('open') && !dialog.open) {
       dialog.showModal();
     }
@@ -41,7 +52,39 @@ export class VfuVoteCard extends HTMLElement {
     this.#dialog?.removeEventListener('close', this.#onClose);
     this.querySelector('[data-copy]')?.removeEventListener('click', this.#onCopy);
     this.removeEventListener('click', this.#onStep);
+    this.#dialog?.removeEventListener('keydown', this.#onKey);
+    this.#dialog?.removeEventListener('touchstart', this.#onTouchStart);
+    this.#dialog?.removeEventListener('touchend', this.#onTouchEnd);
   }
+
+  /** Follow the previous or next link, if the card shows one. */
+  step(direction: 'prev' | 'next'): boolean {
+    const link = this.querySelector<HTMLAnchorElement>(direction === 'prev' ? '[data-prev]' : '[data-next]');
+    if (!link || link.hidden || !link.getAttribute('href')) return false;
+    link.click();
+    return true;
+  }
+
+  #onKey = (event: KeyboardEvent) => {
+    // Arrow keys still move the caret in the share field.
+    if ((event.target as Element | null)?.closest?.('input, textarea')) return;
+    const direction = keyDirection(event.key);
+    if (direction && this.step(direction)) event.preventDefault();
+  };
+
+  #onTouchStart = (event: TouchEvent) => {
+    const t = event.changedTouches[0];
+    this.#touch = t ? { x: t.clientX, y: t.clientY } : null;
+  };
+
+  #onTouchEnd = (event: TouchEvent) => {
+    const t = event.changedTouches[0];
+    const start = this.#touch;
+    this.#touch = null;
+    if (!t || !start) return;
+    const direction = swipeDirection(t.clientX - start.x, t.clientY - start.y);
+    if (direction) this.step(direction);
+  };
 
   /**
    * The dialog closed. Whoever opened it owns the URL — the member record or
