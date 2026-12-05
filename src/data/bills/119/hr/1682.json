@@ -1,8 +1,23 @@
 {
   "actions": {
-    "count": 12,
+    "count": 13,
     "url": "https://api.congress.gov/v3/bill/119/hr/1682/actions?format=json",
     "actions": [
+      {
+        "actionDate": "2026-12-01",
+        "committees": [
+          {
+            "name": "Energy and Natural Resources Committee",
+            "systemCode": "sseg00",
+            "url": "https://api.congress.gov/v3/committee/senate/sseg00?format=json"
+          }
+        ],
+        "sourceSystem": {
+          "name": "Senate"
+        },
+        "text": "Committee on Energy and Natural Resources. Ordered to be reported without amendment favorably.",
+        "type": "Committee"
+      },
       {
         "actionDate": "2026-09-16",
         "committees": [
@@ -584,8 +599,8 @@
   "congress": 119,
   "introducedDate": "2025-02-27",
   "latestAction": {
-    "actionDate": "2026-09-16",
-    "text": "Committee on Energy and Natural Resources. Hearings held."
+    "actionDate": "2026-12-01",
+    "text": "Committee on Energy and Natural Resources. Ordered to be reported without amendment favorably."
   },
   "legislationUrl": "https://www.congress.gov/bill/119th-congress/house-bill/1682",
   "number": "1682",
@@ -681,9 +696,9 @@
     ]
   },
   "type": "HR",
-  "updateDate": "2026-09-17T10:56:43Z",
-  "updateDateIncludingText": "2026-09-17T10:56:43Z",
+  "updateDate": "2026-12-02T11:56:39Z",
+  "updateDateIncludingText": "2026-12-02T11:56:39Z",
   "id": "119-HR-1682",
-  "lastActionDate": "2026-09-16",
+  "lastActionDate": "2026-12-01",
   "lastRecordedVoteDate": "2025-05-13"
 }

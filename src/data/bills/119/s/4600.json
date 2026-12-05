@@ -1,0 +1,264 @@
+{
+  "actions": {
+    "count": 10,
+    "url": "https://api.congress.gov/v3/bill/119/s/4600/actions?format=json",
+    "actions": [
+      {
+        "actionDate": "2026-12-01",
+        "sourceSystem": {
+          "name": "Senate"
+        },
+        "text": "Passed Senate with an amendment by Voice Vote. (text of amendment in the nature of a substitute: CR S5897)",
+        "type": "Floor",
+        "recordedVotes": [
+          {
+            "chamber": "Senate",
+            "congress": 119,
+            "date": "2026-12-01",
+            "rollNumber": 0,
+            "sessionNumber": 0,
+            "url": "",
+            "votes": {},
+            "result": "passed",
+            "voteUrl": "https://www.congress.gov/bill/119th-congress/s/4600",
+            "question": "Voice Vote",
+            "recordType": "voice",
+            "membersAtAction": [
+              "C000127",
+              "K000367",
+              "S000033",
+              "W000802",
+              "B001261",
+              "W000437",
+              "C001035",
+              "C001056",
+              "D000563",
+              "G000359",
+              "M000355",
+              "M001176",
+              "R000122",
+              "R000584",
+              "S001181",
+              "W000805",
+              "G000555",
+              "C001088",
+              "B001230",
+              "B001267",
+              "B001243",
+              "B001277",
+              "B001236",
+              "C001047",
+              "C001075",
+              "C000880",
+              "G000386",
+              "H001046",
+              "H001042",
+              "H001061",
+              "J000293",
+              "L000575",
+              "L000577",
+              "L000570",
+              "M000133",
+              "M000934",
+              "M001153",
+              "M001169",
+              "M001111",
+              "P000603",
+              "P000595",
+              "S001150",
+              "S000148",
+              "S001184",
+              "T000250",
+              "V000128",
+              "W000800",
+              "W000779",
+              "Y000064",
+              "S001194",
+              "C001095",
+              "D000622",
+              "W000817",
+              "K000383",
+              "D000618",
+              "C001096",
+              "F000463",
+              "M001190",
+              "C001098",
+              "K000384",
+              "B001288",
+              "G000574",
+              "S001198",
+              "E000295",
+              "T000476",
+              "R000605",
+              "K000393",
+              "H001076",
+              "C001113",
+              "B001303",
+              "B001299",
+              "M001198",
+              "B001305",
+              "R000608",
+              "C001114",
+              "S001203",
+              "H001079",
+              "S001208",
+              "K000394",
+              "S001217",
+              "H001089",
+              "K000377",
+              "L000571",
+              "T000278",
+              "H000273",
+              "H000601",
+              "P000145",
+              "O000174",
+              "W000790",
+              "B001319",
+              "S001227",
+              "F000479",
+              "R000618",
+              "A000382",
+              "S001232",
+              "M001242",
+              "M001243",
+              "J000312"
+            ],
+            "id": "119-S-4600-1"
+          }
+        ]
+      },
+      {
+        "actionDate": "2026-12-01",
+        "sourceSystem": {
+          "name": "Senate"
+        },
+        "text": "Measure laid before Senate by unanimous consent. (consideration: CR S5896-5897)",
+        "type": "Floor"
+      },
+      {
+        "actionDate": "2026-12-01",
+        "sourceSystem": {
+          "name": "Senate"
+        },
+        "text": "The committee substitute withdrawn by Unanimous Consent.",
+        "type": "Floor"
+      },
+      {
+        "actionDate": "2026-07-27",
+        "sourceSystem": {
+          "name": "Senate"
+        },
+        "text": "Placed on Senate Legislative Calendar under General Orders. Calendar No. 512.",
+        "type": "Calendars"
+      },
+      {
+        "actionDate": "2026-07-27",
+        "committees": [
+          {
+            "name": "Foreign Relations Committee",
+            "systemCode": "ssfr00",
+            "url": "https://api.congress.gov/v3/committee/senate/ssfr00?format=json"
+          }
+        ],
+        "sourceSystem": {
+          "name": "Senate"
+        },
+        "text": "Committee on Foreign Relations. Reported by Senator Risch with an amendment in the nature of a substitute. Without written report.",
+        "type": "Committee"
+      },
+      {
+        "actionDate": "2026-06-17",
+        "committees": [
+          {
+            "name": "Foreign Relations Committee",
+            "systemCode": "ssfr00",
+            "url": "https://api.congress.gov/v3/committee/senate/ssfr00?format=json"
+          }
+        ],
+        "sourceSystem": {
+          "name": "Senate"
+        },
+        "text": "Committee on Foreign Relations. Ordered to be reported with an amendment in the nature of a substitute favorably.",
+        "type": "Committee"
+      },
+      {
+        "actionDate": "2026-05-20",
+        "committees": [
+          {
+            "name": "Foreign Relations Committee",
+            "systemCode": "ssfr00",
+            "url": "https://api.congress.gov/v3/committee/senate/ssfr00?format=json"
+          }
+        ],
+        "sourceSystem": {
+          "name": "Senate"
+        },
+        "text": "Read twice and referred to the Committee on Foreign Relations.",
+        "type": "IntroReferral"
+      }
+    ]
+  },
+  "congress": 119,
+  "introducedDate": "2026-05-20",
+  "latestAction": {
+    "actionDate": "2026-12-01",
+    "text": "Passed Senate with an amendment by Voice Vote. (text of amendment in the nature of a substitute: CR S5897)"
+  },
+  "legislationUrl": "https://www.congress.gov/bill/119th-congress/senate-bill/4600",
+  "number": "4600",
+  "originChamber": "Senate",
+  "originChamberCode": "S",
+  "title": "South China Sea Strategy Act of 2026",
+  "titles": {
+    "titles": [
+      {
+        "title": "South China Sea Strategy Act of 2026",
+        "titleType": "Display Title",
+        "titleTypeCode": 45,
+        "updateDate": "2026-12-02T11:58:34Z"
+      },
+      {
+        "billTextVersionCode": "ES",
+        "billTextVersionName": "Engrossed in Senate",
+        "chamberCode": "S",
+        "chamberName": "Senate",
+        "title": "South China Sea Strategy Act of 2026",
+        "titleType": "Short Title(s) as Passed Senate",
+        "titleTypeCode": 105,
+        "updateDate": "2026-12-02T07:53:27Z"
+      },
+      {
+        "billTextVersionCode": "RS",
+        "billTextVersionName": "Reported to Senate",
+        "chamberCode": "S",
+        "chamberName": "Senate",
+        "title": "South China Sea Strategy Act of 2026",
+        "titleType": "Short Title(s) as Reported to Senate",
+        "titleTypeCode": 103,
+        "updateDate": "2026-07-29T03:53:25Z"
+      },
+      {
+        "billTextVersionCode": "IS",
+        "billTextVersionName": "Introduced in Senate",
+        "title": "South China Sea Strategy Act of 2026",
+        "titleType": "Short Title(s) as Introduced",
+        "titleTypeCode": 101,
+        "updateDate": "2026-05-29T07:08:30Z"
+      },
+      {
+        "billTextVersionCode": "IS",
+        "billTextVersionName": "Introduced in Senate",
+        "title": "A bill to require a South China Sea diplomatic engagement strategy, and for other purposes.",
+        "titleType": "Official Title as Introduced",
+        "titleTypeCode": 6,
+        "updateDate": "2026-05-29T07:03:34Z"
+      }
+    ]
+  },
+  "type": "S",
+  "updateDate": "2026-12-02T16:07:48Z",
+  "updateDateIncludingText": "2026-12-03T05:48:46Z",
+  "id": "119-S-4600",
+  "lastActionDate": "2026-12-01",
+  "lastRecordedVoteDate": "2026-12-01"
+}
