@@ -380,6 +380,7 @@
             "question": "Voice Vote",
             "recordType": "voice",
             "membersAtAction": [
+              "A000383",
               "C000127",
               "K000367",
               "S000033",
@@ -389,7 +390,6 @@
               "C001035",
               "C001056",
               "D000563",
-              "G000359",
               "M000355",
               "M001176",
               "R000122",
@@ -437,7 +437,6 @@
               "D000618",
               "C001096",
               "F000463",
-              "M001190",
               "C001098",
               "K000384",
               "B001288",
@@ -479,7 +478,8 @@
               "M001243",
               "J000312",
               "H001104",
-              "M001244"
+              "M001244",
+              "G000608"
             ],
             "id": "119-SRES-817-1"
           }
@@ -513,10 +513,6 @@
   "number": "817",
   "originChamber": "Senate",
   "originChamberCode": "S",
-  "summaries": {
-    "count": 1,
-    "url": "https://api.congress.gov/v3/bill/119/sres/817/summaries?format=json"
-  },
   "title": "An executive resolution authorizing the en bloc consideration in Executive Session of certain nominations on the Executive Calendar.",
   "titles": {
     "titles": [
@@ -535,8 +531,8 @@
     ]
   },
   "type": "SRES",
-  "updateDate": "2026-08-03T17:50:30Z",
-  "updateDateIncludingText": "2026-08-03T17:50:30Z",
+  "updateDate": "2026-08-03T03:58:18Z",
+  "updateDateIncludingText": "2026-08-03T03:58:18Z",
   "id": "119-SRES-817",
   "lastActionDate": "2026-07-30",
   "lastRecordedVoteDate": "2026-07-30T18:27:48Z"
