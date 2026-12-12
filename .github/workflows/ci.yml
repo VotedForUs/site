@@ -3,16 +3,22 @@ name: CI
 on:
   push:
     branches: [main]
+  # redesign is the long-running branch the site rebuild lands on; its pull
+  # requests get the same checks as main's.
   pull_request:
-    branches: [main]
+    branches: [main, redesign]
+
+concurrency:
+  group: ci-${{ github.ref }}
+  cancel-in-progress: true
+
+permissions:
+  contents: read
+  packages: read # @votedforus/votes and @scottnath/devx come from GitHub Packages
 
 jobs:
-  ci:
+  verify:
     runs-on: ubuntu-latest
-    permissions:
-      contents: read
-      packages: read
-
     steps:
       - uses: actions/checkout@v7
 
@@ -28,11 +34,23 @@ jobs:
         env:
           NODE_AUTH_TOKEN: ${{ secrets.PERSONAL_TOKEN }}
 
-      - name: Typecheck (astro check)
-        run: npm run test:types
-        env:
-          BILLS_PER_TYPE_LIMIT: 2
-          LEGISLATORS_LIMIT: 20
+      # astro check, unit tests, a limited site build, the static Storybook
+      # and its pre-render check.
+      - name: Verify
+        run: npm run verify
 
-      - name: Run tests
-        run: npm test
+  actionlint:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v7
+
+      # https://github.com/rhysd/actionlint/blob/main/docs/usage.md#use-actionlint-on-github-actions
+      # Also runs shellcheck (preinstalled on the runner) on every `run:` script.
+      - name: Download actionlint
+        id: get_actionlint
+        run: bash <(curl -sSL https://raw.githubusercontent.com/rhysd/actionlint/v1.7.12/scripts/download-actionlint.bash) 1.7.12
+        shell: bash
+
+      - name: Check workflow files
+        run: ${{ steps.get_actionlint.outputs.executable }} -color
+        shell: bash
