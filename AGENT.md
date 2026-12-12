@@ -11,21 +11,21 @@ Static Astro site for **[VotedFor.Us](https://votedfor.us)**: present congressio
 | Field | Value |
 |-------|--------|
 | Package | `@votedforus/site` |
-| Stack | Astro **7** (static), TypeScript, Node **24** (`.nvmrc`) |
+| Stack | Astro **7** (static), TypeScript, Node **26** (`.nvmrc`) |
 | Site URL | `https://votedfor.us` (`astro.config.mjs` `site`) |
 | Output | `output: 'static'` → `dist/` |
 | Data dependency | `@votedforus/votes` (published registry package; provides `vfu` CLI) |
-| Tooling meta-package | `@votedforus/common` → `@scottnath/devx` (Astro, Storybook, semantic-release plugins, tsx, etc.) |
+| Tooling meta-package | `@scottnath/devx` 3 (Astro, Storybook 11, Chromatic, semantic-release plugins, tsx, Zod) |
 
 ## Runtime / install
 
-- Node `>=24` — run `node -v`; if mismatch, `nvm use`.
+- Node `>=26` (devx 3 requires it) — run `node -v`; if mismatch, `nvm use`.
 - `.npmrc` must include both scopes:
   - `@votedforus:registry=https://npm.pkg.github.com`
   - `@scottnath:registry=https://npm.pkg.github.com`
 - **Never** install `@votedforus/votes` via `file:` / `link:` — registry only (`npm.pkg.github.com`).
-- Direct deps: `@votedforus/votes`. Dev: `@votedforus/common`, `@drop-in/graffiti`, `puppeteer`, `@types/node`.
-- Astro / Storybook / TypeScript / Zod arrive **transitively** via `@votedforus/common` → `@scottnath/devx`.
+- Direct deps: `@votedforus/votes`. Dev: `@scottnath/devx`, `typescript`, `@drop-in/graffiti`, `puppeteer`, `@types/node`.
+- Astro / Storybook / Chromatic / Zod / tsx arrive **transitively** via `@scottnath/devx`. `typescript` is listed directly: devx does not pass it on.
 
 ## Domain rules (must respect)
 
@@ -200,9 +200,14 @@ The site also builds under a sub-path (`BASE_URL`), and that is tested: keep
 | `npm run build:full` | `FORCE_FULL_REBUILD=true` full build — about 2,900 pages, under four minutes |
 | `npm run share:stubs` | Write share stubs into an existing `dist/` |
 | `npm run build:test` | Limited bills (`BILLS_PER_TYPE_LIMIT=40`) |
-| `npm test` | Node test runner + coverage (`src/**/*.test.ts`, `scripts/**/*.test.ts`) |
+| `npm run build:smoke` | Limited build (`BILLS_PER_TYPE_LIMIT=2 LEGISLATORS_LIMIT=20`) with the finder index and share stubs — about 320 pages in half a minute |
+| `npm test` | devx's Node test runner (`test.config.js`) + coverage over every `*.test.ts` in `src/` and `scripts/` |
 | `npm run test:types` | `astro check` |
 | `npm run storybook` | Storybook on `:6006` |
+| `npm run build-storybook` | Static Storybook in `storybook-static/` (pre-renders every story) |
+| `npm run check:storybook` | Fails unless every story in `storybook-static/` pre-rendered |
+| `npm run verify` | `test:types` → `test` → `build:smoke` → `build-storybook` → `check:storybook`; what CI and release run. Run it before every push |
+| `npm run deps:check` | `npm outdated` |
 
 Env knobs: `FORCE_FULL_REBUILD`, `BILLS_PER_TYPE_LIMIT`, `LEGISLATORS_LIMIT`, `BASE_URL`, `SITE_URL` (origin for absolute URLs; default `https://votedfor.us`), `SITE_NOINDEX` (`true` = every page noindex), `SHARE_STUBS` (`all` = a stub for every cast), `SOCIAL_CARDS_BASE` (where card images are served from, when not this site).
 
@@ -210,12 +215,33 @@ Env knobs: `FORCE_FULL_REBUILD`, `BILLS_PER_TYPE_LIMIT`, `LEGISLATORS_LIMIT`, `B
 
 - Incremental: `scripts/INCREMENTAL-BUILD.md` — digests + `dist-cache/` reuse.
 - After layout/component changes that affect many pages, use **full rebuild** or stale HTML can remain.
-- CI: `.github/workflows/ci.yml`, `deploy-site.yml` (Pages), `daily-data-update.yml`, `release.yml`.
-- Release: `release.config.mjs` extends `@votedforus/common`.
+- CI: `.github/workflows/ci.yml` (`npm run verify` + actionlint, on pull requests into `main` and `redesign`), `chromatic.yml` (every push), `pr-preview.yml`, `deploy-site.yml` (Pages), `daily-data-update.yml`, `release.yml`, `votes-data.yml`. `deploy-site.yml` and `daily-data-update.yml` are disabled while the live site is frozen; leave them disabled and unedited.
+- Release: `release.config.mjs` extends devx's preset (`@scottnath/devx`) and appends ☑️ to its patch rules as both `:ballot_box_with_check:` (the shortcode gitmoji uses for ☑️) and `:ballot_box:`. Without the first, ☑️ data commits never release.
+- **Merge without squashing.** semantic-release reads each gitmoji commit on `main`; a squash replaces them with the PR title and drops the dependency lines from the release notes.
+
+## Dependency updates
+
+Made by hand, in a pull request, following devx's [docs/dependency-updates.md](https://github.com/scottnath/devx/blob/main/docs/dependency-updates.md). devx 3 removed the reusable daily update workflow, so there is none here.
+
+1. `npm run deps:check`, then read the release notes of each direct dependency that moved.
+2. Update, then `npm run verify`. Fix what breaks in the same PR, as separate commits.
+3. Commit with ⬆️ and one `- name: old → new` line per changed dependency in the body; the release notes are built from those lines.
+4. Push and review Chromatic: accept intended visual changes; a play-function failure is always a regression.
+
+Astro, Storybook and their kin move when `@scottnath/devx` moves; bump devx rather than adding them directly.
+
+## Storybook
+
+- Stories use `preview.meta({...})` / `meta.story({...})` from `.storybook/preview.ts` (devx's `defineAstroPreview`).
+- Write `component: X` with **no cast**. `X as unknown as AstroComponentFactory` hides the component from Storybook's indexer, and the static build then shows "No prerendered HTML was found" for every story. Types come from `@storybook-astro/framework`, not `@storybook-astro/renderer/types`.
+- **Every story has a `play` function** asserting what it renders from its args (`expect`, `userEvent`, `waitFor` from `storybook/test`). No fetching in plays. Plays that touch a custom element first `await customElements.whenDefined(…)`. Where parties are shown, assert D, R, I order; never add analysis labels.
+- `npm run check:storybook` (part of `verify`) fails when a story did not pre-render; `storybook build` itself still succeeds in that case.
+- `astro.config.mjs` bundles `@storybook-astro/framework` into the `prerender` Vite environment. `storybook build` needs it; remove it once the framework sets it itself.
+- **Chromatic** (`chromatic.yml`, `CHROMATIC_PROJECT_TOKEN`) builds the static Storybook on every push, snapshots each story and runs its play function. It is the only place the static Storybook is published; PR previews carry the site alone.
 
 ## Testing conventions
 
-- Native **Node.js test runner** + `node:assert` + `tsx` — not Jest/Mocha.
+- Native **Node.js test runner** (devx's `runNodeTests`, configured in `test.config.js`) + `node:assert` + `tsx` — not Jest/Mocha.
 - Typecheck via **`astro check`**.
 - Colocate `*.test.ts` with source or under `scripts/`.
 - Prefer mock utility classes when mocking fetch/fs (project rules).
@@ -227,13 +253,13 @@ Env knobs: `FORCE_FULL_REBUILD`, `BILLS_PER_TYPE_LIMIT`, `LEGISLATORS_LIMIT`, `B
 3. Image root is `/images/legislators/{BIOGUIDE}.jpg`, not `/img/member/`.
 4. Card images are not committed. After changing `VotedCard`, look at the PR preview, or run `npm run social-cards -- <voteId>/<bioguide>` locally.
 5. `.cursor/vote-roll-handoff.md` is **obsolete** (references deleted pages/assets).
-6. Commits: Gitmoji format (see `.cursor/rules/gitmoji-commits.mdc`).
+6. Commits: Gitmoji format (see `.cursor/rules/gitmoji-commits.mdc` and devx's [how-to-write-a-commit.md](https://github.com/scottnath/devx/blob/main/docs/how-to-write-a-commit.md)).
 7. Confirm before large refactors; prefer multiple-choice questions when asking the human.
+8. Never cast `component` in a story; see [Storybook](#storybook).
 
 ## Related packages
 
 | Package | Role |
 |---------|------|
 | `@votedforus/votes` | Library + `vfu` CLI; Congress.gov fetch, recorded-vote synthesis, types |
-| `@votedforus/common` | Release presets + transitive `@scottnath/devx` tooling |
-| `@scottnath/devx` | Astro/Storybook/ATProto meta-tooling (import Storybook helpers from here) |
+| `@scottnath/devx` | Release preset, test runner, Astro/Storybook/Chromatic tooling (import Storybook helpers from here). Its AT Protocol features are not used yet |

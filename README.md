@@ -58,9 +58,9 @@ This helps you see at a glance whether the bill has finished its path or is stil
 
 ## Prerequisites
 
-- Node.js 24+ (see `.nvmrc` in **this** repository)
+- Node.js 26+ (see `.nvmrc` in **this** repository; `@scottnath/devx` 3 requires it)
 - npm 11+
-- GitHub Packages auth for the `@votedforus` scope (see `.npmrc`) so `@votedforus/votes` installs from the registry. That package is **maintained in a separate repository**; only the published tarball is a dependency here.
+- GitHub Packages auth for the `@votedforus` and `@scottnath` scopes (see `.npmrc`) so `@votedforus/votes` and `@scottnath/devx` install from the registry. That package is **maintained in a separate repository**; only the published tarball is a dependency here.
 
 ## Installation
 
@@ -297,6 +297,15 @@ All data is validated against Zod schemas at build time, ensuring type safety ac
 | `npm run preview` | Preview production build |
 | `npm run astro` | Run Astro CLI commands |
 | `npm run clean` | Remove build artifacts |
+| `npm test` | Unit tests (devx's Node test runner) with coverage |
+| `npm run test:types` | `astro check` |
+| `npm run build:smoke` | Limited build for checks |
+| `npm run storybook` | Storybook on port 6006 |
+| `npm run build-storybook` / `npm run check:storybook` | Static Storybook, and the check that every story pre-rendered |
+| `npm run verify` | Everything CI runs; run before pushing |
+| `npm run deps:check` | List outdated dependencies |
+
+Tooling comes from [`@scottnath/devx`](https://github.com/scottnath/devx). Dependency updates are manual (see `AGENT.md` → Dependency updates), commits use gitmoji, and pull requests merge without squashing so semantic-release reads each commit. Storybook stories each carry a play function, and Chromatic runs them on every push.
 
 ## License
 
