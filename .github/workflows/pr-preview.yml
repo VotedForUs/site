@@ -75,11 +75,15 @@ jobs:
           fi
           echo "origin=https://$PREVIEW_NAME-$WORKER_NAME.$subdomain.workers.dev" >> "$GITHUB_OUTPUT"
 
-      - name: Use the bill data on main
+      # The vote data is committed to the branch the PR merges into; a PR
+      # branch may be behind it.
+      - name: Use the vote data on the base branch
+        env:
+          BASE_REF: ${{ github.base_ref }}
         run: |
-          git fetch --depth=1 origin main
-          rm -rf src/data public/images/legislators
-          git checkout FETCH_HEAD -- src/data public/images/legislators
+          git fetch --depth=1 origin "$BASE_REF"
+          rm -rf src/data
+          git checkout FETCH_HEAD -- src/data
 
       - uses: actions/setup-node@v7
         with:
@@ -109,13 +113,10 @@ jobs:
       - name: Draw the sample share cards
         run: npm run social-cards
 
-      # A full build, never an incremental one: a preview has no previous
-      # build of its own to merge with.
       - name: Build the site
         env:
           SITE_URL: ${{ steps.address.outputs.origin }}
           SITE_NOINDEX: 'true'
-          FORCE_FULL_REBUILD: 'true'
           NODE_OPTIONS: '--max-old-space-size=8192'
         run: |
           started=$(date +%s)

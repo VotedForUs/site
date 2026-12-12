@@ -32,12 +32,9 @@ debug-storybook.log
 
 # benchmark results — local only
 benchmark-results/
-dist-cache/
 
-# incremental build artifacts — generated, not for version control
-.current-digests.json
-.loader-digests.json
-src/data/.build-manifest.json
+# member portraits — copied from the vote data by `npm run portraits`
+public/images/legislators/
 
 # PR body for create-pull-request (generated in CI, not committed)
 .github/pr-body.md
