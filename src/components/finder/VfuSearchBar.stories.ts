@@ -4,7 +4,6 @@
  * the element would have built.
  */
 import preview from '../../../.storybook/preview';
-import type { AstroComponentFactory } from '@storybook-astro/renderer/types';
 import VfuSearchBar from './VfuSearchBar.astro';
 import { stateChips, statusChips } from './finderView';
 import { bills, members } from '../../utils/finderMatch/fixtures';
@@ -14,7 +13,7 @@ const chips = { stateChips: stateChips(members), statusChips: statusChips(bills)
 
 const meta = preview.meta({
   title: 'Finder/SearchBar',
-  component: VfuSearchBar as unknown as AstroComponentFactory,
+  component: VfuSearchBar,
   parameters: { layout: 'padded' },
   args: { ...counts, ...chips },
 });

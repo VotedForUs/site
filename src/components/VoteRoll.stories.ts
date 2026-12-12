@@ -2,7 +2,6 @@
  * The full roll: House and Senate sizes, plus UC/voice where sort-by-cast is absent.
  */
 import preview from '../../.storybook/preview';
-import type { AstroComponentFactory } from '@storybook-astro/renderer/types';
 import VoteRoll from './VoteRoll.astro';
 import type { VoteRollRow } from '../utils/voteRollSortOrders';
 
@@ -25,7 +24,7 @@ const consentSenate: VoteRollRow[] = senate.map((r) => ({ ...r, vote: 'Yea' }));
 
 const meta = preview.meta({
   title: 'Bills/VoteRoll',
-  component: VoteRoll as unknown as AstroComponentFactory,
+  component: VoteRoll,
   parameters: { layout: 'padded' },
 });
 

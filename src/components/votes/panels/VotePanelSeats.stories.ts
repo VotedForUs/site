@@ -4,13 +4,12 @@
  * under "Votes/Panel".
  */
 import preview from '../../../../.storybook/preview';
-import type { AstroComponentFactory } from '@storybook-astro/renderer/types';
 import VotePanelSeats from './VotePanelSeats.astro';
 import { houseVote, savedMine, senateVote, voiceVote } from '../fixtures';
 
 const meta = preview.meta({
   title: 'Votes/Panel/Seats',
-  component: VotePanelSeats as unknown as AstroComponentFactory,
+  component: VotePanelSeats,
   parameters: { layout: 'padded' },
   args: houseVote,
 });

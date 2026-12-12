@@ -7,7 +7,6 @@
  * exercises the same code a reader does rather than a mock of its output.
  */
 import preview from '../../.storybook/preview';
-import type { AstroComponentFactory } from '@storybook-astro/renderer/types';
 import MemberRecord from './MemberRecord.astro';
 import {
   bills,
@@ -21,7 +20,7 @@ import {
 
 const meta = preview.meta({
   title: 'Members/MemberRecord',
-  component: MemberRecord as unknown as AstroComponentFactory,
+  component: MemberRecord,
   parameters: { layout: 'padded' },
 });
 

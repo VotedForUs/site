@@ -3,7 +3,6 @@
  * chamber vote, and a voice vote.
  */
 import preview from '../../../.storybook/preview';
-import type { AstroComponentFactory } from '@storybook-astro/renderer/types';
 import VoteListRow from './VoteListRow.astro';
 import { fixtureBills, houseVote, senateVote, voiceVote } from './fixtures';
 
@@ -11,7 +10,7 @@ const billOf = (id: string) => fixtureBills.find((b) => b.i === id);
 
 const meta = preview.meta({
   title: 'Votes/Row',
-  component: VoteListRow as unknown as AstroComponentFactory,
+  component: VoteListRow,
   parameters: { layout: 'padded' },
   args: { row: houseVote.row, bill: billOf(houseVote.row.b) },
 });
