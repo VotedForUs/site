@@ -14,10 +14,10 @@ const house: VoteRollRow[] = [
 ];
 
 const senate: VoteRollRow[] = [
-  { bioguideId: 'S000033', stateDistrict: 'VT-s1', name: 'Sen. Bernie Sanders', lastName: 'Sanders', party: 'Independent', vote: 'Yea' },
-  { bioguideId: 'C000127', stateDistrict: 'NY-s1', name: 'Sen. Kirsten Gillibrand', lastName: 'Gillibrand', party: 'Democrat', vote: 'Yea' },
-  { bioguideId: 'C001056', stateDistrict: 'TX-s2', name: 'Sen. John Cornyn', lastName: 'Cornyn', party: 'Republican', vote: 'Nay' },
-  { bioguideId: 'W000817', stateDistrict: 'MS-s2', name: 'Sen. Roger Wicker', lastName: 'Wicker', party: 'Republican', vote: 'Nay' },
+  { bioguideId: 'S000033', stateDistrict: 'VT', name: 'Sen. Bernie Sanders', lastName: 'Sanders', party: 'Independent', vote: 'Yea' },
+  { bioguideId: 'C000127', stateDistrict: 'NY', name: 'Sen. Kirsten Gillibrand', lastName: 'Gillibrand', party: 'Democrat', vote: 'Yea' },
+  { bioguideId: 'C001056', stateDistrict: 'TX', name: 'Sen. John Cornyn', lastName: 'Cornyn', party: 'Republican', vote: 'Nay' },
+  { bioguideId: 'W000817', stateDistrict: 'MS', name: 'Sen. Roger Wicker', lastName: 'Wicker', party: 'Republican', vote: 'Nay' },
 ];
 
 const consentHouse: VoteRollRow[] = house.map((r) => ({ ...r, vote: 'Yea' }));
@@ -43,7 +43,8 @@ export const HouseRoll = meta.story({
     rows: house,
     stateHeader: 'District',
     sortGroupName: 'vr-house',
-    voteId: '119-HR-2616-184',
+    voteId: '119-h-1-184',
+    billId: '119-hr-2616',
   },
   play: async ({ canvasElement, userEvent }) => {
     await ready();
@@ -58,13 +59,14 @@ export const HouseRoll = meta.story({
 export const SenateRoll = meta.story({
   args: {
     rows: senate,
-    stateHeader: 'Seat',
+    stateHeader: 'State',
     sortGroupName: 'vr-senate',
-    voteId: '119-S-5-12',
+    voteId: '119-s-1-12',
+    billId: '119-s-5',
   },
   play: async ({ canvasElement, canvas, userEvent }) => {
     await ready();
-    await expect(canvas.getByRole('button', { name: 'Seat' })).toBeVisible();
+    await expect(canvas.getByRole('button', { name: 'State' })).toBeVisible();
     // Sorting by name reorders the roll alphabetically by last name.
     await userEvent.click(canvas.getByRole('button', { name: 'Name' }));
     await waitFor(() => expect(shownNames(canvasElement)).toEqual(['Cornyn', 'Gillibrand', 'Sanders', 'Wicker']));
@@ -77,7 +79,8 @@ export const HomeStateLifted = meta.story({
     rows: house,
     stateHeader: 'District',
     sortGroupName: 'vr-home',
-    voteId: '119-HR-2616-184',
+    voteId: '119-h-1-184',
+    billId: '119-hr-2616',
     homeState: 'NY',
     selectedBioguideId: 'R000579',
   },
@@ -95,7 +98,8 @@ export const HouseVoice = meta.story({
     rows: consentHouse,
     stateHeader: 'District',
     sortGroupName: 'vr-voice',
-    voteId: '119-HRES-1-1',
+    voteId: '119-h-20250103-hres1-vv',
+    billId: '119-hres-1',
     consent: true,
     kindLabel: 'Voice Vote',
   },
@@ -108,9 +112,10 @@ export const HouseVoice = meta.story({
 export const SenateUnanimousConsent = meta.story({
   args: {
     rows: consentSenate,
-    stateHeader: 'Seat',
+    stateHeader: 'State',
     sortGroupName: 'vr-uc',
-    voteId: '119-S-5-1',
+    voteId: '119-s-20250120-s5-uc',
+    billId: '119-s-5',
     consent: true,
     kindLabel: 'Unanimous Consent',
   },

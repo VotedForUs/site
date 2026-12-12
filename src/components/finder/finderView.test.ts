@@ -101,12 +101,12 @@ describe('a row links to a prerendered page', () => {
   });
 
   it('links a bill to its page, congress and type from the id', () => {
-    const hr1 = bills.find(b => b.i === '119-HR-1')!;
-    assert.equal(billHref(hr1), '/bills/119/hr/1');
+    const hr1 = bills.find(b => b.i === '119-hr-1')!;
+    assert.equal(billHref(hr1), '/bills/119-hr-1');
   });
 
   it('carries a deployment base', () => {
-    assert.equal(billHref(bills.find(b => b.i === '119-HR-1')!, '/site/'), '/site/bills/119/hr/1');
+    assert.equal(billHref(bills.find(b => b.i === '119-hr-1')!, '/site/'), '/site/bills/119-hr-1');
     assert.equal(memberHref(members[0], '/site/'), `/site/members/${members[0].b}`);
   });
 });
@@ -125,12 +125,12 @@ describe('row copy', () => {
   });
 
   it('names the alias that matched, because it is nowhere in the title', () => {
-    const hr1 = bills.find(b => b.i === '119-HR-1')!;
+    const hr1 = bills.find(b => b.i === '119-hr-1')!;
     assert.equal(billWhy('alias', hr1, 'obbb'), 'known as “obbb”');
   });
 
   it('labels the other groups by what they are', () => {
-    const hr1 = bills.find(b => b.i === '119-HR-1')!;
+    const hr1 = bills.find(b => b.i === '119-hr-1')!;
     assert.equal(billWhy('title-text', hr1, 'one big'), 'matched in the title');
     assert.equal(billWhy('exact-id', hr1, 'hr 1'), 'exact match');
   });

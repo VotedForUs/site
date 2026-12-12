@@ -9,15 +9,15 @@ const row = (i: string, s = 'inProgress'): BillRow => {
 };
 
 const rows = [
-  row('119-HR-1', 'becameLaw'), row('119-S-5'), row('119-HR-22', 'rejected'),
-  row('119-HRES-3'), row('118-HR-9', 'becameLaw'),
+  row('119-hr-1', 'becameLaw'), row('119-s-5'), row('119-hr-22', 'rejected'),
+  row('119-hres-3'), row('118-hr-9', 'becameLaw'),
 ];
 
 describe('billsOfTerm', () => {
   it('keeps one congress, and one type when asked', () => {
     assert.equal(termOf(rows[0]), '119');
-    assert.deepEqual(billsOfTerm(rows, 119).map(r => r.i), ['119-HR-1', '119-S-5', '119-HR-22', '119-HRES-3']);
-    assert.deepEqual(billsOfTerm(rows, '119', 'HR').map(r => r.i), ['119-HR-1', '119-HR-22']);
+    assert.deepEqual(billsOfTerm(rows, 119).map(r => r.i), ['119-hr-1', '119-s-5', '119-hr-22', '119-hres-3']);
+    assert.deepEqual(billsOfTerm(rows, '119', 'HR').map(r => r.i), ['119-hr-1', '119-hr-22']);
     assert.deepEqual(billsOfTerm(rows, 117), []);
   });
 });
@@ -26,14 +26,14 @@ describe('groupByStatus', () => {
   it('orders the groups decided-first and keeps row order inside each', () => {
     const groups = groupByStatus(billsOfTerm(rows, 119));
     assert.deepEqual(groups.map(g => [g.label, g.rows.map(r => r.i)]), [
-      ['became law', ['119-HR-1']],
-      ['in progress', ['119-S-5', '119-HRES-3']],
-      ['failed', ['119-HR-22']],
+      ['became law', ['119-hr-1']],
+      ['in progress', ['119-s-5', '119-hres-3']],
+      ['failed', ['119-hr-22']],
     ]);
   });
 
   it('leaves out an empty status and keeps one it has never heard of', () => {
-    const groups = groupByStatus([row('119-S-5'), row('119-S-6', 'vetoed')]);
+    const groups = groupByStatus([row('119-s-5'), row('119-s-6', 'vetoed')]);
     assert.deepEqual(groups.map(g => [g.status, g.label]), [['inProgress', 'in progress'], ['vetoed', 'vetoed']]);
     assert.deepEqual(groupByStatus([]), []);
   });

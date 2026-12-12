@@ -14,7 +14,7 @@ async function expectPanel(root: HTMLElement, args: { entries: { b: string }[]; 
   await expect(canvas.getByRole('link', { name: 'Full vote page' })).toBeVisible();
   await expect(canvas.getByRole('link', { name: 'Bill page' })).toBeVisible();
   if (args.entries.length === 0) {
-    await expect(canvas.getByText('No member-by-member record is kept for a voice vote.', { exact: false })).toBeVisible();
+    await expect(canvas.getByText(/No member-by-member record is kept for (a voice vote|unanimous consent)\./)).toBeVisible();
     return;
   }
   const shown = new Set([...root.querySelectorAll<HTMLElement>('[data-member]')].map((el) => el.dataset.member));

@@ -1,8 +1,8 @@
 /**
- * Story fixtures for the votes list, taken from real data with no selection
- * beyond recency: the newest roll call in each chamber and the newest voice
- * vote in `public/votes/` when they were taken. Regenerate the same way if the
- * shapes change.
+ * Story fixtures for the votes list, built from the committed vote data sample
+ * (`scripts/fixtures/votes`) by the build's own code, with no selection beyond
+ * recency: the newest roll call in each chamber and the newest vote with no
+ * roll call. Regenerate with `node --import tsx scripts/generate-votes-panel-fixtures.ts`.
  */
 import data from './panels.json';
 import type { BillRow } from '../../../utils/finderMatch/index.js';
@@ -13,6 +13,7 @@ type Fixture = { row: VoteListRow; entries: PanelEntry[] };
 
 export const houseVote = data.house as unknown as Fixture;
 export const senateVote = data.senate as unknown as Fixture;
+/** A vote with no roll call — in the sample, a unanimous-consent vote. */
 export const voiceVote = { row: data.voice.row as unknown as VoteListRow, entries: [] as PanelEntry[] };
 export const fixtureBills = data.bills as unknown as BillRow[];
 

@@ -1,61 +1,38 @@
 /**
- * Site-side member list for a recorded vote.
+ * How a member's cast reads on the site.
  *
- * Package data keeps `votes` empty for UC/voice. The site still shows one
- * Yea per id in {@link VoteMemberSource.membersAtAction}: consent to the
- * chamber outcome, not a recorded cast.
+ * A roll call's casts are shown as the chamber recorded them ("Yea", "Aye",
+ * "Not Voting", …). A voice or unanimous-consent vote has no member list:
+ * `vfu votes-sync` gives every voting member seated that day the status
+ * `noRecordedObjection`, and the site shows that as a Yea, labelled with how
+ * the chamber decided ("Yea by consent"), as it did before v3.
  */
+import type { VoteFile } from '@votedforus/votes/types';
+import { NO_RECORDED_OBJECTION, castsOf, type VotesData } from './votesData.js';
 
-/** Display cast used for every id in `membersAtAction`. */
+/** The cast shown for each voting member seated on a voice or consent vote. */
 export const DISPLAY_CAST_CONSENT_YEA = 'Yea';
 
-/** Vote fields needed to build the display map. */
-export type VoteMemberSource = {
-  votes?: Record<string, string>;
-  membersAtAction?: string[];
-  recordType?: string;
-};
-
 /**
- * True when the vote has no per-member roll and membership should be shown as Yea.
- *
- * @param vote - Recorded vote or loader entry
- * @returns Whether to use `membersAtAction` instead of `votes`
+ * @param cast - A cast from {@link castsOf}
+ * @returns The cast as the site shows it
  */
-export function isConsentMembershipVote(vote: VoteMemberSource): boolean {
-  const recordType = vote.recordType;
-  if (recordType === 'unanimous-consent' || recordType === 'voice') {
-    return true;
-  }
-  const recordedCasts = Object.keys(vote.votes ?? {}).length;
-  return recordedCasts === 0 && (vote.membersAtAction?.length ?? 0) > 0;
+export function displayCast(cast: string): string {
+  return cast === NO_RECORDED_OBJECTION ? DISPLAY_CAST_CONSENT_YEA : cast;
+}
+
+/** Whether a vote has no member list, so its casts come from the roster. */
+export function isConsentMembershipVote(vote: Pick<VoteFile, 'kind'>): boolean {
+  return vote.kind !== 'roll-call';
 }
 
 /**
- * Per-member casts for vote rolls, cards, and the legislator-vote index.
+ * Per-member casts for vote rolls, cards and the member drill-down.
  *
- * @param vote - Recorded vote or loader entry
- * @returns Bioguide id → display cast (`Yea` for UC/voice membership)
+ * @returns Bioguide id → display cast
  */
-export function memberCastsForDisplay(vote: VoteMemberSource): Record<string, string> {
-  if (isConsentMembershipVote(vote)) {
-    const casts: Record<string, string> = {};
-    for (const bioguideId of vote.membersAtAction ?? []) {
-      if (bioguideId) {
-        casts[bioguideId] = DISPLAY_CAST_CONSENT_YEA;
-      }
-    }
-    return casts;
-  }
-  return { ...(vote.votes ?? {}) };
-}
-
-/**
- * Bioguide ids to emit as member×vote routes for a recorded vote.
- *
- * @param vote - Recorded vote or loader entry
- * @returns Ids in display-map order
- */
-export function memberIdsForDisplay(vote: VoteMemberSource): string[] {
-  return Object.keys(memberCastsForDisplay(vote));
+export function memberCastsForDisplay(data: VotesData, vote: VoteFile): Record<string, string> {
+  const casts: Record<string, string> = {};
+  for (const [id, cast] of castsOf(data, vote)) casts[id] = displayCast(cast);
+  return casts;
 }

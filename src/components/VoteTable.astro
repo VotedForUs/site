@@ -10,33 +10,24 @@
  * On a vote with no roll call, the member's position still reads **Yea**: any
  * member may demand a recorded vote, so not demanding one is consent to the
  * outcome. That claim is only defensible while the kind of vote is named with
- * it, so the kind chip and the cast tag are rendered together, always. The
- * stored values `UC` and `vv` never reach the page.
+ * it, so the kind chip and the cast tag are rendered together, always.
  */
+import type { VoteFile } from '@votedforus/votes/types';
 import ResultGroup from './ResultGroup.astro';
 import ResultRow from './ResultRow.astro';
-import { isVotePassed } from '@votedforus/votes';
 import { getEditorialVoteAction } from '../utils/editorial.js';
 import { castTag } from '../utils/legislatorVoteDisplay.js';
 import { votePath, voteCardPath } from '../utils/voteLinks.js';
 import { formatVoteForAgainst } from '../utils/formatVoteForAgainst';
 import { formatDate } from '../utils/formatDate';
 
-/** One recorded vote, as the `recordedVotes` collection stores it. */
+/** One vote in the list. */
 export type VoteTableVote = {
-  id: string;
-  chamber?: string;
-  question?: string;
-  result?: string;
-  date?: string;
-  actionDate?: string;
+  vote: VoteFile;
+  /** The bill action the vote was taken at, from the bill's timeline. */
   actionText?: string;
-  rollNumber?: number;
-  votes?: Record<string, string>;
-  recordType?: string;
-  membersAtAction?: string[];
-  votePartyTotal?: unknown;
-  finalChamberVote?: boolean;
+  /** Member variant: what that member did, as the site shows it. */
+  cast?: string;
 };
 
 interface Props {
@@ -52,25 +43,22 @@ interface Props {
 
 const { votes, variant = 'bill', bioguideId, selectedVoteId, label = 'recorded votes' } = Astro.props;
 const base = import.meta.env.BASE_URL;
-/** A written-out day, or nothing — never the `N/A` a missing date formats to. */
-const formatDay = (day: string) => (day ? formatDate(day) : '');
 
-const rows = votes.map((vote) => {
-  const cast = variant === 'member' && bioguideId
-    ? (vote.votes?.[bioguideId] ?? (vote.membersAtAction?.includes(bioguideId) ? 'Yea' : undefined))
-    : undefined;
-  const tag = cast ? castTag(cast, vote.recordType) : null;
+const rows = votes.map(({ vote, actionText, cast: memberCast }) => {
+  const cast = variant === 'member' && bioguideId ? memberCast : undefined;
+  const tag = cast ? castTag(cast, vote.kind) : null;
   return {
     vote,
-    href: variant === 'member' && bioguideId
-      ? voteCardPath(vote.id, bioguideId, base)
-      : votePath(vote.id, base) ?? undefined,
-    question: getEditorialVoteAction(vote.id) ?? vote.question,
-    date: formatDay((vote.actionDate ?? vote.date ?? '').slice(0, 10)),
-    passed: isVotePassed(vote.result),
-    forAgainst: formatVoteForAgainst(vote as Parameters<typeof formatVoteForAgainst>[0]),
+    chamber: vote.chamber === 'senate' ? 'Senate' : 'House',
+    rollNumber: vote.kind === 'roll-call' ? vote.rollNumber : undefined,
+    actionText,
+    href: variant === 'member' && bioguideId ? voteCardPath(vote.id, bioguideId, base) : votePath(vote.id, base),
+    question: getEditorialVoteAction(vote.id) ?? (vote.kind === 'roll-call' ? vote.question : vote.actionText),
+    date: formatDate(vote.date.slice(0, 10)),
+    passed: vote.outcome === 'passed',
+    forAgainst: formatVoteForAgainst(vote),
     // A vote with no roll call reads as a Yea by consent, with the kind named
-    // beside it — never the stored `UC` or `vv`. See castTag().
+    // beside it. See castTag().
     castLabel: tag?.label,
     kindLabel: tag?.kind ?? null,
   };
@@ -79,20 +67,19 @@ const rows = votes.map((vote) => {
 
 {rows.length > 0 && (
   <ResultGroup label={label} count={rows.length}>
-    {rows.map(({ vote, href, question, date, passed, forAgainst, castLabel, kindLabel }) => (
+    {rows.map(({ vote, chamber, rollNumber, actionText, href, question, date, passed, forAgainst, castLabel, kindLabel }) => (
       <ResultRow href={href} selected={vote.id === selectedVoteId}>
         <Fragment slot="lead">
           <span class="vote-lead">
-            <span class="vote-chamber">{vote.chamber}</span>
-            {/* A vote with no roll call carries roll 0, which names nothing. */}
-            {vote.rollNumber ? <span class="vote-roll">{`roll ${vote.rollNumber}`}</span> : null}
+            <span class="vote-chamber">{chamber}</span>
+            {rollNumber ? <span class="vote-roll">{`roll ${rollNumber}`}</span> : null}
           </span>
         </Fragment>
 
         <Fragment slot="title">{question}</Fragment>
 
         <Fragment slot="meta">
-          {[vote.actionText, date].filter(Boolean).join(' · ')}
+          {[actionText !== question ? actionText : null, date].filter(Boolean).join(' · ')}
         </Fragment>
 
         <Fragment slot="trailing">

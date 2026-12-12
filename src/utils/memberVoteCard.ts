@@ -12,7 +12,6 @@ import type { VotedCardProps } from '../types/votedCard.js';
 import {
   memberBillPath,
   memberVotePath,
-  parseVoteId,
   stubsCover,
   voteCardPath,
   votePath,
@@ -22,6 +21,8 @@ import {
 /** What both contexts need to describe one cast. */
 type CastInput = {
   voteId: string;
+  /** The bill the vote is listed under: a vote id no longer names it. */
+  billId: string;
   bioguideId: string;
   voteCast: string;
   recordType?: string;
@@ -104,7 +105,7 @@ function castFields(input: CastInput) {
       schemaDescription: display.proc ? display.actionLabel : input.voteTitle,
       shareUrl: voteShareUrl(input.voteId, input.bioguideId, {
         origin: input.shareOrigin,
-        stubs: stubsCover(input.shareStubScope ?? '', input.voteId),
+        stubs: stubsCover(input.shareStubScope ?? '', input.billId),
         base: input.base ?? '/',
       }),
     },
@@ -119,14 +120,11 @@ function castFields(input: CastInput) {
  */
 export function memberVoteCardFields(input: MemberVoteCardInput): MemberVoteCardFields {
   const base = input.base ?? '/';
-  const ref = parseVoteId(input.voteId);
   return {
     ...castFields(input).fields,
-    prevHref: input.prevVoteId ? memberVotePath(input.prevVoteId, input.bioguideId, base) : null,
-    nextHref: input.nextVoteId ? memberVotePath(input.nextVoteId, input.bioguideId, base) : null,
-    closeHref: ref
-      ? memberBillPath(input.bioguideId, ref.term, ref.billType, ref.billNumber, base)
-      : '',
+    prevHref: input.prevVoteId ? memberVotePath(input.bioguideId, input.billId, input.prevVoteId, base) : null,
+    nextHref: input.nextVoteId ? memberVotePath(input.bioguideId, input.billId, input.nextVoteId, base) : null,
+    closeHref: memberBillPath(input.bioguideId, input.billId, base),
   };
 }
 
@@ -144,7 +142,7 @@ export function rollVoteCardFields(input: RollVoteCardInput): MemberVoteCardFiel
     ...fields,
     prevHref: input.prevBioguideId ? voteCardPath(input.voteId, input.prevBioguideId, base) : null,
     nextHref: input.nextBioguideId ? voteCardPath(input.voteId, input.nextBioguideId, base) : null,
-    closeHref: votePath(input.voteId, base) ?? '',
+    closeHref: votePath(input.voteId, base),
     identity: {
       bioguideId: input.bioguideId,
       displayName: display.displayName,

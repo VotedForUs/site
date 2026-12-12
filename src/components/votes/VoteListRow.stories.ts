@@ -1,6 +1,6 @@
 /**
  * One vote in the list: a roll call with its tally and party split, a final
- * chamber vote, and a voice vote.
+ * chamber vote, and a vote with no roll call.
  */
 import preview from '../../../.storybook/preview';
 import { expect } from 'storybook/test';
@@ -21,11 +21,11 @@ const meta = preview.meta({
 export const RollCall = meta.story({
   args: {},
   play: async ({ canvasElement }) => {
-    await expect(text(canvasElement, '.row-id')).toBe('H.R. 4382');
-    await expect(text(canvasElement, '.vote-tally')).toBe('410–0');
+    await expect(text(canvasElement, '.row-id')).toBe('H. Res. 1175');
+    await expect(text(canvasElement, '.vote-tally')).toBe('200–220');
     // Parties always read D, R, I.
-    await expect(text(canvasElement, '.vote-split')).toBe('D 207–0 · R 202–0 · I 1–0');
-    await expect(text(canvasElement, '.vote-roll')).toBe('Roll 338');
+    await expect(text(canvasElement, '.vote-split')).toBe('D 3–208 · R 196–12 · I 1–0');
+    await expect(text(canvasElement, '.vote-roll')).toBe('Roll 123');
   },
 });
 
@@ -33,15 +33,24 @@ export const FinalChamberVote = meta.story({
   args: { row: { ...senateVote.row, f: 1 }, bill: billOf(senateVote.row.b) },
   play: async ({ canvasElement }) => {
     await expect(text(canvasElement, '.final-tag')).toMatch(/final senate vote/i);
-    await expect(text(canvasElement, '.vote-split')).toBe('D 0–34 · R 51–0 · I 0–2');
+    await expect(text(canvasElement, '.vote-split')).toBe('D 45–0 · R 1–51 · I 2–0');
   },
 });
 
-export const Voice = meta.story({
+/** No roll call: the kind is named, and there is no tally to show. */
+export const UnanimousConsent = meta.story({
   args: { row: voiceVote.row, bill: billOf(voiceVote.row.b) },
   play: async ({ canvasElement }) => {
-    await expect(text(canvasElement, '.vote-kind')).toBe('Voice vote');
+    await expect(text(canvasElement, '.vote-kind')).toBe('Unanimous consent');
     await expect(canvasElement.querySelector('.vote-roll, .vote-tally, .vote-split')).toBeNull();
+  },
+});
+
+/** The other kind with no roll call. */
+export const Voice = meta.story({
+  args: { row: { ...voiceVote.row, k: 'voice' }, bill: billOf(voiceVote.row.b) },
+  play: async ({ canvasElement }) => {
+    await expect(text(canvasElement, '.vote-kind')).toBe('Voice vote');
   },
 });
 

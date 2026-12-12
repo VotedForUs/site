@@ -1,146 +1,66 @@
 /**
- * Every URL that names a bill, a vote or a member, built in one place.
+ * Every URL the site builds for a vote, a bill or a member.
  *
- * Nothing else in the site should assemble these by hand.
+ * Pages are addressed by the permanent ids `vfu votes-sync` gives them:
  *
- * Only identities are paths: a bill, a vote, a member. A combination of two —
- * one member's cast on one vote, one member's votes on one bill — is the
- * identity's own page with a query string, because the site is static files
- * and a query string is the only deep link every static host serves. The one
- * exception is the share stub ({@link voteSharePath}), a real file written by
- * `scripts/build-share-stubs.ts` so a link preview has tags to read.
+ *   /votes/{voteId}                 119-s-1-3, 119-s-20251008-s254-uc
+ *   /bills/{billId}                 119-hr-1
+ *   /members/{bioguide}             A000055
  *
- * A recorded vote id carries its own bill — `119-HR-2616-184` is vote 184 on
- * H.R. 2616 of the 119th — so every path below can be derived from it.
+ * A vote id no longer names its bill, so anything that links a vote to its
+ * bill takes the bill id as well; index rows carry it as `b`.
  */
 import { withBaseUrl } from './withBaseUrl.js';
 
-export type VoteRef = {
-  term: string;
-  billType: string;
-  billNumber: string;
-  voteNumber: string;
-};
+/** A vote id: `{congress}-{h|s}-{session}-{roll}` or `{congress}-{h|s}-{yyyymmdd}-{subject}-{vv|uc}[-n]`. */
+const VOTE_ID = /^\d+-[hs]-(?:\d+-\d+|\d{8}-[a-z0-9-]+-(?:vv|uc)(?:-\d+)?)$/;
+/** A bill id: `{congress}-{type}-{number}`. */
+const BILL_ID = /^\d+-[a-z]+-\d+$/;
+const BIOGUIDE = /^[A-Za-z0-9]+$/;
 
-/** Split a recorded vote id into the bill it belongs to and its vote number. */
-export function parseVoteId(voteId: string): VoteRef | null {
-  const match = /^(\d+)-([A-Za-z]+)-(\d+)-(\d+)$/.exec(voteId.trim());
-  if (!match) return null;
-  return { term: match[1], billType: match[2].toLowerCase(), billNumber: match[3], voteNumber: match[4] };
+export function isVoteId(id: string): boolean {
+  return VOTE_ID.test(id);
 }
 
-/** The `{type}-{number}` segment that names a bill inside a member's path. */
-export function billSegment(billType: string, billNumber: string | number): string {
-  return `${billType.toLowerCase()}-${billNumber}`;
+export function isBillId(id: string): boolean {
+  return BILL_ID.test(id);
 }
 
-/** Split that segment back into its two halves. */
-export function parseBillSegment(segment: string): { billType: string; billNumber: string } | null {
-  const match = /^([A-Za-z]+)-(\d+)$/.exec(segment.trim());
-  return match ? { billType: match[1].toLowerCase(), billNumber: match[2] } : null;
+/** `/bills/119-hr-1` */
+export function billPath(billId: string, base = '/'): string {
+  return withBaseUrl(`/bills/${billId}`, base);
 }
 
-export function billPath(term: string | number, billType: string, billNumber: string | number, base = '/'): string {
-  return withBaseUrl(`/bills/${term}/${billType.toLowerCase()}/${billNumber}`, base);
+/** `/votes/119-s-1-3` */
+export function votePath(voteId: string, base = '/'): string {
+  return withBaseUrl(`/votes/${voteId}`, base);
 }
 
-/** The bill page a vote belongs to. */
-export function billPathForVote(voteId: string, base = '/'): string | null {
-  const ref = parseVoteId(voteId);
-  return ref && billPath(ref.term, ref.billType, ref.billNumber, base);
-}
-
-/** One recorded vote, with its roll. */
-export function votePath(voteId: string, base = '/'): string | null {
-  const ref = parseVoteId(voteId);
-  return ref && withBaseUrl(`/bills/${ref.term}/${ref.billType}/${ref.billNumber}/${ref.voteNumber}`, base);
-}
-
-/**
- * One member's cast on one vote, opened in place over the roll:
- * `/bills/{term}/{type}/{number}/{vote}?member={bioguide}`.
- *
- * This is the URL the card pushes and the one that survives a reload — the
- * roll page is a real document and `vfu-vote-roll` reads the query.
- *
- * @param voteId - Recorded vote id (`119-HR-2616-184`)
- * @param bioguideId - Member id
- * @param base - Deployment base
- * @returns Roll path with the member named in the query
- */
+/** The vote page with one member's card open: `/votes/119-s-1-3?member=A000055`. */
 export function voteCardPath(voteId: string, bioguideId: string, base = '/'): string {
-  const roll = votePath(voteId, base) ?? withBaseUrl(`/bills/${voteId}`, base);
-  return `${roll}?member=${encodeURIComponent(bioguideId)}`;
+  return `${votePath(voteId, base)}?member=${encodeURIComponent(bioguideId)}`;
 }
 
-/**
- * The member a roll URL opens the card on, from its query string.
- *
- * @param href - A path, a query string, or both (`/bills/…/184?member=S001188`)
- * @returns Bioguide id, or null when no member is named
- */
+/** The member a vote-card link opens, or null. */
 export function parseVoteCardMember(href: string): string | null {
   const member = queryOf(href).get('member');
-  return member && /^[A-Za-z0-9]+$/.test(member) ? member : null;
+  return member && BIOGUIDE.test(member) ? member : null;
 }
 
-/**
- * The share stub for one member's cast on one vote:
- * `/bills/{term}/{type}/{number}/{vote}/{bioguide}`.
- *
- * A stub is a tiny document holding the link-preview tags and a hand-off to
- * {@link voteCardPath}. It only exists where the stub script wrote one, so
- * nothing links here unless stubs are being built for every cast — see
- * {@link voteShareUrl}.
- *
- * @param voteId - Recorded vote id (`119-HR-2616-184`)
- * @param bioguideId - Member id
- * @param base - Deployment base
- * @returns Stub path
- */
+/** A shared card's page, which carries the card image for link previews: `/votes/119-s-1-3/A000055`. */
 export function voteSharePath(voteId: string, bioguideId: string, base = '/'): string {
-  const ref = parseVoteId(voteId);
-  if (!ref) return withBaseUrl(`/bills/${voteId}/${bioguideId}`, base);
-  return withBaseUrl(
-    `/bills/${ref.term}/${ref.billType}/${ref.billNumber}/${ref.voteNumber}/${bioguideId}`,
-    base,
-  );
+  return withBaseUrl(`/votes/${voteId}/${bioguideId}`, base);
+}
+
+/** The vote and member a share path names, or null. */
+export function parseVoteSharePath(pathname: string): { voteId: string; bioguideId: string } | null {
+  const match = /\/votes\/([a-z0-9-]+)\/([A-Za-z0-9]+)\/?$/.exec(pathname);
+  return match && VOTE_ID.test(match[1]) ? { voteId: match[1], bioguideId: match[2] } : null;
 }
 
 /**
- * Read a share-stub path back: `/bills/119/hr/2616/184/S001188`.
- *
- * @param pathname - Location pathname
- * @returns Path parts, or null when this is not a stub URL
- */
-export function parseVoteSharePath(
-  pathname: string,
-): { term: string; billType: string; billNumber: string; voteId: string; bioguideId: string } | null {
-  const match = /\/bills\/(\d+)\/([a-z]+)\/(\d+)\/(\d+)\/([A-Za-z0-9]+)\/?$/.exec(pathname);
-  return match
-    ? {
-        term: match[1],
-        billType: match[2],
-        billNumber: match[3],
-        voteId: match[4],
-        bioguideId: match[5],
-      }
-    : null;
-}
-
-/**
- * The absolute URL the card offers for sharing.
- *
- * Where a stub was built for the cast it is the stub, whose tags give the link a
- * preview. Without, it is the in-place card URL: it has no preview of its own,
- * but it always resolves, which a path with no file behind it would not.
- *
- * @param voteId - Recorded vote id
- * @param bioguideId - Member id
- * @param options.origin - Site origin (`https://votedfor.us`)
- * @param options.stubs - True when a stub was built for this cast
- * @param options.base - Deployment base
- * @returns Absolute share URL
+ * The URL a member's vote card is shared at: the share page when share pages
+ * are built for its bill, else the vote page with the card open.
  */
 export function voteShareUrl(
   voteId: string,
@@ -152,118 +72,53 @@ export function voteShareUrl(
   return `${origin}${options.stubs ? voteSharePath(voteId, bioguideId, base) : voteCardPath(voteId, bioguideId, base)}`;
 }
 
-/**
- * The bill a recorded vote belongs to: `119-HR-2616-184` is on `119-HR-2616`.
- *
- * @param voteId - Recorded vote id
- * @returns Bill id, upper-cased the way bill files spell it; null when unreadable
- */
-export function billIdOfVote(voteId: string): string | null {
-  const ref = parseVoteId(voteId);
-  return ref && `${ref.term}-${ref.billType.toUpperCase()}-${ref.billNumber}`;
-}
-
-/**
- * Whether a share stub was built for a vote's casts.
- *
- * The scope is what the build was told to write stubs for, as a string an
- * element can carry in an attribute: `*` for every cast, otherwise the bill
- * ids, space-separated (`119-HR-4405 119-S-5`). Empty means none.
- *
- * @param scope - Stub scope from `src/shareConfig.ts`
- * @param voteId - Recorded vote id
- * @returns True when this vote's casts each have a stub
- */
-export function stubsCover(scope: string, voteId: string): boolean {
+/** Whether a share-page scope (`*`, or bill ids separated by spaces) covers a bill. */
+export function stubsCover(scope: string, billId: string): boolean {
   if (scope.trim() === '*') return true;
-  const billId = billIdOfVote(voteId);
-  return billId !== null && scope.split(/\s+/).includes(billId);
+  return scope.split(/\s+/).includes(billId);
 }
 
+/** `/members/A000055` */
 export function memberPath(bioguideId: string, base = '/'): string {
   return withBaseUrl(`/members/${bioguideId}`, base);
 }
 
-/**
- * One member's record on one bill: `/members/{bio}?bill={term}-{type}-{n}`.
- * The member page is the document; `vfu-member-record` reads the query.
- */
-export function memberBillPath(
-  bioguideId: string,
-  term: string | number,
-  billType: string,
-  billNumber: string | number,
-  base = '/',
-): string {
-  return `${memberPath(bioguideId, base)}?bill=${term}-${billSegment(billType, billNumber)}`;
+/** A member's page opened on one bill: `/members/A000055?bill=119-hr-1`. */
+export function memberBillPath(bioguideId: string, billId: string, base = '/'): string {
+  return `${memberPath(bioguideId, base)}?bill=${billId}`;
 }
 
-/**
- * Read a member×bill URL back: `/members/R000579?bill=119-hr-2616` names the
- * bill a shared link opens on that member's page. A `vote` beside it is the
- * in-place card — see {@link parseMemberVotePath}.
- *
- * @param href - Pathname plus query string
- * @returns Parts, or null when the URL names no bill on a member page
- */
-export function parseMemberBillPath(href: string): { bioguideId: string; term: string; segment: string } | null {
+/** A member's page opened on one vote of one bill: `…?bill=119-hr-1&vote=119-h-1-184`. */
+export function memberVotePath(bioguideId: string, billId: string, voteId: string, base = '/'): string {
+  return `${memberBillPath(bioguideId, billId, base)}&vote=${voteId}`;
+}
+
+/** The member and bill a member-bill link names, or null (also null when it names a vote). */
+export function parseMemberBillPath(href: string): { bioguideId: string; billId: string } | null {
   const parsed = parseMemberQuery(href);
-  return parsed && parsed.voteNumber == null
-    ? { bioguideId: parsed.bioguideId, term: parsed.term, segment: parsed.segment }
+  return parsed && parsed.voteId == null ? { bioguideId: parsed.bioguideId, billId: parsed.billId } : null;
+}
+
+/** The member, bill and vote a member-vote link names, or null. */
+export function parseMemberVotePath(href: string): { bioguideId: string; billId: string; voteId: string } | null {
+  const parsed = parseMemberQuery(href);
+  return parsed && parsed.voteId != null
+    ? { bioguideId: parsed.bioguideId, billId: parsed.billId, voteId: parsed.voteId }
     : null;
 }
 
-/**
- * The in-place card over a member's record:
- * `/members/{bio}?bill={term}-{type}-{n}&vote={vote}`.
- *
- * @param voteId - Recorded vote id (`119-HR-2616-184`)
- * @param bioguideId - Member id
- * @param base - Deployment base
- * @returns Member-context card URL
- */
-export function memberVotePath(voteId: string, bioguideId: string, base = '/'): string {
-  const ref = parseVoteId(voteId);
-  if (!ref) return memberPath(bioguideId, base);
-  return `${memberBillPath(bioguideId, ref.term, ref.billType, ref.billNumber, base)}&vote=${ref.voteNumber}`;
-}
-
-/**
- * Read a member-context card URL back: `/members/R000579?bill=119-hr-2616&vote=184`.
- *
- * @param href - Pathname plus query string
- * @returns Parts, or null when this is not a member card URL
- */
-export function parseMemberVotePath(
-  href: string,
-): { bioguideId: string; term: string; segment: string; voteNumber: string } | null {
-  const parsed = parseMemberQuery(href);
-  return parsed && parsed.voteNumber != null
-    ? { bioguideId: parsed.bioguideId, term: parsed.term, segment: parsed.segment, voteNumber: parsed.voteNumber }
-    : null;
-}
-
-/** The query string of a path, a bare query, or a whole URL. */
 function queryOf(href: string): URLSearchParams {
   const start = href.indexOf('?');
   const end = href.indexOf('#');
   return new URLSearchParams(start < 0 ? '' : href.slice(start + 1, end < 0 ? undefined : end));
 }
 
-/** `/members/{bio}?bill={term}-{type}-{n}[&vote={n}]`, taken apart. */
-function parseMemberQuery(
-  href: string,
-): { bioguideId: string; term: string; segment: string; voteNumber: string | null } | null {
+function parseMemberQuery(href: string): { bioguideId: string; billId: string; voteId: string | null } | null {
   const member = /\/members\/([A-Za-z0-9]+)\/?(?:[?#]|$)/.exec(href);
   if (!member) return null;
   const query = queryOf(href);
-  const bill = /^(\d+)-([a-z]+-\d+)$/.exec(query.get('bill') ?? '');
-  if (!bill) return null;
+  const billId = query.get('bill') ?? '';
+  if (!BILL_ID.test(billId)) return null;
   const vote = query.get('vote');
-  return {
-    bioguideId: member[1],
-    term: bill[1],
-    segment: bill[2],
-    voteNumber: vote && /^\d+$/.test(vote) ? vote : null,
-  };
+  return { bioguideId: member[1], billId, voteId: vote && VOTE_ID.test(vote) ? vote : null };
 }

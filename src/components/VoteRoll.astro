@@ -29,8 +29,10 @@ interface Props {
   stateHeader: string;
   /** Unique `name=` leftover from the radio-sort UI; kept as an id prefix. */
   sortGroupName: string;
-  /** Full recorded-vote id (`119-HR-2616-184`). */
+  /** Vote id (`119-h-2-184`). */
   voteId: string;
+  /** The bill the vote is listed under (`119-hr-2616`). */
+  billId: string;
   /** Two-letter state to lift when the reader arrived from a member. */
   homeState?: string;
   /** True when rows come from `membersAtAction` and every cast is Yea. */
@@ -45,7 +47,7 @@ interface Props {
   billTitle?: string;
   /** Which chamber's members these are. */
   chamber?: 'sen' | 'rep';
-  /** Package `recordType`; makes a consent vote's card name its kind. */
+  /** The vote's `kind`; makes a consent vote's card name its kind. */
   recordType?: string;
 }
 
@@ -54,6 +56,7 @@ const {
   stateHeader,
   sortGroupName,
   voteId,
+  billId,
   homeState,
   consent = false,
   kindLabel = null,
@@ -86,6 +89,7 @@ const shell = buildLegislatorVoteDisplay({
 <vfu-vote-roll
   data-sort-group={sortGroupName}
   vote-id={voteId}
+  bill-id={billId}
   vote-title={voteTitle}
   bill-title={billTitle}
   chamber={chamber}
@@ -147,7 +151,7 @@ const shell = buildLegislatorVoteDisplay({
     <VfuVoteCard
       voteId={voteId}
       bioguideId={first.bioguideId}
-      closeHref={votePath(voteId, base) ?? ''}
+      closeHref={votePath(voteId, base)}
       shareUrl=""
       card={{
         nameTitle: first.nameTitle ?? first.name,

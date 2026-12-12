@@ -5,7 +5,8 @@ import { cardFieldsFromProps, memberVoteCardFields, rollVoteCardFields } from '.
 describe('memberVoteCardFields', () => {
   it('shares the in-place card URL and keeps nav on the member page', () => {
     const fields = memberVoteCardFields({
-      voteId: '119-HR-2616-184',
+      voteId: '119-h-1-184',
+      billId: '119-hr-2616',
       bioguideId: 'R000579',
       voteCast: 'Nay',
       voteTitle: 'On Passage',
@@ -16,13 +17,13 @@ describe('memberVoteCardFields', () => {
       chamber: 'rep',
       state: 'NY',
       district: 18,
-      prevVoteId: '119-HR-2616-183',
+      prevVoteId: '119-h-1-183',
       nextVoteId: null,
       shareOrigin: 'https://votedfor.us',
     });
-    assert.equal(fields.shareUrl, 'https://votedfor.us/bills/119/hr/2616/184?member=R000579');
-    assert.equal(fields.voteId, '119-HR-2616-184');
-    assert.equal(fields.prevHref, '/members/R000579?bill=119-hr-2616&vote=183');
+    assert.equal(fields.shareUrl, 'https://votedfor.us/votes/119-h-1-184?member=R000579');
+    assert.equal(fields.voteId, '119-h-1-184');
+    assert.equal(fields.prevHref, '/members/R000579?bill=119-hr-2616&vote=119-h-1-183');
     assert.equal(fields.nextHref, null);
     assert.equal(fields.closeHref, '/members/R000579?bill=119-hr-2616');
     assert.equal(fields.identity, undefined);
@@ -34,7 +35,8 @@ describe('memberVoteCardFields', () => {
 
   it('names a consent vote Yea and puts the kind in the visible label', () => {
     const fields = memberVoteCardFields({
-      voteId: '119-S-306-1',
+      voteId: '119-s-20250401-s306-uc',
+      billId: '119-s-306',
       bioguideId: 'S000033',
       voteCast: 'Yea',
       recordType: 'unanimous-consent',
@@ -57,7 +59,8 @@ describe('memberVoteCardFields', () => {
 
 describe('rollVoteCardFields', () => {
   const input = {
-    voteId: '119-HR-1-3',
+    voteId: '119-s-1-3',
+    billId: '119-hr-1',
     bioguideId: 'A000382',
     voteCast: 'Nay',
     voteTitle: 'On the Motion to Proceed H.R. 1',
@@ -75,10 +78,10 @@ describe('rollVoteCardFields', () => {
 
   it('steps through the roll and closes back to it', () => {
     const fields = rollVoteCardFields(input);
-    assert.equal(fields.prevHref, '/bills/119/hr/1/3?member=V000128');
+    assert.equal(fields.prevHref, '/votes/119-s-1-3?member=V000128');
     assert.equal(fields.nextHref, null);
-    assert.equal(fields.closeHref, '/bills/119/hr/1/3');
-    assert.equal(fields.shareUrl, 'https://votedfor.us/bills/119/hr/1/3?member=A000382');
+    assert.equal(fields.closeHref, '/votes/119-s-1-3');
+    assert.equal(fields.shareUrl, 'https://votedfor.us/votes/119-s-1-3?member=A000382');
   });
 
   it('carries the member, because on a roll the card changes hands', () => {
@@ -92,27 +95,27 @@ describe('rollVoteCardFields', () => {
   });
 
   it('shares the stub where one was built for the vote’s bill, or for every cast', () => {
-    for (const shareStubScope of ['*', '119-S-5 119-HR-1']) {
+    for (const shareStubScope of ['*', '119-s-5 119-hr-1']) {
       assert.equal(
         rollVoteCardFields({ ...input, shareStubScope }).shareUrl,
-        'https://votedfor.us/bills/119/hr/1/3/A000382',
+        'https://votedfor.us/votes/119-s-1-3/A000382',
         shareStubScope,
       );
     }
     assert.equal(
-      rollVoteCardFields({ ...input, shareStubScope: '119-S-5' }).shareUrl,
-      'https://votedfor.us/bills/119/hr/1/3?member=A000382',
+      rollVoteCardFields({ ...input, shareStubScope: '119-s-5' }).shareUrl,
+      'https://votedfor.us/votes/119-s-1-3?member=A000382',
     );
   });
 
   it('shares a URL under the deployment base', () => {
     assert.equal(
       rollVoteCardFields({ ...input, base: '/previews/pr-7/', shareStubScope: '*' }).shareUrl,
-      'https://votedfor.us/previews/pr-7/bills/119/hr/1/3/A000382',
+      'https://votedfor.us/previews/pr-7/votes/119-s-1-3/A000382',
     );
     assert.equal(
       rollVoteCardFields({ ...input, base: '/previews/pr-7/' }).shareUrl,
-      'https://votedfor.us/previews/pr-7/bills/119/hr/1/3?member=A000382',
+      'https://votedfor.us/previews/pr-7/votes/119-s-1-3?member=A000382',
     );
   });
 

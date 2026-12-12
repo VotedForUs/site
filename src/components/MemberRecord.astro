@@ -15,10 +15,10 @@
 import ResultGroup from './ResultGroup.astro';
 import ResultRow from './ResultRow.astro';
 import VfuVoteCard from './VfuVoteCard.astro';
+import type { VoteFile } from '@votedforus/votes/types';
 import { buildLegislatorVoteDisplay, castTag, displayNameFromNameTitle, formatMemberSubtitle } from '../utils/legislatorVoteDisplay.js';
 import { stateNameFromCode } from '../utils/stateNames.js';
-import { formatLegislationIdentifier } from '../utils/billLegislationFormat.js';
-import { billSegment, memberBillPath, memberPath } from '../utils/voteLinks.js';
+import { memberBillPath, memberPath } from '../utils/voteLinks.js';
 import { withBaseUrl } from '../utils/withBaseUrl.js';
 import { seoConfig } from '../../utils/seoConfig';
 import { SHARE_STUB_SCOPE } from '../shareConfig.js';
@@ -27,15 +27,17 @@ import { MEMBER_STATUS_LABELS, type MemberStatus } from '../utils/finderMatch/in
 
 /** One bill this member has voted on, resolved by the route. */
 export type MemberBill = {
+  /** `119-hr-2616` */
   billId: string;
-  term: string | number;
-  billType: string;
-  billNumber: string | number;
+  /** `H.R. 2616` */
+  identifier: string;
   title: string;
   /** The date of their most recent vote on it — the list is sorted by this. */
   date: string;
   /** Their cast on that most recent vote. */
   cast: string;
+  /** That vote's kind — a consent cast is never shown without it. */
+  kind?: VoteFile['kind'];
   /** How many of the bill's votes they cast on. */
   votes: number;
 };
@@ -58,9 +60,9 @@ interface Props {
   member: MemberRecordMember;
   /** Newest first. */
   bills: MemberBill[];
-  /** Open on this bill (a `hr-2616` segment) — a story, or a shared URL. */
+  /** Open on this bill (`119-hr-2616`) — a story, or a shared URL. */
   selected?: string;
-  /** Open the in-place card for this vote number on `selected`. */
+  /** Open the in-place card for this vote (`119-h-1-184`) on `selected`. */
   selectedVote?: string;
   /** Vote data in place of the fetch — Storybook and tests. */
   index?: { votes: unknown[]; casts: Array<[number, string]> };
@@ -139,16 +141,15 @@ const cardDisplay = buildLegislatorVoteDisplay({
         out of prefetch: fetching that page would pull this same page again.
       */}
       {bills.map((bill) => {
-        const tag = castTag(bill.cast);
+        const tag = castTag(bill.cast, bill.kind);
         return (
           <ResultRow
-            href={memberBillPath(member.bioguide, bill.term, bill.billType, bill.billNumber, base)}
+            href={memberBillPath(member.bioguide, bill.billId, base)}
             data-bill={bill.billId}
-            data-segment={billSegment(bill.billType, bill.billNumber)}
             data-astro-prefetch="false"
           >
             <Fragment slot="lead">
-              <span class="row-id">{formatLegislationIdentifier(bill.billType, String(bill.billNumber))}</span>
+              <span class="row-id">{bill.identifier}</span>
             </Fragment>
             <Fragment slot="title">{bill.title}</Fragment>
             <Fragment slot="meta">

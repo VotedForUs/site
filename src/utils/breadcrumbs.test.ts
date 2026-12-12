@@ -8,15 +8,21 @@ describe('getBreadcrumbsFromPath', () => {
     assert.deepEqual(getBreadcrumbsFromPath('/'), [{ label: 'Votes', href: '/' }]);
   });
 
-  it('labels each level of a vote page', () => {
-    assert.deepEqual(getBreadcrumbsFromPath('/bills/119/hr/1/3'), [
+  it('labels a bill page by its identifier', () => {
+    assert.deepEqual(getBreadcrumbsFromPath('/bills/119-hr-1'), [
       { label: 'Votes', href: '/' },
       { label: 'Bills', href: '/bills' },
-      { label: '119th Congress', href: '/bills/119' },
-      { label: 'HR', href: '/bills/119/hr' },
-      { label: 'HR 1', href: '/bills/119/hr/1' },
-      { label: 'Vote 3', href: '/bills/119/hr/1/3' },
+      { label: 'H.R. 1', href: '/bills/119-hr-1' },
     ]);
+  });
+
+  it('labels a vote page by chamber and roll, straight under the votes list', () => {
+    assert.deepEqual(getBreadcrumbsFromPath('/votes/119-s-1-3'), [
+      { label: 'Votes', href: '/' },
+      { label: 'Senate roll 3', href: '/votes/119-s-1-3' },
+    ]);
+    assert.equal(getBreadcrumbsFromPath('/votes/119-s-20251008-s254-uc')[1].label, 'Senate unanimous consent');
+    assert.equal(getBreadcrumbsFromPath('/votes/119-h-20250306-hr1968-vv')[1].label, 'House voice vote');
   });
 
   it('names the last crumb with the page title, and a segment with the label a page supplies', () => {
@@ -35,10 +41,10 @@ describe('getBreadcrumbsFromPath', () => {
 
   it('leaves the deployment base out of the trail and puts every link under it', () => {
     const base = '/site-previews/pr-preview/pr-7/';
-    assert.deepEqual(getBreadcrumbsFromPath('/site-previews/pr-preview/pr-7/bills/119', { base }), [
+    assert.deepEqual(getBreadcrumbsFromPath('/site-previews/pr-preview/pr-7/bills/119-hr-1', { base }), [
       { label: 'Votes', href: '/site-previews/pr-preview/pr-7/' },
       { label: 'Bills', href: '/site-previews/pr-preview/pr-7/bills' },
-      { label: '119th Congress', href: '/site-previews/pr-preview/pr-7/bills/119' },
+      { label: 'H.R. 1', href: '/site-previews/pr-preview/pr-7/bills/119-hr-1' },
     ]);
     assert.deepEqual(getBreadcrumbsFromPath('/site-previews/pr-preview/pr-7/', { base }), [
       { label: 'Votes', href: '/site-previews/pr-preview/pr-7/' },

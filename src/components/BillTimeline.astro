@@ -1,29 +1,29 @@
 ---
 /**
- * What happened to a bill, newest first, a day at a time.
+ * What happened to a bill, a day at a time.
  *
  * Each line says who acted and what they did; a line where a vote was
- * recorded links to that vote. The dates are written out, and the two reports
- * Congress.gov makes of most actions are folded into one — see
- * `billTimeline.ts`.
+ * recorded links to that vote. The dates are written out; `vfu votes-sync`
+ * has already folded the two reports Congress.gov makes of most actions into one.
  *
  * It is a list, not a table: there is nothing to sort, and a table of five
  * columns does not fit a phone.
  */
 import './results.css';
-import { groupByDay, timelineOf, type TimelineAction } from '../utils/billTimeline.js';
+import type { TimelineEntry } from '@votedforus/votes/types';
+import { groupByDay } from '../utils/billTimeline.js';
 import { formatDate, formatTime } from '../utils/formatDate';
 import { votePath } from '../utils/voteLinks.js';
 
 interface Props {
-  actions: TimelineAction[];
-  /** What to call a vote in its link, by vote id — "passed 215 - 214". */
+  /** The bill's merged timeline, oldest first. */
+  entries: TimelineEntry[];
+  /** What to call each vote the site shows, by vote id — "passed 215 - 214". Others get no link. */
   voteLabels?: Record<string, string>;
 }
 
-const { actions, voteLabels = {} } = Astro.props;
+const { entries, voteLabels = {} } = Astro.props;
 const base = import.meta.env.BASE_URL;
-const entries = timelineOf(actions);
 const days = groupByDay(entries);
 ---
 
@@ -42,16 +42,13 @@ const days = groupByDay(entries);
               <li class="timeline-entry">
                 <span class="timeline-actor">
                   {entry.actor ?? ''}
-                  {entry.time && <span class="timeline-time">{formatTime(entry.time)}</span>}
+                  {entry.actionTime && <span class="timeline-time">{formatTime(entry.actionTime)}</span>}
                 </span>
                 <span class="timeline-text">
                   {entry.text}
-                  {entry.voteIds.map((id) => {
-                    const href = votePath(id, base);
-                    return href && (
-                      <a class="timeline-vote" href={href}>{voteLabels[id] ?? 'recorded vote'}</a>
-                    );
-                  })}
+                  {entry.voteIds.filter((id) => voteLabels[id]).map((id) => (
+                    <a class="timeline-vote" href={votePath(id, base)}>{voteLabels[id]}</a>
+                  ))}
                 </span>
               </li>
             ))}

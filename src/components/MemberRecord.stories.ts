@@ -40,6 +40,7 @@ export const SenatorBills = meta.story({
   args: { member: senator, bills: senateBills },
   play: async ({ canvas }) => {
     await expect(canvas.getByRole('heading', { level: 1, name: 'Sen. Adam B. Schiff' })).toBeVisible();
+    // A consent cast reads Yea, and never without its kind.
     await expect(canvas.getByText('Unanimous Consent')).toBeVisible();
   },
 });
@@ -55,7 +56,7 @@ export const NoHeadshot = meta.story({
 
 /** A bill picked: the list folds to that one line, their votes follow it. */
 export const BillSelected = meta.story({
-  args: { member: representative, bills, selected: 'hr-7008', index: memberIndex },
+  args: { member: representative, bills, selected: '119-hr-7008', index: memberIndex },
   play: async ({ canvas }) => {
     await expect(await canvas.findByRole('link', { name: /all bills Rep\. Patrick Ryan voted on/ })).toBeVisible();
     await expect(await canvas.findByText(/how Rep\. Patrick Ryan voted/i)).toBeVisible();
@@ -65,7 +66,7 @@ export const BillSelected = meta.story({
 
 /** A voice vote: the cast reads Yea, and the kind is named with it. */
 export const VoiceVote = meta.story({
-  args: { member: representative, bills, selected: 'hr-1722', index: memberIndex },
+  args: { member: representative, bills, selected: '119-hr-1722', index: memberIndex },
   play: async ({ canvas }) => {
     await expect(await canvas.findByText(/Agreed to by voice vote\./)).toBeVisible();
   },
@@ -73,7 +74,7 @@ export const VoiceVote = meta.story({
 
 /** Unanimous consent, in the Senate, under the same rule. */
 export const UnanimousConsent = meta.story({
-  args: { member: senator, bills: senateBills, selected: 's-4465', index: senateIndex },
+  args: { member: senator, bills: senateBills, selected: '119-s-4465', index: senateIndex },
   play: async ({ canvas }) => {
     await expect(await canvas.findByText(/how Sen\. Adam B\. Schiff voted/i)).toBeVisible();
     await expect(await canvas.findByText(/Passed Senate without amendment by Unanimous Consent\./)).toBeVisible();
@@ -91,7 +92,7 @@ export const NoBills = meta.story({
 
 /** In-place card over a selected bill — prev/next stay on this member. */
 export const VoteCardOpen = meta.story({
-  args: { member: representative, bills, selected: 'hr-7008', selectedVote: '280', index: memberIndex },
+  args: { member: representative, bills, selected: '119-hr-7008', selectedVote: '119-h-2-280', index: memberIndex },
   play: async ({ canvasElement }) => {
     await customElements.whenDefined('vfu-vote-card');
     const dialog = canvasElement.querySelector('dialog');

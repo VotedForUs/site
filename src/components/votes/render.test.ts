@@ -7,7 +7,7 @@ import {
 } from './render.js';
 
 const row = (over: Partial<VoteListRow> = {}): VoteListRow => ({
-  i: '119-HR-26-1', b: '119-HR-26', c: 'house', r: 40, q: 'On Passage', s: 'passed', d: '2025-02-12',
+  i: '119-h-1-40', b: '119-hr-26', c: 'house', r: 40, q: 'On Passage', s: 'passed', d: '2025-02-12',
   t: '2025-02-12T20:05:00Z', y: [218, 212, 0, 3], p: [['R', 216, 2], ['D', 2, 210]], w: 0, ...over,
 });
 
@@ -19,7 +19,7 @@ const entries: PanelEntry[] = [
 ];
 
 const bill = {
-  i: '119-HR-26', t: 'H.R. 26', n: 26, y: 'hr', h: 'Rules <Relief> Act', cites: [], a: [], s: 'passed-house', d: '2025-02-12', v: 1,
+  i: '119-hr-26', t: 'H.R. 26', n: 26, y: 'hr', h: 'Rules <Relief> Act', cites: [], a: [], s: 'passed-house', d: '2025-02-12', v: 1,
 };
 
 describe('esc', () => {
@@ -32,7 +32,7 @@ describe('esc', () => {
 describe('renderVoteRow', () => {
   it('links to the vote page and says chamber, time, question, result, tally, split, bill and roll', () => {
     const html = renderVoteRow(row(), bill, '/');
-    assert.match(html, /href="\/bills\/119\/hr\/26\/1"/);
+    assert.match(html, /href="\/votes\/119-h-1-40"/);
     assert.match(html, /data-chamber="house">House</);
     assert.match(html, /3:05 PM/);
     assert.match(html, /On Passage <span class="vote-result" data-result="passed">Passed</);
@@ -60,7 +60,7 @@ describe('renderVoteRow', () => {
     assert.match(html, /Voice vote/);
     assert.ok(!html.includes('vote-tally'));
     assert.ok(!html.includes('Roll '));
-    assert.match(html, /<span class="row-id">119-HR-26<\/span>/);
+    assert.match(html, /<span class="row-id">119-hr-26<\/span>/);
   });
 });
 
@@ -79,7 +79,7 @@ describe('panel treatments', () => {
     assert.match(html, /data-cast="Yea"><h4>.*Yea<\/span> <span class="count">2</);
     assert.match(html, /Ryan <span class="member-ps">D-NY</);
     // A name opens the member's own page with this vote's card.
-    assert.match(html, /href="\/members\/R000579\?bill=119-hr-26&amp;vote=1"/);
+    assert.match(html, /href="\/members\/R000579\?bill=119-hr-26&amp;vote=119-h-1-40"/);
   });
 
   it('by party: each party D, R, I with its members by cast, and nothing else', () => {
