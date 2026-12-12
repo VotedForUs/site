@@ -9,10 +9,10 @@ const meta = preview.meta({
   parameters: {
     layout: 'centered',
     backgrounds: {
-      default: 'card-preview',
-      values: [{ name: 'card-preview', value: '#2a2a2a' }],
+      options: { 'card-preview': { name: 'Card preview', value: '#2a2a2a' } },
     },
   },
+  globals: { backgrounds: { value: 'card-preview' } },
   argTypes: {
     voteId: { control: 'text', description: 'Recorded vote id from bill JSON (e.g. 119-HR-1041-2).' },
     bioguideId: { control: 'text', description: 'Legislator bioguide id (e.g. S000033).' },

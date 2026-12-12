@@ -11,10 +11,10 @@ const meta = preview.meta({
   parameters: {
     layout: 'centered',
     backgrounds: {
-      default: 'card-preview',
-      values: [{ name: 'card-preview', value: '#2a2a2a' }],
+      options: { 'card-preview': { name: 'Card preview', value: '#2a2a2a' } },
     },
   },
+  globals: { backgrounds: { value: 'card-preview' } },
 });
 
 export const Short = meta.story({

@@ -50,4 +50,17 @@ export default defineConfig({
   prefetch: {
     defaultStrategy: 'tap',
   },
+  /*
+   * Required by `storybook build`: @storybook-astro/framework 2 pre-renders
+   * stories with `astro build`, and Astro 7 pre-renders in the `prerender`
+   * Vite environment, which does not read the framework's `ssr.noExternal`.
+   * Without this the build fails with ERR_UNSUPPORTED_ESM_URL_SCHEME
+   * ('virtual:'). Remove once the framework sets it itself (devx's
+   * storybook/README.md tracks this).
+   */
+  vite: {
+    environments: {
+      prerender: { resolve: { noExternal: ['@storybook-astro/framework'] } },
+    },
+  },
 });
