@@ -29,11 +29,13 @@
     "test:types": "astro check",
     "social-cards": "tsx scripts/generate-social-cards.ts",
     "storybook": "storybook dev -p 6006",
+    "build-storybook": "storybook build",
+    "check:storybook": "node node_modules/@scottnath/devx/scripts/check-storybook-static.mjs storybook-static",
     "analyze-bill-titles": "tsx scripts/analyze-bill-titles.ts",
     "benchmark:cold": "tsx scripts/benchmark.ts --scenario cold",
     "benchmark:warm": "tsx scripts/benchmark.ts --scenario warm",
     "benchmark:report": "tsx scripts/benchmark.ts --report",
-    "verify": "export BILLS_PER_TYPE_LIMIT=2 LEGISLATORS_LIMIT=20 && npm run test:types && npm test && npm run build:smoke",
+    "verify": "export BILLS_PER_TYPE_LIMIT=2 LEGISLATORS_LIMIT=20 && npm run test:types && npm test && npm run build:smoke && npm run build-storybook && npm run check:storybook",
     "deps:check": "npm outdated"
   },
   "dependencies": {
