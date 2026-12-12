@@ -1,0 +1,130 @@
+name: Vote data (v3)
+
+# Vote-first data from @votedforus/votes (`vfu votes-sync`), committed to the
+# redesign branch. The first run lists every subject of the Congress (several
+# hours at the Congress.gov rate limit); the API cache is saved even when a run
+# is cut short, so the next run picks up where it stopped. Later runs fetch only
+# what changed since the last successful one.
+#
+# Triggers: a push to redesign that changes .github/votes-data-run (edit it to
+# start a run; its `limit=` and `legislators=` lines set the options), or a
+# manual dispatch.
+
+on:
+  push:
+    branches: [redesign]
+    paths:
+      - .github/votes-data-run
+  workflow_dispatch:
+    inputs:
+      limit:
+        description: Small run - most new roll calls per chamber, only their subjects (empty = full run)
+        required: false
+        default: ''
+      legislators:
+        description: Write legislator files
+        type: boolean
+        default: true
+
+concurrency:
+  group: votes-data
+  cancel-in-progress: false
+
+jobs:
+  sync:
+    runs-on: ubuntu-latest
+    timeout-minutes: 350
+    permissions:
+      contents: write
+      packages: read
+
+    steps:
+      - uses: actions/checkout@v7
+        with:
+          ref: redesign
+
+      - uses: actions/setup-node@v7
+        with:
+          node-version-file: .nvmrc
+          cache: npm
+          registry-url: https://npm.pkg.github.com
+          scope: '@votedforus'
+
+      - name: Validate secrets
+        run: |
+          if [ -z "$CONGRESS_API_KEY" ]; then echo "::error::CONGRESS_API_KEY secret is required"; exit 1; fi
+          if [ -z "$NODE_AUTH_TOKEN" ]; then echo "::error::PERSONAL_TOKEN secret is required for @votedforus packages"; exit 1; fi
+        env:
+          CONGRESS_API_KEY: ${{ secrets.CONGRESS_API_KEY }}
+          NODE_AUTH_TOKEN: ${{ secrets.PERSONAL_TOKEN }}
+
+      - name: Install dependencies
+        run: npm ci
+        env:
+          NODE_AUTH_TOKEN: ${{ secrets.PERSONAL_TOKEN }}
+
+      # votes-sync needs @votedforus/votes 2.1.0 or later; the lockfile is
+      # updated here (it needs registry credentials) and committed with the data
+      - name: Use a votes package with votes-sync
+        run: |
+          if ! npx vfu votes-sync --help 2>/dev/null | grep -q "only the subjects they name"; then
+            npm install @votedforus/votes@^2.1.1
+          fi
+        env:
+          NODE_AUTH_TOKEN: ${{ secrets.PERSONAL_TOKEN }}
+
+      - name: Restore source cache
+        uses: actions/cache/restore@v6
+        with:
+          path: .cache/
+          key: votes-v3-cache-${{ runner.os }}-${{ github.run_id }}
+          restore-keys: |
+            votes-v3-cache-${{ runner.os }}
+
+      - name: Sync vote data
+        id: sync
+        run: |
+          # Options: dispatch inputs, else the trigger file's `limit=` / `legislators=` lines
+          if [ "$GITHUB_EVENT_NAME" = "push" ]; then
+            LIMIT=$(sed -n 's/^limit=//p' .github/votes-data-run | tail -1)
+            LEGISLATORS=$(sed -n 's/^legislators=//p' .github/votes-data-run | tail -1)
+          fi
+          args=(--output src/data/v3 --cache .cache --summary "$RUNNER_TEMP/votes-summary.md")
+          if [ -n "$LIMIT" ]; then args+=(--limit "$LIMIT"); fi
+          if [ "$LEGISLATORS" = "false" ]; then args+=(--no-legislators); fi
+          npx vfu votes-sync "${args[@]}"
+        env:
+          CONGRESS_API_KEY: ${{ secrets.CONGRESS_API_KEY }}
+          LIMIT: ${{ inputs.limit }}
+          LEGISLATORS: ${{ inputs.legislators }}
+
+      - name: Save source cache
+        if: always()
+        uses: actions/cache/save@v6
+        with:
+          path: .cache/
+          key: votes-v3-cache-${{ runner.os }}-${{ github.run_id }}
+
+      - name: Run summary
+        if: always()
+        run: |
+          if [ -f "$RUNNER_TEMP/votes-summary.md" ]; then cat "$RUNNER_TEMP/votes-summary.md" >> "$GITHUB_STEP_SUMMARY"; fi
+
+      - name: Commit data
+        if: steps.sync.outcome == 'success'
+        run: |
+          if [ -z "$(git status --porcelain -- src/data/v3 package.json package-lock.json)" ]; then
+            echo "No data changes"
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add src/data/v3 package.json package-lock.json
+          {
+            echo "☑️ Vote data update (v3)"
+            echo
+            head -c 60000 "$RUNNER_TEMP/votes-summary.md"
+          } > "$RUNNER_TEMP/commit-message.txt"
+          git commit -q -F "$RUNNER_TEMP/commit-message.txt"
+          git pull --rebase -q origin redesign
+          git push origin HEAD:redesign
