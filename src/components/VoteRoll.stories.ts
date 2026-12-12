@@ -2,6 +2,7 @@
  * The full roll: House and Senate sizes, plus UC/voice where sort-by-cast is absent.
  */
 import preview from '../../.storybook/preview';
+import { expect, waitFor } from 'storybook/test';
 import VoteRoll from './VoteRoll.astro';
 import type { VoteRollRow } from '../utils/voteRollSortOrders';
 
@@ -22,6 +23,14 @@ const senate: VoteRollRow[] = [
 const consentHouse: VoteRollRow[] = house.map((r) => ({ ...r, vote: 'Yea' }));
 const consentSenate: VoteRollRow[] = senate.map((r) => ({ ...r, vote: 'Yea' }));
 
+/** Names in the order the roll shows them, skipping rows the filter hid. */
+const ready = () => customElements.whenDefined('vfu-vote-roll');
+
+const shownNames = (root: HTMLElement) =>
+  [...root.querySelectorAll<HTMLElement>('tr[data-bioguide]')]
+    .filter((row) => row.checkVisibility())
+    .map((row) => row.dataset.lastName);
+
 const meta = preview.meta({
   title: 'Bills/VoteRoll',
   component: VoteRoll,
@@ -36,6 +45,13 @@ export const HouseRoll = meta.story({
     sortGroupName: 'vr-house',
     voteId: '119-HR-2616-184',
   },
+  play: async ({ canvasElement, userEvent }) => {
+    await ready();
+    await expect(shownNames(canvasElement)).toEqual(['Aderholt', 'Liccardo', 'Lee', 'Ryan']);
+    // Typing narrows the roll to matching members.
+    await userEvent.type(canvasElement.querySelector<HTMLInputElement>('input[data-filter]')!, 'Ryan');
+    await waitFor(() => expect(shownNames(canvasElement)).toEqual(['Ryan']));
+  },
 });
 
 /** Senate-sized roll. */
@@ -45,6 +61,13 @@ export const SenateRoll = meta.story({
     stateHeader: 'Seat',
     sortGroupName: 'vr-senate',
     voteId: '119-S-5-12',
+  },
+  play: async ({ canvasElement, canvas, userEvent }) => {
+    await ready();
+    await expect(canvas.getByRole('button', { name: 'Seat' })).toBeVisible();
+    // Sorting by name reorders the roll alphabetically by last name.
+    await userEvent.click(canvas.getByRole('button', { name: 'Name' }));
+    await waitFor(() => expect(shownNames(canvasElement)).toEqual(['Cornyn', 'Gillibrand', 'Sanders', 'Wicker']));
   },
 });
 
@@ -58,6 +81,12 @@ export const HomeStateLifted = meta.story({
     homeState: 'NY',
     selectedBioguideId: 'R000579',
   },
+  play: async ({ canvasElement }) => {
+    // The reader's state comes first, and the selected member's card is open.
+    await ready();
+    await expect(shownNames(canvasElement)[0]).toBe('Ryan');
+    await waitFor(() => expect(canvasElement.querySelector('dialog')).toHaveAttribute('open'));
+  },
 });
 
 /** Voice vote: uniform Yea, kind in the header, no sort-by-cast. */
@@ -70,6 +99,9 @@ export const HouseVoice = meta.story({
     consent: true,
     kindLabel: 'Voice Vote',
   },
+  play: async ({ canvas }) => {
+    await expect(canvas.getByText('Voice Vote · 4 members · Yea by consent')).toBeVisible();
+  },
 });
 
 /** Senate unanimous consent. */
@@ -81,5 +113,8 @@ export const SenateUnanimousConsent = meta.story({
     voteId: '119-S-5-1',
     consent: true,
     kindLabel: 'Unanimous Consent',
+  },
+  play: async ({ canvas }) => {
+    await expect(canvas.getByText('Unanimous Consent · 4 members · Yea by consent')).toBeVisible();
   },
 });

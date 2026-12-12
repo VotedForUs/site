@@ -3,6 +3,7 @@
  * `/members`, `/members/house` and `/members/senate`.
  */
 import preview from '../../.storybook/preview';
+import { expect } from 'storybook/test';
 import MembersFinder from './MembersFinder.astro';
 import type { MemberRow } from '../utils/finderMatch/index.js';
 
@@ -21,8 +22,30 @@ const meta = preview.meta({
   args: { index: { members, bills: [] } },
 });
 
-export const AllMembers = meta.story({ args: {} });
+export const AllMembers = meta.story({
+  args: {},
+  play: async ({ canvas }) => {
+    await expect(canvas.getByRole('heading', { level: 1, name: 'Members' })).toBeVisible();
+    for (const name of ['Robert B. Aderholt', 'Bernard Sanders', 'Former Member']) {
+      await expect(await canvas.findByText(name)).toBeVisible();
+    }
+  },
+});
 
-export const House = meta.story({ args: { chamber: 'house' } });
+export const House = meta.story({
+  args: { chamber: 'house' },
+  play: async ({ canvas }) => {
+    await expect(canvas.getByRole('heading', { level: 1, name: 'United States House of Representatives' })).toBeVisible();
+    await expect(await canvas.findByText('Robert B. Aderholt')).toBeVisible();
+    await expect(canvas.queryByText('Bernard Sanders')).toBeNull();
+  },
+});
 
-export const Senate = meta.story({ args: { chamber: 'senate' } });
+export const Senate = meta.story({
+  args: { chamber: 'senate' },
+  play: async ({ canvas }) => {
+    await expect(canvas.getByRole('heading', { level: 1, name: 'United States Senate' })).toBeVisible();
+    await expect(await canvas.findByText('Bernard Sanders')).toBeVisible();
+    await expect(canvas.queryByText('Robert B. Aderholt')).toBeNull();
+  },
+});
