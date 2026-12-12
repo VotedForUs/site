@@ -92,7 +92,7 @@ export const MissingHeadshot = meta.story({
 
 /** Real site data from resolver output (regenerate via generate-voted-resolved-fixtures.ts). */
 export const RealData = meta.story({
-  args: votedResolvedFixtures.sandersSjres3Nay,
+  args: votedResolvedFixtures.alsobrooksSjres197Yea,
   parameters: {
     docs: {
       description: {

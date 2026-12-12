@@ -1,268 +1,194 @@
 /**
- * Tests for the votes list index. Congress 999 keeps the fixtures away from
- * any editorial entry on disk.
+ * The votes list index, built from real `vfu votes-sync` output
+ * (`scripts/fixtures/votes`, see its README).
  */
 import { describe, it } from 'node:test';
 import { strict as assert } from 'node:assert';
 import * as fs from 'node:fs';
+import * as os from 'node:os';
 import * as path from 'node:path';
-import { fixtureBill, fixtureBillNoVotes, makeDataDir } from './fixtures/dataDir.js';
-import type { RawBill } from './build-finder-index.js';
+import { fileURLToPath } from 'node:url';
+import type { RollCallVoteFile, VoteFile } from '@votedforus/votes/types';
+import { readVotesData, type VotesData } from '../src/utils/votesData.js';
+import { castsForVote, type VoteListRow } from '../src/utils/votesList.js';
 import {
   DAYS_PER_WEEK,
   VotesIndexError,
-  formatVotesReport,
   partySplitOf,
-  partiesOf,
-  readVoteMembers,
   tallyOf,
+  toVoteMember,
   toVoteWeeks,
   toVotesList,
   writeVotesIndex,
 } from './build-votes-index.js';
-import { castsForVote, type VoteWeek } from '../src/utils/votesList.js';
 
-/** A bill with one roll call on each of `days` consecutive days in January. */
-function billVotingOn(days: number, over: Partial<RawBill> = {}): RawBill {
-  return {
-    id: '999-HR-7',
-    congress: 999,
-    type: 'HR',
-    number: 7,
-    title: 'A bill.',
-    lastActionDate: '2025-01-31',
-    actions: {
-      actions: Array.from({ length: days }, (_, n) => {
-        const day = `2025-01-${String(n + 1).padStart(2, '0')}`;
-        return {
-          actionDate: day,
-          text: `Roll ${n + 1}`,
-          recordedVotes: [{
-            id: `999-HR-7-${n + 1}`, chamber: 'House', rollNumber: n + 1, question: 'On Passage',
-            result: 'Passed', date: `${day}T15:00:00Z`, votes: { A000055: 'Yea', R000579: 'Nay' },
-          }],
-        };
-      }),
-    },
-    ...over,
-  };
+const FIXTURES = path.resolve(path.dirname(fileURLToPath(import.meta.url)), 'fixtures', 'votes');
+const data = readVotesData(FIXTURES);
+const senate = data.voteById.get('119-s-2-251') as RollCallVoteFile;
+const house = data.voteById.get('119-h-2-123') as RollCallVoteFile;
+
+/** The fixture data with extra votes, each listed under an existing bill. */
+function withVotes(extra: Array<{ vote: VoteFile; bill: string }>): VotesData {
+  const votes = [...data.votes, ...extra.map(e => e.vote)];
+  const billOfVote = new Map(data.billOfVote);
+  for (const e of extra) billOfVote.set(e.vote.id, e.bill);
+  return { ...data, votes, voteById: new Map(votes.map(v => [v.id, v])), billOfVote };
 }
 
 describe('tallyOf', () => {
-  it('reads the Senate count first', () => {
-    assert.deepEqual(tallyOf({ senateCount: { yeas: 48, nays: 51, present: '', absent: 1 }, votes: { X: 'Yea' } }), [48, 51, 0, 1]);
-  });
-
-  it('sums House party totals', () => {
-    const vote = {
-      votePartyTotal: [
-        { voteParty: 'R', yeaTotal: 216, nayTotal: 2, presentTotal: 0, notVotingTotal: 1 },
-        { voteParty: 'D', yeaTotal: 2, nayTotal: 210, presentTotal: 1, notVotingTotal: 3 },
-      ],
-    };
-    assert.deepEqual(tallyOf(vote), [218, 212, 1, 4]);
-  });
-
-  it('counts the roll when the data carries no totals', () => {
-    assert.deepEqual(tallyOf({ votes: { A: 'Aye', B: 'No', C: 'Present', D: 'Not Voting', E: 'Yea' } }), [2, 1, 1, 1]);
+  it('copies the official counts in list order', () => {
+    assert.deepEqual(tallyOf(senate), [48, 51, 0, 1]);
+    assert.deepEqual(tallyOf(house), [200, 220, 0, 11]);
   });
 });
 
 describe('partySplitOf', () => {
-  it('uses official party totals, in the fixed D, R, I order whatever their size', () => {
+  it('lists affirmative and negative by party in the fixed D, R, I order', () => {
+    const split = partySplitOf(senate);
+    assert.ok(split);
+    const order = split.map(([p]) => p);
+    assert.deepEqual(order, ['D', 'R', 'I'].filter(p => order.includes(p)));
+    const total = split.reduce((sum, [, yea, nay]) => sum + yea + nay, 0);
+    assert.equal(total, senate.officialCounts.affirmative + senate.officialCounts.negative);
+  });
+
+  it('leaves out a party with neither', () => {
     const vote = {
-      votePartyTotal: [
-        { voteParty: 'D', yeaTotal: 0, nayTotal: 44 },
-        { voteParty: 'I', yeaTotal: 0, nayTotal: 2 },
-        { voteParty: 'R', yeaTotal: 51, nayTotal: 2 },
-      ],
+      ...senate,
+      partyCounts: { source: 'official' as const, parties: { R: { affirmative: 2, negative: 1, present: 0, notVoting: 0 }, D: { affirmative: 0, negative: 0, present: 0, notVoting: 3 } } },
     };
-    assert.deepEqual(partySplitOf(vote, new Map()), [['D', 0, 44], ['R', 51, 2], ['I', 0, 2]]);
-  });
-
-  it('counts the roll by member party otherwise, skipping unknown members and non-votes', () => {
-    const parties = new Map([['A', 'R'], ['B', 'D'], ['C', 'D']]);
-    const vote = { votes: { A: 'Yea', B: 'Nay', C: 'Not Voting', Z: 'Yea' } };
-    assert.deepEqual(partySplitOf(vote, parties), [['D', 0, 1], ['R', 1, 0]]);
-  });
-
-  it('is undefined when nothing can be attributed', () => {
-    assert.equal(partySplitOf({ votes: { Z: 'Yea' } }, new Map()), undefined);
+    assert.deepEqual(partySplitOf(vote), [['R', 2, 1]]);
   });
 });
 
 describe('toVotesList', () => {
-  it('lists every vote newest first, voice votes included without a tally', () => {
-    const { rows, casts } = toVotesList([fixtureBill, fixtureBillNoVotes], new Map([['A000055', 'R'], ['R000579', 'D']]));
-    assert.deepEqual(rows.map(r => r.i), ['999-HR-26-2', '999-HR-26-1']);
-    const [voice, roll] = rows;
-    assert.equal(voice.k, 'voice');
-    assert.equal(voice.c, 'senate');
-    assert.equal(voice.y, undefined);
-    assert.equal(voice.r, undefined);
-    assert.equal(casts.has(voice.i), false);
-    assert.deepEqual(roll.y, [2, 1, 0, 0]);
-    assert.deepEqual(roll.p, [['D', 0, 1], ['R', 1, 0]]);
-    assert.equal(roll.r, 40);
-    assert.equal(roll.d, '2025-02-12');
+  const { rows, casts } = toVotesList(data);
+  const byId = new Map(rows.map(r => [r.i, r]));
+
+  it('lists every vote on a bill newest first, consent votes without a tally', () => {
+    assert.deepEqual(rows.map(r => r.i), ['119-s-2-251', '119-h-2-123', '119-s-20251008-s254-uc']);
+    const consent = byId.get('119-s-20251008-s254-uc') as VoteListRow;
+    assert.equal(consent.k, 'unanimous-consent');
+    assert.equal(consent.y, undefined);
+    assert.equal(consent.r, undefined);
+    assert.ok(!casts.has(consent.i));
   });
 
-  it('marks the last vote in each chamber of a bill that became law', () => {
-    const law: RawBill = {
-      ...fixtureBill,
-      actions: { actions: [...(fixtureBill.actions?.actions ?? []), { type: 'BecameLaw', actionDate: '2025-03-05' }] },
-    } as RawBill;
-    const { rows } = toVotesList([law]);
-    assert.deepEqual(rows.map(r => [r.i, r.f]), [['999-HR-26-2', 1], ['999-HR-26-1', 1]]);
-    assert.deepEqual(toVotesList([fixtureBill]).rows.map(r => r.f), [undefined, undefined]);
+  it('names the bill, chamber, question and outcome', () => {
+    const row = byId.get('119-h-2-123') as VoteListRow;
+    assert.equal(row.b, '119-hres-1175');
+    assert.equal(row.c, 'house');
+    assert.equal(row.q, house.question);
+    assert.equal(row.s, house.outcome);
+    assert.equal(row.r, 123);
+    assert.equal(row.t, house.date);
+    assert.deepEqual(row.y, tallyOf(house));
   });
 
-  it('keeps a time only when the data has one', () => {
-    const { rows } = toVotesList([billVotingOn(1)]);
-    assert.equal(rows[0].t, '2025-01-01T15:00:00Z');
-    assert.equal(toVotesList([fixtureBill]).rows[0].t, undefined);
+  it('uses the action text as a consent vote\'s question', () => {
+    const vote = data.voteById.get('119-s-20251008-s254-uc');
+    assert.ok(vote && vote.kind !== 'roll-call');
+    assert.equal(byId.get(vote.id)?.q, vote.actionText);
   });
 
-  it('orders a timed vote before an untimed one on the same day, then by roll', () => {
-    const bill: RawBill = {
-      ...billVotingOn(0),
-      actions: {
-        actions: [{
-          actionDate: '2025-01-01',
-          recordedVotes: [
-            { id: 'a', chamber: 'House', rollNumber: 1, votes: { A: 'Yea' } },
-            { id: 'b', chamber: 'House', rollNumber: 2, votes: { A: 'Yea' } },
-            { id: 'c', chamber: 'House', rollNumber: 3, date: '2025-01-01T10:00:00Z', votes: { A: 'Yea' } },
-          ],
-        }],
-      },
-    };
-    assert.deepEqual(toVotesList([bill]).rows.map(r => r.i), ['c', 'b', 'a']);
+  it('marks a bill\'s final chamber vote', () => {
+    const bills = new Map(data.bills);
+    const bill = bills.get('119-sjres-197')!;
+    bills.set(bill.id, { ...bill, finalVotes: { senate: '119-s-2-251' } });
+    const marked = toVotesList({ ...data, bills }).rows;
+    assert.equal(marked.find(r => r.i === '119-s-2-251')?.f, 1);
+    assert.equal(rows.find(r => r.i === '119-s-2-251')?.f, undefined);
   });
 
   it('puts seven voting days in each week, newest week 0', () => {
-    const { rows } = toVotesList([billVotingOn(DAYS_PER_WEEK + 2)]);
-    assert.deepEqual(rows.map(r => r.w), [0, 0, 0, 0, 0, 0, 0, 1, 1]);
+    const extra = Array.from({ length: DAYS_PER_WEEK }, (_, n) => ({
+      vote: { ...senate, id: `119-s-2-${300 + n}`, rollNumber: 300 + n, date: `2026-10-${String(10 + n).padStart(2, '0')}T12:00:00-04:00` },
+      bill: '119-sjres-197',
+    }));
+    const weeks = toVotesList(withVotes(extra)).rows.map(r => [r.d, r.w]);
+    assert.deepEqual(weeks.slice(0, DAYS_PER_WEEK).map(([, w]) => w), Array(DAYS_PER_WEEK).fill(0));
+    assert.ok(weeks.slice(DAYS_PER_WEEK).every(([, w]) => w === 1));
   });
 
-  it('throws on a vote with no id or no date', () => {
-    const noId = billVotingOn(1);
-    delete noId.actions!.actions![0].recordedVotes![0].id;
-    assert.throws(() => toVotesList([noId]), VotesIndexError);
-
-    const noDate = billVotingOn(1);
-    delete noDate.actions!.actions![0].actionDate;
-    delete noDate.actions!.actions![0].recordedVotes![0].date;
-    assert.throws(() => toVotesList([noDate]), VotesIndexError);
+  it('throws on a vote no bill lists', () => {
+    const lonely = { ...data, billOfVote: new Map([...data.billOfVote].filter(([id]) => id !== '119-s-2-251')) };
+    assert.throws(() => toVotesList(lonely), VotesIndexError);
   });
 });
 
 describe('toVoteWeeks', () => {
+  const { rows, casts } = toVotesList(data);
+  const [week] = toVoteWeeks(rows, casts);
+
   it('aligns each roll call to its chamber roster, and round-trips through castsForVote', () => {
-    const { rows, casts } = toVotesList([fixtureBill]);
-    const [week] = toVoteWeeks(rows, casts);
-    assert.deepEqual(week.r, { house: ['A000055', 'R000579', 'Z999999'], senate: [] });
-    assert.deepEqual(week.v, { '999-HR-26-1': 'YNY' });
-    const roll = rows.find(r => r.i === '999-HR-26-1')!;
-    assert.deepEqual(castsForVote(week, roll), [['A000055', 'Yea'], ['R000579', 'Nay'], ['Z999999', 'Yea']]);
+    const row = rows.find(r => r.i === '119-s-2-251') as VoteListRow;
+    const back = Object.fromEntries(castsForVote(week, row));
+    for (const [cast, ids] of Object.entries(senate.positions)) for (const id of ids) assert.equal(back[id], cast);
   });
 
-  it('marks a roster seat that was not on a roll with -', () => {
-    const bill: RawBill = {
-      ...billVotingOn(2),
-    };
-    bill.actions!.actions![1].recordedVotes![0].votes = { A000055: 'Not Voting', B000001: 'Present' };
-    const { rows, casts } = toVotesList([bill]);
-    const [week] = toVoteWeeks(rows, casts);
-    assert.deepEqual(week.r.house, ['A000055', 'B000001', 'R000579']);
-    assert.equal(week.v['999-HR-7-1'], 'Y-N');
-    assert.equal(week.v['999-HR-7-2'], 'VP-');
-    const second = rows.find(r => r.i === '999-HR-7-2')!;
-    assert.deepEqual(castsForVote(week, second), [['A000055', 'Not Voting'], ['B000001', 'Present']]);
-  });
-
-  it('gives a vote with no roll no casts', () => {
-    const week: VoteWeek = { r: { house: [], senate: ['S000033'] }, v: {} };
-    assert.deepEqual(castsForVote(week, { i: '999-HR-26-2', c: 'senate' }), []);
+  it('gives a consent vote no casts', () => {
+    assert.equal(week.v['119-s-20251008-s254-uc'], undefined);
   });
 });
 
-describe('readVoteMembers', () => {
-  it('names each legislator by surname, with party, state and a representative\'s district', () => {
-    const { dataDir, cleanup } = makeDataDir();
-    try {
-      const members = readVoteMembers(dataDir);
-      assert.deepEqual(members.A000055, ['Aderholt', 'Robert B. Aderholt', 'R', 'AL', 4]);
-      assert.deepEqual(members.S000033, ['Sanders', 'Bernard Sanders', 'I', 'VT']);
-      assert.deepEqual([...partiesOf(members)].find(([id]) => id === 'R000579'), ['R000579', 'D']);
-    } finally {
-      cleanup();
-    }
-  });
-
-  it('falls back to name.last, then the last word of the display name', () => {
-    const { dataDir, cleanup } = makeDataDir([], {
-      X000001: { name: { official_full: 'Jane Q. Public', last: 'Public' }, latest_term: { type: 'sen', state: 'OH', party: 'Republican' } },
-      X000002: { name: 'John Doe', latest_term: { type: 'sen', state: 'OH' } },
-    });
-    try {
-      const members = readVoteMembers(dataDir);
-      assert.equal(members.X000001[0], 'Public');
-      assert.deepEqual(members.X000002, ['Doe', 'John Doe', '', 'OH']);
-      assert.equal(partiesOf(members).has('X000002'), false);
-    } finally {
-      cleanup();
-    }
-  });
-
-  it('is empty with no legislators directory', () => {
-    assert.deepEqual(readVoteMembers(path.join(fs.realpathSync('/'), 'vfu-no-such-dir')), {});
+describe('toVoteMember', () => {
+  it('names a member by surname, with party, state and a representative\'s district', () => {
+    const rep = [...data.legislators.values()].find(l => l.chamber === 'house' && typeof l.district === 'number')!;
+    assert.deepEqual(toVoteMember(rep), [rep.lastName, rep.displayName, rep.party.charAt(0), rep.state, rep.district]);
+    const sen = [...data.legislators.values()].find(l => l.chamber === 'senate')!;
+    assert.equal(toVoteMember(sen).length, 4);
   });
 });
 
 describe('writeVotesIndex', () => {
-  it('writes index.json and one file per week, and reports their sizes', () => {
-    const { dataDir, root, cleanup } = makeDataDir();
+  it('writes index.json, members.json and one file per week, and reports their sizes', () => {
+    const outDir = fs.mkdtempSync(path.join(os.tmpdir(), 'votes-index-'));
     try {
-      const outDir = path.join(root, 'public', 'votes');
-      const report = writeVotesIndex({ dataDir, outDir });
-      assert.equal(report.votes, 2);
-      assert.equal(report.rollCalls, 1);
+      const report = writeVotesIndex({ data, outDir });
+      assert.equal(report.votes, 3);
+      assert.equal(report.rollCalls, 2);
       assert.equal(report.weeks, 1);
-      const rows = JSON.parse(fs.readFileSync(path.join(outDir, 'index.json'), 'utf8'));
-      assert.equal(rows.length, 2);
+      const index = JSON.parse(fs.readFileSync(path.join(outDir, 'index.json'), 'utf8')) as VoteListRow[];
+      assert.equal(index.length, 3);
+      const members = JSON.parse(fs.readFileSync(path.join(outDir, 'members.json'), 'utf8')) as Record<string, unknown>;
+      const onRolls = new Set([...Object.values(senate.positions), ...Object.values(house.positions)].flat());
+      assert.equal(Object.keys(members).length, onRolls.size, 'only members on some roll');
       assert.ok(fs.existsSync(path.join(outDir, 'weeks', '0.json')));
-      // Only members on a roll: Sanders is on a voice vote, the other file on none.
-      const members = JSON.parse(fs.readFileSync(path.join(outDir, 'members.json'), 'utf8'));
-      assert.deepEqual(Object.keys(members).sort(), ['A000055', 'R000579']);
-      assert.match(formatVotesReport(report), /2 votes \(1 roll calls\)/);
     } finally {
-      cleanup();
+      fs.rmSync(outDir, { recursive: true, force: true });
     }
   });
 
   it('clears week files left by a previous run', () => {
-    const { dataDir, root, cleanup } = makeDataDir();
+    const outDir = fs.mkdtempSync(path.join(os.tmpdir(), 'votes-index-'));
     try {
-      const outDir = path.join(root, 'public', 'votes');
       fs.mkdirSync(path.join(outDir, 'weeks'), { recursive: true });
       fs.writeFileSync(path.join(outDir, 'weeks', '9.json'), '{}');
-      writeVotesIndex({ dataDir, outDir });
-      assert.deepEqual(fs.readdirSync(path.join(outDir, 'weeks')), ['0.json']);
+      writeVotesIndex({ data, outDir });
+      assert.ok(!fs.existsSync(path.join(outDir, 'weeks', '9.json')));
     } finally {
-      cleanup();
+      fs.rmSync(outDir, { recursive: true, force: true });
     }
   });
 
-  it('throws over either budget, after writing', () => {
-    const { dataDir, root, cleanup } = makeDataDir();
+  it('throws over either budget', () => {
+    const outDir = fs.mkdtempSync(path.join(os.tmpdir(), 'votes-index-'));
     try {
-      const outDir = path.join(root, 'public', 'votes');
-      assert.throws(() => writeVotesIndex({ dataDir, outDir, indexBudget: 1 }), /votes index is/);
-      assert.ok(fs.existsSync(path.join(outDir, 'index.json')));
-      assert.throws(() => writeVotesIndex({ dataDir, outDir, weekBudget: 1 }), /week file is/);
+      assert.throws(() => writeVotesIndex({ data, outDir, indexBudget: 10 }), /over the/);
+      assert.throws(() => writeVotesIndex({ data, outDir, weekBudget: 10 }), /over the/);
     } finally {
-      cleanup();
+      fs.rmSync(outDir, { recursive: true, force: true });
+    }
+  });
+
+  it('throws when someone on a roll has no legislator file', () => {
+    const outDir = fs.mkdtempSync(path.join(os.tmpdir(), 'votes-index-'));
+    try {
+      const legislators = new Map(data.legislators);
+      legislators.delete(senate.positions.Yea[0]);
+      assert.throws(() => writeVotesIndex({ data: { ...data, legislators }, outDir }), /has no legislator file/);
+    } finally {
+      fs.rmSync(outDir, { recursive: true, force: true });
     }
   });
 });

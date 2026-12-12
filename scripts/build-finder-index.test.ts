@@ -1,512 +1,219 @@
 /**
- * Tests for the finder index build step. The shapes here are the real ones
- * from `src/data/**` — including the fields that look like the one you want
- * and are not (`latest_term.url` is a website, `name` is an object).
- *
- * Congress 999 keeps the fixtures away from any editorial entry on disk.
+ * The finder index, built from real `vfu votes-sync` output
+ * (`scripts/fixtures/votes`, see its README).
  */
 import { describe, it } from 'node:test';
 import { strict as assert } from 'node:assert';
 import * as fs from 'node:fs';
 import * as os from 'node:os';
 import * as path from 'node:path';
-import { fixtureBill, fixtureBillNoVotes, makeDataDir } from './fixtures/dataDir.js';
+import { fileURLToPath } from 'node:url';
+import type { LegislatorFile, RollCallVoteFile } from '@votedforus/votes/types';
+import { readVotesData } from '../src/utils/votesData.js';
+import { DISPLAY_CAST_CONSENT_YEA } from '../src/utils/memberCastsForDisplay.js';
 import {
-  buildIndexes,
-  formatFinderReport,
-  readBills,
-  writeFinderIndex,
   DRILLDOWN_BUDGET_GZIP_BYTES,
   FinderIndexError,
   INDEX_BUDGET_GZIP_BYTES,
-  countCasts,
-  toVoteIndex,
+  buildIndexes,
+  formatFinderReport,
+  knownAs,
   measure,
-  recordedVotesOf,
   toBillRow,
   toMemberRow,
-  type RawBill,
-  knownAs,
-  memberSortKey,
+  toVoteIndex,
+  writeFinderIndex,
+  type MemberCasts,
+  type VoteRow,
 } from './build-finder-index.js';
 
-const bill = (over: Partial<RawBill> = {}): RawBill => ({
-  congress: 999,
-  type: 'HR',
-  number: 26,
-  title: 'An act to provide for reconciliation pursuant to title II of H. Con. Res. 14.',
-  lastActionDate: '2025-02-12',
-  latestAction: { actionDate: '2025-02-12', text: 'Passed House' },
-  titles: { titles: [{ title: 'Midnight Rules Relief Act', titleType: 'Popular Titles' }] },
-  actions: { actions: [{ recordedVotes: [{ votes: { A000055: 'Aye', B000490: 'No' } }] }] },
-  ...over,
-});
-
-/** The Congress.gov + legislator-YAML shape, with every lookalike field present. */
-const member = (over: Record<string, unknown> = {}): Record<string, unknown> => ({
-  bioguideId: 'A000055',
-  currentMember: true,
-  name: { official_full: 'Robert B. Aderholt', last: 'Aderholt' },
-  depiction: { imageUrl: '/images/legislators/A000055.jpg' },
-  latest_term: { type: 'rep', state: 'AL', district: 4, party: 'Republican', url: 'https://aderholt.house.gov' },
-  ...over,
-});
+const FIXTURES = path.resolve(path.dirname(fileURLToPath(import.meta.url)), 'fixtures', 'votes');
+const data = readVotesData(FIXTURES);
+const senate = data.voteById.get('119-s-2-251') as RollCallVoteFile;
+const aLegislator = (pred: (l: LegislatorFile) => boolean) => [...data.legislators.values()].find(pred)!;
 
 describe('toBillRow', () => {
-  it('reads ids, type and number off the raw bill', () => {
-    const row = toBillRow(bill());
-    assert.equal(row.i, '999-HR-26');
-    assert.equal(row.t, 'H.R. 26');
-    assert.equal(row.n, 26);
-    assert.equal(row.y, 'hr');
+  const row = toBillRow(data, data.bills.get('119-sjres-197')!);
+
+  it('reads id, type and number off the bill file', () => {
+    assert.equal(row.i, '119-sjres-197');
+    assert.equal(row.y, 'sjres');
+    assert.equal(row.n, 197);
+    assert.equal(row.t, 'S.J. Res. 197');
   });
 
-  it('shows the title the pages show', () => {
-    assert.equal(toBillRow(bill()).h, 'Midnight Rules Relief Act');
-  });
-
-  it('extracts citations from the official title, not the display title', () => {
-    const row = toBillRow(bill());
-    assert.deepEqual(row.cites, ['hconres 14']);
-    assert.ok(!row.h.includes('H. Con. Res.'), 'the display title has no citation left in it');
-  });
-
-  it('counts every recorded vote on the bill, across actions', () => {
-    const row = toBillRow(bill({
-      actions: {
-        actions: [
-          { recordedVotes: [{ votes: { A000055: 'Aye' } }, { votes: { A000055: 'No' } }] },
-          { recordedVotes: [{ votes: { B000490: 'Aye' } }] },
-          {},
-        ],
-      },
-    } as Partial<RawBill>));
-    assert.equal(row.v, 3);
-  });
-
-  it('carries the state and a date-only action date', () => {
-    const row = toBillRow(bill({ latestAction: { actionDate: '2025-07-04', text: 'Became Public Law No: 119-21.' } }));
-    assert.equal(row.s, 'becameLaw');
-    assert.equal(row.d, '2025-02-12');
+  it('carries the status, a date-only action date and its vote count', () => {
+    const bill = data.bills.get('119-sjres-197')!;
+    assert.equal(row.s, bill.status);
+    assert.match(row.d, /^\d{4}-\d{2}-\d{2}$/);
+    assert.equal(row.v, 1);
   });
 
   it('has an empty alias array when no one has authored one', () => {
-    assert.deepEqual(toBillRow(bill()).a, []);
+    assert.deepEqual(row.a, []);
   });
 
   it('throws rather than emitting a row it cannot date', () => {
+    const bill = data.bills.get('119-sjres-197')!;
     assert.throws(
-      () => toBillRow(bill({ lastActionDate: undefined, latestAction: undefined })),
+      () => toBillRow(data, { ...bill, latestAction: undefined, timeline: [], introducedDate: undefined }),
       FinderIndexError,
     );
-  });
-
-  it('throws on a bill number that is not a number', () => {
-    assert.throws(() => toBillRow(bill({ number: 'HR' })), FinderIndexError);
-  });
-});
-
-describe('countCasts', () => {
-  it('counts a member every time they appear in a votes map', () => {
-    const casts = countCasts([
-      bill(),
-      bill({ number: 27, actions: { actions: [{ recordedVotes: [{ votes: { A000055: 'Aye' } }] }] } } as Partial<RawBill>),
-    ]);
-    assert.equal(casts.get('A000055'), 2);
-    assert.equal(casts.get('B000490'), 1);
-    assert.equal(casts.get('Z000001'), undefined);
-  });
-
-  it('counts nothing from a vote with no per-member roll and no membership list', () => {
-    const casts = countCasts([bill({ actions: { actions: [{ recordedVotes: [{ votes: {} }] }] } } as Partial<RawBill>)]);
-    assert.equal(casts.size, 0);
-  });
-
-  it('counts membersAtAction on a unanimous-consent vote with an empty votes map', () => {
-    const casts = countCasts([bill({
-      actions: {
-        actions: [{
-          recordedVotes: [{
-            recordType: 'unanimous-consent',
-            votes: {},
-            membersAtAction: ['C000127', 'S000033'],
-          }],
-        }],
-      },
-    } as Partial<RawBill>)]);
-    assert.equal(casts.get('C000127'), 1);
-    assert.equal(casts.get('S000033'), 1);
-    assert.equal(casts.size, 2);
-  });
-
-  it('counts membersAtAction on a voice vote', () => {
-    const casts = countCasts([bill({
-      actions: {
-        actions: [{
-          recordedVotes: [{
-            recordType: 'voice',
-            votes: {},
-            membersAtAction: ['A000055'],
-          }],
-        }],
-      },
-    } as Partial<RawBill>)]);
-    assert.equal(casts.get('A000055'), 1);
-  });
-
-  it('reads recorded votes out of every action', () => {
-    assert.equal(recordedVotesOf(bill()).length, 1);
-    assert.equal(recordedVotesOf(bill({ actions: undefined })).length, 0);
   });
 });
 
 describe('toMemberRow', () => {
-  it('builds a representative row', () => {
-    assert.deepEqual(toMemberRow(member(), 'A000055', 412, true), {
-      b: 'A000055', n: 'Robert B. Aderholt', s: 'AL', p: 'R', c: 'house', v: 412, d: 4, i: 1,
-    });
+  it('builds a representative row with a district', () => {
+    const rep = aLegislator(l => l.chamber === 'house' && typeof l.district === 'number');
+    const row = toMemberRow(rep, 2, false)!;
+    assert.equal(row.b, rep.bioguide);
+    assert.equal(row.n, rep.displayName);
+    assert.equal(row.c, 'house');
+    assert.equal(row.d, rep.district);
+    assert.equal(row.v, 2);
+    assert.equal(row.i, undefined);
   });
 
-  it('builds a senator row with no district', () => {
-    const row = toMemberRow(
-      member({ latest_term: { type: 'sen', state: 'CA', party: 'Democrat' } }),
-      'S001150',
-      492,
-      true,
-    );
-    assert.equal(row?.c, 'senate');
-    assert.equal(row?.d, undefined);
-    assert.equal(row?.p, 'D');
+  it('builds a senator row with no district, marking a held portrait', () => {
+    const sen = aLegislator(l => l.chamber === 'senate');
+    const row = toMemberRow(sen, 1, true)!;
+    assert.equal(row.c, 'senate');
+    assert.equal(row.d, undefined);
+    assert.equal(row.i, 1);
   });
 
   it('flags a member who is not seated, and leaves a seated one unflagged', () => {
-    assert.equal(toMemberRow(member(), 'A000055', 1, true)?.f, undefined);
-    assert.equal(toMemberRow(member({ currentMember: false }), 'A000055', 1, true)?.f, 1);
-    // A record with no flag at all is one held for a cast, not a seat.
-    assert.equal(toMemberRow(member({ currentMember: undefined }), 'A000055', 1, true)?.f, 1);
+    const leg = aLegislator(() => true);
+    assert.equal(toMemberRow({ ...leg, current: false }, 1, false)?.f, 1);
+    assert.equal(toMemberRow({ ...leg, current: true }, 1, false)?.f, undefined);
   });
 
-  it('leaves out a member who has never cast a recorded vote', () => {
-    assert.equal(toMemberRow(member(), 'A000055', 0, true), null);
-  });
-
-  it('reads the display name when `name` is an object', () => {
-    assert.equal(toMemberRow(member(), 'A000055', 1, true)?.n, 'Robert B. Aderholt');
-  });
-
-  it('falls back to directOrderName for a member not yet in the legislator YAML', () => {
-    const row = toMemberRow(
-      {
-        bioguideId: 'F000485',
-        directOrderName: 'Clay Fuller',
-        invertedOrderName: 'Fuller, Clay',
-        partyHistory: [{ partyName: 'Republican' }],
-        terms: [{ chamber: 'House of Representatives', district: 14, stateCode: 'GA', memberType: 'Representative' }],
-      },
-      'F000485',
-      3,
-      false,
-    );
-    assert.equal(row?.n, 'Clay Fuller');
-    assert.equal(row?.s, 'GA');
-    assert.equal(row?.d, 14);
-    assert.equal(row?.i, undefined, 'no held portrait means no headshot claim');
-  });
-
-  it('throws when the image field holds the official website instead of a headshot', () => {
-    assert.throws(
-      () => toMemberRow(member({ depiction: undefined, imageUrl: 'https://aderholt.house.gov' }), 'A000055', 1, true),
-      FinderIndexError,
-    );
-  });
-
-  it('throws when no field carries a name', () => {
-    assert.throws(() => toMemberRow(member({ name: undefined }), 'A000055', 1, true), FinderIndexError);
+  it('leaves out a member who has never cast a vote', () => {
+    assert.equal(toMemberRow(aLegislator(() => true), 0, false), null);
   });
 
   it('throws on a state that is not a two-letter code', () => {
-    assert.throws(
-      () => toMemberRow(member({ latest_term: { type: 'rep', state: 'Alabama', party: 'Republican' } }), 'A000055', 1, true),
-      FinderIndexError,
-    );
-  });
-});
-
-describe('index size', () => {
-  it('measures both files gzipped, which is what the reader downloads', () => {
-    const { per, gzip } = measure({ 'a.json': JSON.stringify([{ a: 1 }]), 'b.json': JSON.stringify([{ b: 2 }]) });
-    assert.equal(per.length, 2);
-    assert.ok(per.every(f => f.bytes > 0 && f.gzip > 0));
-    assert.equal(gzip, per[0].gzip + per[1].gzip);
-  });
-
-  it('has a budget the build enforces', () => {
-    assert.equal(INDEX_BUDGET_GZIP_BYTES, 60 * 1024);
-  });
-});
-
-describe('toVoteIndex', () => {
-  const twoVotes = bill({
-    actions: {
-      actions: [
-        {
-          actionDate: '2026-02-12',
-          text: 'On motion to recommit Failed by the Yeas and Nays: 211 - 218.',
-          recordedVotes: [{
-            id: '999-HR-26-1', chamber: 'House', rollNumber: 279, question: 'On Motion to Recommit',
-            result: 'Failed', votes: { A000055: 'Yea', B000490: 'Nay' },
-          }],
-        },
-        {
-          actionDate: '2026-02-13',
-          text: 'Passed Senate without amendment by Unanimous Consent.',
-          recordedVotes: [{
-            id: '999-HR-26-2', chamber: 'Senate', rollNumber: 0, question: 'On Passage',
-            result: 'Passed', recordType: 'unanimous-consent', votes: {},
-            membersAtAction: ['S001150'],
-          }],
-        },
-      ],
-    },
-  } as Partial<RawBill>);
-
-  it('carries what a vote is, without any per-member data', () => {
-    const { votes } = toVoteIndex([twoVotes]);
-    assert.equal(votes.length, 2);
-    assert.deepEqual(votes[0], {
-      i: '999-HR-26-1', b: '999-HR-26', c: 'house', r: 279,
-      q: 'On Motion to Recommit',
-      x: 'On motion to recommit Failed by the Yeas and Nays: 211 - 218.',
-      s: 'Failed', d: '2026-02-12',
-    });
-    assert.equal(votes[0].k, undefined);
-    assert.ok(!JSON.stringify(votes).includes('A000055'), 'no member appears in the shared file');
-  });
-
-  it('drops the roll number when there was no roll call and records the kind', () => {
-    const { votes } = toVoteIndex([twoVotes]);
-    assert.equal(votes[1].r, undefined);
-    assert.equal(votes[1].k, 'unanimous-consent');
-  });
-
-  it('records each cast as a position in that same vote list', () => {
-    const { votes, casts } = toVoteIndex([twoVotes]);
-    assert.deepEqual(casts.get('A000055'), [[0, 'Yea']]);
-    assert.deepEqual(casts.get('S001150'), [[1, 'Yea']]);
-    const [index, cast] = casts.get('S001150')![0];
-    assert.equal(votes[index].i, '999-HR-26-2');
-    assert.equal(cast, 'Yea');
-  });
-
-  it('writes Yea from membersAtAction and never stores UC or vv', () => {
-    const { votes, casts } = toVoteIndex([twoVotes]);
-    assert.equal(casts.get('S001150')![0][1], 'Yea');
-    assert.equal(votes[1].k, 'unanimous-consent');
-    assert.ok(!JSON.stringify(casts.get('S001150')).includes('UC'));
-    assert.ok(!JSON.stringify(votes).includes('UC'));
-    assert.ok(!JSON.stringify(votes).includes('vv'));
-  });
-
-  it('builds voice-vote rows from membersAtAction and ignores an empty votes map', () => {
-    const voice = bill({
-      actions: {
-        actions: [{
-          actionDate: '2026-03-01',
-          text: 'Agreed to by voice vote.',
-          recordedVotes: [{
-            id: '999-HR-26-3', chamber: 'House', rollNumber: 0, question: 'On Motion to Suspend',
-            result: 'Passed', recordType: 'voice', votes: {},
-            membersAtAction: ['A000055', 'B000490'],
-          }],
-        }],
-      },
-    } as Partial<RawBill>);
-    const { votes, casts } = toVoteIndex([voice]);
-    assert.equal(votes.length, 1);
-    assert.equal(votes[0].k, 'voice');
-    assert.deepEqual(casts.get('A000055'), [[0, 'Yea']]);
-    assert.deepEqual(casts.get('B000490'), [[0, 'Yea']]);
-    assert.equal(Object.keys(voice.actions?.actions?.[0].recordedVotes?.[0].votes ?? {}).length, 0);
-  });
-
-  it('throws rather than emitting a vote it cannot identify or date', () => {
-    const noId = bill({ actions: { actions: [{ actionDate: '2026-01-01', recordedVotes: [{ votes: {} }] }] } } as Partial<RawBill>);
-    assert.throws(() => toVoteIndex([noId]), FinderIndexError);
-    const noDate = bill({ actions: { actions: [{ recordedVotes: [{ id: '999-HR-26-1', votes: {} }] }] } } as Partial<RawBill>);
-    assert.throws(() => toVoteIndex([noDate]), FinderIndexError);
-  });
-
-  it('has a budget for what opening one record costs', () => {
-    assert.equal(DRILLDOWN_BUDGET_GZIP_BYTES, 48 * 1024);
+    assert.throws(() => toMemberRow({ ...aLegislator(() => true), state: 'Alabama' }, 1, false), FinderIndexError);
   });
 });
 
 describe('knownAs', () => {
-  it('carries the name a member uses when the display name does not have it', () => {
-    assert.equal(knownAs({ nickName: 'Chuck', firstName: 'Charles' }, 'Charles E. Schumer'), 'chuck');
-    assert.equal(knownAs({ nickName: 'Bernie', firstName: 'Bernie' }, 'Bernard Sanders'), 'bernie');
+  it('carries a name the member uses when the display name does not have it', () => {
+    assert.equal(knownAs({ displayName: 'Charles E. Schumer', knownAs: ['Chuck'] }), 'chuck');
   });
 
-  it('is empty when the display name already says it, which is nearly always', () => {
-    assert.equal(knownAs({ firstName: 'Patrick' }, 'Patrick Ryan'), '');
-    assert.equal(knownAs({ nickName: 'Chuy', firstName: 'Jesús' }, 'Jesús G. "Chuy" García'), '');
-    assert.equal(knownAs({}, 'Patrick Ryan'), '');
+  it('is empty when the display name already says it', () => {
+    assert.equal(knownAs({ displayName: 'Charles E. Schumer', knownAs: ['Charles'] }), '');
   });
 
   it('drops initials — "J." would match every J', () => {
-    assert.equal(knownAs({ firstName: 'J.', nickName: 'JD Vance' }, 'J. D. Vance'), 'jd');
+    assert.equal(knownAs({ displayName: 'Mike Johnson', knownAs: ['J.'] }), '');
   });
 });
 
-describe('memberSortKey', () => {
-  it('files a member under their surname, accents folded', () => {
-    const keys = [
-      memberSortKey({ lastName: 'Schumer' }, 'Charles E. Schumer'),
-      memberSortKey({ lastName: 'García' }, 'Jesús G. "Chuy" García'),
-      memberSortKey({ lastName: 'Adams' }, 'Alma S. Adams'),
-      memberSortKey({ lastName: 'Garcia' }, 'Robert Garcia'),
-    ];
-    assert.deepEqual([...keys].sort().map(k => k.split(' ')[0]), ['adams', 'garcia', 'garcia', 'schumer']);
+describe('toVoteIndex', () => {
+  const { votes, casts } = toVoteIndex(data);
+  const byId = new Map(votes.map(v => [v.i, v]));
+
+  it('lists every vote on a bill oldest first, with what it is but no per-member data', () => {
+    assert.deepEqual(votes.map(v => v.i), ['119-s-20251008-s254-uc', '119-h-2-123', '119-s-2-251']);
+    const row = byId.get('119-s-2-251') as VoteRow;
+    assert.deepEqual(
+      { b: row.b, c: row.c, r: row.r, q: row.q, s: row.s },
+      { b: '119-sjres-197', c: 'senate', r: 251, q: senate.question, s: senate.outcome },
+    );
+    assert.ok(row.x, 'the bill action it was taken at');
   });
 
-  it('falls back to the display name when no surname is recorded', () => {
-    assert.equal(memberSortKey({}, 'Patrick Ryan'), 'patrick ryan');
-  });
-});
-
-describe('readBills', () => {
-  it('reads every bill file under bills/{congress}/{type}/', () => {
-    const { dataDir, cleanup } = makeDataDir();
-    assert.deepEqual(readBills(dataDir).map(b => b.id).sort(), ['999-HR-26', '999-S-5']);
-    cleanup();
+  it('drops the roll number on a consent vote and records the kind', () => {
+    const row = byId.get('119-s-20251008-s254-uc') as VoteRow;
+    assert.equal(row.r, undefined);
+    assert.equal(row.k, 'unanimous-consent');
   });
 
-  it('ignores anything that is not a congress directory, a type directory or a JSON file', () => {
-    const { dataDir, cleanup } = makeDataDir();
-    fs.mkdirSync(path.join(dataDir, 'bills', 'drafts'));
-    fs.writeFileSync(path.join(dataDir, 'bills', '999', 'README.md'), 'not a type directory');
-    fs.writeFileSync(path.join(dataDir, 'bills', '999', 'hr', 'notes.txt'), 'not a bill');
-    assert.equal(readBills(dataDir).length, 2);
-    cleanup();
+  it('records each cast as a position in that same vote list', () => {
+    const index = votes.findIndex(v => v.i === '119-s-2-251');
+    const nay = senate.positions.Nay[0];
+    assert.ok((casts.get(nay) as MemberCasts).some(([i, cast]) => i === index && cast === 'Nay'));
   });
 
-  it('is empty when there is no bills directory', () => {
-    assert.deepEqual(readBills(path.join(os.tmpdir(), 'vfu-no-such-dir')), []);
+  it('shows a consent vote as Yea for every voting member seated that day', () => {
+    const index = votes.findIndex(v => v.i === '119-s-20251008-s254-uc');
+    const onIt = [...casts.values()].filter(list => list.some(([i]) => i === index));
+    assert.equal(onIt.length, 100);
+    assert.ok(onIt.every(list => list.find(([i]) => i === index)?.[1] === DISPLAY_CAST_CONSENT_YEA));
+  });
+
+  it('titles a vote with no roll call by its action, and does not repeat it under the title', () => {
+    const row = votes.find(v => v.i === '119-s-20251008-s254-uc')!;
+    assert.match(row.q, /^Passed Senate with an amendment by Unanimous Consent\./);
+    assert.equal(row.x, undefined);
   });
 });
 
 describe('buildIndexes', () => {
-  it('orders bills newest first', () => {
-    const { dataDir, cleanup } = makeDataDir();
-    assert.deepEqual(buildIndexes(dataDir, undefined, new Set()).bills.map(b => b.i), ['999-HR-26', '999-S-5']);
-    cleanup();
+  const { bills, members } = buildIndexes(data, new Set());
+
+  it('orders bills newest action first', () => {
+    assert.deepEqual(bills.map(b => b.d), [...bills.map(b => b.d)].sort().reverse());
+    assert.equal(bills.length, 3);
   });
 
-  it('breaks a tie on date by bill id', () => {
-    const sameDay = { ...fixtureBillNoVotes, lastActionDate: fixtureBill.lastActionDate };
-    const { dataDir, cleanup } = makeDataDir([fixtureBill, sameDay]);
-    assert.deepEqual(buildIndexes(dataDir, undefined, new Set()).bills.map(b => b.i), ['999-HR-26', '999-S-5']);
-    cleanup();
-  });
-
-  it('lists members by surname and leaves out anyone who never cast a recorded vote', () => {
-    const { dataDir, cleanup } = makeDataDir();
-    const { members } = buildIndexes(dataDir, undefined, new Set());
-    assert.deepEqual(members.map(m => m.n), ['Robert B. Aderholt', 'Patrick Ryan', 'Bernard Sanders']);
-    assert.ok(!members.some(m => m.b === 'N000000'));
-    cleanup();
-  });
-
-  it('counts a voice vote as a cast and carries what the member goes by', () => {
-    const { dataDir, cleanup } = makeDataDir();
-    const { members } = buildIndexes(dataDir, undefined, new Set());
-    assert.equal(members.find(m => m.b === 'S000033')?.v, 1);
-    assert.equal(members.find(m => m.b === 'R000579')?.k, 'pat');
-    cleanup();
+  it('lists everyone with a cast, by surname', () => {
+    const withCasts = new Set(toVoteIndex(data).casts.keys());
+    assert.equal(members.length, withCasts.size);
+    const sortNames = members.map(m => data.legislators.get(m.b)!.sortName);
+    assert.deepEqual(sortNames, [...sortNames].sort((a, b) => a.localeCompare(b)));
   });
 
   it('marks a portrait only for a member whose file is held', () => {
-    const { dataDir, cleanup } = makeDataDir();
-    const { members } = buildIndexes(dataDir, undefined, new Set(['R000579']));
-    assert.deepEqual(members.map(m => m.i), [undefined, 1, undefined]);
-    cleanup();
+    const held = members[0].b;
+    const marked = buildIndexes(data, new Set([held])).members;
+    assert.deepEqual(marked.filter(m => m.i).map(m => m.b), [held]);
   });
+});
 
-  it('has no members when there is no legislators directory', () => {
-    const { dataDir, cleanup } = makeDataDir([fixtureBill], {});
-    fs.rmSync(path.join(dataDir, 'legislators'), { recursive: true });
-    assert.deepEqual(buildIndexes(dataDir, undefined, new Set()).members, []);
-    cleanup();
+describe('index size', () => {
+  it('measures files gzipped, which is what the reader downloads', () => {
+    const { per, gzip } = measure({ 'a.json': '[]', 'b.json': '[1,2,3]' });
+    assert.equal(per.length, 2);
+    assert.equal(gzip, per[0].gzip + per[1].gzip);
   });
 });
 
 describe('writeFinderIndex', () => {
-  const write = (over: Parameters<typeof writeFinderIndex>[0] = {}) => {
-    const fixture = makeDataDir();
-    const outDir = path.join(fixture.root, 'public', 'finder');
-    return { ...fixture, outDir, run: () => writeFinderIndex({ dataDir: fixture.dataDir, outDir, held: new Set(), ...over }) };
+  const withOutDir = (fn: (outDir: string) => void) => {
+    const outDir = fs.mkdtempSync(path.join(os.tmpdir(), 'finder-index-'));
+    try {
+      fn(outDir);
+    } finally {
+      fs.rmSync(outDir, { recursive: true, force: true });
+    }
   };
-  const json = (file: string) => JSON.parse(fs.readFileSync(file, 'utf8'));
 
-  it('writes the two index files, the vote index, and a casts file per member', () => {
-    const { outDir, run, cleanup } = write();
-    const report = run();
-    assert.deepEqual([report.members, report.bills, report.votes], [3, 2, 2]);
-    assert.equal(json(path.join(outDir, 'members.json')).length, 3);
-    assert.equal(json(path.join(outDir, 'bills.json')).length, 2);
-    assert.deepEqual(json(path.join(outDir, 'votes.json')).map((v: { i: string }) => v.i), ['999-HR-26-1', '999-HR-26-2']);
-    assert.deepEqual(fs.readdirSync(path.join(outDir, 'members')).sort(), ['A000055.json', 'R000579.json', 'S000033.json']);
-    cleanup();
-  });
+  it('writes the two index files, the vote index, and a casts file per member', () => withOutDir((outDir) => {
+    const report = writeFinderIndex({ data, outDir, held: new Set() });
+    for (const name of ['members.json', 'bills.json', 'votes.json']) assert.ok(fs.existsSync(path.join(outDir, name)), name);
+    assert.equal(fs.readdirSync(path.join(outDir, 'members')).length, report.members);
+    assert.equal(report.votes, 3);
+  }));
 
-  it('records each member’s casts as positions in votes.json', () => {
-    const { outDir, run, cleanup } = write();
-    run();
-    assert.deepEqual(json(path.join(outDir, 'members', 'R000579.json')), [[0, 'No']]);
-    assert.deepEqual(json(path.join(outDir, 'members', 'S000033.json')), [[1, 'Yea']]);
-    cleanup();
-  });
-
-  it('clears casts files left by an earlier run', () => {
-    const { outDir, run, cleanup } = write();
+  it('clears casts files left by an earlier run', () => withOutDir((outDir) => {
     fs.mkdirSync(path.join(outDir, 'members'), { recursive: true });
-    fs.writeFileSync(path.join(outDir, 'members', 'GONE0001.json'), '[]');
-    run();
-    assert.ok(!fs.existsSync(path.join(outDir, 'members', 'GONE0001.json')));
-    cleanup();
-  });
+    fs.writeFileSync(path.join(outDir, 'members', 'X000000.json'), '[]');
+    writeFinderIndex({ data, outDir, held: new Set() });
+    assert.ok(!fs.existsSync(path.join(outDir, 'members', 'X000000.json')));
+  }));
 
-  it('reports sizes the way the reader pays for them', () => {
-    const { run, cleanup } = write();
-    const report = run();
-    assert.deepEqual(report.files.map(f => [f.name, f.rows]), [['members.json', 3], ['bills.json', 2]]);
-    assert.equal(report.indexGzip, report.files[0].gzip + report.files[1].gzip);
-    assert.equal(report.drilldownGzip, report.votesGzip + report.largestCastsGzip);
-    assert.ok(report.votesBytes > report.votesGzip / 2);
-    cleanup();
-  });
+  it('fails the build when the index or one record outgrows its budget', () => withOutDir((outDir) => {
+    assert.throws(() => writeFinderIndex({ data, outDir, held: new Set(), indexBudget: 10 }), /over the/);
+    assert.throws(() => writeFinderIndex({ data, outDir, held: new Set(), drilldownBudget: 10 }), /over the/);
+  }));
 
-  it('fails the build when the index outgrows its budget', () => {
-    const { run, cleanup } = write({ indexBudget: 10 });
-    assert.throws(run, (err: unknown) => err instanceof FinderIndexError && /over the 0\.0 KB budget/.test(err.message));
-    cleanup();
-  });
-
-  it('fails the build when opening one record outgrows its budget', () => {
-    const { run, cleanup } = write({ drilldownBudget: 10 });
-    assert.throws(run, (err: unknown) => err instanceof FinderIndexError && /opening a record costs/.test(err.message));
-    cleanup();
-  });
-
-  it('prints one line per file and one per budget', () => {
-    const { run, cleanup } = write();
-    const lines = formatFinderReport(run()).split('\n');
-    assert.equal(lines.length, 5);
-    assert.match(lines[0], /^finder index: members\.json — 3 rows, /);
-    assert.match(lines[1], /^finder index: bills\.json — 2 rows, /);
-    assert.match(lines[2], /gzipped combined, budget 60\.0 KB$/);
-    assert.match(lines[3], /^drill-down: votes\.json — 2 rows, .* 3 member files, largest /);
-    assert.match(lines[4], /budget 48\.0 KB$/);
-    cleanup();
-  });
+  it('prints one line per file and one per budget', () => withOutDir((outDir) => {
+    const text = formatFinderReport(writeFinderIndex({ data, outDir, held: new Set() }));
+    assert.match(text, /members\.json/);
+    assert.match(text, new RegExp(`budget ${(INDEX_BUDGET_GZIP_BYTES / 1024).toFixed(1)} KB`));
+    assert.match(text, new RegExp(`budget ${(DRILLDOWN_BUDGET_GZIP_BYTES / 1024).toFixed(1)} KB`));
+  }));
 });

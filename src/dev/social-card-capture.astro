@@ -4,11 +4,11 @@
  * `npm run social-cards` to screenshot. Dev only: `astro.config.mjs` injects
  * this route under `astro dev`, so no build emits it.
  *
- *   /social-card-capture?voteId=119-HR-1-3                        every cast on a vote
- *   /social-card-capture?voteId=119-HR-1-3&bioguideId=A000382     one cast, to look at
+ *   /social-card-capture?voteId=119-s-2-251                         every cast on a vote
+ *   /social-card-capture?voteId=119-s-2-251&bioguideId=A000382      one cast, to look at
  *   /social-card-capture?default                                  the site's default image
  *
- * A vote has up to 435 casts and there are 360,000 in all, so the page is
+ * A vote has up to 435 casts and there are hundreds of thousands in all, so the page is
  * loaded once per vote, not once per cast. The server resolves every member's
  * card here, through the same `legislatorVoteView` the site's pages use; the
  * page shows the first, and `window.vfuShowCast(bioguideId)` swaps another in
