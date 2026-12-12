@@ -1,0 +1,106 @@
+---
+/**
+ * The votes list: every recorded vote, newest first, grouped by day.
+ *
+ * Rendered here: the search bar and toggles, and the first seven voting days
+ * — rows in the HTML, so the list is there before any script runs and each
+ * row is still a link to its vote's page with scripting off. Week 0's member
+ * positions and the member lookup ride along inline, so opening a row on the
+ * first screen costs no request.
+ *
+ * `vfu-votes-list.ts` adds the rest: rows open in place, "show more" adds the
+ * next seven voting days (rows and positions together), and search and the
+ * toggles cover every vote once the full index has loaded.
+ */
+import './votes.css';
+import '../finder/finder.css';
+import '../results.css';
+import { renderDayHeading, renderVoteRow } from './render';
+import { readVotesIndex, type BuiltVotesIndex } from '../../utils/votesIndex';
+import { readFinderIndex } from '../../utils/finderIndex';
+import type { BillRow } from '../../utils/finderMatch/index.js';
+import { groupByDay } from '../../utils/votesListView.js';
+import { withBaseUrl } from '../../utils/withBaseUrl';
+import { DAYS_PER_WEEK } from '../../utils/votesList.js';
+
+interface Props {
+  /** An index in place of the built one — Storybook. */
+  votes?: BuiltVotesIndex;
+  bills?: BillRow[];
+}
+
+const base = import.meta.env.BASE_URL;
+const built = Astro.props.votes ?? readVotesIndex();
+const bills = Astro.props.bills ?? readFinderIndex().bills ?? [];
+const billsById = new Map(bills.map((b) => [b.i, b]));
+
+const rows = built.rows ?? [];
+const firstWeek = rows.filter((row) => row.w === 0);
+const weekCount = rows.length ? rows[rows.length - 1].w + 1 : 0;
+const days = groupByDay(firstWeek);
+const firstHtml = days
+  .map((day) => `<section class="vote-day-group">${renderDayHeading(day.day, day.rows.length)}` +
+    day.rows.map((row) => renderVoteRow(row, billsById.get(row.b), base)).join('') + `</section>`)
+  .join('');
+---
+
+<vfu-votes-list
+  base={base}
+  votes-base={withBaseUrl('/votes/', base)}
+  finder-base={withBaseUrl('/finder/', base)}
+  week-count={weekCount}
+  vote-count={rows.length}
+>
+  <form class="votes-form" role="search" novalidate>
+    <div class="field-group">
+      <input
+        class="field-input"
+        type="search"
+        name="q"
+        placeholder="Bill, nickname, roll call or date"
+        aria-label="Search every vote"
+        autocomplete="off"
+        enterkeyhint="search"
+      />
+      <button class="field-submit" type="submit">Search</button>
+    </div>
+    <div class="votes-filters">
+      <div class="chips" role="group" aria-label="Chamber">
+        <button type="button" class="finder-chip" data-filter="chamber" value="house" aria-pressed="false">House</button>
+        <button type="button" class="finder-chip" data-filter="chamber" value="senate" aria-pressed="false">Senate</button>
+      </div>
+      <div class="chips" role="group" aria-label="Result">
+        <button type="button" class="finder-chip" data-filter="result" value="passed" aria-pressed="false">Passed</button>
+        <button type="button" class="finder-chip" data-filter="result" value="rejected" aria-pressed="false">Rejected</button>
+      </div>
+      <div class="chips" role="group" aria-label="Final">
+        <button type="button" class="finder-chip" data-filter="final" value="1" aria-pressed="false">Final chamber votes</button>
+      </div>
+    </div>
+  </form>
+
+  <p class="votes-status" data-votes-status aria-live="polite">
+    {rows.length > 0 && `${rows.length} recorded votes · newest first · ${DAYS_PER_WEEK} voting days at a time`}
+  </p>
+
+  {rows.length > 0 ? (
+    <Fragment>
+      <div class="votes-browse" data-votes-browse set:html={firstHtml} />
+      <div class="votes-results" data-votes-results hidden></div>
+      <div class="form-actions votes-more">
+        <button type="button" class="finder-action" data-votes-more hidden={weekCount < 2}>
+          Show the next {DAYS_PER_WEEK} voting days
+        </button>
+      </div>
+      <script type="application/json" data-votes-json="members" set:html={JSON.stringify(built.members ?? {})} />
+      <script type="application/json" data-votes-json="rows-0" set:html={JSON.stringify(firstWeek)} />
+      <script type="application/json" data-votes-json="week-0" set:html={JSON.stringify(built.firstWeek ?? { r: { house: [], senate: [] }, v: {} })} />
+    </Fragment>
+  ) : (
+    <p>The list of votes is unavailable right now. <a href={withBaseUrl('/bills/119', base)}>Browse the bills</a> instead.</p>
+  )}
+</vfu-votes-list>
+
+<script>
+  import './vfu-votes-list';
+</script>
