@@ -50,4 +50,28 @@ export default defineConfig({
   prefetch: {
     defaultStrategy: 'tap',
   },
+  /*
+   * The content store holds every member's cast on every vote (over 400,000
+   * entries, about 150 MB). Stored as one file, Astro bundles it as a single
+   * module, and Node 26 aborts compiling it ("Zone Allocation failed -
+   * process out of memory") during "Building static entrypoints" of a full
+   * build. Chunked storage splits it into 20 MB parts. A full build emits
+   * byte-identical pages either way, and is faster chunked.
+   */
+  experimental: {
+    collectionStorage: 'chunked',
+  },
+  /*
+   * Required by `storybook build`: @storybook-astro/framework 2 pre-renders
+   * stories with `astro build`, and Astro 7 pre-renders in the `prerender`
+   * Vite environment, which does not read the framework's `ssr.noExternal`.
+   * Without this the build fails with ERR_UNSUPPORTED_ESM_URL_SCHEME
+   * ('virtual:'). Remove once the framework sets it itself (devx's
+   * storybook/README.md tracks this).
+   */
+  vite: {
+    environments: {
+      prerender: { resolve: { noExternal: ['@storybook-astro/framework'] } },
+    },
+  },
 });

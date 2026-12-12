@@ -3,34 +3,53 @@
  * the member variant adds what one member did about it.
  */
 import preview from '../../.storybook/preview';
-import type { AstroComponentFactory } from '@storybook-astro/renderer/types';
+import { expect } from 'storybook/test';
 import VoteTable from './VoteTable.astro';
 import { unanimousConsent, votes, voiceVote } from './memberRecordFixtures';
 
 const meta = preview.meta({
   title: 'Members/VoteTable',
-  component: VoteTable as unknown as AstroComponentFactory,
+  component: VoteTable,
   parameters: { layout: 'padded' },
 });
 
 /** On a bill: chamber, question, result. No cast, because no member is named. */
 export const BillVariant = meta.story({
   args: { votes, variant: 'bill' },
+  play: async ({ canvas }) => {
+    await expect(canvas.getByText('Passed by the Yeas and Nays: 232 - 198 (Roll no. 280).', { exact: false })).toBeVisible();
+    await expect(canvas.getByText('passed')).toBeVisible();
+    await expect(canvas.getByText('failed')).toBeVisible();
+  },
 });
 
 /** On a member's record: the same rows, plus what they did. */
 export const MemberVariant = meta.story({
   args: { votes, variant: 'member', bioguideId: 'R000579' },
+  play: async ({ canvasElement }) => {
+    // The member's own cast replaces the outcome on each row.
+    const casts = [...canvasElement.querySelectorAll('[data-cast]')].map((el) => el.textContent?.trim());
+    await expect(casts).toEqual(['Nay', 'Yea']);
+  },
 });
 
 /** The row the page is currently showing. */
 export const SelectedRow = meta.story({
   args: { votes, variant: 'member', bioguideId: 'R000579', selectedVoteId: '119-HR-7008-279' },
+  play: async ({ canvasElement }) => {
+    const current = canvasElement.querySelectorAll('[aria-current]');
+    await expect(current).toHaveLength(1);
+    await expect(current[0]).toHaveTextContent('roll 279');
+  },
 });
 
 /** A single vote is still a list of one. */
 export const SingleVote = meta.story({
   args: { votes: votes.slice(0, 1), variant: 'bill' },
+  play: async ({ canvas }) => {
+    await expect(canvas.getByText('roll 280', { exact: false })).toBeVisible();
+    await expect(canvas.queryByText('roll 279', { exact: false })).toBeNull();
+  },
 });
 
 /**
@@ -39,9 +58,18 @@ export const SingleVote = meta.story({
  */
 export const VoiceVoteRow = meta.story({
   args: { votes: voiceVote, variant: 'member', bioguideId: 'R000579' },
+  play: async ({ canvas }) => {
+    await expect(canvas.getByText('Agreed to by voice vote.', { exact: false })).toBeVisible();
+    await expect(canvas.getByText('Voice Vote')).toBeVisible();
+    await expect(canvas.queryByText(/roll \d+/)).toBeNull();
+  },
 });
 
 /** Unanimous consent, under the same rule. */
 export const UnanimousConsentRow = meta.story({
   args: { votes: unanimousConsent, variant: 'member', bioguideId: 'S001188' },
+  play: async ({ canvas }) => {
+    await expect(canvas.getByText('Passed Senate without amendment by Unanimous Consent.', { exact: false })).toBeVisible();
+    await expect(canvas.queryByText(/roll \d+/)).toBeNull();
+  },
 });

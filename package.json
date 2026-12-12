@@ -9,6 +9,7 @@
     "build": "npm run finder:index && tsx scripts/incremental-check.ts && astro build && npm run _cache:merge && npm run share:stubs && npm run _cache:save",
     "build:test": "BILLS_PER_TYPE_LIMIT=40 npm run build",
     "build:full": "npm run finder:index && FORCE_FULL_REBUILD=true astro build && npm run share:stubs && npm run _cache:save && npm run _check:no-legacy-v",
+    "build:smoke": "export BILLS_PER_TYPE_LIMIT=2 LEGISLATORS_LIMIT=20 && npm run finder:index && astro build && npm run share:stubs",
     "_cache:merge": "[ \"${FORCE_FULL_REBUILD}\" = \"true\" ] || [ ! -d dist-cache ] || { command -v rsync >/dev/null || { echo '_cache:merge needs rsync: without it the build ships only the pages that changed' >&2; exit 1; }; rsync -a --ignore-existing dist-cache/ dist/; }",
     "_cache:save": "rm -rf dist-cache && mkdir -p dist-cache && (cp -al dist/. dist-cache/ || cp -a dist/. dist-cache/) && [ -f .current-digests.json ] && cp .current-digests.json dist-cache/.astro-manifest.json || true",
     "_check:no-legacy-v": "test ! -d dist/v && test ! -d dist-cache/v",
@@ -20,7 +21,7 @@
     "voted-bills-sync:generate": "vfu voted-bills-sync -o src/data",
     "build-from-cache": "vfu build-from-cache -o src/data",
     "generate-change-summary": "vfu generate-change-summary --data-dir src/data --changelog-dir src/data/changelog",
-    "test": "node --test --experimental-test-coverage --import tsx \"src/**/*.test.ts\" \"scripts/**/*.test.ts\"",
+    "test": "node --import tsx test.config.js --coverage",
     "finder:index": "tsx scripts/build-finder-index.ts && npm run votes:index",
     "votes:index": "tsx scripts/build-votes-index.ts",
     "share:stubs": "tsx scripts/build-share-stubs.ts",
@@ -28,24 +29,26 @@
     "test:types": "astro check",
     "social-cards": "tsx scripts/generate-social-cards.ts",
     "storybook": "storybook dev -p 6006",
+    "build-storybook": "storybook build",
+    "check:storybook": "node node_modules/@scottnath/devx/scripts/check-storybook-static.mjs storybook-static",
     "analyze-bill-titles": "tsx scripts/analyze-bill-titles.ts",
     "benchmark:cold": "tsx scripts/benchmark.ts --scenario cold",
     "benchmark:warm": "tsx scripts/benchmark.ts --scenario warm",
-    "benchmark:report": "tsx scripts/benchmark.ts --report"
+    "benchmark:report": "tsx scripts/benchmark.ts --report",
+    "verify": "export BILLS_PER_TYPE_LIMIT=2 LEGISLATORS_LIMIT=20 && npm run test:types && npm test && npm run build:smoke && npm run build-storybook && npm run check:storybook",
+    "deps:check": "npm outdated"
   },
   "dependencies": {
     "@votedforus/votes": "^2.1.1"
   },
   "devDependencies": {
     "@drop-in/graffiti": "^4.30.0",
-    "@types/node": "^25.9.1",
-    "@votedforus/common": "^1.2.0",
-    "puppeteer": "^25.0.4"
+    "@scottnath/devx": "^3.0.0",
+    "@types/node": "^26.6.12",
+    "puppeteer": "^25.0.4",
+    "typescript": "^6.0.3"
   },
   "engines": {
-    "node": ">=24.0.0"
-  },
-  "overrides": {
-    "typescript": "^6.0.3"
+    "node": ">=26.0.0"
   }
 }

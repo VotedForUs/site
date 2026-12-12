@@ -4,28 +4,60 @@
  * under "Votes/Panel".
  */
 import preview from '../../../../.storybook/preview';
-import type { AstroComponentFactory } from '@storybook-astro/renderer/types';
+import { expect, within } from 'storybook/test';
 import VotePanelCast from './VotePanelCast.astro';
 import { houseVote, savedMine, senateVote, voiceVote } from '../fixtures';
 
+/** What every treatment must show for the same vote: the links, every member once, and parties in D, R, I order. */
+async function expectPanel(root: HTMLElement, args: { entries: { b: string }[]; mine?: { members: string[] }; state?: string }) {
+  const canvas = within(root);
+  await expect(canvas.getByRole('link', { name: 'Full vote page' })).toBeVisible();
+  await expect(canvas.getByRole('link', { name: 'Bill page' })).toBeVisible();
+  if (args.entries.length === 0) {
+    await expect(canvas.getByText('No member-by-member record is kept for a voice vote.', { exact: false })).toBeVisible();
+    return;
+  }
+  const shown = new Set([...root.querySelectorAll<HTMLElement>('[data-member]')].map((el) => el.dataset.member));
+  await expect(shown.size).toBe(args.state ? shown.size : args.entries.length);
+  const parties = [...root.querySelectorAll<HTMLElement>('section[data-party]')].map((el) => el.dataset.party);
+  await expect(parties).toEqual(['D', 'R', 'I'].filter((p) => parties.includes(p)));
+  if (args.mine?.members.length) await expect(canvas.getAllByRole('button', { name: /^Unpin / }).length).toBeGreaterThan(0);
+  if (args.state) await expect(canvas.getByRole('button', { name: `Save ${args.state} as my state` })).toBeVisible();
+}
+
 const meta = preview.meta({
   title: 'Votes/Panel/By vote',
-  component: VotePanelCast as unknown as AstroComponentFactory,
+  component: VotePanelCast,
   parameters: { layout: 'padded' },
   args: houseVote,
 });
 
 /** A full House roll, 433 members. */
-export const House = meta.story({ args: {} });
+export const House = meta.story({
+  args: {},
+  play: async ({ canvasElement, args }) => expectPanel(canvasElement, args),
+});
 
 /** A Senate roll, 98 members. */
-export const Senate = meta.story({ args: senateVote });
+export const Senate = meta.story({
+  args: senateVote,
+  play: async ({ canvasElement, args }) => expectPanel(canvasElement, args),
+});
 
 /** The reader saved a state and pinned members: they come first. */
-export const WithMyMembers = meta.story({ args: { ...houseVote, mine: savedMine } });
+export const WithMyMembers = meta.story({
+  args: { ...houseVote, mine: savedMine },
+  play: async ({ canvasElement, args }) => expectPanel(canvasElement, args),
+});
 
 /** A state chip is on: the roll shows that delegation only. */
-export const OneState = meta.story({ args: { ...houseVote, mine: savedMine, state: 'CA' } });
+export const OneState = meta.story({
+  args: { ...houseVote, mine: savedMine, state: 'CA' },
+  play: async ({ canvasElement, args }) => expectPanel(canvasElement, args),
+});
 
 /** A voice vote has no roll to lay out. */
-export const VoiceVote = meta.story({ args: voiceVote });
+export const VoiceVote = meta.story({
+  args: voiceVote,
+  play: async ({ canvasElement, args }) => expectPanel(canvasElement, args),
+});

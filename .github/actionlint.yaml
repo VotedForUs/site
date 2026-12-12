@@ -1,0 +1,8 @@
+# actionlint configuration: https://github.com/rhysd/actionlint/blob/main/docs/config.md
+paths:
+  # Disabled while the live site is frozen, and left unedited until then.
+  # Remove this entry and quote the two variables shellcheck flags (SC2086)
+  # when the workflow is turned back on.
+  .github/workflows/daily-data-update.yml:
+    ignore:
+      - 'SC2086'

@@ -33,14 +33,10 @@ jobs:
         env:
           NODE_AUTH_TOKEN: ${{ secrets.PERSONAL_TOKEN }}
 
-      - name: Typecheck
-        run: npm run test:types
-        env:
-          BILLS_PER_TYPE_LIMIT: 2
-          LEGISLATORS_LIMIT: 20
-
-      - name: Run tests
-        run: npm test
+      # astro check, unit tests, a limited site build, the static Storybook
+      # and its pre-render check.
+      - name: Verify
+        run: npm run verify
 
       - name: Release
         env:
