@@ -1,11 +1,10 @@
 import preview from '../../../.storybook/preview';
-import type { AstroComponentFactory } from '@storybook-astro/renderer/types';
 import VotedFromResolver from './VotedFromResolver.astro';
 import { votedResolverStoryFixtures } from './votedResolverStoryFixtures';
 
 const meta = preview.meta({
   title: 'Social Cards/Voted (resolved)',
-  component: VotedFromResolver as unknown as AstroComponentFactory,
+  component: VotedFromResolver,
   parameters: {
     layout: 'centered',
     backgrounds: {

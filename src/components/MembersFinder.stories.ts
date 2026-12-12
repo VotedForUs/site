@@ -3,7 +3,6 @@
  * `/members`, `/members/house` and `/members/senate`.
  */
 import preview from '../../.storybook/preview';
-import type { AstroComponentFactory } from '@storybook-astro/renderer/types';
 import MembersFinder from './MembersFinder.astro';
 import type { MemberRow } from '../utils/finderMatch/index.js';
 
@@ -17,7 +16,7 @@ const members: MemberRow[] = [
 
 const meta = preview.meta({
   title: 'Members/Members finder',
-  component: MembersFinder as unknown as AstroComponentFactory,
+  component: MembersFinder,
   parameters: { layout: 'padded' },
   args: { index: { members, bills: [] } },
 });

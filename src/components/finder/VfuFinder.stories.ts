@@ -4,7 +4,6 @@
  * the component's spec, seeded by the query it takes to get there.
  */
 import preview from '../../../.storybook/preview';
-import type { AstroComponentFactory } from '@storybook-astro/renderer/types';
 import VfuFinder from './VfuFinder.astro';
 import { bills, hrOnlyBills, members } from '../../utils/finderMatch/fixtures';
 import type { MemberRow } from '../../utils/finderMatch/index';
@@ -24,7 +23,7 @@ const bigDelegation: MemberRow[] = Array.from({ length: 54 }, (_, i) => ({
 
 const meta = preview.meta({
   title: 'Finder/Finder',
-  component: VfuFinder as unknown as AstroComponentFactory,
+  component: VfuFinder,
   parameters: { layout: 'padded' },
   args: { index },
 });

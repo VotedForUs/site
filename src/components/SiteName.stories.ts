@@ -1,10 +1,9 @@
 import preview from '../../.storybook/preview';
-import type { AstroComponentFactory } from '@storybook-astro/renderer/types';
 import SiteName from './SiteName.astro';
 
 const meta = preview.meta({
   title: 'Identity/SiteName',
-  component: SiteName as unknown as AstroComponentFactory,
+  component: SiteName,
   parameters: { layout: 'centered' },
   argTypes: {
     size: { control: 'inline-radio', options: ['header', 'hero'] },

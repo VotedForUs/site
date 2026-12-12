@@ -1,5 +1,4 @@
 import preview from '../../../.storybook/preview';
-import type { AstroComponentFactory } from '@storybook-astro/renderer/types';
 import VotedCard from './VotedCard.astro';
 import { DEFAULT_REAL_VOTE } from './votedRealVoteDefaults';
 import { votedResolvedFixtures } from './votedResolvedFixtures';
@@ -7,7 +6,7 @@ import { votedSamples } from './votedSamples';
 
 const meta = preview.meta({
   title: 'Social Cards/VotedCard',
-  component: VotedCard as unknown as AstroComponentFactory,
+  component: VotedCard,
   parameters: {
     layout: 'centered',
     backgrounds: {

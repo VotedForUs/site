@@ -3,7 +3,6 @@
  * toggles, and one week of rows grouped by day.
  */
 import preview from '../../../.storybook/preview';
-import type { AstroComponentFactory } from '@storybook-astro/renderer/types';
 import VotesList from './VotesList.astro';
 import { fixtureBills, houseVote, senateVote, voiceVote } from './fixtures';
 import { castCode, type VoteMember, type VoteWeek } from '../../utils/votesList.js';
@@ -22,7 +21,7 @@ for (const { row, entries } of [houseVote, senateVote]) {
 
 const meta = preview.meta({
   title: 'Votes/List',
-  component: VotesList as unknown as AstroComponentFactory,
+  component: VotesList,
   parameters: { layout: 'padded' },
   args: { votes: { rows, members, firstWeek }, bills: fixtureBills },
 });

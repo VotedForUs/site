@@ -3,13 +3,12 @@
  * the member variant adds what one member did about it.
  */
 import preview from '../../.storybook/preview';
-import type { AstroComponentFactory } from '@storybook-astro/renderer/types';
 import VoteTable from './VoteTable.astro';
 import { unanimousConsent, votes, voiceVote } from './memberRecordFixtures';
 
 const meta = preview.meta({
   title: 'Members/VoteTable',
-  component: VoteTable as unknown as AstroComponentFactory,
+  component: VoteTable,
   parameters: { layout: 'padded' },
 });
 

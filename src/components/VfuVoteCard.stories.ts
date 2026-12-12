@@ -2,13 +2,12 @@
  * Card dialog in both contexts: over a vote's roll, and over a member's record.
  */
 import preview from '../../.storybook/preview';
-import type { AstroComponentFactory } from '@storybook-astro/renderer/types';
 import VfuVoteCard from './VfuVoteCard.astro';
 import { votedSamples } from './social-cards/votedSamples';
 
 const meta = preview.meta({
   title: 'Bills/VfuVoteCard',
-  component: VfuVoteCard as unknown as AstroComponentFactory,
+  component: VfuVoteCard,
   parameters: { layout: 'padded' },
 });
 
