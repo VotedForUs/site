@@ -1,95 +1,102 @@
 ---
 /**
- * One data update: what it changed, a group per kind of change, most
- * newsworthy first, with links to the updates either side of it.
+ * One vote data sync: the votes it added and the votes corrected at the
+ * source, with links to the syncs either side of it.
  * URL: /changelog/[date]-[runId]
  *
- * Bills and members are the finder's own rows, so a bill reads here as it
- * does everywhere else. A bill the finder does not hold still gets a row:
- * linked if it has a page, named but unlinked if the site no longer has it.
- *
- * Only updates that changed something get a page — see `changelog.astro`.
+ * A vote this site has a page for is linked, named as on that page. A vote
+ * the site does not show (a nomination or treaty vote, or one outside this
+ * build) is listed by its id, unlinked, so it cannot 404.
  */
-import { getCollection, type CollectionEntry } from 'astro:content';
+import type { VoteFile } from '@votedforus/votes/types';
 import Layout from '../../layouts/Layout.astro';
 import ResultGroup from '../../components/ResultGroup.astro';
 import ResultRow from '../../components/ResultRow.astro';
-import BillResultRow from '../../components/BillResultRow.astro';
-import MemberResultRow from '../../components/MemberResultRow.astro';
-import {
-  changeGroups, changeTotal, orderEntries, resolveBill, resolveMember, summaryLine, updateNumbers,
-} from '../../utils/changelogView.js';
-import { getBestBillTitle } from '../../utils/billTitle.js';
-import { readFinderIndex } from '../../utils/finderIndex';
+import { builtVotes } from '../../buildConfig';
+import { readChangelog, summaryLine, updateNumbers, type ChangelogEntry } from '../../utils/changelog.js';
+import { formatLegislationIdentifier } from '../../utils/billLegislationFormat.js';
 import { formatDate } from '../../utils/formatDate';
+import { voteLine, voteTitle } from '../../utils/voteLine.js';
+import { votePath } from '../../utils/voteLinks.js';
+import { loadVotesData, voteDay } from '../../utils/votesData.js';
 import { withBaseUrl } from '../../utils/withBaseUrl';
 
-type Entry = CollectionEntry<'changelog'>;
 type Neighbour = { id: string; date: string } | null;
 
-export async function getStaticPaths() {
-  const entries = orderEntries(await getCollection('changelog')).filter((entry) => changeTotal(entry.data) > 0);
+export function getStaticPaths() {
+  const entries = readChangelog();
   const numbers = updateNumbers(entries);
-  const link = (entry: Entry | undefined): Neighbour => (entry ? { id: entry.id, date: entry.data.date } : null);
+  const link = (entry: ChangelogEntry | undefined): Neighbour => (entry ? { id: entry.id, date: entry.date } : null);
   return entries.map((entry, i) => ({
     params: { id: entry.id },
     props: { entry, number: numbers.get(entry.id) ?? null, newer: link(entries[i - 1]), older: link(entries[i + 1]) },
   }));
 }
 
-type Props = { entry: Entry; number: { n: number; of: number } | null; newer: Neighbour; older: Neighbour };
+type Props = { entry: ChangelogEntry; number: { n: number; of: number } | null; newer: Neighbour; older: Neighbour };
 const { entry, number, newer, older } = Astro.props;
 const base = import.meta.env.BASE_URL;
 
-const index = readFinderIndex();
-const billRows = new Map((index.bills ?? []).map((row) => [row.i, row]));
-const memberRows = new Map((index.members ?? []).map((row) => [row.b, row]));
-const billPages = new Map((await getCollection('bills')).map((bill) => [bill.id, getBestBillTitle(bill.data)]));
+const data = loadVotesData();
+const built = new Set(builtVotes(data).map((vote) => vote.id));
 
-const day = formatDate(entry.data.date);
+type Row = { id: string; vote?: VoteFile; identifier?: string; line?: string };
+function row(id: string): Row {
+  const vote = built.has(id) ? data.voteById.get(id) : undefined;
+  if (!vote) return { id };
+  const bill = data.bills.get(data.billOfVote.get(id) as string);
+  return {
+    id,
+    vote,
+    identifier: bill ? formatLegislationIdentifier(bill.type, String(bill.number)) : undefined,
+    line: `${formatDate(voteDay(vote))} · ${voteLine(vote, bill)}`,
+  };
+}
+
+const { summary } = entry;
+const groups = [
+  { label: 'Votes corrected at the source', ids: summary.corrected, total: summary.correctedCount },
+  { label: 'Votes added', ids: summary.added, total: summary.addedCount },
+].filter((group) => group.total > 0);
+
+const day = formatDate(entry.date);
 const heading = number ? `${day}, update ${number.n} of ${number.of}` : day;
-const groups = changeGroups(entry.data);
-const total = changeTotal(entry.data);
 ---
 
 <Layout
   title={`Data update, ${heading}`}
-  description={`What the ${day} data update changed: ${summaryLine(entry.data)}.`}
+  description={`What the ${day} vote data update changed: ${summaryLine(summary)}.`}
   breadcrumbLabels={{ [entry.id]: heading }}
 >
   <header class="record-head">
     <div class="record-main">
       <h1>Data update, {heading}</h1>
-      <p class="record-meta">{summaryLine(entry.data)}</p>
+      <p class="record-meta">{summaryLine(summary)}</p>
     </div>
-    <p class="record-count">{`${total} ${total === 1 ? 'change' : 'changes'}`}</p>
   </header>
 
+  {groups.length === 0 && <p>This update changed member files only; no vote was added or corrected.</p>}
+
   {groups.map((group) => (
-    <ResultGroup label={group.label} count={group.ids.length}>
-      {group.side === 'bills'
-        ? group.ids.map((id) => {
-          const bill = resolveBill(id, billRows, billPages, base);
-          if (bill.kind === 'indexed') return <BillResultRow row={bill.row} base={base} />;
-          return (
-            <ResultRow href={bill.kind === 'page' ? bill.href : undefined}>
-              <Fragment slot="lead"><span class="row-id">{bill.identifier}</span></Fragment>
-              <Fragment slot="title">{bill.title ?? bill.identifier}</Fragment>
-              <Fragment slot="meta">{bill.kind === 'page' ? 'no recorded vote listed' : 'no longer on this site'}</Fragment>
-            </ResultRow>
-          );
-        })
-        : group.ids.map((id) => {
-          const member = resolveMember(id, memberRows);
-          if (!('missing' in member)) return <MemberResultRow row={member} base={base} />;
-          return (
-            <ResultRow>
-              <Fragment slot="lead"><span class="row-headshot" data-blank /></Fragment>
-              <Fragment slot="title">{member.b}</Fragment>
-              <Fragment slot="meta">no longer on this site</Fragment>
-            </ResultRow>
-          );
-        })}
+    <ResultGroup label={group.label} count={group.total}>
+      {group.ids.map(row).map((r) => r.vote
+        ? (
+          <ResultRow href={withBaseUrl(votePath(r.id), base)}>
+            <Fragment slot="lead"><span class="row-id">{r.identifier ?? r.id}</span></Fragment>
+            <Fragment slot="title">{voteTitle(r.vote)}</Fragment>
+            <Fragment slot="meta">{r.line}</Fragment>
+          </ResultRow>
+        )
+        : (
+          <ResultRow>
+            <Fragment slot="lead"><span class="row-id">{r.id}</span></Fragment>
+            <Fragment slot="title">{r.id}</Fragment>
+            <Fragment slot="meta">not a bill vote shown on this site</Fragment>
+          </ResultRow>
+        ))}
+      {group.total > group.ids.length && (
+        <p class="result-foot">{`…and ${(group.total - group.ids.length).toLocaleString('en-US')} more, not listed in this update’s summary.`}</p>
+      )}
     </ResultGroup>
   ))}
 
