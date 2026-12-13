@@ -63,13 +63,11 @@ jobs:
         env:
           NODE_AUTH_TOKEN: ${{ secrets.PERSONAL_TOKEN }}
 
-      # votes-sync needs @votedforus/votes 2.1.0 or later; the lockfile is
-      # updated here (it needs registry credentials) and committed with the data
+      # The backfill needs @votedforus/votes 3.0.1 (check 3 and blank Senate
+      # amendments). This branch's site code is still on 2.x until the v3
+      # conversion (#278) merges, so install it for this run only.
       - name: Use a votes package with votes-sync
-        run: |
-          if ! npx vfu votes-sync --help 2>/dev/null | grep -q "only the subjects they name"; then
-            npm install @votedforus/votes@^2.1.1
-          fi
+        run: npm install --no-save @votedforus/votes@^3.0.1
         env:
           NODE_AUTH_TOKEN: ${{ secrets.PERSONAL_TOKEN }}
 
