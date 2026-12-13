@@ -184,7 +184,7 @@ one site per repository and has no per-branch environments, so production
 stays on Pages (`deploy-site.yml`) and only previews are on Cloudflare.
 
 - Secrets: `CLOUDFLARE_API_TOKEN` (edit Workers Scripts) and `CLOUDFLARE_ACCOUNT_ID`.
-- A preview uses the `src/data` on the pull request's base branch, draws the
+- A preview builds the pull request's own code and `src/data`, draws the
   sample share cards, and sets `SITE_URL` to its own address and
   `SITE_NOINDEX=true`.
 - Cloudflare's free plan allows 20,000 files per preview and 100 previews; a
