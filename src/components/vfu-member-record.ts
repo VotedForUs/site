@@ -17,19 +17,14 @@
  * the bill's markup has exactly one definition and it is the server's.
  *
  * The URL is pushed on every selection, so a chosen bill is still a link:
- * `?bill=119-hr-2616`, and `&vote=184` with the card open. Both are this same
+ * `?bill=119-hr-2616`, and `&vote=119-h-1-184` with the card open. Both are this same
  * document with a query string, so a cold load works on any static host, and
  * the `selected` attribute or the query tells the element what to open.
  */
 import { formatDate } from '../utils/formatDate';
 import { applyMemberVoteCard, memberVoteCardFields } from '../utils/memberVoteCard.js';
 import { castTag } from '../utils/legislatorVoteDisplay.js';
-import {
-  memberVotePath,
-  parseMemberBillPath,
-  parseMemberVotePath,
-  parseVoteId,
-} from '../utils/voteLinks.js';
+import { memberVotePath, parseMemberBillPath, parseMemberVotePath } from '../utils/voteLinks.js';
 
 /** One vote, as `votes.json` stores it. */
 type VoteRow = {
@@ -39,7 +34,7 @@ type VoteRow = {
   r?: number;
   q: string;
   x?: string;
-  s?: string;
+  s: string;
   d: string;
   k?: 'unanimous-consent' | 'voice';
 };
@@ -93,9 +88,9 @@ export class VfuMemberRecord extends HTMLElement {
     // A shared link, or a story: open it without a click.
     const votePath = parseMemberVotePath(currentHref());
     const billPath = parseMemberBillPath(currentHref());
-    const initial = this.getAttribute('selected') ?? votePath?.segment ?? billPath?.segment;
-    const voteNumber = this.getAttribute('selected-vote') ?? votePath?.voteNumber;
-    if (initial) void this.#open(initial, { push: false, openVoteNumber: voteNumber });
+    const initial = this.getAttribute('selected') ?? votePath?.billId ?? billPath?.billId;
+    const voteId = this.getAttribute('selected-vote') ?? votePath?.voteId;
+    if (initial) void this.#open(initial, { push: false, openVoteId: voteId });
   }
 
   disconnectedCallback() {
@@ -107,10 +102,10 @@ export class VfuMemberRecord extends HTMLElement {
   #onBillClick = (event: MouseEvent) => {
     // Let the reader open it in a new tab, or use the keyboard modifiers.
     if (event.defaultPrevented || event.button !== 0 || event.metaKey || event.ctrlKey || event.shiftKey || event.altKey) return;
-    const row = (event.target as HTMLElement).closest<HTMLElement>('.result-row[data-segment]');
+    const row = (event.target as HTMLElement).closest<HTMLElement>('.result-row[data-bill]');
     if (!row) return;
     event.preventDefault();
-    void this.#open(row.dataset.segment as string, { push: true });
+    void this.#open(row.dataset.bill as string, { push: true });
   };
 
   #onBack = (event: MouseEvent) => {
@@ -137,18 +132,17 @@ export class VfuMemberRecord extends HTMLElement {
     const href = (event as CustomEvent<{ href?: string }>).detail?.href;
     const parsed = href ? parseMemberVotePath(href) : null;
     if (!parsed) return;
-    const match = this.#billVotes.find((entry) => parseVoteId(entry.vote.i)?.voteNumber === parsed.voteNumber);
-    if (match) this.#showCard(match.vote.i, { push: true });
+    if (this.#billVotes.some((entry) => entry.vote.i === parsed.voteId)) this.#showCard(parsed.voteId, { push: true });
   };
 
   #onPopState = () => {
     const votePath = parseMemberVotePath(currentHref());
     if (votePath) {
-      void this.#open(votePath.segment, { push: false, openVoteNumber: votePath.voteNumber });
+      void this.#open(votePath.billId, { push: false, openVoteId: votePath.voteId });
       return;
     }
-    const segment = parseMemberBillPath(currentHref())?.segment;
-    if (segment) void this.#open(segment, { push: false });
+    const billId = parseMemberBillPath(currentHref())?.billId;
+    if (billId) void this.#open(billId, { push: false });
     else this.#close({ push: false });
   };
 
@@ -176,14 +170,14 @@ export class VfuMemberRecord extends HTMLElement {
   }
 
   /**
-   * Fold the bill list to `segment` and optionally open that bill's card.
+   * Fold the bill list to one bill and optionally open one of its votes' card.
    *
-   * @param segment - `hr-2616` style bill id
+   * @param billId - `119-hr-2616`
    * @param options.push - Whether to push the member×bill URL
-   * @param options.openVoteNumber - Trailing vote number to open in place
+   * @param options.openVoteId - A vote on that bill to open in place
    */
-  async #open(segment: string, { push, openVoteNumber }: { push: boolean; openVoteNumber?: string | null }) {
-    const row = this.#bills.querySelector<HTMLElement>(`.result-row[data-segment="${cssEscape(segment)}"]`);
+  async #open(billId: string, { push, openVoteId }: { push: boolean; openVoteId?: string | null }) {
+    const row = this.#bills.querySelector<HTMLElement>(`.result-row[data-bill="${cssEscape(billId)}"]`);
     if (!row) return; // not a bill this member voted on
 
     let data: { votes: VoteRow[]; casts: Casts };
@@ -194,14 +188,13 @@ export class VfuMemberRecord extends HTMLElement {
       return;
     }
 
-    const billId = row.dataset.bill as string;
     const href = row.getAttribute('href') ?? row.dataset.href ?? '';
     const rows = data.casts
-      .map(([index, cast]) => ({ vote: data.votes[index], cast }))
-      .filter(entry => entry.vote?.b === billId)
-      // Newest first, and a bill's votes on one day are ordered by vote number:
-      // the later number is the later vote.
-      .sort((a, b) => (a.vote.d === b.vote.d ? voteNumber(b.vote.i) - voteNumber(a.vote.i) : (a.vote.d < b.vote.d ? 1 : -1)));
+      .filter(([index]) => data.votes[index]?.b === billId)
+      // votes.json is oldest first, in the order the votes were taken, so the
+      // higher index is the later vote: newest first is index descending.
+      .sort((a, b) => b[0] - a[0])
+      .map(([index, cast]) => ({ vote: data.votes[index], cast }));
 
     this.#billVotes = rows;
     this.#lift(row, href);
@@ -212,9 +205,8 @@ export class VfuMemberRecord extends HTMLElement {
     if (push) this.#pushUrl(href);
     this.#focusSelection();
 
-    if (openVoteNumber) {
-      const match = rows.find((entry) => parseVoteId(entry.vote.i)?.voteNumber === openVoteNumber);
-      if (match) this.#showCard(match.vote.i, { push: false });
+    if (openVoteId) {
+      if (rows.some((entry) => entry.vote.i === openVoteId)) this.#showCard(openVoteId, { push: false });
       else this.#hideCard();
     } else {
       this.#hideCard();
@@ -244,6 +236,7 @@ export class VfuMemberRecord extends HTMLElement {
     const billTitle = this.#selectedBill.querySelector('.row-title')?.textContent?.trim() ?? '';
     const fields = memberVoteCardFields({
       voteId,
+      billId: vote.b,
       bioguideId: this.bioguide,
       voteCast: cast,
       recordType: vote.k,
@@ -264,7 +257,7 @@ export class VfuMemberRecord extends HTMLElement {
     applyMemberVoteCard(this.#card, fields);
     const dialog = this.#card.querySelector('dialog');
     if (dialog && !dialog.open) dialog.showModal();
-    if (push) this.#pushUrl(memberVotePath(voteId, this.bioguide, this.base));
+    if (push) this.#pushUrl(memberVotePath(this.bioguide, vote.b, voteId, this.base));
   }
 
   /** Close the dialog without treating it as a user dismiss. */
@@ -310,7 +303,7 @@ export class VfuMemberRecord extends HTMLElement {
 
   #voteRow(vote: VoteRow, cast: string): HTMLElement {
     const node = this.#clone('vote-row') as HTMLAnchorElement;
-    node.href = memberVotePath(vote.i, this.bioguide, this.base);
+    node.href = memberVotePath(this.bioguide, vote.b, vote.i, this.base);
     node.dataset.voteId = vote.i;
 
     node.querySelector('.vote-chamber')!.textContent = vote.c === 'senate' ? 'Senate' : 'House';
@@ -351,11 +344,6 @@ export class VfuMemberRecord extends HTMLElement {
 /** Where the reader is, as the link helpers read it: path and query. */
 function currentHref(): string {
   return window.location.pathname + window.location.search;
-}
-
-/** The trailing number of a vote id, for ordering a single day's votes. */
-function voteNumber(voteId: string): number {
-  return Number(parseVoteId(voteId)?.voteNumber ?? 0);
 }
 
 async function fetchJson<T>(url: string): Promise<T> {

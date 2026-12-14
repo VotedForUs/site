@@ -1,88 +1,51 @@
 {
-  "addressInformation": {
-    "city": "Washington",
-    "district": "DC",
-    "officeAddress": "1520 Longworth House Office Building",
-    "phoneNumber": "(202) 225-5646",
-    "zipCode": 20515
-  },
-  "bioguideId": "H001095",
-  "birthYear": "1981",
-  "cosponsoredLegislation": {
-    "count": 304,
-    "url": "https://api.congress.gov/v3/member/H001095/cosponsored-legislation"
-  },
-  "currentMember": true,
-  "depiction": {
-    "attribution": "Image courtesy of the Member",
-    "imageUrl": "/images/legislators/H001095.jpg"
-  },
-  "directOrderName": "Wesley Hunt",
-  "district": 38,
-  "firstName": "Wesley",
-  "honorificName": "Mr.",
-  "invertedOrderName": "Hunt, Wesley",
+  "bioguide": "H001095",
+  "displayName": "Wesley Hunt",
   "lastName": "Hunt",
-  "officialWebsiteUrl": "https://hunt.house.gov",
+  "sortName": "hunt wesley parish",
+  "knownAs": [],
+  "chamber": "house",
+  "state": "TX",
+  "party": "R",
   "partyHistory": [
     {
-      "partyAbbreviation": "R",
-      "partyName": "Republican",
-      "startYear": 2023
+      "party": "R",
+      "start": "2023-01-03"
     }
   ],
-  "previousNames": [
-    {
-      "directOrderName": "Wesley Hunt",
-      "endDate": "2024-06-03T03:59:59Z",
-      "firstName": "Wesley",
-      "honorificName": "Mr.",
-      "invertedOrderName": "Hunt, Wesley",
-      "lastName": "Hunt",
-      "startDate": "2023-01-03T17:00:00Z"
-    },
-    {
-      "directOrderName": "Wesley Hunt",
-      "firstName": "Wesley",
-      "honorificName": "Mr.",
-      "invertedOrderName": "Hunt, Wesley",
-      "lastName": "Hunt",
-      "startDate": "2024-06-03T04:00:00Z"
-    }
-  ],
-  "sponsoredLegislation": {
-    "count": 27,
-    "url": "https://api.congress.gov/v3/member/H001095/sponsored-legislation"
+  "current": true,
+  "portrait": {
+    "file": "portraits/H001095.jpg",
+    "sourceUrl": "https://www.congress.gov/img/member/h001095_200.jpg",
+    "attribution": "Image courtesy of the Member"
   },
-  "state": "Texas",
-  "terms": [
+  "sources": [
     {
-      "chamber": "House of Representatives",
-      "congress": 118,
-      "district": 38,
-      "endYear": 2025,
-      "memberType": "Representative",
-      "startYear": 2023,
-      "stateCode": "TX",
-      "stateName": "Texas"
+      "url": "https://raw.githubusercontent.com/unitedstates/congress-legislators/main/legislators-historical.yaml",
+      "retrieved": "2026-12-14T02:22:17.006Z",
+      "sha256": "1f0363d15fe61482002cc34bfeec629d5bfda6e1cf51ed911b0dfeeb2e6e7170"
     },
     {
-      "chamber": "House of Representatives",
-      "congress": 119,
-      "district": 38,
-      "memberType": "Representative",
-      "startYear": 2025,
-      "stateCode": "TX",
-      "stateName": "Texas"
+      "url": "https://raw.githubusercontent.com/unitedstates/congress-legislators/main/legislators-current.yaml",
+      "retrieved": "2026-12-14T02:22:16.533Z",
+      "sha256": "1758d2f9070b812a31430b92f5bf7f1f4ee67781a9200a65332af40cfebfc06e"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/unitedstates/congress-legislators/main/legislators-social-media.yaml",
+      "retrieved": "2026-12-14T02:22:16.496Z",
+      "sha256": "b469a0f3641099f473f08c2c505aa2dc7307fa16064924893c56cc10c4829bb6"
+    },
+    {
+      "url": "https://api.congress.gov/v3/member/H001095?format=json",
+      "retrieved": "2026-12-13T15:32:09.064Z",
+      "sha256": "12e937caedeb19f6d15584b9928ac3ec4f8774647d9f54dd60f949e534a9bac5"
     }
   ],
-  "updateDate": "2025-09-24T07:40:19Z",
-  "id": {
-    "bioguide": "H001095",
-    "fec": [
-      "H0TX07170",
-      "S6TX00511"
-    ],
+  "firstName": "Wesley",
+  "district": 38,
+  "officialWebsiteUrl": "https://hunt.house.gov",
+  "ids": {
+    "fec": "H0TX07170,S6TX00511",
     "govtrack": 456946,
     "opensecrets": "N00044362",
     "wikidata": "Q110434665",
@@ -90,32 +53,11 @@
     "votesmart": 188147,
     "ballotpedia": "Wesley Hunt (Texas Congress)",
     "pictorial": 13295,
-    "google_entity_id": "kg:/g/11fs4rfr_9",
+    "google_entity_id": "kg:/g/11fs4rfr_9"
+  },
+  "social": {
     "twitter": "RepWPH",
-    "twitter_id": 1602751001756311600,
     "facebook": "RepWesleyHunt",
     "instagram": "repwph"
-  },
-  "name": {
-    "first": "Wesley",
-    "middle": "Parish",
-    "last": "Hunt",
-    "official_full": "Wesley Hunt"
-  },
-  "bio": {
-    "gender": "M",
-    "birthday": "1981-11-13"
-  },
-  "latest_term": {
-    "type": "rep",
-    "start": "2025-01-03",
-    "end": "2027-01-03",
-    "state": "TX",
-    "district": 38,
-    "party": "Republican",
-    "url": "https://hunt.house.gov",
-    "address": "1520 Longworth House Office Building Washington DC 20515-0001",
-    "office": "1520 Longworth House Office Building",
-    "phone": "202-225-5646"
   }
 }

@@ -1,117 +1,51 @@
 {
-  "addressInformation": {
-    "city": "Washington",
-    "district": "DC",
-    "officeAddress": "2429 Rayburn House Office Building",
-    "phoneNumber": "(202) 225-5355",
-    "zipCode": 20515
-  },
-  "bioguideId": "B001306",
-  "birthYear": "1962",
-  "cosponsoredLegislation": {
-    "count": 1061,
-    "url": "https://api.congress.gov/v3/member/B001306/cosponsored-legislation"
-  },
-  "currentMember": true,
-  "depiction": {
-    "attribution": "Congressional Pictorial Directory",
-    "imageUrl": "/images/legislators/B001306.jpg"
-  },
-  "directOrderName": "Troy Balderson",
-  "district": 12,
-  "firstName": "Troy",
-  "honorificName": "Mr.",
-  "invertedOrderName": "Balderson, Troy",
+  "bioguide": "B001306",
+  "displayName": "Troy Balderson",
   "lastName": "Balderson",
-  "officialWebsiteUrl": "https://balderson.house.gov",
+  "sortName": "balderson troy",
+  "knownAs": [],
+  "chamber": "house",
+  "state": "OH",
+  "party": "R",
   "partyHistory": [
     {
-      "partyAbbreviation": "R",
-      "partyName": "Republican",
-      "startYear": 2018
+      "party": "R",
+      "start": "2018-09-05"
     }
   ],
-  "previousNames": [
-    {
-      "directOrderName": "Troy Balderson",
-      "endDate": "2024-06-03T03:59:59Z",
-      "firstName": "Troy",
-      "honorificName": "Mr.",
-      "invertedOrderName": "Balderson, Troy",
-      "lastName": "Balderson",
-      "startDate": "2018-09-05T00:00:00Z"
-    },
-    {
-      "directOrderName": "Troy Balderson",
-      "firstName": "Troy",
-      "honorificName": "Mr.",
-      "invertedOrderName": "Balderson, Troy",
-      "lastName": "Balderson",
-      "startDate": "2024-06-03T04:00:00Z"
-    }
-  ],
-  "sponsoredLegislation": {
-    "count": 60,
-    "url": "https://api.congress.gov/v3/member/B001306/sponsored-legislation"
+  "current": true,
+  "portrait": {
+    "file": "portraits/B001306.jpg",
+    "sourceUrl": "https://www.congress.gov/img/member/116_rp_oh_12_balderson_troy_200.jpg",
+    "attribution": "Congressional Pictorial Directory"
   },
-  "state": "Ohio",
-  "terms": [
+  "sources": [
     {
-      "chamber": "House of Representatives",
-      "congress": 115,
-      "district": 12,
-      "endYear": 2019,
-      "memberType": "Representative",
-      "startYear": 2018,
-      "stateCode": "OH",
-      "stateName": "Ohio"
+      "url": "https://raw.githubusercontent.com/unitedstates/congress-legislators/main/legislators-historical.yaml",
+      "retrieved": "2026-12-14T02:22:17.006Z",
+      "sha256": "1f0363d15fe61482002cc34bfeec629d5bfda6e1cf51ed911b0dfeeb2e6e7170"
     },
     {
-      "chamber": "House of Representatives",
-      "congress": 116,
-      "district": 12,
-      "endYear": 2021,
-      "memberType": "Representative",
-      "startYear": 2019,
-      "stateCode": "OH",
-      "stateName": "Ohio"
+      "url": "https://raw.githubusercontent.com/unitedstates/congress-legislators/main/legislators-current.yaml",
+      "retrieved": "2026-12-14T02:22:16.533Z",
+      "sha256": "1758d2f9070b812a31430b92f5bf7f1f4ee67781a9200a65332af40cfebfc06e"
     },
     {
-      "chamber": "House of Representatives",
-      "congress": 117,
-      "district": 12,
-      "endYear": 2023,
-      "memberType": "Representative",
-      "startYear": 2021,
-      "stateCode": "OH",
-      "stateName": "Ohio"
+      "url": "https://raw.githubusercontent.com/unitedstates/congress-legislators/main/legislators-social-media.yaml",
+      "retrieved": "2026-12-14T02:22:16.496Z",
+      "sha256": "b469a0f3641099f473f08c2c505aa2dc7307fa16064924893c56cc10c4829bb6"
     },
     {
-      "chamber": "House of Representatives",
-      "congress": 118,
-      "district": 12,
-      "endYear": 2025,
-      "memberType": "Representative",
-      "startYear": 2023,
-      "stateCode": "OH",
-      "stateName": "Ohio"
-    },
-    {
-      "chamber": "House of Representatives",
-      "congress": 119,
-      "district": 12,
-      "memberType": "Representative",
-      "startYear": 2025,
-      "stateCode": "OH",
-      "stateName": "Ohio"
+      "url": "https://api.congress.gov/v3/member/B001306?format=json",
+      "retrieved": "2026-12-13T15:29:26.387Z",
+      "sha256": "0a54a4b3451ab550aa4d9ff4abd78faf23a440d13bba9a2abfaf925c56ff96df"
     }
   ],
-  "updateDate": "2025-09-24T07:40:15Z",
-  "id": {
-    "bioguide": "B001306",
-    "fec": [
-      "H8OH12180"
-    ],
+  "firstName": "Troy",
+  "district": 12,
+  "officialWebsiteUrl": "https://balderson.house.gov",
+  "ids": {
+    "fec": "H8OH12180",
     "govtrack": 412747,
     "opensecrets": "N00042194",
     "wikipedia": "Troy Balderson",
@@ -120,31 +54,10 @@
     "google_entity_id": "kg:/m/09ry4tm",
     "votesmart": 102781,
     "icpsr": 21759,
-    "pictorial": 13206,
+    "pictorial": 13206
+  },
+  "social": {
     "twitter": "RepBalderson",
-    "twitter_id": 1037341536592310300,
-    "facebook": "RepTroyBalderson",
-    "youtube_id": "UCm6vJzx-mu4Xr56FnQKRz0w"
-  },
-  "name": {
-    "first": "Troy",
-    "last": "Balderson",
-    "official_full": "Troy Balderson"
-  },
-  "bio": {
-    "gender": "M",
-    "birthday": "1962-01-16"
-  },
-  "latest_term": {
-    "type": "rep",
-    "start": "2025-01-03",
-    "end": "2027-01-03",
-    "state": "OH",
-    "district": 12,
-    "party": "Republican",
-    "url": "https://balderson.house.gov",
-    "address": "2429 Rayburn House Office Building Washington DC 20515-3512",
-    "office": "2429 Rayburn House Office Building",
-    "phone": "202-225-5355"
+    "facebook": "RepTroyBalderson"
   }
 }

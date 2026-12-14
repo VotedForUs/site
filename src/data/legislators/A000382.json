@@ -1,136 +1,60 @@
 {
-  "addressInformation": {
-    "city": "Washington",
-    "district": "DC",
-    "officeAddress": "374 Russell Senate Office Building  Washington, DC 20510",
-    "phoneNumber": "(202) 224-4524",
-    "zipCode": 20510
-  },
-  "bioguideId": "A000382",
-  "birthYear": "1971",
-  "cosponsoredLegislation": {
-    "count": 364,
-    "url": "https://api.congress.gov/v3/member/A000382/cosponsored-legislation"
-  },
-  "currentMember": true,
-  "depiction": {
-    "imageUrl": "/images/legislators/A000382.jpg"
-  },
-  "directOrderName": "Angela D. Alsobrooks",
-  "firstName": "Angela",
-  "honorificName": "Ms.",
-  "invertedOrderName": "Alsobrooks, Angela D.",
+  "bioguide": "A000382",
+  "displayName": "Angela D. Alsobrooks",
   "lastName": "Alsobrooks",
-  "officialWebsiteUrl": "https://alsobrooks.senate.gov/",
+  "sortName": "alsobrooks angela deneece",
+  "knownAs": [],
+  "chamber": "senate",
+  "state": "MD",
+  "party": "D",
   "partyHistory": [
     {
-      "partyAbbreviation": "D",
-      "partyName": "Democratic",
-      "startYear": 2025
+      "party": "D",
+      "start": "2025-01-03"
     }
   ],
-  "previousNames": [
-    {
-      "directOrderName": "Angela Alsobrooks",
-      "endDate": "2025-02-15T09:44:59Z",
-      "firstName": "Angela",
-      "invertedOrderName": "Alsobrooks, Angela",
-      "lastName": "Alsobrooks",
-      "startDate": "2025-01-03T17:00:00Z"
-    },
-    {
-      "directOrderName": "Angela D. Alsobrooks",
-      "endDate": "2025-04-05T08:44:59Z",
-      "firstName": "Angela",
-      "honorificName": "Ms.",
-      "invertedOrderName": "Alsobrooks, Angela D.",
-      "lastName": "Alsobrooks",
-      "startDate": "2025-02-15T09:45:00Z"
-    },
-    {
-      "directOrderName": "Angela D. Alsobrooks",
-      "firstName": "Angela",
-      "honorificName": "Ms.",
-      "invertedOrderName": "Alsobrooks, Angela D.",
-      "lastName": "Alsobrooks",
-      "startDate": "2025-04-05T08:45:00Z"
-    }
-  ],
-  "sponsoredLegislation": {
-    "count": 50,
-    "url": "https://api.congress.gov/v3/member/A000382/sponsored-legislation"
+  "current": true,
+  "portrait": {
+    "file": "portraits/A000382.jpg",
+    "sourceUrl": "https://www.congress.gov/img/member/67acdbbf044eb506e25958f2_200.jpg"
   },
-  "state": "Maryland",
-  "terms": [
+  "sources": [
     {
-      "chamber": "Senate",
-      "congress": 119,
-      "memberType": "Senator",
-      "startYear": 2025,
-      "stateCode": "MD",
-      "stateName": "Maryland"
+      "url": "https://raw.githubusercontent.com/unitedstates/congress-legislators/main/legislators-historical.yaml",
+      "retrieved": "2026-12-14T02:22:17.006Z",
+      "sha256": "1f0363d15fe61482002cc34bfeec629d5bfda6e1cf51ed911b0dfeeb2e6e7170"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/unitedstates/congress-legislators/main/legislators-current.yaml",
+      "retrieved": "2026-12-14T02:22:16.533Z",
+      "sha256": "1758d2f9070b812a31430b92f5bf7f1f4ee67781a9200a65332af40cfebfc06e"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/unitedstates/congress-legislators/main/legislators-social-media.yaml",
+      "retrieved": "2026-12-14T02:22:16.496Z",
+      "sha256": "b469a0f3641099f473f08c2c505aa2dc7307fa16064924893c56cc10c4829bb6"
+    },
+    {
+      "url": "https://api.congress.gov/v3/member/A000382?format=json",
+      "retrieved": "2026-12-13T15:29:03.117Z",
+      "sha256": "66c30ae7fa9af5a0acc0044330edac2039bb3b616e89cb0d76ce8848945ff599"
     }
   ],
-  "updateDate": "2026-03-08T10:30:24Z",
-  "id": {
-    "bioguide": "A000382",
-    "lis": "S428",
-    "fec": [
-      "S4MD00327"
-    ],
+  "firstName": "Angela",
+  "lis": "S428",
+  "officialWebsiteUrl": "https://alsobrooks.senate.gov/",
+  "ids": {
+    "fec": "S4MD00327",
     "govtrack": 456965,
     "opensecrets": "N00053033",
     "wikipedia": "Angela Alsobrooks",
     "wikidata": "Q58755148",
     "votesmart": 212637,
     "ballotpedia": "Angela Alsobrooks",
-    "google_entity_id": "kg:/g/11fhksj8jt",
+    "google_entity_id": "kg:/g/11fhksj8jt"
+  },
+  "social": {
     "facebook": "SenatorAlsobrooks",
-    "instagram": "sen_alsobrooks",
-    "bluesky": "alsobrooks.senate.gov",
-    "threads": "sen_alsobrooks"
-  },
-  "name": {
-    "first": "Angela",
-    "middle": "Deneece",
-    "last": "Alsobrooks",
-    "official_full": "Angela D. Alsobrooks"
-  },
-  "bio": {
-    "gender": "F",
-    "birthday": "1971-02-23"
-  },
-  "latest_term": {
-    "type": "sen",
-    "start": "2025-01-03",
-    "end": "2031-01-03",
-    "state": "MD",
-    "class": 1,
-    "state_rank": "junior",
-    "party": "Democrat",
-    "url": "https://alsobrooks.senate.gov",
-    "contact_form": "https://www.alsobrooks.senate.gov/contact/",
-    "address": "374 Russell Senate Office Building Washington DC 20510",
-    "office": "374 Russell Senate Office Building",
-    "phone": "202-224-4524"
-  },
-  "lis_member_id": "S428",
-  "committees": [
-    {
-      "name": "Committee on Environment and Public Works",
-      "code": "SSEV00"
-    },
-    {
-      "name": "Special Committee on Aging",
-      "code": "SPAG00"
-    },
-    {
-      "name": "Committee on Health, Education, Labor, and Pensions",
-      "code": "SSHR00"
-    },
-    {
-      "name": "Committee on Banking, Housing, and Urban Affairs",
-      "code": "SSBK00"
-    }
-  ]
+    "instagram": "sen_alsobrooks"
+  }
 }

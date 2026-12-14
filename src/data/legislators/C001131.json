@@ -1,129 +1,64 @@
 {
-  "addressInformation": {
-    "city": "Washington",
-    "district": "DC",
-    "officeAddress": "446 Cannon House Office Building",
-    "phoneNumber": "(202) 225-5645",
-    "zipCode": 20515
-  },
-  "bioguideId": "C001131",
-  "birthYear": "1989",
-  "cosponsoredLegislation": {
-    "count": 622,
-    "url": "https://api.congress.gov/v3/member/C001131/cosponsored-legislation"
-  },
-  "currentMember": true,
-  "depiction": {
-    "attribution": "Image courtesy of the Member",
-    "imageUrl": "/images/legislators/C001131.jpg"
-  },
-  "directOrderName": "Greg Casar",
-  "district": 35,
-  "firstName": "Greg",
-  "honorificName": "Mr.",
-  "invertedOrderName": "Casar, Greg",
+  "bioguide": "C001131",
+  "displayName": "Greg Casar",
   "lastName": "Casar",
-  "officialWebsiteUrl": "https://casar.house.gov",
+  "sortName": "casar gregorio eduardo",
+  "knownAs": [
+    "Gregorio"
+  ],
+  "chamber": "house",
+  "state": "TX",
+  "party": "D",
   "partyHistory": [
     {
-      "partyAbbreviation": "D",
-      "partyName": "Democratic",
-      "startYear": 2023
+      "party": "D",
+      "start": "2023-01-03"
     }
   ],
-  "previousNames": [
-    {
-      "directOrderName": "Greg Casar",
-      "endDate": "2024-06-03T03:59:59Z",
-      "firstName": "Greg",
-      "honorificName": "Mr.",
-      "invertedOrderName": "Casar, Greg",
-      "lastName": "Casar",
-      "startDate": "2023-01-03T17:00:00Z"
-    },
-    {
-      "directOrderName": "Greg Casar",
-      "endDate": "2025-01-17T04:59:59Z",
-      "firstName": "Greg",
-      "honorificName": "Mr.",
-      "invertedOrderName": "Casar, Greg",
-      "lastName": "Casar",
-      "startDate": "2024-06-03T04:00:00Z"
-    },
-    {
-      "directOrderName": "Greg Casar",
-      "firstName": "Greg",
-      "honorificName": "Mr.",
-      "invertedOrderName": "Casar, Greg",
-      "lastName": "Casar",
-      "startDate": "2025-01-17T05:00:00Z"
-    }
-  ],
-  "sponsoredLegislation": {
-    "count": 12,
-    "url": "https://api.congress.gov/v3/member/C001131/sponsored-legislation"
+  "current": true,
+  "portrait": {
+    "file": "portraits/C001131.jpg",
+    "sourceUrl": "https://www.congress.gov/img/member/c001131_200.jpg",
+    "attribution": "Image courtesy of the Member"
   },
-  "state": "Texas",
-  "terms": [
+  "sources": [
     {
-      "chamber": "House of Representatives",
-      "congress": 118,
-      "district": 35,
-      "endYear": 2025,
-      "memberType": "Representative",
-      "startYear": 2023,
-      "stateCode": "TX",
-      "stateName": "Texas"
+      "url": "https://raw.githubusercontent.com/unitedstates/congress-legislators/main/legislators-historical.yaml",
+      "retrieved": "2026-12-14T02:22:17.006Z",
+      "sha256": "1f0363d15fe61482002cc34bfeec629d5bfda6e1cf51ed911b0dfeeb2e6e7170"
     },
     {
-      "chamber": "House of Representatives",
-      "congress": 119,
-      "district": 35,
-      "memberType": "Representative",
-      "startYear": 2025,
-      "stateCode": "TX",
-      "stateName": "Texas"
+      "url": "https://raw.githubusercontent.com/unitedstates/congress-legislators/main/legislators-current.yaml",
+      "retrieved": "2026-12-14T02:22:16.533Z",
+      "sha256": "1758d2f9070b812a31430b92f5bf7f1f4ee67781a9200a65332af40cfebfc06e"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/unitedstates/congress-legislators/main/legislators-social-media.yaml",
+      "retrieved": "2026-12-14T02:22:16.496Z",
+      "sha256": "b469a0f3641099f473f08c2c505aa2dc7307fa16064924893c56cc10c4829bb6"
+    },
+    {
+      "url": "https://api.congress.gov/v3/member/C001131?format=json",
+      "retrieved": "2026-12-13T15:30:17.115Z",
+      "sha256": "5cbb8ab5afaceeb7a4fc9393a106a9be7584adc67508276ce937b612a4643ea4"
     }
   ],
-  "updateDate": "2025-09-24T07:40:19Z",
-  "id": {
-    "bioguide": "C001131",
-    "fec": [
-      "H2TX35144"
-    ],
+  "firstName": "Gregorio",
+  "district": 35,
+  "officialWebsiteUrl": "https://casar.house.gov",
+  "ids": {
+    "fec": "H2TX35144",
     "govtrack": 456945,
     "opensecrets": "N00049855",
     "wikidata": "Q104148369",
     "wikipedia": "Greg Casar",
     "google_entity_id": "kg:/g/11fl9pbltx",
     "votesmart": 161953,
-    "pictorial": 13292,
+    "pictorial": 13292
+  },
+  "social": {
     "twitter": "RepCasar",
-    "twitter_id": 1499512178013057000,
     "facebook": "RepCasar",
-    "instagram": "RepCasar",
-    "bluesky": "repcasar.bsky.social"
-  },
-  "name": {
-    "first": "Gregorio",
-    "middle": "Eduardo",
-    "last": "Casar",
-    "official_full": "Greg Casar"
-  },
-  "bio": {
-    "gender": "M",
-    "birthday": "1989-05-04"
-  },
-  "latest_term": {
-    "type": "rep",
-    "start": "2025-01-03",
-    "end": "2027-01-03",
-    "state": "TX",
-    "district": 35,
-    "party": "Democrat",
-    "url": "https://casar.house.gov",
-    "address": "446 Cannon House Office Building Washington DC 20515-4335",
-    "office": "446 Cannon House Office Building",
-    "phone": "202-225-5645"
+    "instagram": "RepCasar"
   }
 }

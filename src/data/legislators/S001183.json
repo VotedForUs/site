@@ -1,161 +1,60 @@
 {
-  "addressInformation": {
-    "city": "Washington",
-    "district": "DC",
-    "officeAddress": "166 Cannon House Office Building",
-    "phoneNumber": "(202) 225-2190",
-    "zipCode": 20515
-  },
-  "bioguideId": "S001183",
-  "birthYear": "1962",
-  "cosponsoredLegislation": {
-    "count": 1497,
-    "url": "https://api.congress.gov/v3/member/S001183/cosponsored-legislation"
-  },
-  "currentMember": true,
-  "depiction": {
-    "attribution": "Image courtesy of the Member",
-    "imageUrl": "/images/legislators/S001183.jpg"
-  },
-  "directOrderName": "David Schweikert",
-  "district": 1,
-  "firstName": "David",
-  "honorificName": "Mr.",
-  "invertedOrderName": "Schweikert, David",
+  "bioguide": "S001183",
+  "displayName": "David Schweikert",
   "lastName": "Schweikert",
-  "officialWebsiteUrl": "https://schweikert.house.gov/",
+  "sortName": "schweikert david",
+  "knownAs": [],
+  "chamber": "house",
+  "state": "AZ",
+  "party": "R",
   "partyHistory": [
     {
-      "partyAbbreviation": "R",
-      "partyName": "Republican",
-      "startYear": 2011
-    }
-  ],
-  "previousNames": [
-    {
-      "directOrderName": "David Schweikert",
-      "endDate": "2024-06-03T03:59:59Z",
-      "firstName": "David",
-      "honorificName": "Mr.",
-      "invertedOrderName": "Schweikert, David",
-      "lastName": "Schweikert",
-      "startDate": "2011-01-03T05:00:00Z"
+      "party": "R",
+      "start": "2011-01-05",
+      "end": "2015-01-03"
     },
     {
-      "directOrderName": "David Schweikert",
-      "endDate": "2025-01-17T04:59:59Z",
-      "firstName": "David",
-      "honorificName": "Mr.",
-      "invertedOrderName": "Schweikert, David",
-      "lastName": "Schweikert",
-      "startDate": "2024-06-03T04:00:00Z"
-    },
-    {
-      "directOrderName": "David Schweikert",
-      "firstName": "David",
-      "honorificName": "Mr.",
-      "invertedOrderName": "Schweikert, David",
-      "lastName": "Schweikert",
-      "startDate": "2025-01-17T05:00:00Z"
+      "party": "R",
+      "start": "2015-01-06"
     }
   ],
-  "sponsoredLegislation": {
-    "count": 181,
-    "url": "https://api.congress.gov/v3/member/S001183/sponsored-legislation"
+  "current": true,
+  "portrait": {
+    "file": "portraits/S001183.jpg",
+    "sourceUrl": "https://www.congress.gov/img/member/s001183_200.jpg",
+    "attribution": "Image courtesy of the Member"
   },
-  "state": "Arizona",
-  "terms": [
+  "sources": [
     {
-      "chamber": "House of Representatives",
-      "congress": 112,
-      "district": 5,
-      "endYear": 2013,
-      "memberType": "Representative",
-      "startYear": 2011,
-      "stateCode": "AZ",
-      "stateName": "Arizona"
+      "url": "https://raw.githubusercontent.com/unitedstates/congress-legislators/main/legislators-historical.yaml",
+      "retrieved": "2026-12-14T02:22:17.006Z",
+      "sha256": "1f0363d15fe61482002cc34bfeec629d5bfda6e1cf51ed911b0dfeeb2e6e7170"
     },
     {
-      "chamber": "House of Representatives",
-      "congress": 113,
-      "district": 6,
-      "endYear": 2015,
-      "memberType": "Representative",
-      "startYear": 2013,
-      "stateCode": "AZ",
-      "stateName": "Arizona"
+      "url": "https://raw.githubusercontent.com/unitedstates/congress-legislators/main/legislators-current.yaml",
+      "retrieved": "2026-12-14T02:22:16.533Z",
+      "sha256": "1758d2f9070b812a31430b92f5bf7f1f4ee67781a9200a65332af40cfebfc06e"
     },
     {
-      "chamber": "House of Representatives",
-      "congress": 114,
-      "district": 6,
-      "endYear": 2017,
-      "memberType": "Representative",
-      "startYear": 2015,
-      "stateCode": "AZ",
-      "stateName": "Arizona"
+      "url": "https://raw.githubusercontent.com/unitedstates/congress-legislators/main/legislators-social-media.yaml",
+      "retrieved": "2026-12-14T02:22:16.496Z",
+      "sha256": "b469a0f3641099f473f08c2c505aa2dc7307fa16064924893c56cc10c4829bb6"
     },
     {
-      "chamber": "House of Representatives",
-      "congress": 115,
-      "district": 6,
-      "endYear": 2019,
-      "memberType": "Representative",
-      "startYear": 2017,
-      "stateCode": "AZ",
-      "stateName": "Arizona"
-    },
-    {
-      "chamber": "House of Representatives",
-      "congress": 116,
-      "district": 6,
-      "endYear": 2021,
-      "memberType": "Representative",
-      "startYear": 2019,
-      "stateCode": "AZ",
-      "stateName": "Arizona"
-    },
-    {
-      "chamber": "House of Representatives",
-      "congress": 117,
-      "district": 6,
-      "endYear": 2023,
-      "memberType": "Representative",
-      "startYear": 2021,
-      "stateCode": "AZ",
-      "stateName": "Arizona"
-    },
-    {
-      "chamber": "House of Representatives",
-      "congress": 118,
-      "district": 1,
-      "endYear": 2025,
-      "memberType": "Representative",
-      "startYear": 2023,
-      "stateCode": "AZ",
-      "stateName": "Arizona"
-    },
-    {
-      "chamber": "House of Representatives",
-      "congress": 119,
-      "district": 1,
-      "memberType": "Representative",
-      "startYear": 2025,
-      "stateCode": "AZ",
-      "stateName": "Arizona"
+      "url": "https://api.congress.gov/v3/member/S001183?format=json",
+      "retrieved": "2026-12-13T15:34:55.768Z",
+      "sha256": "d9cf8d23944cac6918472095b283807818a62e48ed1864ef6388ff34d2f70407"
     }
   ],
-  "updateDate": "2025-09-24T07:40:17Z",
-  "id": {
-    "bioguide": "S001183",
+  "firstName": "David",
+  "district": 1,
+  "officialWebsiteUrl": "https://schweikert.house.gov/",
+  "ids": {
     "thomas": "01994",
     "govtrack": 412399,
     "opensecrets": "N00006460",
     "votesmart": 106387,
-    "fec": [
-      "H4AZ06045",
-      "H8AZ05097"
-    ],
+    "fec": "H4AZ06045,H8AZ05097",
     "cspan": 5205,
     "wikipedia": "David Schweikert",
     "ballotpedia": "David Schweikert",
@@ -164,34 +63,11 @@
     "house_history": 22621,
     "wikidata": "Q1176561",
     "google_entity_id": "kg:/m/03wbpxj",
-    "pictorial": 12906,
+    "pictorial": 12906
+  },
+  "social": {
     "twitter": "RepDavid",
     "facebook": "repdavidschweikert",
-    "youtube_id": "UCVvuNVzkOUp7p_Pzkc6Zuvw",
-    "instagram": "repdavid",
-    "instagram_id": 181147397,
-    "twitter_id": 229197216
-  },
-  "name": {
-    "first": "David",
-    "last": "Schweikert",
-    "official_full": "David Schweikert"
-  },
-  "bio": {
-    "birthday": "1962-03-03",
-    "gender": "M"
-  },
-  "latest_term": {
-    "type": "rep",
-    "start": "2025-01-03",
-    "end": "2027-01-03",
-    "state": "AZ",
-    "district": 1,
-    "party": "Republican",
-    "url": "https://schweikert.house.gov",
-    "rss_url": "http://schweikert.house.gov/rss/press-releases.xml",
-    "address": "166 Cannon House Office Building Washington DC 20515-0301",
-    "office": "166 Cannon House Office Building",
-    "phone": "202-225-2190"
+    "instagram": "repdavid"
   }
 }

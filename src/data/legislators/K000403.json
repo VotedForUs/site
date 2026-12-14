@@ -1,115 +1,60 @@
 {
-  "addressInformation": {
-    "city": "Washington",
-    "district": "DC",
-    "officeAddress": "1626 Longworth House Office Building",
-    "phoneNumber": "(202) 225-7751",
-    "zipCode": 20515
-  },
-  "bioguideId": "K000403",
-  "birthYear": "1969",
-  "cosponsoredLegislation": {
-    "count": 110,
-    "url": "https://api.congress.gov/v3/member/K000403/cosponsored-legislation"
-  },
-  "currentMember": true,
-  "depiction": {
-    "attribution": "Image courtesy of the Member",
-    "imageUrl": "/images/legislators/K000403.jpg"
-  },
-  "directOrderName": "Mike Kennedy",
-  "district": 3,
-  "firstName": "Mike",
-  "honorificName": "Mr.",
-  "invertedOrderName": "Kennedy, Mike",
+  "bioguide": "K000403",
+  "displayName": "Mike Kennedy",
   "lastName": "Kennedy",
-  "officialWebsiteUrl": "https://mikekennedy.house.gov/",
+  "sortName": "kennedy mike steven",
+  "knownAs": [],
+  "chamber": "house",
+  "state": "UT",
+  "party": "R",
   "partyHistory": [
     {
-      "partyAbbreviation": "R",
-      "partyName": "Republican",
-      "startYear": 2025
+      "party": "R",
+      "start": "2025-01-03"
     }
   ],
-  "previousNames": [
-    {
-      "directOrderName": "Mike Kennedy",
-      "endDate": "2025-01-10T17:36:18Z",
-      "firstName": "Mike",
-      "honorificName": "Mr.",
-      "invertedOrderName": "Kennedy, Mike",
-      "lastName": "Kennedy",
-      "startDate": "2025-01-03T17:00:00Z"
-    },
-    {
-      "directOrderName": "Mike Kennedy",
-      "endDate": "2025-01-17T04:59:59Z",
-      "firstName": "Mike",
-      "honorificName": "Mr.",
-      "invertedOrderName": "Kennedy, Mike",
-      "lastName": "Kennedy",
-      "startDate": "2025-01-10T17:36:19Z"
-    },
-    {
-      "directOrderName": "Mike Kennedy",
-      "firstName": "Mike",
-      "honorificName": "Mr.",
-      "invertedOrderName": "Kennedy, Mike",
-      "lastName": "Kennedy",
-      "startDate": "2025-01-17T05:00:00Z"
-    }
-  ],
-  "sponsoredLegislation": {
-    "count": 31,
-    "url": "https://api.congress.gov/v3/member/K000403/sponsored-legislation"
+  "current": true,
+  "portrait": {
+    "file": "portraits/K000403.jpg",
+    "sourceUrl": "https://www.congress.gov/img/member/67742e7c0b34857ecc9090f5_200.jpg",
+    "attribution": "Image courtesy of the Member"
   },
-  "state": "Utah",
-  "terms": [
+  "sources": [
     {
-      "chamber": "House of Representatives",
-      "congress": 119,
-      "district": 3,
-      "memberType": "Representative",
-      "startYear": 2025,
-      "stateCode": "UT",
-      "stateName": "Utah"
+      "url": "https://raw.githubusercontent.com/unitedstates/congress-legislators/main/legislators-historical.yaml",
+      "retrieved": "2026-12-14T02:22:17.006Z",
+      "sha256": "1f0363d15fe61482002cc34bfeec629d5bfda6e1cf51ed911b0dfeeb2e6e7170"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/unitedstates/congress-legislators/main/legislators-current.yaml",
+      "retrieved": "2026-12-14T02:22:16.533Z",
+      "sha256": "1758d2f9070b812a31430b92f5bf7f1f4ee67781a9200a65332af40cfebfc06e"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/unitedstates/congress-legislators/main/legislators-social-media.yaml",
+      "retrieved": "2026-12-14T02:22:16.496Z",
+      "sha256": "b469a0f3641099f473f08c2c505aa2dc7307fa16064924893c56cc10c4829bb6"
+    },
+    {
+      "url": "https://api.congress.gov/v3/member/K000403?format=json",
+      "retrieved": "2026-12-13T15:32:45.172Z",
+      "sha256": "bf9c4bbec1a97872aff1038bf04dfdb941f2f9fb7ecabac28db162613c94806a"
     }
   ],
-  "updateDate": "2025-09-24T07:40:20Z",
-  "id": {
-    "bioguide": "K000403",
-    "fec": [
-      "H4UT03260"
-    ],
+  "firstName": "Mike",
+  "district": 3,
+  "officialWebsiteUrl": "https://mikekennedy.house.gov/",
+  "ids": {
+    "fec": "H4UT03260",
     "govtrack": 457025,
     "opensecrets": "N00043086",
     "wikipedia": "Mike Kennedy",
     "wikidata": "Q16730723",
-    "votesmart": 137469,
+    "votesmart": 137469
+  },
+  "social": {
     "twitter": "repmikekennedy",
     "facebook": "RepMikeKennedy",
     "instagram": "repmikekennedy"
-  },
-  "name": {
-    "first": "Mike",
-    "middle": "Steven",
-    "last": "Kennedy",
-    "official_full": "Mike Kennedy"
-  },
-  "bio": {
-    "gender": "M",
-    "birthday": "1969-02-02"
-  },
-  "latest_term": {
-    "type": "rep",
-    "start": "2025-01-03",
-    "end": "2027-01-03",
-    "state": "UT",
-    "district": 3,
-    "party": "Republican",
-    "address": "1626 Longworth House Office Building Washington DC 20515-4403",
-    "office": "1626 Longworth House Office Building",
-    "phone": "202-225-7751",
-    "url": "https://mikekennedy.house.gov"
   }
 }

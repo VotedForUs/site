@@ -1,110 +1,47 @@
 {
-  "bioguideId": "W000823",
-  "birthYear": "1974",
-  "cosponsoredLegislation": {
-    "count": 871,
-    "url": "https://api.congress.gov/v3/member/W000823/cosponsored-legislation"
-  },
-  "currentMember": false,
-  "depiction": {
-    "attribution": "Image courtesy of the Member",
-    "imageUrl": "/images/legislators/W000823.jpg"
-  },
-  "directOrderName": "Michael Waltz",
-  "district": 6,
-  "firstName": "Michael",
-  "honorificName": "Mr.",
-  "invertedOrderName": "Waltz, Michael",
+  "bioguide": "W000823",
+  "displayName": "Michael Waltz",
   "lastName": "Waltz",
-  "officialWebsiteUrl": "https://waltz.house.gov",
+  "sortName": "waltz michael",
+  "knownAs": [],
+  "chamber": "house",
+  "state": "FL",
+  "party": "R",
   "partyHistory": [
     {
-      "partyAbbreviation": "R",
-      "partyName": "Republican",
-      "startYear": 2019
+      "party": "R",
+      "start": "2019-01-03",
+      "end": "2025-01-20"
     }
   ],
-  "previousNames": [
-    {
-      "directOrderName": "Michael Waltz",
-      "endDate": "2024-06-03T03:59:59Z",
-      "firstName": "Michael",
-      "honorificName": "Mr.",
-      "invertedOrderName": "Waltz, Michael",
-      "lastName": "Waltz",
-      "startDate": "2023-06-01T04:00:00Z"
-    },
-    {
-      "directOrderName": "Michael Waltz",
-      "endDate": "2023-06-01T03:59:59Z",
-      "firstName": "Michael",
-      "honorificName": "Mr.",
-      "invertedOrderName": "Waltz, Michael",
-      "lastName": "Waltz",
-      "startDate": "2019-01-03T05:00:00Z"
-    },
-    {
-      "directOrderName": "Michael Waltz",
-      "firstName": "Michael",
-      "honorificName": "Mr.",
-      "invertedOrderName": "Waltz, Michael",
-      "lastName": "Waltz",
-      "startDate": "2024-06-03T04:00:00Z"
-    }
-  ],
-  "sponsoredLegislation": {
-    "count": 77,
-    "url": "https://api.congress.gov/v3/member/W000823/sponsored-legislation"
+  "current": false,
+  "portrait": {
+    "file": "portraits/W000823.jpg",
+    "sourceUrl": "https://www.congress.gov/img/member/w000823_200.jpg",
+    "attribution": "Image courtesy of the Member"
   },
-  "state": "Florida",
-  "terms": [
+  "sources": [
     {
-      "chamber": "House of Representatives",
-      "congress": 116,
-      "district": 6,
-      "endYear": 2021,
-      "memberType": "Representative",
-      "startYear": 2019,
-      "stateCode": "FL",
-      "stateName": "Florida"
+      "url": "https://raw.githubusercontent.com/unitedstates/congress-legislators/main/legislators-historical.yaml",
+      "retrieved": "2026-12-14T02:22:17.006Z",
+      "sha256": "1f0363d15fe61482002cc34bfeec629d5bfda6e1cf51ed911b0dfeeb2e6e7170"
     },
     {
-      "chamber": "House of Representatives",
-      "congress": 117,
-      "district": 6,
-      "endYear": 2023,
-      "memberType": "Representative",
-      "startYear": 2021,
-      "stateCode": "FL",
-      "stateName": "Florida"
+      "url": "https://raw.githubusercontent.com/unitedstates/congress-legislators/main/legislators-current.yaml",
+      "retrieved": "2026-12-14T02:22:16.533Z",
+      "sha256": "1758d2f9070b812a31430b92f5bf7f1f4ee67781a9200a65332af40cfebfc06e"
     },
     {
-      "chamber": "House of Representatives",
-      "congress": 118,
-      "district": 6,
-      "endYear": 2025,
-      "memberType": "Representative",
-      "startYear": 2023,
-      "stateCode": "FL",
-      "stateName": "Florida"
-    },
-    {
-      "chamber": "House of Representatives",
-      "congress": 119,
-      "district": 6,
-      "endYear": 2025,
-      "memberType": "Representative",
-      "startYear": 2025,
-      "stateCode": "FL",
-      "stateName": "Florida"
+      "url": "https://api.congress.gov/v3/member/W000823?format=json",
+      "retrieved": "2026-12-13T15:36:07.076Z",
+      "sha256": "ff6b4124eeddc051a94ce3eea09ba1244e78b3a3efa57c7ac89687649267dfe9"
     }
   ],
-  "updateDate": "2025-09-19T22:03:47Z",
-  "id": {
-    "bioguide": "W000823",
-    "fec": [
-      "H8FL06148"
-    ],
+  "firstName": "Michael",
+  "district": 6,
+  "officialWebsiteUrl": "https://clerk.house.gov",
+  "ids": {
+    "fec": "H8FL06148",
     "govtrack": 412764,
     "wikipedia": "Mike Waltz",
     "wikidata": "Q55386653",
@@ -114,26 +51,5 @@
     "ballotpedia": "Michael Waltz",
     "votesmart": 182261,
     "pictorial": 12987
-  },
-  "name": {
-    "first": "Michael",
-    "last": "Waltz",
-    "official_full": "Michael Waltz"
-  },
-  "bio": {
-    "gender": "M",
-    "birthday": "1974-01-31"
-  },
-  "latest_term": {
-    "type": "rep",
-    "start": "2025-01-03",
-    "end": "2025-01-20",
-    "state": "FL",
-    "district": 6,
-    "party": "Republican",
-    "url": "https://clerk.house.gov",
-    "address": "244 Cannon House Office Building Washington DC 20515-0906",
-    "office": "244 Cannon House Office Building",
-    "phone": "202-225-2706"
   }
 }

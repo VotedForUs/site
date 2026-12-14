@@ -1,119 +1,62 @@
 {
-  "addressInformation": {
-    "city": "Washington",
-    "district": "DC",
-    "officeAddress": "1531 Longworth House Office Building",
-    "phoneNumber": "(202) 225-5916",
-    "zipCode": 20515
-  },
-  "bioguideId": "R000621",
-  "birthYear": "1985",
-  "cosponsoredLegislation": {
-    "count": 298,
-    "url": "https://api.congress.gov/v3/member/R000621/cosponsored-legislation"
-  },
-  "currentMember": true,
-  "depiction": {
-    "attribution": "Image courtesy of the Member",
-    "imageUrl": "/images/legislators/R000621.jpg"
-  },
-  "directOrderName": "Emily Randall",
-  "district": 6,
-  "firstName": "Emily",
-  "honorificName": "Ms.",
-  "invertedOrderName": "Randall, Emily",
+  "bioguide": "R000621",
+  "displayName": "Emily Randall",
   "lastName": "Randall",
-  "officialWebsiteUrl": "https://randall.house.gov/",
+  "sortName": "randall emily elissa",
+  "knownAs": [],
+  "chamber": "house",
+  "state": "WA",
+  "party": "D",
   "partyHistory": [
     {
-      "partyAbbreviation": "D",
-      "partyName": "Democratic",
-      "startYear": 2025
+      "party": "D",
+      "start": "2025-01-03"
     }
   ],
-  "previousNames": [
-    {
-      "directOrderName": "Emily Randall",
-      "endDate": "2025-01-10T17:36:18Z",
-      "firstName": "Emily",
-      "honorificName": "Ms.",
-      "invertedOrderName": "Randall, Emily",
-      "lastName": "Randall",
-      "startDate": "2025-01-03T17:00:00Z"
-    },
-    {
-      "directOrderName": "Emily Randall",
-      "endDate": "2025-01-17T04:59:59Z",
-      "firstName": "Emily",
-      "honorificName": "Ms.",
-      "invertedOrderName": "Randall, Emily",
-      "lastName": "Randall",
-      "startDate": "2025-01-10T17:36:19Z"
-    },
-    {
-      "directOrderName": "Emily Randall",
-      "firstName": "Emily",
-      "honorificName": "Ms.",
-      "invertedOrderName": "Randall, Emily",
-      "lastName": "Randall",
-      "startDate": "2025-01-17T05:00:00Z"
-    }
-  ],
-  "sponsoredLegislation": {
-    "count": 11,
-    "url": "https://api.congress.gov/v3/member/R000621/sponsored-legislation"
+  "current": true,
+  "portrait": {
+    "file": "portraits/R000621.jpg",
+    "sourceUrl": "https://www.congress.gov/img/member/67745dcf0b34857ecc909173_200.jpg",
+    "attribution": "Image courtesy of the Member"
   },
-  "state": "Washington",
-  "terms": [
+  "sources": [
     {
-      "chamber": "House of Representatives",
-      "congress": 119,
-      "district": 6,
-      "memberType": "Representative",
-      "startYear": 2025,
-      "stateCode": "WA",
-      "stateName": "Washington"
+      "url": "https://raw.githubusercontent.com/unitedstates/congress-legislators/main/legislators-historical.yaml",
+      "retrieved": "2026-12-14T02:22:17.006Z",
+      "sha256": "1f0363d15fe61482002cc34bfeec629d5bfda6e1cf51ed911b0dfeeb2e6e7170"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/unitedstates/congress-legislators/main/legislators-current.yaml",
+      "retrieved": "2026-12-14T02:22:16.533Z",
+      "sha256": "1758d2f9070b812a31430b92f5bf7f1f4ee67781a9200a65332af40cfebfc06e"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/unitedstates/congress-legislators/main/legislators-social-media.yaml",
+      "retrieved": "2026-12-14T02:22:16.496Z",
+      "sha256": "b469a0f3641099f473f08c2c505aa2dc7307fa16064924893c56cc10c4829bb6"
+    },
+    {
+      "url": "https://api.congress.gov/v3/member/R000621?format=json",
+      "retrieved": "2026-12-13T15:34:40.766Z",
+      "sha256": "e8bef3d5b45a6d1a295ae0adc6a28f9aee5026959836b19944a4708549f54610"
     }
   ],
-  "updateDate": "2025-09-24T07:40:12Z",
-  "id": {
-    "bioguide": "R000621",
-    "fec": [
-      "H4WA06117"
-    ],
+  "firstName": "Emily",
+  "district": 6,
+  "officialWebsiteUrl": "https://randall.house.gov/",
+  "ids": {
+    "fec": "H4WA06117",
     "govtrack": 457030,
     "opensecrets": "N00054078",
     "wikipedia": "Emily Randall",
     "wikidata": "Q60473885",
     "votesmart": 183038,
     "ballotpedia": "Emily Randall",
-    "google_entity_id": "kg:/g/11gyb032d1",
+    "google_entity_id": "kg:/g/11gyb032d1"
+  },
+  "social": {
     "facebook": "RepEmilyRandall",
-    "instagram": "repemilyrandall",
     "youtube": "CongresswomanEmilyRandall",
-    "youtube_id": "UCXN0DLTU3Xg2nQxw3rZqhvA",
-    "bluesky": "repemilyrandall.bsky.social"
-  },
-  "name": {
-    "first": "Emily",
-    "middle": "Elissa",
-    "last": "Randall",
-    "official_full": "Emily Randall"
-  },
-  "bio": {
-    "gender": "F",
-    "birthday": "1985-10-30"
-  },
-  "latest_term": {
-    "type": "rep",
-    "start": "2025-01-03",
-    "end": "2027-01-03",
-    "state": "WA",
-    "district": 6,
-    "party": "Democrat",
-    "address": "1531 Longworth House Office Building Washington DC 20515-4706",
-    "office": "1531 Longworth House Office Building",
-    "phone": "202-225-5916",
-    "url": "https://randall.house.gov"
+    "instagram": "repemilyrandall"
   }
 }

@@ -1,112 +1,80 @@
 /**
- * Grouping a member's votes into the bills they voted on.
+ * Grouping a member's votes into the bills they voted on, from real
+ * `vfu votes-sync` output (`scripts/fixtures/votes`).
  */
 import { describe, it } from 'node:test';
 import { strict as assert } from 'node:assert';
-import { bioguideIdsWithCasts, groupMemberBills, memberVotesOnBill, type MemberVoteEntry } from './memberRecord.js';
+import * as path from 'node:path';
+import { fileURLToPath } from 'node:url';
+import type { RollCallVoteFile } from '@votedforus/votes/types';
+import { groupMemberBills, memberVoteEntries, type MemberVoteEntry } from './memberRecord.js';
+import { castsOf, readVotesData } from './votesData.js';
+
+const FIXTURES = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..', '..', 'scripts', 'fixtures', 'votes');
+const data = readVotesData(FIXTURES);
 
 const entry = (over: Partial<MemberVoteEntry> = {}): MemberVoteEntry => ({
-  bioguideId: 'R000579',
-  voteId: '119-HR-2616-184',
-  vote: 'Yea',
-  billId: '119-HR-2616',
-  billType: 'HR',
-  billNumber: '2616',
-  congress: 119,
-  billTitle: 'Employee Rights Act of 2025',
-  actionDate: '2026-05-20',
+  voteId: '119-h-2-123',
+  billId: '119-hres-1175',
+  identifier: 'H. Res. 1175',
+  billTitle: 'Providing for consideration',
+  date: '2026-04-17',
+  cast: 'Yea',
+  kind: 'roll-call',
   ...over,
+});
+
+describe('memberVoteEntries', () => {
+  it('lists a senator\'s casts oldest first, a consent vote as Yea', () => {
+    const vote = data.voteById.get('119-s-2-251') as RollCallVoteFile;
+    // Seated for both: not every senator on the 2026 roll was seated in October 2025.
+    const consent = new Set(castsOf(data, data.voteById.get('119-s-20251008-s254-uc')!).map(([id]) => id));
+    const senator = vote.positions.Nay.find(id => consent.has(id))!;
+    const entries = memberVoteEntries(data, senator);
+    assert.deepEqual(entries.map(e => [e.voteId, e.billId, e.cast, e.kind]), [
+      ['119-s-20251008-s254-uc', '119-s-254', 'Yea', 'unanimous-consent'],
+      ['119-s-2-251', '119-sjres-197', 'Nay', 'roll-call'],
+    ]);
+    assert.equal(entries[1].identifier, 'S.J. Res. 197');
+    assert.ok(entries[1].billTitle);
+  });
+
+  it('never shows a senator a House roll', () => {
+    const vote = data.voteById.get('119-s-2-251') as RollCallVoteFile;
+    assert.ok(memberVoteEntries(data, vote.positions.Yea[0]).every(e => !e.voteId.startsWith('119-h-')));
+  });
+
+  it('is empty for a member with no casts', () => {
+    assert.deepEqual(memberVoteEntries(data, 'X000000'), []);
+  });
 });
 
 describe('groupMemberBills', () => {
   it('counts every vote the member cast on a bill', () => {
-    const bills = groupMemberBills([
-      entry(),
-      entry({ voteId: '119-HR-2616-2', actionDate: '2026-01-10', vote: 'Nay' }),
-    ]);
+    const bills = groupMemberBills([entry(), entry({ voteId: '119-h-2-124' })]);
     assert.equal(bills.length, 1);
     assert.equal(bills[0].votes, 2);
   });
 
-  it('dates a bill by their most recent vote, and tags it with that cast', () => {
+  it('dates a bill by their most recent vote, and tags it with that cast and its kind', () => {
     const bills = groupMemberBills([
-      entry({ voteId: '119-HR-2616-2', actionDate: '2026-01-10', vote: 'Nay' }),
-      entry({ actionDate: '2026-05-20', vote: 'Yea' }),
+      entry({ cast: 'Nay' }),
+      entry({ voteId: '119-h-20260501-hr1-vv', date: '2026-05-01', cast: 'Yea', kind: 'voice' }),
     ]);
-    assert.equal(bills[0].date, '2026-05-20');
+    assert.equal(bills[0].date, '2026-05-01');
     assert.equal(bills[0].cast, 'Yea');
+    assert.equal(bills[0].kind, 'voice');
   });
 
   it('orders the bills newest first', () => {
     const bills = groupMemberBills([
-      entry({ billId: '119-HR-1', billNumber: '1', actionDate: '2025-07-04' }),
-      entry({ billId: '119-S-5', billType: 'S', billNumber: '5', actionDate: '2026-08-20' }),
-      entry({ billId: '119-HR-9', billNumber: '9', actionDate: '2026-02-01' }),
+      entry({ billId: '119-hr-1', date: '2026-01-01' }),
+      entry({ billId: '119-hr-2', date: '2026-03-01' }),
     ]);
-    assert.deepEqual(bills.map((b) => b.billId), ['119-S-5', '119-HR-9', '119-HR-1']);
-  });
-
-  it('carries the stored cast through untouched — the tag is a display concern', () => {
-    const bills = groupMemberBills([entry({ vote: 'UC' })]);
-    assert.equal(bills[0].cast, 'UC');
+    assert.deepEqual(bills.map(b => b.billId), ['119-hr-2', '119-hr-1']);
   });
 
   it('is empty for a member with no votes', () => {
     assert.deepEqual(groupMemberBills([]), []);
-  });
-});
-
-describe('memberVotesOnBill', () => {
-  const houseRoll = { id: 'v1', billId: '119-HR-1', chamber: 'House', actionDate: '2026-01-02', votes: { R000579: 'Yea' } };
-  const senateRoll = { id: 'v2', billId: '119-HR-1', chamber: 'Senate', actionDate: '2026-03-04', votes: { S001188: 'Nay' } };
-  const otherBill = { id: 'v3', billId: '119-S-5', chamber: 'Senate', actionDate: '2026-04-04', votes: { S001188: 'Yea' } };
-
-  it('keeps only the votes this member cast on', () => {
-    assert.deepEqual(memberVotesOnBill([houseRoll, senateRoll], 'R000579', '119-HR-1').map((v) => v.id), ['v1']);
-  });
-
-  it('never shows a senator a House roll — their casts are the chamber filter', () => {
-    assert.deepEqual(memberVotesOnBill([houseRoll, senateRoll], 'S001188', '119-HR-1').map((v) => v.id), ['v2']);
-  });
-
-  it('keeps both chambers for a member who served in both', () => {
-    const switcher = 'B001299';
-    const votes = [
-      { ...houseRoll, votes: { [switcher]: 'Yea' } },
-      { ...senateRoll, votes: { [switcher]: 'Nay' } },
-    ];
-    assert.equal(memberVotesOnBill(votes, switcher, '119-HR-1').length, 2);
-  });
-
-  it('stays on the bill it was asked about, newest first', () => {
-    const votes = memberVotesOnBill([otherBill, senateRoll], 'S001188', '119-HR-1');
-    assert.deepEqual(votes.map((v) => v.id), ['v2']);
-    const all = memberVotesOnBill([senateRoll, { ...senateRoll, id: 'v4', actionDate: '2026-09-09' }], 'S001188', '119-HR-1');
-    assert.deepEqual(all.map((v) => v.id), ['v4', 'v2']);
-  });
-
-  it('keeps a member who only appears on membersAtAction', () => {
-    const consent = {
-      id: 'v-uc',
-      billId: '119-HR-1',
-      chamber: 'Senate',
-      actionDate: '2026-03-04',
-      recordType: 'unanimous-consent',
-      votes: {},
-      membersAtAction: ['S001188'],
-    };
-    assert.deepEqual(memberVotesOnBill([houseRoll, consent], 'S001188', '119-HR-1').map((v) => v.id), ['v-uc']);
-  });
-});
-
-describe('bioguideIdsWithCasts', () => {
-  it('uniques ids and drops blanks', () => {
-    const ids = bioguideIdsWithCasts([
-      { bioguideId: 'A000001' },
-      { bioguideId: 'A000001' },
-      { bioguideId: 'B000001' },
-      { bioguideId: '' },
-    ]);
-    assert.deepEqual([...ids].sort(), ['A000001', 'B000001']);
   });
 });

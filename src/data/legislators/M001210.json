@@ -1,127 +1,51 @@
 {
-  "addressInformation": {
-    "city": "Washington",
-    "district": "DC",
-    "officeAddress": "407 Cannon House Office Building",
-    "phoneNumber": "(202) 225-3415",
-    "zipCode": 20515
-  },
-  "bioguideId": "M001210",
-  "birthYear": "1963",
-  "cosponsoredLegislation": {
-    "count": 819,
-    "url": "https://api.congress.gov/v3/member/M001210/cosponsored-legislation"
-  },
-  "currentMember": true,
-  "depiction": {
-    "attribution": "Image courtesy of the Member",
-    "imageUrl": "/images/legislators/M001210.jpg"
-  },
-  "directOrderName": "Gregory F. Murphy",
-  "district": 3,
-  "firstName": "Gregory",
-  "honorificName": "Mr.",
-  "invertedOrderName": "Murphy, Gregory F.",
+  "bioguide": "M001210",
+  "displayName": "Gregory F. Murphy",
   "lastName": "Murphy",
-  "middleName": "F.",
-  "officialWebsiteUrl": "https://murphy.house.gov",
+  "sortName": "murphy gregory francis",
+  "knownAs": [],
+  "chamber": "house",
+  "state": "NC",
+  "party": "R",
   "partyHistory": [
     {
-      "partyAbbreviation": "R",
-      "partyName": "Republican",
-      "startYear": 2019
+      "party": "R",
+      "start": "2019-09-17"
     }
   ],
-  "previousNames": [
-    {
-      "directOrderName": "Gregory Murphy",
-      "endDate": "2023-01-11T17:52:00Z",
-      "firstName": "Gregory",
-      "honorificName": "Mr.",
-      "invertedOrderName": "Murphy, Gregory",
-      "lastName": "Murphy",
-      "startDate": "2019-09-17T00:00:00Z"
-    },
-    {
-      "directOrderName": "Gregory F. Murphy",
-      "endDate": "2024-06-03T03:59:59Z",
-      "firstName": "Gregory",
-      "invertedOrderName": "Murphy, Gregory F.",
-      "lastName": "Murphy",
-      "middleName": "F.",
-      "startDate": "2023-01-11T17:52:00Z"
-    },
-    {
-      "directOrderName": "Gregory F. Murphy",
-      "endDate": "2025-04-28T13:04:20Z",
-      "firstName": "Gregory",
-      "invertedOrderName": "Murphy, Gregory F.",
-      "lastName": "Murphy",
-      "middleName": "F.",
-      "startDate": "2024-06-03T04:00:00Z"
-    },
-    {
-      "directOrderName": "Gregory F. Murphy",
-      "firstName": "Gregory",
-      "honorificName": "Mr.",
-      "invertedOrderName": "Murphy, Gregory F.",
-      "lastName": "Murphy",
-      "middleName": "F.",
-      "startDate": "2025-04-28T13:04:21Z"
-    }
-  ],
-  "sponsoredLegislation": {
-    "count": 118,
-    "url": "https://api.congress.gov/v3/member/M001210/sponsored-legislation"
+  "current": true,
+  "portrait": {
+    "file": "portraits/M001210.jpg",
+    "sourceUrl": "https://www.congress.gov/img/member/m001210_200.jpg",
+    "attribution": "Image courtesy of the Member"
   },
-  "state": "North Carolina",
-  "terms": [
+  "sources": [
     {
-      "chamber": "House of Representatives",
-      "congress": 116,
-      "district": 3,
-      "endYear": 2021,
-      "memberType": "Representative",
-      "startYear": 2019,
-      "stateCode": "NC",
-      "stateName": "North Carolina"
+      "url": "https://raw.githubusercontent.com/unitedstates/congress-legislators/main/legislators-historical.yaml",
+      "retrieved": "2026-12-14T02:22:17.006Z",
+      "sha256": "1f0363d15fe61482002cc34bfeec629d5bfda6e1cf51ed911b0dfeeb2e6e7170"
     },
     {
-      "chamber": "House of Representatives",
-      "congress": 117,
-      "district": 3,
-      "endYear": 2023,
-      "memberType": "Representative",
-      "startYear": 2021,
-      "stateCode": "NC",
-      "stateName": "North Carolina"
+      "url": "https://raw.githubusercontent.com/unitedstates/congress-legislators/main/legislators-current.yaml",
+      "retrieved": "2026-12-14T02:22:16.533Z",
+      "sha256": "1758d2f9070b812a31430b92f5bf7f1f4ee67781a9200a65332af40cfebfc06e"
     },
     {
-      "chamber": "House of Representatives",
-      "congress": 118,
-      "district": 3,
-      "endYear": 2025,
-      "memberType": "Representative",
-      "startYear": 2023,
-      "stateCode": "NC",
-      "stateName": "North Carolina"
+      "url": "https://raw.githubusercontent.com/unitedstates/congress-legislators/main/legislators-social-media.yaml",
+      "retrieved": "2026-12-14T02:22:16.496Z",
+      "sha256": "b469a0f3641099f473f08c2c505aa2dc7307fa16064924893c56cc10c4829bb6"
     },
     {
-      "chamber": "House of Representatives",
-      "congress": 119,
-      "district": 3,
-      "memberType": "Representative",
-      "startYear": 2025,
-      "stateCode": "NC",
-      "stateName": "North Carolina"
+      "url": "https://api.congress.gov/v3/member/M001210?format=json",
+      "retrieved": "2026-12-13T15:33:30.955Z",
+      "sha256": "215a2aa8498210c20b6d6b50be0f2cb43244a14de09f145b02e8afb631086d69"
     }
   ],
-  "updateDate": "2025-09-24T07:40:16Z",
-  "id": {
-    "bioguide": "M001210",
-    "fec": [
-      "H0NC03172"
-    ],
+  "firstName": "Gregory",
+  "district": 3,
+  "officialWebsiteUrl": "https://murphy.house.gov",
+  "ids": {
+    "fec": "H0NC03172",
     "govtrack": 412845,
     "opensecrets": "N00044027",
     "wikipedia": "Greg Murphy (politician)",
@@ -130,32 +54,11 @@
     "icpsr": 21987,
     "google_entity_id": "kg:/g/11clyw935r",
     "votesmart": 166135,
-    "pictorial": 13132,
+    "pictorial": 13132
+  },
+  "social": {
     "twitter": "RepGregMurphy",
     "facebook": "RepGregMurphy",
-    "twitter_id": 1173978070535024600,
     "instagram": "repgregmurphy"
-  },
-  "name": {
-    "first": "Gregory",
-    "middle": "Francis",
-    "last": "Murphy",
-    "official_full": "Gregory F. Murphy"
-  },
-  "bio": {
-    "gender": "M",
-    "birthday": "1963-03-05"
-  },
-  "latest_term": {
-    "type": "rep",
-    "start": "2025-01-03",
-    "end": "2027-01-03",
-    "state": "NC",
-    "district": 3,
-    "party": "Republican",
-    "url": "https://murphy.house.gov",
-    "address": "407 Cannon House Office Building Washington DC 20515-3303",
-    "office": "407 Cannon House Office Building",
-    "phone": "202-225-3415"
   }
 }

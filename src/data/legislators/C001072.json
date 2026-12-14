@@ -1,180 +1,70 @@
 {
-  "addressInformation": {
-    "city": "Washington",
-    "district": "DC",
-    "officeAddress": "2135 Rayburn House Office Building",
-    "phoneNumber": "(202) 225-4011",
-    "zipCode": 20515
-  },
-  "bioguideId": "C001072",
-  "birthYear": "1974",
-  "cosponsoredLegislation": {
-    "count": 6164,
-    "url": "https://api.congress.gov/v3/member/C001072/cosponsored-legislation"
-  },
-  "currentMember": true,
-  "depiction": {
-    "attribution": "Image courtesy of the Member",
-    "imageUrl": "/images/legislators/C001072.jpg"
-  },
-  "directOrderName": "André Carson",
-  "district": 7,
-  "firstName": "André",
-  "honorificName": "Mr.",
-  "invertedOrderName": "Carson, André",
+  "bioguide": "C001072",
+  "displayName": "André Carson",
   "lastName": "Carson",
-  "officialWebsiteUrl": "https://carson.house.gov/",
+  "sortName": "carson andre",
+  "knownAs": [],
+  "chamber": "house",
+  "state": "IN",
+  "party": "D",
   "partyHistory": [
     {
-      "partyAbbreviation": "D",
-      "partyName": "Democratic",
-      "startYear": 2008
-    }
-  ],
-  "previousNames": [
-    {
-      "directOrderName": "André Carson",
-      "endDate": "2024-02-27T13:20:51Z",
-      "firstName": "André",
-      "honorificName": "Mr.",
-      "invertedOrderName": "Carson, André",
-      "lastName": "Carson",
-      "startDate": "2008-03-11T00:00:00Z"
+      "party": "D",
+      "start": "2008-03-13",
+      "end": "2009-01-03"
     },
     {
-      "directOrderName": "André Carson",
-      "endDate": "2024-06-03T03:59:59Z",
-      "firstName": "André",
-      "honorificName": "Mr.",
-      "invertedOrderName": "Carson, André",
-      "lastName": "Carson",
-      "startDate": "2024-02-27T13:20:52Z"
+      "party": "D",
+      "start": "2009-01-06",
+      "end": "2011-01-03"
     },
     {
-      "directOrderName": "André Carson",
-      "firstName": "André",
-      "honorificName": "Mr.",
-      "invertedOrderName": "Carson, André",
-      "lastName": "Carson",
-      "startDate": "2024-06-03T04:00:00Z"
+      "party": "D",
+      "start": "2011-01-05",
+      "end": "2015-01-03"
+    },
+    {
+      "party": "D",
+      "start": "2015-01-06"
     }
   ],
-  "sponsoredLegislation": {
-    "count": 170,
-    "url": "https://api.congress.gov/v3/member/C001072/sponsored-legislation"
+  "current": true,
+  "portrait": {
+    "file": "portraits/C001072.jpg",
+    "sourceUrl": "https://www.congress.gov/img/member/c001072_200.jpg",
+    "attribution": "Image courtesy of the Member"
   },
-  "state": "Indiana",
-  "terms": [
+  "sources": [
     {
-      "chamber": "House of Representatives",
-      "congress": 110,
-      "district": 7,
-      "endYear": 2009,
-      "memberType": "Representative",
-      "startYear": 2008,
-      "stateCode": "IN",
-      "stateName": "Indiana"
+      "url": "https://raw.githubusercontent.com/unitedstates/congress-legislators/main/legislators-historical.yaml",
+      "retrieved": "2026-12-14T02:22:17.006Z",
+      "sha256": "1f0363d15fe61482002cc34bfeec629d5bfda6e1cf51ed911b0dfeeb2e6e7170"
     },
     {
-      "chamber": "House of Representatives",
-      "congress": 111,
-      "district": 7,
-      "endYear": 2011,
-      "memberType": "Representative",
-      "startYear": 2009,
-      "stateCode": "IN",
-      "stateName": "Indiana"
+      "url": "https://raw.githubusercontent.com/unitedstates/congress-legislators/main/legislators-current.yaml",
+      "retrieved": "2026-12-14T02:22:16.533Z",
+      "sha256": "1758d2f9070b812a31430b92f5bf7f1f4ee67781a9200a65332af40cfebfc06e"
     },
     {
-      "chamber": "House of Representatives",
-      "congress": 112,
-      "district": 7,
-      "endYear": 2013,
-      "memberType": "Representative",
-      "startYear": 2011,
-      "stateCode": "IN",
-      "stateName": "Indiana"
+      "url": "https://raw.githubusercontent.com/unitedstates/congress-legislators/main/legislators-social-media.yaml",
+      "retrieved": "2026-12-14T02:22:16.496Z",
+      "sha256": "b469a0f3641099f473f08c2c505aa2dc7307fa16064924893c56cc10c4829bb6"
     },
     {
-      "chamber": "House of Representatives",
-      "congress": 113,
-      "district": 7,
-      "endYear": 2015,
-      "memberType": "Representative",
-      "startYear": 2013,
-      "stateCode": "IN",
-      "stateName": "Indiana"
-    },
-    {
-      "chamber": "House of Representatives",
-      "congress": 114,
-      "district": 7,
-      "endYear": 2017,
-      "memberType": "Representative",
-      "startYear": 2015,
-      "stateCode": "IN",
-      "stateName": "Indiana"
-    },
-    {
-      "chamber": "House of Representatives",
-      "congress": 115,
-      "district": 7,
-      "endYear": 2019,
-      "memberType": "Representative",
-      "startYear": 2017,
-      "stateCode": "IN",
-      "stateName": "Indiana"
-    },
-    {
-      "chamber": "House of Representatives",
-      "congress": 116,
-      "district": 7,
-      "endYear": 2021,
-      "memberType": "Representative",
-      "startYear": 2019,
-      "stateCode": "IN",
-      "stateName": "Indiana"
-    },
-    {
-      "chamber": "House of Representatives",
-      "congress": 117,
-      "district": 7,
-      "endYear": 2023,
-      "memberType": "Representative",
-      "startYear": 2021,
-      "stateCode": "IN",
-      "stateName": "Indiana"
-    },
-    {
-      "chamber": "House of Representatives",
-      "congress": 118,
-      "district": 7,
-      "endYear": 2025,
-      "memberType": "Representative",
-      "startYear": 2023,
-      "stateCode": "IN",
-      "stateName": "Indiana"
-    },
-    {
-      "chamber": "House of Representatives",
-      "congress": 119,
-      "district": 7,
-      "memberType": "Representative",
-      "startYear": 2025,
-      "stateCode": "IN",
-      "stateName": "Indiana"
+      "url": "https://api.congress.gov/v3/member/C001072?format=json",
+      "retrieved": "2026-12-13T15:29:53.957Z",
+      "sha256": "8b20949c0ac0c0a619b315670f9ad36f218cc6f61cca0328b662410cf8e471a7"
     }
   ],
-  "updateDate": "2025-09-24T07:40:13Z",
-  "id": {
-    "bioguide": "C001072",
+  "firstName": "André",
+  "district": 7,
+  "officialWebsiteUrl": "https://carson.house.gov/",
+  "ids": {
     "thomas": "01889",
     "govtrack": 412258,
     "opensecrets": "N00029513",
     "votesmart": 84917,
-    "fec": [
-      "H8IN07184"
-    ],
+    "fec": "H8IN07184",
     "cspan": 1027364,
     "wikipedia": "André Carson",
     "house_history": 11806,
@@ -183,35 +73,12 @@
     "icpsr": 20757,
     "wikidata": "Q517649",
     "google_entity_id": "kg:/m/03qcvz1",
-    "pictorial": 13056,
+    "pictorial": 13056
+  },
+  "social": {
     "twitter": "RepAndreCarson",
     "facebook": "CongressmanAndreCarson",
     "youtube": "repandrecarson",
-    "youtube_id": "UCprUnnEgM2VUGmAKSaZXCSw",
-    "twitter_id": 199325935,
-    "instagram": "repandrecarson",
-    "bluesky": "carson.house.gov"
-  },
-  "name": {
-    "first": "André",
-    "last": "Carson",
-    "official_full": "André Carson"
-  },
-  "bio": {
-    "birthday": "1974-10-16",
-    "gender": "M"
-  },
-  "latest_term": {
-    "type": "rep",
-    "start": "2025-01-03",
-    "end": "2027-01-03",
-    "state": "IN",
-    "district": 7,
-    "party": "Democrat",
-    "url": "https://carson.house.gov",
-    "rss_url": "http://carson.house.gov/index.php?option=com_bca-rss-syndicator&amp;feed_id=1",
-    "address": "2135 Rayburn House Office Building Washington DC 20515-1407",
-    "office": "2135 Rayburn House Office Building",
-    "phone": "202-225-4011"
+    "instagram": "repandrecarson"
   }
 }

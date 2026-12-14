@@ -1,171 +1,70 @@
 {
-  "addressInformation": {
-    "city": "Washington",
-    "district": "DC",
-    "officeAddress": "2056 Rayburn House Office Building",
-    "phoneNumber": "(202) 225-2676",
-    "zipCode": 20515
-  },
-  "bioguideId": "J000289",
-  "birthYear": "1964",
-  "cosponsoredLegislation": {
-    "count": 1317,
-    "url": "https://api.congress.gov/v3/member/J000289/cosponsored-legislation"
-  },
-  "currentMember": true,
-  "depiction": {
-    "attribution": "Image courtesy of the Member",
-    "imageUrl": "/images/legislators/J000289.jpg"
-  },
-  "directOrderName": "Jim Jordan",
-  "district": 4,
-  "firstName": "Jim",
-  "honorificName": "Mr.",
-  "invertedOrderName": "Jordan, Jim",
+  "bioguide": "J000289",
+  "displayName": "Jim Jordan",
   "lastName": "Jordan",
-  "officialWebsiteUrl": "https://jordan.house.gov/",
+  "sortName": "jordan jim",
+  "knownAs": [],
+  "chamber": "house",
+  "state": "OH",
+  "party": "R",
   "partyHistory": [
     {
-      "partyAbbreviation": "R",
-      "partyName": "Republican",
-      "startYear": 2007
-    }
-  ],
-  "previousNames": [
-    {
-      "directOrderName": "Jim Jordan",
-      "endDate": "2024-06-03T03:59:59Z",
-      "firstName": "Jim",
-      "honorificName": "Mr.",
-      "invertedOrderName": "Jordan, Jim",
-      "lastName": "Jordan",
-      "startDate": "2007-01-03T05:00:00Z"
+      "party": "R",
+      "start": "2007-01-04",
+      "end": "2009-01-03"
     },
     {
-      "directOrderName": "Jim Jordan",
-      "firstName": "Jim",
-      "honorificName": "Mr.",
-      "invertedOrderName": "Jordan, Jim",
-      "lastName": "Jordan",
-      "startDate": "2024-06-03T04:00:00Z"
+      "party": "R",
+      "start": "2009-01-06",
+      "end": "2011-01-03"
+    },
+    {
+      "party": "R",
+      "start": "2011-01-05",
+      "end": "2015-01-03"
+    },
+    {
+      "party": "R",
+      "start": "2015-01-06"
     }
   ],
-  "sponsoredLegislation": {
-    "count": 55,
-    "url": "https://api.congress.gov/v3/member/J000289/sponsored-legislation"
+  "current": true,
+  "portrait": {
+    "file": "portraits/J000289.jpg",
+    "sourceUrl": "https://www.congress.gov/img/member/j000289_200.jpg",
+    "attribution": "Image courtesy of the Member"
   },
-  "state": "Ohio",
-  "terms": [
+  "sources": [
     {
-      "chamber": "House of Representatives",
-      "congress": 110,
-      "district": 4,
-      "endYear": 2009,
-      "memberType": "Representative",
-      "startYear": 2007,
-      "stateCode": "OH",
-      "stateName": "Ohio"
+      "url": "https://raw.githubusercontent.com/unitedstates/congress-legislators/main/legislators-historical.yaml",
+      "retrieved": "2026-12-14T02:22:17.006Z",
+      "sha256": "1f0363d15fe61482002cc34bfeec629d5bfda6e1cf51ed911b0dfeeb2e6e7170"
     },
     {
-      "chamber": "House of Representatives",
-      "congress": 111,
-      "district": 4,
-      "endYear": 2011,
-      "memberType": "Representative",
-      "startYear": 2009,
-      "stateCode": "OH",
-      "stateName": "Ohio"
+      "url": "https://raw.githubusercontent.com/unitedstates/congress-legislators/main/legislators-current.yaml",
+      "retrieved": "2026-12-14T02:22:16.533Z",
+      "sha256": "1758d2f9070b812a31430b92f5bf7f1f4ee67781a9200a65332af40cfebfc06e"
     },
     {
-      "chamber": "House of Representatives",
-      "congress": 112,
-      "district": 4,
-      "endYear": 2013,
-      "memberType": "Representative",
-      "startYear": 2011,
-      "stateCode": "OH",
-      "stateName": "Ohio"
+      "url": "https://raw.githubusercontent.com/unitedstates/congress-legislators/main/legislators-social-media.yaml",
+      "retrieved": "2026-12-14T02:22:16.496Z",
+      "sha256": "b469a0f3641099f473f08c2c505aa2dc7307fa16064924893c56cc10c4829bb6"
     },
     {
-      "chamber": "House of Representatives",
-      "congress": 113,
-      "district": 4,
-      "endYear": 2015,
-      "memberType": "Representative",
-      "startYear": 2013,
-      "stateCode": "OH",
-      "stateName": "Ohio"
-    },
-    {
-      "chamber": "House of Representatives",
-      "congress": 114,
-      "district": 4,
-      "endYear": 2017,
-      "memberType": "Representative",
-      "startYear": 2015,
-      "stateCode": "OH",
-      "stateName": "Ohio"
-    },
-    {
-      "chamber": "House of Representatives",
-      "congress": 115,
-      "district": 4,
-      "endYear": 2019,
-      "memberType": "Representative",
-      "startYear": 2017,
-      "stateCode": "OH",
-      "stateName": "Ohio"
-    },
-    {
-      "chamber": "House of Representatives",
-      "congress": 116,
-      "district": 4,
-      "endYear": 2021,
-      "memberType": "Representative",
-      "startYear": 2019,
-      "stateCode": "OH",
-      "stateName": "Ohio"
-    },
-    {
-      "chamber": "House of Representatives",
-      "congress": 117,
-      "district": 4,
-      "endYear": 2023,
-      "memberType": "Representative",
-      "startYear": 2021,
-      "stateCode": "OH",
-      "stateName": "Ohio"
-    },
-    {
-      "chamber": "House of Representatives",
-      "congress": 118,
-      "district": 4,
-      "endYear": 2025,
-      "memberType": "Representative",
-      "startYear": 2023,
-      "stateCode": "OH",
-      "stateName": "Ohio"
-    },
-    {
-      "chamber": "House of Representatives",
-      "congress": 119,
-      "district": 4,
-      "memberType": "Representative",
-      "startYear": 2025,
-      "stateCode": "OH",
-      "stateName": "Ohio"
+      "url": "https://api.congress.gov/v3/member/J000289?format=json",
+      "retrieved": "2026-12-13T15:32:18.072Z",
+      "sha256": "382a016691df373ffe4eabeda3d314f2d589184c8199951720dce65a7c4671ca"
     }
   ],
-  "updateDate": "2025-09-24T07:40:13Z",
-  "id": {
-    "bioguide": "J000289",
+  "firstName": "Jim",
+  "district": 4,
+  "officialWebsiteUrl": "https://jordan.house.gov/",
+  "ids": {
     "thomas": "01868",
     "govtrack": 412226,
     "opensecrets": "N00027894",
     "votesmart": 8158,
-    "fec": [
-      "H6OH04082"
-    ],
+    "fec": "H6OH04082",
     "cspan": 1022879,
     "wikipedia": "Jim Jordan",
     "house_history": 16067,
@@ -174,34 +73,11 @@
     "icpsr": 20738,
     "wikidata": "Q186215",
     "google_entity_id": "kg:/m/04l4x5",
-    "pictorial": 13198,
+    "pictorial": 13198
+  },
+  "social": {
     "twitter": "Jim_Jordan",
     "facebook": "repjimjordan",
-    "youtube": "RepJimJordan",
-    "youtube_id": "UCPFBhS00ivPV585GlnNlyqA",
-    "twitter_id": 18166778,
-    "flickr": "repjimjordan"
-  },
-  "name": {
-    "first": "Jim",
-    "last": "Jordan",
-    "official_full": "Jim Jordan"
-  },
-  "bio": {
-    "gender": "M",
-    "birthday": "1964-02-17"
-  },
-  "latest_term": {
-    "type": "rep",
-    "start": "2025-01-03",
-    "end": "2027-01-03",
-    "state": "OH",
-    "district": 4,
-    "party": "Republican",
-    "url": "https://jordan.house.gov",
-    "rss_url": "http://jordan.house.gov/news/rss.aspx",
-    "address": "2056 Rayburn House Office Building Washington DC 20515-3504",
-    "office": "2056 Rayburn House Office Building",
-    "phone": "202-225-2676"
+    "youtube": "RepJimJordan"
   }
 }

@@ -1,142 +1,61 @@
 {
-  "addressInformation": {
-    "city": "Washington",
-    "district": "DC",
-    "officeAddress": "343 Cannon House Office Building",
-    "phoneNumber": "(202) 225-4806",
-    "zipCode": 20515
-  },
-  "bioguideId": "F000474",
-  "birthYear": "1975",
-  "cosponsoredLegislation": {
-    "count": 403,
-    "url": "https://api.congress.gov/v3/member/F000474/cosponsored-legislation"
-  },
-  "currentMember": true,
-  "depiction": {
-    "attribution": "Image courtesy of the Member",
-    "imageUrl": "/images/legislators/F000474.jpg"
-  },
-  "directOrderName": "Mike Flood",
-  "district": 1,
-  "firstName": "Mike",
-  "honorificName": "Mr.",
-  "invertedOrderName": "Flood, Mike",
+  "bioguide": "F000474",
+  "displayName": "Mike Flood",
   "lastName": "Flood",
-  "officialWebsiteUrl": "https://flood.house.gov/",
+  "sortName": "flood mike",
+  "knownAs": [],
+  "chamber": "house",
+  "state": "NE",
+  "party": "R",
   "partyHistory": [
     {
-      "partyAbbreviation": "R",
-      "partyName": "Republican",
-      "startYear": 2022
+      "party": "R",
+      "start": "2022-07-12"
     }
   ],
-  "previousNames": [
-    {
-      "directOrderName": "Mike Flood",
-      "endDate": "2024-06-03T03:59:59Z",
-      "firstName": "Mike",
-      "honorificName": "Mr.",
-      "invertedOrderName": "Flood, Mike",
-      "lastName": "Flood",
-      "startDate": "2024-02-27T13:20:55Z"
-    },
-    {
-      "directOrderName": "Mike Flood",
-      "endDate": "2023-06-01T03:59:59Z",
-      "firstName": "Mike",
-      "invertedOrderName": "Flood, Mike",
-      "lastName": "Flood",
-      "startDate": "2022-07-12T04:00:00Z"
-    },
-    {
-      "directOrderName": "Mike Flood",
-      "endDate": "2024-02-27T13:20:54Z",
-      "firstName": "Mike",
-      "invertedOrderName": "Flood, Mike",
-      "lastName": "Flood",
-      "startDate": "2023-06-01T04:00:00Z"
-    },
-    {
-      "directOrderName": "Mike Flood",
-      "firstName": "Mike",
-      "honorificName": "Mr.",
-      "invertedOrderName": "Flood, Mike",
-      "lastName": "Flood",
-      "startDate": "2024-06-03T04:00:00Z"
-    }
-  ],
-  "sponsoredLegislation": {
-    "count": 44,
-    "url": "https://api.congress.gov/v3/member/F000474/sponsored-legislation"
+  "current": true,
+  "portrait": {
+    "file": "portraits/F000474.jpg",
+    "sourceUrl": "https://www.congress.gov/img/member/67b4de4a61bd80d04553b0a5_200.jpg",
+    "attribution": "Image courtesy of the Member"
   },
-  "state": "Nebraska",
-  "terms": [
+  "sources": [
     {
-      "chamber": "House of Representatives",
-      "congress": 117,
-      "district": 1,
-      "endYear": 2023,
-      "memberType": "Representative",
-      "startYear": 2022,
-      "stateCode": "NE",
-      "stateName": "Nebraska"
+      "url": "https://raw.githubusercontent.com/unitedstates/congress-legislators/main/legislators-historical.yaml",
+      "retrieved": "2026-12-14T02:22:17.006Z",
+      "sha256": "1f0363d15fe61482002cc34bfeec629d5bfda6e1cf51ed911b0dfeeb2e6e7170"
     },
     {
-      "chamber": "House of Representatives",
-      "congress": 118,
-      "district": 1,
-      "endYear": 2025,
-      "memberType": "Representative",
-      "startYear": 2023,
-      "stateCode": "NE",
-      "stateName": "Nebraska"
+      "url": "https://raw.githubusercontent.com/unitedstates/congress-legislators/main/legislators-current.yaml",
+      "retrieved": "2026-12-14T02:22:16.533Z",
+      "sha256": "1758d2f9070b812a31430b92f5bf7f1f4ee67781a9200a65332af40cfebfc06e"
     },
     {
-      "chamber": "House of Representatives",
-      "congress": 119,
-      "district": 1,
-      "memberType": "Representative",
-      "startYear": 2025,
-      "stateCode": "NE",
-      "stateName": "Nebraska"
+      "url": "https://raw.githubusercontent.com/unitedstates/congress-legislators/main/legislators-social-media.yaml",
+      "retrieved": "2026-12-14T02:22:16.496Z",
+      "sha256": "b469a0f3641099f473f08c2c505aa2dc7307fa16064924893c56cc10c4829bb6"
+    },
+    {
+      "url": "https://api.congress.gov/v3/member/F000474?format=json",
+      "retrieved": "2026-12-13T15:31:08.996Z",
+      "sha256": "00223b7564018b0802231e7e3f11db0d3608cb0fcf28c3ef53719fc29ec14c7b"
     }
   ],
-  "updateDate": "2025-09-24T07:40:17Z",
-  "id": {
-    "bioguide": "F000474",
-    "fec": [
-      "H2NE01118"
-    ],
+  "firstName": "Mike",
+  "district": 1,
+  "officialWebsiteUrl": "https://flood.house.gov/",
+  "ids": {
+    "fec": "H2NE01118",
     "govtrack": 456868,
     "opensecrets": "N00050145",
     "wikipedia": "Mike Flood (politician)",
     "wikidata": "Q6846855",
     "ballotpedia": "Mike Flood",
     "votesmart": 41983,
-    "pictorial": 13145,
+    "pictorial": 13145
+  },
+  "social": {
     "twitter": "USRepMikeFlood",
     "facebook": "Congressman-Mike-Flood-101986952582058"
-  },
-  "name": {
-    "first": "Mike",
-    "last": "Flood",
-    "official_full": "Mike Flood"
-  },
-  "bio": {
-    "gender": "M",
-    "birthday": "1975-02-23"
-  },
-  "latest_term": {
-    "type": "rep",
-    "start": "2025-01-03",
-    "end": "2027-01-03",
-    "state": "NE",
-    "district": 1,
-    "party": "Republican",
-    "url": "https://flood.house.gov",
-    "address": "343 Cannon House Office Building Washington DC 20515-2701",
-    "office": "343 Cannon House Office Building",
-    "phone": "202-225-4806"
   }
 }

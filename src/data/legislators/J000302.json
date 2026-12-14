@@ -1,116 +1,51 @@
 {
-  "addressInformation": {
-    "city": "Washington",
-    "district": "DC",
-    "officeAddress": "2102 Rayburn House Office Building",
-    "phoneNumber": "(202) 225-2431",
-    "zipCode": 20515
-  },
-  "bioguideId": "J000302",
-  "birthYear": "1957",
-  "cosponsoredLegislation": {
-    "count": 788,
-    "url": "https://api.congress.gov/v3/member/J000302/cosponsored-legislation"
-  },
-  "currentMember": true,
-  "depiction": {
-    "attribution": "Image courtesy of the Member",
-    "imageUrl": "/images/legislators/J000302.jpg"
-  },
-  "directOrderName": "John Joyce",
-  "district": 13,
-  "firstName": "John",
-  "honorificName": "Mr.",
-  "invertedOrderName": "Joyce, John",
+  "bioguide": "J000302",
+  "displayName": "John Joyce",
   "lastName": "Joyce",
-  "officialWebsiteUrl": "https://johnjoyce.house.gov/",
+  "sortName": "joyce john",
+  "knownAs": [],
+  "chamber": "house",
+  "state": "PA",
+  "party": "R",
   "partyHistory": [
     {
-      "partyAbbreviation": "R",
-      "partyName": "Republican",
-      "startYear": 2019
+      "party": "R",
+      "start": "2019-01-03"
     }
   ],
-  "previousNames": [
-    {
-      "directOrderName": "John Joyce",
-      "endDate": "2024-06-03T03:59:59Z",
-      "firstName": "John",
-      "honorificName": "Mr.",
-      "invertedOrderName": "Joyce, John",
-      "lastName": "Joyce",
-      "startDate": "2019-01-03T05:00:00Z"
-    },
-    {
-      "directOrderName": "John Joyce",
-      "endDate": "2025-01-17T04:59:59Z",
-      "firstName": "John",
-      "honorificName": "Mr.",
-      "invertedOrderName": "Joyce, John",
-      "lastName": "Joyce",
-      "startDate": "2024-06-03T04:00:00Z"
-    },
-    {
-      "directOrderName": "John Joyce",
-      "firstName": "John",
-      "honorificName": "Mr.",
-      "invertedOrderName": "Joyce, John",
-      "lastName": "Joyce",
-      "startDate": "2025-01-17T05:00:00Z"
-    }
-  ],
-  "sponsoredLegislation": {
-    "count": 60,
-    "url": "https://api.congress.gov/v3/member/J000302/sponsored-legislation"
+  "current": true,
+  "portrait": {
+    "file": "portraits/J000302.jpg",
+    "sourceUrl": "https://www.congress.gov/img/member/j000302_200.jpg",
+    "attribution": "Image courtesy of the Member"
   },
-  "state": "Pennsylvania",
-  "terms": [
+  "sources": [
     {
-      "chamber": "House of Representatives",
-      "congress": 116,
-      "district": 13,
-      "endYear": 2021,
-      "memberType": "Representative",
-      "startYear": 2019,
-      "stateCode": "PA",
-      "stateName": "Pennsylvania"
+      "url": "https://raw.githubusercontent.com/unitedstates/congress-legislators/main/legislators-historical.yaml",
+      "retrieved": "2026-12-14T02:22:17.006Z",
+      "sha256": "1f0363d15fe61482002cc34bfeec629d5bfda6e1cf51ed911b0dfeeb2e6e7170"
     },
     {
-      "chamber": "House of Representatives",
-      "congress": 117,
-      "district": 13,
-      "endYear": 2023,
-      "memberType": "Representative",
-      "startYear": 2021,
-      "stateCode": "PA",
-      "stateName": "Pennsylvania"
+      "url": "https://raw.githubusercontent.com/unitedstates/congress-legislators/main/legislators-current.yaml",
+      "retrieved": "2026-12-14T02:22:16.533Z",
+      "sha256": "1758d2f9070b812a31430b92f5bf7f1f4ee67781a9200a65332af40cfebfc06e"
     },
     {
-      "chamber": "House of Representatives",
-      "congress": 118,
-      "district": 13,
-      "endYear": 2025,
-      "memberType": "Representative",
-      "startYear": 2023,
-      "stateCode": "PA",
-      "stateName": "Pennsylvania"
+      "url": "https://raw.githubusercontent.com/unitedstates/congress-legislators/main/legislators-social-media.yaml",
+      "retrieved": "2026-12-14T02:22:16.496Z",
+      "sha256": "b469a0f3641099f473f08c2c505aa2dc7307fa16064924893c56cc10c4829bb6"
     },
     {
-      "chamber": "House of Representatives",
-      "congress": 119,
-      "district": 13,
-      "memberType": "Representative",
-      "startYear": 2025,
-      "stateCode": "PA",
-      "stateName": "Pennsylvania"
+      "url": "https://api.congress.gov/v3/member/J000302?format=json",
+      "retrieved": "2026-12-13T15:32:23.323Z",
+      "sha256": "4c6f3349924c39efc8763988d50f0a503d4ad8c3d155a040441bb9f7d85f15a6"
     }
   ],
-  "updateDate": "2025-09-24T07:40:16Z",
-  "id": {
-    "bioguide": "J000302",
-    "fec": [
-      "H8PA13125"
-    ],
+  "firstName": "John",
+  "district": 13,
+  "officialWebsiteUrl": "https://johnjoyce.house.gov/",
+  "ids": {
+    "fec": "H8PA13125",
     "govtrack": 412812,
     "wikipedia": "John Joyce (American politician)",
     "wikidata": "Q60428839",
@@ -119,29 +54,9 @@
     "google_entity_id": "kg:/g/11fgkqqf2l",
     "ballotpedia": "John Joyce (Pennsylvania)",
     "votesmart": 178911,
-    "pictorial": 13233,
-    "twitter": "RepJohnJoyce",
-    "twitter_id": 1082311988926124000
+    "pictorial": 13233
   },
-  "name": {
-    "first": "John",
-    "last": "Joyce",
-    "official_full": "John Joyce"
-  },
-  "bio": {
-    "gender": "M",
-    "birthday": "1957-02-08"
-  },
-  "latest_term": {
-    "type": "rep",
-    "start": "2025-01-03",
-    "end": "2027-01-03",
-    "state": "PA",
-    "district": 13,
-    "party": "Republican",
-    "url": "https://johnjoyce.house.gov",
-    "address": "2102 Rayburn House Office Building Washington DC 20515-3813",
-    "office": "2102 Rayburn House Office Building",
-    "phone": "202-225-2431"
+  "social": {
+    "twitter": "RepJohnJoyce"
   }
 }

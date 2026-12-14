@@ -7,7 +7,7 @@
  * `set:html`) and in the browser for every week after it and every search —
  * and two copies of a row would drift. Every value is escaped here.
  */
-import { memberVotePath, billPathForVote, votePath } from '../../utils/voteLinks.js';
+import { billPath, memberVotePath, votePath } from '../../utils/voteLinks.js';
 import type { BillRow } from '../../utils/finderMatch/index.js';
 import type { VoteListRow } from '../../utils/votesList.js';
 import {
@@ -60,7 +60,7 @@ export function renderDayHeading(day: string, count: number): string {
  * @param base - Deployment base
  */
 export function renderVoteRow(row: VoteListRow, bill: BillRow | undefined, base = '/'): string {
-  const href = votePath(row.i, base) ?? '#';
+  const href = votePath(row.i, base);
   const result = resultLabel(row.s);
   const final = finalLabel(row);
   const time = timeLabel(row.t);
@@ -110,7 +110,7 @@ export type PanelModel = {
 
 function memberChip(e: PanelEntry, model: PanelModel, showCast: boolean): string {
   const pinned = model.mine.members.includes(e.b);
-  const href = memberVotePath(model.row.i, e.b, model.base ?? '/');
+  const href = memberVotePath(e.b, model.row.b, model.row.i, model.base ?? '/');
   return `<span class="member-chip" data-member="${esc(e.b)}" data-s="${esc(e.s)}" data-cast="${esc(e.cast)}">` +
     `<button type="button" class="member-pin" data-pin="${esc(e.b)}" aria-pressed="${pinned}" ` +
       `aria-label="${pinned ? 'Unpin' : 'Pin'} ${esc(e.full)}">${pinned ? '★' : '☆'}</button>` +
@@ -198,8 +198,8 @@ function renderMine(model: PanelModel): string {
 export function renderPanel(model: PanelModel): string {
   const base = model.base ?? '/';
   const links = `<p class="panel-links">` +
-    `<a href="${esc(votePath(model.row.i, base) ?? '#')}">Full vote page</a>` +
-    `<a href="${esc(billPathForVote(model.row.i, base) ?? '#')}">Bill page</a>` +
+    `<a href="${esc(votePath(model.row.i, base))}">Full vote page</a>` +
+    `<a href="${esc(billPath(model.row.b, base))}">Bill page</a>` +
   `</p>`;
 
   if (model.row.k || !model.entries.length) {

@@ -1,102 +1,62 @@
 {
-  "addressInformation": {
-    "city": "Washington",
-    "district": "DC",
-    "officeAddress": "1203 Longworth House Office Building",
-    "phoneNumber": "(202) 225-2435",
-    "zipCode": 20515
-  },
-  "bioguideId": "G000606",
-  "birthYear": "1970",
-  "cosponsoredLegislation": {
-    "count": 153,
-    "url": "https://api.congress.gov/v3/member/G000606/cosponsored-legislation"
-  },
-  "currentMember": true,
-  "depiction": {
-    "attribution": "Image courtesy of the Member",
-    "imageUrl": "/images/legislators/G000606.jpg"
-  },
-  "directOrderName": "Adelita S. Grijalva",
-  "district": 7,
-  "firstName": "Adelita",
-  "honorificName": "Mrs.",
-  "invertedOrderName": "Grijalva, Adelita S.",
+  "bioguide": "G000606",
+  "displayName": "Adelita S. Grijalva",
   "lastName": "Grijalva",
-  "middleName": "S.",
-  "officialWebsiteUrl": "https://grijalva.house.gov/",
+  "sortName": "grijalva adelita s",
+  "knownAs": [],
+  "chamber": "house",
+  "state": "AZ",
+  "party": "D",
   "partyHistory": [
     {
-      "partyAbbreviation": "D",
-      "partyName": "Democratic",
-      "startYear": 2025
+      "party": "D",
+      "start": "2025-11-12"
     }
   ],
-  "previousNames": [
-    {
-      "directOrderName": "Adelita S. Grijalva",
-      "firstName": "Adelita",
-      "honorificName": "Mrs.",
-      "invertedOrderName": "Grijalva, Adelita S.",
-      "lastName": "Grijalva",
-      "middleName": "S.",
-      "startDate": "2025-09-30T04:00:00Z"
-    }
-  ],
-  "sponsoredLegislation": {
-    "count": 6,
-    "url": "https://api.congress.gov/v3/member/G000606/sponsored-legislation"
+  "current": true,
+  "portrait": {
+    "file": "portraits/G000606.jpg",
+    "sourceUrl": "https://www.congress.gov/img/member/6915fa2585b49de40f52cacb_200.jpg",
+    "attribution": "Image courtesy of the Member"
   },
-  "state": "Arizona",
-  "terms": [
+  "sources": [
     {
-      "chamber": "House of Representatives",
-      "congress": 119,
-      "district": 7,
-      "memberType": "Representative",
-      "startYear": 2025,
-      "stateCode": "AZ",
-      "stateName": "Arizona"
+      "url": "https://raw.githubusercontent.com/unitedstates/congress-legislators/main/legislators-historical.yaml",
+      "retrieved": "2026-12-14T02:22:17.006Z",
+      "sha256": "1f0363d15fe61482002cc34bfeec629d5bfda6e1cf51ed911b0dfeeb2e6e7170"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/unitedstates/congress-legislators/main/legislators-current.yaml",
+      "retrieved": "2026-12-14T02:22:16.533Z",
+      "sha256": "1758d2f9070b812a31430b92f5bf7f1f4ee67781a9200a65332af40cfebfc06e"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/unitedstates/congress-legislators/main/legislators-social-media.yaml",
+      "retrieved": "2026-12-14T02:22:16.496Z",
+      "sha256": "b469a0f3641099f473f08c2c505aa2dc7307fa16064924893c56cc10c4829bb6"
+    },
+    {
+      "url": "https://api.congress.gov/v3/member/G000606?format=json",
+      "retrieved": "2026-12-13T15:31:47.815Z",
+      "sha256": "8f2aee3e111762c40f2f8f6ef825549789a388b60c92fd6dcdb09a5490af026f"
     }
   ],
-  "updateDate": "2025-11-21T08:40:18Z",
-  "id": {
-    "bioguide": "G000606",
-    "fec": [
-      "H6AZ07121"
-    ],
+  "firstName": "Adelita",
+  "district": 7,
+  "officialWebsiteUrl": "https://grijalva.house.gov/",
+  "ids": {
+    "fec": "H6AZ07121",
     "govtrack": 457037,
     "wikipedia": "Adelita Grijalva",
     "wikidata": "Q134612342",
     "ballotpedia": "Adelita Grijalva",
     "house_history": 36507227802,
-    "votesmart": 196554,
+    "votesmart": 196554
+  },
+  "social": {
     "twitter": "rep_grijalva",
     "facebook": "repadelitasgrijalva",
-    "instagram": "repgrijalva",
     "youtube": "RepGrijalva",
-    "youtube_id": "UC5y_iAH0m-eMMYiZjdZKfeA"
-  },
-  "name": {
-    "first": "Adelita",
-    "middle": "S.",
-    "last": "Grijalva",
-    "official_full": "Adelita S. Grijalva"
-  },
-  "bio": {
-    "gender": "F",
-    "birthday": "1970-10-30"
-  },
-  "latest_term": {
-    "type": "rep",
-    "start": "2025-11-12",
-    "end": "2027-01-03",
-    "state": "AZ",
-    "district": 7,
-    "party": "Democrat",
-    "url": "https://grijalva.house.gov",
-    "address": "1203 Longworth House Office Building Washington DC 20515-0307",
-    "office": "1203 Longworth House Office Building",
-    "phone": "202-225-2435"
+    "instagram": "repgrijalva"
   }
 }

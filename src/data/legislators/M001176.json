@@ -1,143 +1,60 @@
 {
-  "addressInformation": {
-    "city": "Washington",
-    "district": "DC",
-    "officeAddress": "531 Hart Senate Office Building  Washington, DC 20510",
-    "phoneNumber": "(202) 224-3753",
-    "zipCode": 20510
-  },
-  "bioguideId": "M001176",
-  "birthYear": "1956",
-  "cosponsoredLegislation": {
-    "count": 4825,
-    "url": "https://api.congress.gov/v3/member/M001176/cosponsored-legislation"
-  },
-  "currentMember": true,
-  "depiction": {
-    "attribution": "<a href=\"http://www.senate.gov/artandhistory/history/common/generic/Photo_Collection_of_the_Senate_Historical_Office.htm\">Courtesy U.S. Senate Historical Office</a>",
-    "imageUrl": "/images/legislators/M001176.jpg"
-  },
-  "directOrderName": "Jeff Merkley",
-  "firstName": "Jeff",
-  "honorificName": "Mr.",
-  "invertedOrderName": "Merkley, Jeff",
+  "bioguide": "M001176",
+  "displayName": "Jeff Merkley",
   "lastName": "Merkley",
-  "officialWebsiteUrl": "https://www.merkley.senate.gov",
+  "sortName": "merkley jeff",
+  "knownAs": [],
+  "chamber": "senate",
+  "state": "OR",
+  "party": "D",
   "partyHistory": [
     {
-      "partyAbbreviation": "D",
-      "partyName": "Democratic",
-      "startYear": 2009
-    }
-  ],
-  "previousNames": [
+      "party": "D",
+      "start": "2009-01-06",
+      "end": "2015-01-03"
+    },
     {
-      "directOrderName": "Jeff Merkley",
-      "firstName": "Jeff",
-      "honorificName": "Mr.",
-      "invertedOrderName": "Merkley, Jeff",
-      "lastName": "Merkley",
-      "startDate": "2009-01-06T05:00:00Z"
+      "party": "D",
+      "start": "2015-01-06"
     }
   ],
-  "sponsoredLegislation": {
-    "count": 1201,
-    "url": "https://api.congress.gov/v3/member/M001176/sponsored-legislation"
+  "current": true,
+  "portrait": {
+    "file": "portraits/M001176.jpg",
+    "sourceUrl": "https://www.congress.gov/img/member/m001176_200.jpg",
+    "attribution": "<a href=\"http://www.senate.gov/artandhistory/history/common/generic/Photo_Collection_of_the_Senate_Historical_Office.htm\">Courtesy U.S. Senate Historical Office</a>"
   },
-  "state": "Oregon",
-  "terms": [
+  "sources": [
     {
-      "chamber": "Senate",
-      "congress": 111,
-      "endYear": 2011,
-      "memberType": "Senator",
-      "startYear": 2009,
-      "stateCode": "OR",
-      "stateName": "Oregon"
+      "url": "https://raw.githubusercontent.com/unitedstates/congress-legislators/main/legislators-historical.yaml",
+      "retrieved": "2026-12-14T02:22:17.006Z",
+      "sha256": "1f0363d15fe61482002cc34bfeec629d5bfda6e1cf51ed911b0dfeeb2e6e7170"
     },
     {
-      "chamber": "Senate",
-      "congress": 112,
-      "endYear": 2013,
-      "memberType": "Senator",
-      "startYear": 2011,
-      "stateCode": "OR",
-      "stateName": "Oregon"
+      "url": "https://raw.githubusercontent.com/unitedstates/congress-legislators/main/legislators-current.yaml",
+      "retrieved": "2026-12-14T02:22:16.533Z",
+      "sha256": "1758d2f9070b812a31430b92f5bf7f1f4ee67781a9200a65332af40cfebfc06e"
     },
     {
-      "chamber": "Senate",
-      "congress": 113,
-      "endYear": 2015,
-      "memberType": "Senator",
-      "startYear": 2013,
-      "stateCode": "OR",
-      "stateName": "Oregon"
+      "url": "https://raw.githubusercontent.com/unitedstates/congress-legislators/main/legislators-social-media.yaml",
+      "retrieved": "2026-12-14T02:22:16.496Z",
+      "sha256": "b469a0f3641099f473f08c2c505aa2dc7307fa16064924893c56cc10c4829bb6"
     },
     {
-      "chamber": "Senate",
-      "congress": 114,
-      "endYear": 2017,
-      "memberType": "Senator",
-      "startYear": 2015,
-      "stateCode": "OR",
-      "stateName": "Oregon"
-    },
-    {
-      "chamber": "Senate",
-      "congress": 115,
-      "endYear": 2019,
-      "memberType": "Senator",
-      "startYear": 2017,
-      "stateCode": "OR",
-      "stateName": "Oregon"
-    },
-    {
-      "chamber": "Senate",
-      "congress": 116,
-      "endYear": 2021,
-      "memberType": "Senator",
-      "startYear": 2019,
-      "stateCode": "OR",
-      "stateName": "Oregon"
-    },
-    {
-      "chamber": "Senate",
-      "congress": 117,
-      "endYear": 2023,
-      "memberType": "Senator",
-      "startYear": 2021,
-      "stateCode": "OR",
-      "stateName": "Oregon"
-    },
-    {
-      "chamber": "Senate",
-      "congress": 118,
-      "endYear": 2025,
-      "memberType": "Senator",
-      "startYear": 2023,
-      "stateCode": "OR",
-      "stateName": "Oregon"
-    },
-    {
-      "chamber": "Senate",
-      "congress": 119,
-      "memberType": "Senator",
-      "startYear": 2025,
-      "stateCode": "OR",
-      "stateName": "Oregon"
+      "url": "https://api.congress.gov/v3/member/M001176?format=json",
+      "retrieved": "2026-12-13T15:33:21.195Z",
+      "sha256": "7c57a3250c54215a05c79c0dbd796e36ec4b696cffb251d74bb879dd44981572"
     }
   ],
-  "updateDate": "2026-03-08T10:32:00Z",
-  "id": {
-    "bioguide": "M001176",
+  "firstName": "Jeff",
+  "lis": "S322",
+  "officialWebsiteUrl": "https://www.merkley.senate.gov",
+  "ids": {
     "thomas": "01900",
-    "lis": "S322",
     "govtrack": 412325,
     "opensecrets": "N00029303",
     "votesmart": 23644,
-    "fec": [
-      "S8OR00207"
-    ],
+    "fec": "S8OR00207",
     "cspan": 1029842,
     "wikipedia": "Jeff Merkley",
     "ballotpedia": "Jeff Merkley",
@@ -145,64 +62,12 @@
     "icpsr": 40908,
     "wikidata": "Q1368405",
     "google_entity_id": "kg:/m/026k60f",
-    "pictorial": 13359,
+    "pictorial": 13359
+  },
+  "social": {
     "twitter": "SenJeffMerkley",
     "facebook": "jeffmerkley",
     "youtube": "SenatorJeffMerkley",
-    "youtube_id": "UCRoXttCJhMnLVCxCaa6VnNQ",
-    "instagram": "senjeffmerkley",
-    "instagram_id": 501463589,
-    "twitter_id": 29201047
-  },
-  "name": {
-    "first": "Jeff",
-    "last": "Merkley",
-    "official_full": "Jeff Merkley"
-  },
-  "bio": {
-    "birthday": "1956-10-24",
-    "gender": "M"
-  },
-  "latest_term": {
-    "type": "sen",
-    "start": "2021-01-03",
-    "end": "2027-01-03",
-    "state": "OR",
-    "class": 2,
-    "state_rank": "junior",
-    "party": "Democrat",
-    "url": "https://www.merkley.senate.gov",
-    "rss_url": "http://www.merkley.senate.gov/rss/",
-    "contact_form": "https://www.merkley.senate.gov/contact/",
-    "address": "531 Hart Senate Office Building Washington DC 20510",
-    "office": "531 Hart Senate Office Building",
-    "phone": "202-224-3753"
-  },
-  "lis_member_id": "S322",
-  "committees": [
-    {
-      "name": "Committee on Appropriations",
-      "code": "SSAP00"
-    },
-    {
-      "name": "Committee on Environment and Public Works",
-      "code": "SSEV00"
-    },
-    {
-      "name": "Committee on the Budget",
-      "code": "SSBU00"
-    },
-    {
-      "name": "Committee on Rules and Administration",
-      "code": "SSRA00"
-    },
-    {
-      "name": "Committee on Foreign Relations",
-      "code": "SSFR00"
-    },
-    {
-      "name": "Joint Committee on Printing",
-      "code": "JSPR00"
-    }
-  ]
+    "instagram": "senjeffmerkley"
+  }
 }

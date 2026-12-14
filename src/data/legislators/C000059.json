@@ -1,249 +1,85 @@
 {
-  "addressInformation": {
-    "city": "Washington",
-    "district": "DC",
-    "officeAddress": "2205 Rayburn House Office Building",
-    "phoneNumber": "(202) 225-1986",
-    "zipCode": 20515
-  },
-  "bioguideId": "C000059",
-  "birthYear": "1953",
-  "cosponsoredLegislation": {
-    "count": 5177,
-    "url": "https://api.congress.gov/v3/member/C000059/cosponsored-legislation"
-  },
-  "currentMember": true,
-  "depiction": {
-    "attribution": "Image courtesy of the Member",
-    "imageUrl": "/images/legislators/C000059.jpg"
-  },
-  "directOrderName": "Ken Calvert",
-  "district": 41,
-  "firstName": "Ken",
-  "honorificName": "Mr.",
-  "invertedOrderName": "Calvert, Ken",
+  "bioguide": "C000059",
+  "displayName": "Ken Calvert",
   "lastName": "Calvert",
-  "officialWebsiteUrl": "https://calvert.house.gov/",
+  "sortName": "calvert ken s",
+  "knownAs": [],
+  "chamber": "house",
+  "state": "CA",
+  "party": "R",
   "partyHistory": [
     {
-      "partyAbbreviation": "R",
-      "partyName": "Republican",
-      "startYear": 1993
-    }
-  ],
-  "previousNames": [
-    {
-      "directOrderName": "Ken Calvert",
-      "endDate": "2024-02-27T13:20:48Z",
-      "firstName": "KEN",
-      "invertedOrderName": "Calvert, Ken",
-      "lastName": "CALVERT",
-      "startDate": "1993-01-03T05:00:00Z"
+      "party": "R",
+      "start": "1993-01-05",
+      "end": "1997-01-03"
     },
     {
-      "directOrderName": "Ken Calvert",
-      "endDate": "2024-06-03T03:59:59Z",
-      "firstName": "Ken",
-      "honorificName": "Mr.",
-      "invertedOrderName": "Calvert, Ken",
-      "lastName": "Calvert",
-      "startDate": "2024-02-27T13:20:49Z"
+      "party": "R",
+      "start": "1997-01-07",
+      "end": "1999-01-03"
     },
     {
-      "directOrderName": "Ken Calvert",
-      "firstName": "Ken",
-      "honorificName": "Mr.",
-      "invertedOrderName": "Calvert, Ken",
-      "lastName": "Calvert",
-      "startDate": "2024-06-03T04:00:00Z"
+      "party": "R",
+      "start": "1999-01-06",
+      "end": "2003-01-03"
+    },
+    {
+      "party": "R",
+      "start": "2003-01-07",
+      "end": "2009-01-03"
+    },
+    {
+      "party": "R",
+      "start": "2009-01-06",
+      "end": "2011-01-03"
+    },
+    {
+      "party": "R",
+      "start": "2011-01-05",
+      "end": "2015-01-03"
+    },
+    {
+      "party": "R",
+      "start": "2015-01-06"
     }
   ],
-  "sponsoredLegislation": {
-    "count": 280,
-    "url": "https://api.congress.gov/v3/member/C000059/sponsored-legislation"
+  "current": true,
+  "portrait": {
+    "file": "portraits/C000059.jpg",
+    "sourceUrl": "https://www.congress.gov/img/member/c000059_200.jpg",
+    "attribution": "Image courtesy of the Member"
   },
-  "state": "California",
-  "terms": [
+  "sources": [
     {
-      "chamber": "House of Representatives",
-      "congress": 103,
-      "district": 43,
-      "endYear": 1995,
-      "memberType": "Representative",
-      "startYear": 1993,
-      "stateCode": "CA",
-      "stateName": "California"
+      "url": "https://raw.githubusercontent.com/unitedstates/congress-legislators/main/legislators-historical.yaml",
+      "retrieved": "2026-12-14T02:22:17.006Z",
+      "sha256": "1f0363d15fe61482002cc34bfeec629d5bfda6e1cf51ed911b0dfeeb2e6e7170"
     },
     {
-      "chamber": "House of Representatives",
-      "congress": 104,
-      "district": 43,
-      "endYear": 1997,
-      "memberType": "Representative",
-      "startYear": 1995,
-      "stateCode": "CA",
-      "stateName": "California"
+      "url": "https://raw.githubusercontent.com/unitedstates/congress-legislators/main/legislators-current.yaml",
+      "retrieved": "2026-12-14T02:22:16.533Z",
+      "sha256": "1758d2f9070b812a31430b92f5bf7f1f4ee67781a9200a65332af40cfebfc06e"
     },
     {
-      "chamber": "House of Representatives",
-      "congress": 105,
-      "district": 43,
-      "endYear": 1999,
-      "memberType": "Representative",
-      "startYear": 1997,
-      "stateCode": "CA",
-      "stateName": "California"
+      "url": "https://raw.githubusercontent.com/unitedstates/congress-legislators/main/legislators-social-media.yaml",
+      "retrieved": "2026-12-14T02:22:16.496Z",
+      "sha256": "b469a0f3641099f473f08c2c505aa2dc7307fa16064924893c56cc10c4829bb6"
     },
     {
-      "chamber": "House of Representatives",
-      "congress": 106,
-      "district": 43,
-      "endYear": 2001,
-      "memberType": "Representative",
-      "startYear": 1999,
-      "stateCode": "CA",
-      "stateName": "California"
-    },
-    {
-      "chamber": "House of Representatives",
-      "congress": 107,
-      "district": 43,
-      "endYear": 2003,
-      "memberType": "Representative",
-      "startYear": 2001,
-      "stateCode": "CA",
-      "stateName": "California"
-    },
-    {
-      "chamber": "House of Representatives",
-      "congress": 108,
-      "district": 44,
-      "endYear": 2005,
-      "memberType": "Representative",
-      "startYear": 2003,
-      "stateCode": "CA",
-      "stateName": "California"
-    },
-    {
-      "chamber": "House of Representatives",
-      "congress": 109,
-      "district": 44,
-      "endYear": 2007,
-      "memberType": "Representative",
-      "startYear": 2005,
-      "stateCode": "CA",
-      "stateName": "California"
-    },
-    {
-      "chamber": "House of Representatives",
-      "congress": 110,
-      "district": 44,
-      "endYear": 2009,
-      "memberType": "Representative",
-      "startYear": 2007,
-      "stateCode": "CA",
-      "stateName": "California"
-    },
-    {
-      "chamber": "House of Representatives",
-      "congress": 111,
-      "district": 44,
-      "endYear": 2011,
-      "memberType": "Representative",
-      "startYear": 2009,
-      "stateCode": "CA",
-      "stateName": "California"
-    },
-    {
-      "chamber": "House of Representatives",
-      "congress": 112,
-      "district": 44,
-      "endYear": 2013,
-      "memberType": "Representative",
-      "startYear": 2011,
-      "stateCode": "CA",
-      "stateName": "California"
-    },
-    {
-      "chamber": "House of Representatives",
-      "congress": 113,
-      "district": 42,
-      "endYear": 2015,
-      "memberType": "Representative",
-      "startYear": 2013,
-      "stateCode": "CA",
-      "stateName": "California"
-    },
-    {
-      "chamber": "House of Representatives",
-      "congress": 114,
-      "district": 42,
-      "endYear": 2017,
-      "memberType": "Representative",
-      "startYear": 2015,
-      "stateCode": "CA",
-      "stateName": "California"
-    },
-    {
-      "chamber": "House of Representatives",
-      "congress": 115,
-      "district": 42,
-      "endYear": 2019,
-      "memberType": "Representative",
-      "startYear": 2017,
-      "stateCode": "CA",
-      "stateName": "California"
-    },
-    {
-      "chamber": "House of Representatives",
-      "congress": 116,
-      "district": 42,
-      "endYear": 2021,
-      "memberType": "Representative",
-      "startYear": 2019,
-      "stateCode": "CA",
-      "stateName": "California"
-    },
-    {
-      "chamber": "House of Representatives",
-      "congress": 117,
-      "district": 42,
-      "endYear": 2023,
-      "memberType": "Representative",
-      "startYear": 2021,
-      "stateCode": "CA",
-      "stateName": "California"
-    },
-    {
-      "chamber": "House of Representatives",
-      "congress": 118,
-      "district": 41,
-      "endYear": 2025,
-      "memberType": "Representative",
-      "startYear": 2023,
-      "stateCode": "CA",
-      "stateName": "California"
-    },
-    {
-      "chamber": "House of Representatives",
-      "congress": 119,
-      "district": 41,
-      "memberType": "Representative",
-      "startYear": 2025,
-      "stateCode": "CA",
-      "stateName": "California"
+      "url": "https://api.congress.gov/v3/member/C000059?format=json",
+      "retrieved": "2026-12-13T15:29:39.900Z",
+      "sha256": "48def811b680527bf3ca6b7036315f4eaa3f0d1fea48e9e568bbca1a5fe1d496"
     }
   ],
-  "updateDate": "2025-09-24T07:40:17Z",
-  "id": {
-    "bioguide": "C000059",
+  "firstName": "Ken",
+  "district": 41,
+  "officialWebsiteUrl": "https://calvert.house.gov/",
+  "ids": {
     "thomas": "00165",
     "govtrack": 400057,
     "opensecrets": "N00007099",
     "votesmart": 26777,
-    "fec": [
-      "H2CA37023"
-    ],
+    "fec": "H2CA37023",
     "cspan": 26709,
     "wikipedia": "Ken Calvert",
     "house_history": 10517,
@@ -252,36 +88,12 @@
     "wikidata": "Q538978",
     "google_entity_id": "kg:/m/024xl1",
     "ballotpedia": "Ken Calvert",
-    "pictorial": 12955,
+    "pictorial": 12955
+  },
+  "social": {
     "twitter": "KenCalvert",
     "facebook": "repkencalvert",
     "youtube": "RepKenCalvert",
-    "youtube_id": "UC5MEj7YOX_QdKoqD_HRxP3A",
-    "twitter_id": 22545491,
-    "instagram": "repkencalvert",
-    "flickr": "repkencalvert"
-  },
-  "name": {
-    "first": "Ken",
-    "middle": "S.",
-    "last": "Calvert",
-    "official_full": "Ken Calvert"
-  },
-  "bio": {
-    "birthday": "1953-06-08",
-    "gender": "M"
-  },
-  "latest_term": {
-    "type": "rep",
-    "start": "2025-01-03",
-    "end": "2027-01-03",
-    "state": "CA",
-    "district": 41,
-    "party": "Republican",
-    "url": "https://calvert.house.gov",
-    "rss_url": "http://calvert.house.gov/news/rss.aspx",
-    "address": "2205 Rayburn House Office Building Washington DC 20515-0541",
-    "office": "2205 Rayburn House Office Building",
-    "phone": "202-225-1986"
+    "instagram": "repkencalvert"
   }
 }

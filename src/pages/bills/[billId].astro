@@ -1,0 +1,203 @@
+---
+/**
+ * One bill: what it is, where it stands, its CRS summary, every vote on it,
+ * and its timeline. Amendment and procedural votes on the bill are listed
+ * with it.
+ */
+import Layout from '../../layouts/Layout.astro';
+import EditorialTitleLink from '../../components/EditorialTitleLink.astro';
+import Sources from '../../components/Sources.astro';
+import VoteTable from '../../components/VoteTable.astro';
+import BillTimeline from '../../components/BillTimeline.astro';
+import { builtBillIds } from '../../buildConfig';
+import { getBestBillTitle, getOfficialBillTitle } from '../../utils/billTitle.js';
+import { BILL_STATUS_LABELS } from '../../utils/billList.js';
+import { formatLegislationIdentifier, formatLegislationTypeLabel } from '../../utils/billLegislationFormat.js';
+import { latestSummary, sanitizeSummaryHtml } from '../../utils/crsSummary.js';
+import { formatDate } from '../../utils/formatDate';
+import { formatVoteForAgainst } from '../../utils/formatVoteForAgainst';
+import { billPath } from '../../utils/voteLinks.js';
+import { loadVotesData, votesOnBill } from '../../utils/votesData.js';
+
+export function getStaticPaths() {
+  const data = loadVotesData();
+  return [...builtBillIds(data)]
+    .filter((id) => votesOnBill(data, id).length > 0)
+    .map((billId) => ({ params: { billId } }));
+}
+
+const { billId } = Astro.params;
+const data = loadVotesData();
+const bill = data.bills.get(billId);
+if (!bill) throw new Error(`Bill not found: ${billId}`);
+const base = import.meta.env.BASE_URL;
+
+const identifier = formatLegislationIdentifier(bill.type, String(bill.number));
+const displayTitle = getBestBillTitle(bill);
+const officialTitle = getOfficialBillTitle(bill);
+const votes = votesOnBill(data, bill.id);
+const actionTextOf = (voteId: string) => bill.timeline.find((e) => e.voteIds.includes(voteId))?.text;
+const voteRows = votes.map((vote) => ({ vote, actionText: actionTextOf(vote.id) }));
+
+// What the timeline calls each vote: the outcome, and the tally when a roll was called.
+const voteLabels = Object.fromEntries(votes.map((vote) => {
+  const tally = formatVoteForAgainst(vote);
+  const chamber = vote.chamber === 'senate' ? 'Senate' : 'House';
+  const outcome = vote.outcome === 'passed' ? 'passed' : 'failed';
+  return [vote.id, `${chamber} vote: ${outcome}${tally ? ` ${tally}` : ''} →`];
+}));
+
+// One muted line under the title: what kind of thing this is and where it stands.
+const law = bill.laws[0];
+// H.R. and S. are labelled "act" for the sentence a vote card writes; on
+// its own page a measure that may never pass is a bill.
+const typeLabel = formatLegislationTypeLabel(bill.type);
+const kind = typeLabel === 'act' ? 'bill' : typeLabel;
+const origin = bill.originChamber ? `${bill.originChamber === 'senate' ? 'Senate' : 'House'} ${kind}` : kind;
+const status = BILL_STATUS_LABELS[bill.status] ?? bill.status;
+const facts = [
+  `${bill.congress}th Congress`,
+  origin,
+  law?.number ? `${status} — ${law.type ?? 'Public Law'} ${law.number}` : status,
+];
+
+const summary = latestSummary(bill);
+const related = bill.relatedBills.map((r) => ({
+  id: r.id,
+  href: data.bills.has(r.id) && votesOnBill(data, r.id).length > 0 ? billPath(r.id, base) : null,
+  label: (() => {
+    const [, type, number] = r.id.split('-');
+    return formatLegislationIdentifier(type, number);
+  })(),
+  how: [...new Set(r.relationships.map((x) => x.type))].join(', '),
+}));
+const lastActionDate = bill.latestAction?.actionDate;
+const pageTitle = `${identifier} — ${displayTitle}`;
+---
+
+<Layout
+  title={pageTitle}
+  description={`${identifier}, ${bill.congress}th Congress: ${displayTitle}. Every vote on it and how each member voted.`}
+  breadcrumbLabels={{ [bill.id]: identifier }}
+>
+  <header class="record-head">
+    <span class="row-id">{identifier}</span>
+    <div class="record-main">
+      <h1>{displayTitle}<EditorialTitleLink billId={bill.id} /></h1>
+      <p class="record-meta">{facts.join(' · ')}</p>
+    </div>
+    <p class="record-count">{`${votes.length} ${votes.length === 1 ? 'vote' : 'votes'}`}</p>
+  </header>
+
+  <dl class="bill-facts">
+    {bill.latestAction && (
+      <div>
+        <dt>latest action</dt>
+        <dd>
+          {bill.latestAction.text}
+          {lastActionDate && <time class="fact-date" datetime={lastActionDate}>{formatDate(lastActionDate)}</time>}
+        </dd>
+      </div>
+    )}
+    {bill.introducedDate && (
+      <div>
+        <dt>introduced</dt>
+        <dd><time datetime={bill.introducedDate}>{formatDate(bill.introducedDate)}</time></dd>
+      </div>
+    )}
+    {officialTitle && displayTitle !== officialTitle && (
+      <div>
+        <dt>official title</dt>
+        <dd>{officialTitle}</dd>
+      </div>
+    )}
+    {bill.policyArea && (
+      <div>
+        <dt>policy area</dt>
+        <dd>{bill.policyArea}</dd>
+      </div>
+    )}
+    {related.length > 0 && (
+      <div>
+        <dt>related bills</dt>
+        <dd>
+          <ul class="related">
+            {related.map((r) => (
+              <li>{r.href ? <a href={r.href}>{r.label}</a> : r.label} <span class="related-how">{r.how}</span></li>
+            ))}
+          </ul>
+        </dd>
+      </div>
+    )}
+  </dl>
+
+  {summary && (
+    <section class="crs-summary" aria-labelledby="crs-summary-heading">
+      <h2 id="crs-summary-heading">CRS summary</h2>
+      <p class="summary-version">{summary.actionDesc ?? 'Summary'}, {formatDate(summary.actionDate)}</p>
+      <div set:html={sanitizeSummaryHtml(summary.text)} />
+    </section>
+  )}
+
+  {voteRows.length > 0
+    ? <VoteTable votes={voteRows} variant="bill" />
+    : <p>No vote on this bill yet.</p>}
+  <BillTimeline entries={bill.timeline} voteLabels={voteLabels} />
+
+  <Sources sources={bill.sources} />
+</Layout>
+
+<style>
+  .bill-facts {
+    display: grid;
+    gap: var(--pad-s);
+    margin: 0 0 var(--vs-m);
+  }
+
+  .bill-facts > div {
+    display: grid;
+    grid-template-columns: 7rem 1fr;
+    gap: var(--pad-m);
+    align-items: baseline;
+  }
+
+  .bill-facts dt {
+    font-family: var(--font-mono);
+    font-size: 0.625rem;
+    text-transform: uppercase;
+    letter-spacing: 0.04em;
+    color: var(--fg-muted);
+  }
+
+  .bill-facts dd {
+    margin: 0;
+    min-width: 0;
+    overflow-wrap: anywhere;
+  }
+
+  .bill-facts time {
+    font-family: var(--font-mono);
+    font-size: 0.75rem;
+    color: var(--fg-muted);
+  }
+
+  .bill-facts .fact-date {
+    display: block;
+  }
+
+  @media (max-width: 560px) {
+    .bill-facts > div { grid-template-columns: 1fr; gap: 0; }
+  }
+
+
+  .related {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+  }
+
+  .related-how,
+  .summary-version {
+    color: var(--fg-muted);
+  }
+</style>

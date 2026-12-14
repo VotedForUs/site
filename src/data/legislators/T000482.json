@@ -1,116 +1,51 @@
 {
-  "addressInformation": {
-    "city": "Washington",
-    "district": "DC",
-    "officeAddress": "2233 Rayburn House Office Building",
-    "phoneNumber": "(202) 225-3411",
-    "zipCode": 20515
-  },
-  "bioguideId": "T000482",
-  "birthYear": "1973",
-  "cosponsoredLegislation": {
-    "count": 1557,
-    "url": "https://api.congress.gov/v3/member/T000482/cosponsored-legislation"
-  },
-  "currentMember": true,
-  "depiction": {
-    "attribution": "Image courtesy of the Member",
-    "imageUrl": "/images/legislators/T000482.jpg"
-  },
-  "directOrderName": "Lori Trahan",
-  "district": 3,
-  "firstName": "Lori",
-  "honorificName": "Mrs.",
-  "invertedOrderName": "Trahan, Lori",
+  "bioguide": "T000482",
+  "displayName": "Lori Trahan",
   "lastName": "Trahan",
-  "officialWebsiteUrl": "https://trahan.house.gov",
+  "sortName": "trahan lori",
+  "knownAs": [],
+  "chamber": "house",
+  "state": "MA",
+  "party": "D",
   "partyHistory": [
     {
-      "partyAbbreviation": "D",
-      "partyName": "Democratic",
-      "startYear": 2019
+      "party": "D",
+      "start": "2019-01-03"
     }
   ],
-  "previousNames": [
-    {
-      "directOrderName": "Lori Trahan",
-      "endDate": "2024-06-03T03:59:59Z",
-      "firstName": "Lori",
-      "honorificName": "Mrs.",
-      "invertedOrderName": "Trahan, Lori",
-      "lastName": "Trahan",
-      "startDate": "2019-01-03T05:00:00Z"
-    },
-    {
-      "directOrderName": "Lori Trahan",
-      "endDate": "2025-01-17T04:59:59Z",
-      "firstName": "Lori",
-      "honorificName": "Mrs.",
-      "invertedOrderName": "Trahan, Lori",
-      "lastName": "Trahan",
-      "startDate": "2024-06-03T04:00:00Z"
-    },
-    {
-      "directOrderName": "Lori Trahan",
-      "firstName": "Lori",
-      "honorificName": "Mrs.",
-      "invertedOrderName": "Trahan, Lori",
-      "lastName": "Trahan",
-      "startDate": "2025-01-17T05:00:00Z"
-    }
-  ],
-  "sponsoredLegislation": {
-    "count": 73,
-    "url": "https://api.congress.gov/v3/member/T000482/sponsored-legislation"
+  "current": true,
+  "portrait": {
+    "file": "portraits/T000482.jpg",
+    "sourceUrl": "https://www.congress.gov/img/member/t000482_200.jpg",
+    "attribution": "Image courtesy of the Member"
   },
-  "state": "Massachusetts",
-  "terms": [
+  "sources": [
     {
-      "chamber": "House of Representatives",
-      "congress": 116,
-      "district": 3,
-      "endYear": 2021,
-      "memberType": "Representative",
-      "startYear": 2019,
-      "stateCode": "MA",
-      "stateName": "Massachusetts"
+      "url": "https://raw.githubusercontent.com/unitedstates/congress-legislators/main/legislators-historical.yaml",
+      "retrieved": "2026-12-14T02:22:17.006Z",
+      "sha256": "1f0363d15fe61482002cc34bfeec629d5bfda6e1cf51ed911b0dfeeb2e6e7170"
     },
     {
-      "chamber": "House of Representatives",
-      "congress": 117,
-      "district": 3,
-      "endYear": 2023,
-      "memberType": "Representative",
-      "startYear": 2021,
-      "stateCode": "MA",
-      "stateName": "Massachusetts"
+      "url": "https://raw.githubusercontent.com/unitedstates/congress-legislators/main/legislators-current.yaml",
+      "retrieved": "2026-12-14T02:22:16.533Z",
+      "sha256": "1758d2f9070b812a31430b92f5bf7f1f4ee67781a9200a65332af40cfebfc06e"
     },
     {
-      "chamber": "House of Representatives",
-      "congress": 118,
-      "district": 3,
-      "endYear": 2025,
-      "memberType": "Representative",
-      "startYear": 2023,
-      "stateCode": "MA",
-      "stateName": "Massachusetts"
+      "url": "https://raw.githubusercontent.com/unitedstates/congress-legislators/main/legislators-social-media.yaml",
+      "retrieved": "2026-12-14T02:22:16.496Z",
+      "sha256": "b469a0f3641099f473f08c2c505aa2dc7307fa16064924893c56cc10c4829bb6"
     },
     {
-      "chamber": "House of Representatives",
-      "congress": 119,
-      "district": 3,
-      "memberType": "Representative",
-      "startYear": 2025,
-      "stateCode": "MA",
-      "stateName": "Massachusetts"
+      "url": "https://api.congress.gov/v3/member/T000482?format=json",
+      "retrieved": "2026-12-13T15:35:35.551Z",
+      "sha256": "eef7fa3d2b0e80b5b71b45f3eb5519c1d3669e54b63da20f8c88b34353d951d8"
     }
   ],
-  "updateDate": "2025-09-24T07:40:15Z",
-  "id": {
-    "bioguide": "T000482",
-    "fec": [
-      "H8MA03106"
-    ],
+  "firstName": "Lori",
+  "district": 3,
+  "officialWebsiteUrl": "https://trahan.house.gov",
+  "ids": {
+    "fec": "H8MA03106",
     "govtrack": 412781,
     "wikipedia": "Lori Trahan",
     "wikidata": "Q56486676",
@@ -119,34 +54,11 @@
     "icpsr": 21977,
     "ballotpedia": "Lori Trahan",
     "google_entity_id": "kg:/g/11gtcg496z",
-    "pictorial": 13077,
+    "pictorial": 13077
+  },
+  "social": {
     "twitter": "RepLoriTrahan",
-    "twitter_id": 1079802482640019500,
-    "mastodon": "@RepLoriTrahan@mastodon.social",
     "facebook": "reploritrahan",
-    "instagram": "reploritrahan",
-    "youtube_id": "UCsRXg0BmoS4Rkjz-pqX1PmQ",
-    "bluesky": "trahan.house.gov"
-  },
-  "name": {
-    "first": "Lori",
-    "last": "Trahan",
-    "official_full": "Lori Trahan"
-  },
-  "bio": {
-    "gender": "F",
-    "birthday": "1973-10-27"
-  },
-  "latest_term": {
-    "type": "rep",
-    "start": "2025-01-03",
-    "end": "2027-01-03",
-    "state": "MA",
-    "district": 3,
-    "party": "Democrat",
-    "url": "https://trahan.house.gov",
-    "address": "2233 Rayburn House Office Building Washington DC 20515-2103",
-    "office": "2233 Rayburn House Office Building",
-    "phone": "202-225-3411"
+    "instagram": "reploritrahan"
   }
 }

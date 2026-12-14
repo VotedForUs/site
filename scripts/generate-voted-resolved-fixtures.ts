@@ -1,6 +1,6 @@
 /**
  * Regenerates `votedResolvedFixtures` (the Storybook card built from real
- * data) from on-disk bill and legislator JSON.
+ * data) from the committed vote data sample (`scripts/fixtures/votes`).
  *
  * ```bash
  * npx tsx scripts/generate-voted-resolved-fixtures.ts
@@ -13,9 +13,17 @@ import { DEFAULT_REAL_VOTE } from '../src/components/social-cards/votedRealVoteD
 import { toVotedCardProps, type ResolveLegislatorVoteResult } from '../src/utils/legislatorVoteView.js';
 import { resolveLegislatorVoteViewFromFiles } from '../src/utils/resolveLegislatorVoteViewFromFiles.js';
 import type { VotedCardProps } from '../src/types/votedCard.js';
+import { readVotesData } from '../src/utils/votesData.js';
 
 const ROOT = path.join(path.dirname(fileURLToPath(import.meta.url)), '..');
 const OUT = path.join(ROOT, 'src/components/social-cards/votedResolvedFixtures.ts');
+/** The committed `vfu votes-sync` sample — the fixture is the same on every machine. */
+const FIXTURE_DATA = path.join(ROOT, 'scripts', 'fixtures', 'votes');
+
+/** The default real vote, resolved from the committed sample. */
+export function resolveFromFixtures(params: { voteId: string; bioguideId: string }): Promise<ResolveLegislatorVoteResult> {
+  return resolveLegislatorVoteViewFromFiles(params, readVotesData(FIXTURE_DATA));
+}
 
 /**
  * The fixture module's source.
@@ -46,9 +54,9 @@ export async function generateFixtures(options: {
   resolve?: (params: { voteId: string; bioguideId: string }) => Promise<ResolveLegislatorVoteResult>;
 } = {}): Promise<string> {
   const out = options.out ?? OUT;
-  const result = await (options.resolve ?? resolveLegislatorVoteViewFromFiles)(DEFAULT_REAL_VOTE);
+  const result = await (options.resolve ?? resolveFromFixtures)(DEFAULT_REAL_VOTE);
   if (!result.ok) throw new Error(`Fixture generation failed: ${result.reason}`);
-  writeFileSync(out, renderFixtureModule({ sandersSjres3Nay: toVotedCardProps(result.view) }));
+  writeFileSync(out, renderFixtureModule({ alsobrooksSjres197Yea: toVotedCardProps(result.view) }));
   return out;
 }
 

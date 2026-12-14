@@ -1,187 +1,73 @@
 {
-  "addressInformation": {
-    "city": "Washington",
-    "district": "DC",
-    "officeAddress": "2330 Rayburn House Office Building",
-    "phoneNumber": "(202) 225-5161",
-    "zipCode": 20515
-  },
-  "bioguideId": "H001068",
-  "birthYear": "1964",
-  "cosponsoredLegislation": {
-    "count": 3830,
-    "url": "https://api.congress.gov/v3/member/H001068/cosponsored-legislation"
-  },
-  "currentMember": true,
-  "depiction": {
-    "attribution": "Image courtesy of the Member",
-    "imageUrl": "/images/legislators/H001068.jpg"
-  },
-  "directOrderName": "Jared Huffman",
-  "district": 2,
-  "firstName": "Jared",
-  "honorificName": "Mr.",
-  "invertedOrderName": "Huffman, Jared",
+  "bioguide": "H001068",
+  "displayName": "Jared Huffman",
   "lastName": "Huffman",
-  "officialWebsiteUrl": "https://huffman.house.gov",
+  "sortName": "huffman jared",
+  "knownAs": [],
+  "chamber": "house",
+  "state": "CA",
+  "party": "D",
   "partyHistory": [
     {
-      "partyAbbreviation": "D",
-      "partyName": "Democratic",
-      "startYear": 2013
-    }
-  ],
-  "previousNames": [
-    {
-      "directOrderName": "Jared Huffman",
-      "endDate": "2024-06-03T03:59:59Z",
-      "firstName": "Jared",
-      "honorificName": "Mr.",
-      "invertedOrderName": "Huffman, Jared",
-      "lastName": "Huffman",
-      "startDate": "2013-01-03T05:00:00Z"
+      "party": "D",
+      "start": "2013-01-03",
+      "end": "2015-01-03"
     },
     {
-      "directOrderName": "Jared Huffman",
-      "endDate": "2025-01-17T04:59:59Z",
-      "firstName": "Jared",
-      "honorificName": "Mr.",
-      "invertedOrderName": "Huffman, Jared",
-      "lastName": "Huffman",
-      "startDate": "2024-06-03T04:00:00Z"
-    },
-    {
-      "directOrderName": "Jared Huffman",
-      "firstName": "Jared",
-      "honorificName": "Mr.",
-      "invertedOrderName": "Huffman, Jared",
-      "lastName": "Huffman",
-      "startDate": "2025-01-17T05:00:00Z"
+      "party": "D",
+      "start": "2015-01-06"
     }
   ],
-  "sponsoredLegislation": {
-    "count": 237,
-    "url": "https://api.congress.gov/v3/member/H001068/sponsored-legislation"
+  "current": true,
+  "portrait": {
+    "file": "portraits/H001068.jpg",
+    "sourceUrl": "https://www.congress.gov/img/member/h001068_200.jpg",
+    "attribution": "Image courtesy of the Member"
   },
-  "state": "California",
-  "terms": [
+  "sources": [
     {
-      "chamber": "House of Representatives",
-      "congress": 113,
-      "district": 2,
-      "endYear": 2015,
-      "memberType": "Representative",
-      "startYear": 2013,
-      "stateCode": "CA",
-      "stateName": "California"
+      "url": "https://raw.githubusercontent.com/unitedstates/congress-legislators/main/legislators-historical.yaml",
+      "retrieved": "2026-12-14T02:22:17.006Z",
+      "sha256": "1f0363d15fe61482002cc34bfeec629d5bfda6e1cf51ed911b0dfeeb2e6e7170"
     },
     {
-      "chamber": "House of Representatives",
-      "congress": 114,
-      "district": 2,
-      "endYear": 2017,
-      "memberType": "Representative",
-      "startYear": 2015,
-      "stateCode": "CA",
-      "stateName": "California"
+      "url": "https://raw.githubusercontent.com/unitedstates/congress-legislators/main/legislators-current.yaml",
+      "retrieved": "2026-12-14T02:22:16.533Z",
+      "sha256": "1758d2f9070b812a31430b92f5bf7f1f4ee67781a9200a65332af40cfebfc06e"
     },
     {
-      "chamber": "House of Representatives",
-      "congress": 115,
-      "district": 2,
-      "endYear": 2019,
-      "memberType": "Representative",
-      "startYear": 2017,
-      "stateCode": "CA",
-      "stateName": "California"
+      "url": "https://raw.githubusercontent.com/unitedstates/congress-legislators/main/legislators-social-media.yaml",
+      "retrieved": "2026-12-14T02:22:16.496Z",
+      "sha256": "b469a0f3641099f473f08c2c505aa2dc7307fa16064924893c56cc10c4829bb6"
     },
     {
-      "chamber": "House of Representatives",
-      "congress": 116,
-      "district": 2,
-      "endYear": 2021,
-      "memberType": "Representative",
-      "startYear": 2019,
-      "stateCode": "CA",
-      "stateName": "California"
-    },
-    {
-      "chamber": "House of Representatives",
-      "congress": 117,
-      "district": 2,
-      "endYear": 2023,
-      "memberType": "Representative",
-      "startYear": 2021,
-      "stateCode": "CA",
-      "stateName": "California"
-    },
-    {
-      "chamber": "House of Representatives",
-      "congress": 118,
-      "district": 2,
-      "endYear": 2025,
-      "memberType": "Representative",
-      "startYear": 2023,
-      "stateCode": "CA",
-      "stateName": "California"
-    },
-    {
-      "chamber": "House of Representatives",
-      "congress": 119,
-      "district": 2,
-      "memberType": "Representative",
-      "startYear": 2025,
-      "stateCode": "CA",
-      "stateName": "California"
+      "url": "https://api.congress.gov/v3/member/H001068?format=json",
+      "retrieved": "2026-12-13T15:31:58.491Z",
+      "sha256": "b2558be8e0fd7619ab819964ad3f687b118a1e30ec9f05a32371cc3976e99923"
     }
   ],
-  "updateDate": "2025-09-24T07:40:13Z",
-  "id": {
+  "firstName": "Jared",
+  "district": 2,
+  "officialWebsiteUrl": "https://huffman.house.gov",
+  "ids": {
     "govtrack": 412511,
-    "bioguide": "H001068",
     "thomas": "02101",
     "cspan": 622431,
     "votesmart": 59849,
     "wikipedia": "Jared Huffman",
-    "fec": [
-      "H2CA06259"
-    ],
+    "fec": "H2CA06259",
     "opensecrets": "N00033030",
     "ballotpedia": "Jared Huffman",
     "maplight": 1735,
     "icpsr": 21303,
     "wikidata": "Q3276717",
     "google_entity_id": "kg:/m/0ksfyx",
-    "pictorial": 12916,
+    "pictorial": 12916
+  },
+  "social": {
     "twitter": "RepHuffman",
     "facebook": "RepHuffman",
     "youtube": "rephuffman",
-    "youtube_id": "UCJU6SP1ppp1ZhSiqZLiFgDA",
-    "twitter_id": 1071102246,
-    "instagram": "rephuffman",
-    "bluesky": "rephuffman.bsky.social",
-    "threads": "rephuffman"
-  },
-  "name": {
-    "first": "Jared",
-    "last": "Huffman",
-    "official_full": "Jared Huffman"
-  },
-  "bio": {
-    "gender": "M",
-    "birthday": "1964-02-18"
-  },
-  "latest_term": {
-    "type": "rep",
-    "start": "2025-01-03",
-    "end": "2027-01-03",
-    "state": "CA",
-    "district": 2,
-    "party": "Democrat",
-    "url": "https://huffman.house.gov",
-    "rss_url": "http://huffman.house.gov/rss.xml",
-    "address": "2330 Rayburn House Office Building Washington DC 20515-0502",
-    "office": "2330 Rayburn House Office Building",
-    "phone": "202-225-5161"
+    "instagram": "rephuffman"
   }
 }

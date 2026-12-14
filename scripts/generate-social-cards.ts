@@ -16,8 +16,8 @@
  *
  * ```bash
  * npm run social-cards                         # every cast on the sample bills + the default
- * npm run social-cards -- 119-HR-4405          # every cast on one bill
- * npm run social-cards -- 119-HR-1-3/A000382   # one cast
+ * npm run social-cards -- 119-hr-4405          # every cast on one bill
+ * npm run social-cards -- 119-s-1-3/A000382    # one cast
  * npm run social-cards -- --default            # only the site default image
  * SOCIAL_CARDS_SERVER=http://localhost:4321 npm run social-cards   # use a dev server already running
  * SOCIAL_CARDS_WORKERS=8 npm run social-cards  # browser pages drawing at once (default: CPU count, 2–8)
@@ -32,9 +32,9 @@ import * as path from 'node:path';
 import { fileURLToPath } from 'node:url';
 import puppeteer, { type Browser, type Page } from 'puppeteer';
 import { DEFAULT_CARD_PATH, SHARE_SAMPLE_BILLS, cardImagePath } from '../src/shareConfig.js';
-import { billIdOfVote } from '../src/utils/voteLinks.js';
-import { readBills, type RawBill } from './build-finder-index.js';
-import { billIdOf, readStubMembers, stubsFor, type StubMember } from './build-share-stubs.js';
+import { loadVotesData, type VotesData } from '../src/utils/votesData.js';
+import { isBillId, isVoteId } from '../src/utils/voteLinks.js';
+import { stubsFor } from './build-share-stubs.js';
 
 const REPO_ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
 const CARD = { width: 1200, height: 630 } as const;
@@ -102,10 +102,10 @@ export function parseCardArgs(args: string[]): CardRequest {
   const bills: string[] = [];
   const casts: Cast[] = [];
   for (const arg of named) {
-    const cast = /^(\d+-[A-Z]+-\d+-\d+)\/([A-Za-z0-9]+)$/.exec(arg);
-    if (cast) casts.push({ voteId: cast[1], bioguideId: cast[2] });
-    else if (/^\d+-[A-Z]+-\d+$/.test(arg)) bills.push(arg);
-    else throw new Error(`"${arg}" is neither a bill id (119-HR-4405) nor a cast (119-HR-1-3/A000382)`);
+    const [voteId, bioguideId, ...rest] = arg.split('/');
+    if (bioguideId && !rest.length && isVoteId(voteId) && /^[A-Z]\d{6}$/.test(bioguideId)) casts.push({ voteId, bioguideId });
+    else if (!bioguideId && isBillId(arg)) bills.push(arg);
+    else throw new Error(`"${arg}" is neither a bill id (119-hr-4405) nor a cast (119-s-1-3/A000382)`);
   }
   // Naming something specific means that and nothing else; no names means the sample and the default.
   return { bills, casts, onlyDefault, includeDefault: onlyDefault || named.length === 0 };
@@ -115,13 +115,12 @@ export function parseCardArgs(args: string[]): CardRequest {
  * Every cast on the given bills that has a legislator file — the same casts
  * the stub script writes a stub for.
  *
- * @param bills - Raw bill files
- * @param members - Member fields by bioguide id
- * @param billIds - Bills to take casts from
+ * @param data - Vote data
+ * @param billIds - Bills to take casts from; every bill when omitted
  * @returns Casts in data order
  */
-export function castsOnBills(bills: RawBill[], members: Map<string, StubMember>, billIds: readonly string[]): Cast[] {
-  const stubs = stubsFor(bills, members, { origin: 'https://x', hasImage: () => false, bills: new Set(billIds) });
+export function castsOnBills(data: VotesData, billIds?: readonly string[]): Cast[] {
+  const stubs = stubsFor(data, { origin: 'https://x', hasImage: () => false, bills: billIds && new Set(billIds) });
   return [...stubs].map(({ voteId, bioguideId }) => ({ voteId, bioguideId }));
 }
 
@@ -374,23 +373,21 @@ export async function drawDefault(surface: CaptureSurface, outDir: string): Prom
  * for it would look like a pass.
  *
  * @param request - Output of {@link parseCardArgs}
- * @param bills - Raw bill files
- * @param members - Member fields by bioguide id
+ * @param data - Vote data
  * @param sampleBills - The bills drawn when the request names none
  * @returns Casts to draw, in data order
  * @throws When a wanted bill has no recorded votes in the data
  */
 export function planCasts(
   request: CardRequest,
-  bills: RawBill[],
-  members: Map<string, StubMember>,
+  data: VotesData,
   sampleBills: readonly string[],
 ): Cast[] {
   if (request.onlyDefault) return [];
   const named = request.bills.length > 0 || request.casts.length > 0;
   const wanted = named ? request.bills : sampleBills;
-  const onBills = castsOnBills(bills, members, wanted);
-  const found = new Set(onBills.map((c) => billIdOfVote(c.voteId)));
+  const onBills = castsOnBills(data, wanted);
+  const found = new Set(onBills.map((c) => data.billOfVote.get(c.voteId)));
   const missing = wanted.filter((id) => !found.has(id));
   if (missing.length) throw new Error(`no recorded votes found for: ${missing.join(', ')}`);
   return [...onBills, ...request.casts];
@@ -398,11 +395,9 @@ export function planCasts(
 
 async function main(): Promise<void> {
   const request = parseCardArgs(process.argv.slice(2));
-  const dataDir = path.join(REPO_ROOT, 'src', 'data');
   const outDir = path.join(REPO_ROOT, 'public');
-  const bills = readBills(dataDir);
-  const members = readStubMembers(dataDir);
-  const casts = planCasts(request, bills, members, SHARE_SAMPLE_BILLS);
+  const data = loadVotesData();
+  const casts = planCasts(request, data, SHARE_SAMPLE_BILLS);
   const jobs = toJobs(casts);
   const workers = workerCount(process.env.SOCIAL_CARDS_WORKERS);
 
@@ -451,7 +446,7 @@ async function main(): Promise<void> {
   }
 
   if (jobs.length) {
-    const totalCasts = castsOnBills(bills, members, bills.map(billIdOf)).length;
+    const totalCasts = castsOnBills(data).length;
     const summary = formatSummary(report, { workers, totalCasts });
     console.log(`\n${summary}\n`);
     if (process.env.GITHUB_STEP_SUMMARY) fs.appendFileSync(process.env.GITHUB_STEP_SUMMARY, `${summary}\n\n`);

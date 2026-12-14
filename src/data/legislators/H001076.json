@@ -1,167 +1,68 @@
 {
-  "addressInformation": {
-    "city": "Washington",
-    "district": "DC",
-    "officeAddress": "324 Hart Senate Office Building  Washington, DC 20510",
-    "phoneNumber": "(202) 224-3324",
-    "zipCode": 20510
-  },
-  "bioguideId": "H001076",
-  "birthYear": "1958",
-  "cosponsoredLegislation": {
-    "count": 2440,
-    "url": "https://api.congress.gov/v3/member/H001076/cosponsored-legislation"
-  },
-  "currentMember": true,
-  "depiction": {
-    "attribution": "<a href=\"http://www.senate.gov/artandhistory/history/common/generic/Photo_Collection_of_the_Senate_Historical_Office.htm\">Courtesy U.S. Senate Historical Office</a>",
-    "imageUrl": "/images/legislators/H001076.jpg"
-  },
-  "directOrderName": "Margaret Wood Hassan",
-  "firstName": "Maggie",
-  "honorificName": "Ms.",
-  "invertedOrderName": "Hassan, Margaret Wood",
+  "bioguide": "H001076",
+  "displayName": "Margaret Wood Hassan",
   "lastName": "Hassan",
-  "officialWebsiteUrl": "https://www.hassan.senate.gov",
+  "sortName": "hassan margaret wood",
+  "knownAs": [
+    "Maggie"
+  ],
+  "chamber": "senate",
+  "state": "NH",
+  "party": "D",
   "partyHistory": [
     {
-      "partyAbbreviation": "D",
-      "partyName": "Democratic",
-      "startYear": 2017
+      "party": "D",
+      "start": "2017-01-03"
     }
   ],
-  "previousNames": [
-    {
-      "directOrderName": "Margaret Wood Hassan",
-      "firstName": "Maggie",
-      "honorificName": "Ms.",
-      "invertedOrderName": "Hassan, Margaret Wood",
-      "lastName": "Hassan",
-      "startDate": "2017-01-03T17:00:00Z"
-    }
-  ],
-  "sponsoredLegislation": {
-    "count": 364,
-    "url": "https://api.congress.gov/v3/member/H001076/sponsored-legislation"
+  "current": true,
+  "portrait": {
+    "file": "portraits/H001076.jpg",
+    "sourceUrl": "https://www.congress.gov/img/member/h001076_200.jpg",
+    "attribution": "<a href=\"http://www.senate.gov/artandhistory/history/common/generic/Photo_Collection_of_the_Senate_Historical_Office.htm\">Courtesy U.S. Senate Historical Office</a>"
   },
-  "state": "New Hampshire",
-  "terms": [
+  "sources": [
     {
-      "chamber": "Senate",
-      "congress": 115,
-      "endYear": 2019,
-      "memberType": "Senator",
-      "startYear": 2017,
-      "stateCode": "NH",
-      "stateName": "New Hampshire"
+      "url": "https://raw.githubusercontent.com/unitedstates/congress-legislators/main/legislators-historical.yaml",
+      "retrieved": "2026-12-14T02:22:17.006Z",
+      "sha256": "1f0363d15fe61482002cc34bfeec629d5bfda6e1cf51ed911b0dfeeb2e6e7170"
     },
     {
-      "chamber": "Senate",
-      "congress": 116,
-      "endYear": 2021,
-      "memberType": "Senator",
-      "startYear": 2019,
-      "stateCode": "NH",
-      "stateName": "New Hampshire"
+      "url": "https://raw.githubusercontent.com/unitedstates/congress-legislators/main/legislators-current.yaml",
+      "retrieved": "2026-12-14T02:22:16.533Z",
+      "sha256": "1758d2f9070b812a31430b92f5bf7f1f4ee67781a9200a65332af40cfebfc06e"
     },
     {
-      "chamber": "Senate",
-      "congress": 117,
-      "endYear": 2023,
-      "memberType": "Senator",
-      "startYear": 2021,
-      "stateCode": "NH",
-      "stateName": "New Hampshire"
+      "url": "https://raw.githubusercontent.com/unitedstates/congress-legislators/main/legislators-social-media.yaml",
+      "retrieved": "2026-12-14T02:22:16.496Z",
+      "sha256": "b469a0f3641099f473f08c2c505aa2dc7307fa16064924893c56cc10c4829bb6"
     },
     {
-      "chamber": "Senate",
-      "congress": 118,
-      "endYear": 2025,
-      "memberType": "Senator",
-      "startYear": 2023,
-      "stateCode": "NH",
-      "stateName": "New Hampshire"
-    },
-    {
-      "chamber": "Senate",
-      "congress": 119,
-      "memberType": "Senator",
-      "startYear": 2025,
-      "stateCode": "NH",
-      "stateName": "New Hampshire"
+      "url": "https://api.congress.gov/v3/member/H001076?format=json",
+      "retrieved": "2026-12-13T15:32:00.185Z",
+      "sha256": "0397484cce72209614fdaca9538829b15f1886e9e23f1c01d7d1a33e19cb435d"
     }
   ],
-  "updateDate": "2026-03-08T10:31:22Z",
-  "id": {
-    "bioguide": "H001076",
-    "fec": [
-      "S6NH00091"
-    ],
+  "firstName": "Margaret",
+  "lis": "S388",
+  "officialWebsiteUrl": "https://www.hassan.senate.gov",
+  "ids": {
+    "fec": "S6NH00091",
     "govtrack": 412680,
     "votesmart": 42552,
     "wikipedia": "Maggie Hassan",
     "ballotpedia": "Maggie Hassan",
-    "lis": "S388",
     "wikidata": "Q24053",
     "google_entity_id": "kg:/m/03c3zch",
     "opensecrets": "N00038397",
     "maplight": 2192,
     "cspan": 67481,
     "icpsr": 41702,
-    "pictorial": 13426,
-    "facebook": "SenatorHassan",
+    "pictorial": 13426
+  },
+  "social": {
     "twitter": "SenatorHassan",
-    "twitter_id": 946549322,
-    "instagram": "senatorhassan",
-    "bluesky": "hassan.senate.gov",
-    "flickr": "SenatorHassan"
-  },
-  "name": {
-    "first": "Margaret",
-    "middle": "Wood",
-    "nickname": "Maggie",
-    "last": "Hassan",
-    "official_full": "Margaret Wood Hassan"
-  },
-  "bio": {
-    "gender": "F",
-    "birthday": "1958-02-27"
-  },
-  "latest_term": {
-    "type": "sen",
-    "start": "2023-01-03",
-    "end": "2029-01-03",
-    "state": "NH",
-    "class": 3,
-    "state_rank": "junior",
-    "party": "Democrat",
-    "url": "https://www.hassan.senate.gov",
-    "contact_form": "https://www.hassan.senate.gov/content/contact-senator",
-    "address": "324 Hart Senate Office Building Washington DC 20510",
-    "office": "324 Hart Senate Office Building",
-    "phone": "202-224-3324"
-  },
-  "lis_member_id": "S388",
-  "committees": [
-    {
-      "name": "Committee on Finance",
-      "code": "SSFI00"
-    },
-    {
-      "name": "Committee on Homeland Security and Governmental Affairs",
-      "code": "SSGA00"
-    },
-    {
-      "name": "Committee on Veterans' Affairs",
-      "code": "SSVA00"
-    },
-    {
-      "name": "Committee on Health, Education, Labor, and Pensions",
-      "code": "SSHR00"
-    },
-    {
-      "name": "Joint Economic Committee",
-      "code": "JSEC00"
-    }
-  ]
+    "facebook": "SenatorHassan",
+    "instagram": "senatorhassan"
+  }
 }

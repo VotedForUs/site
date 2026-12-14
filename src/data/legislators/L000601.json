@@ -1,96 +1,51 @@
 {
-  "addressInformation": {
-    "city": "Washington",
-    "district": "DC",
-    "officeAddress": "2244 Rayburn House Office Building",
-    "phoneNumber": "(202) 225-2216",
-    "zipCode": 20515
-  },
-  "bioguideId": "L000601",
-  "birthYear": "1976",
-  "cosponsoredLegislation": {
-    "count": 899,
-    "url": "https://api.congress.gov/v3/member/L000601/cosponsored-legislation"
-  },
-  "currentMember": true,
-  "depiction": {
-    "attribution": "Image courtesy of the Member",
-    "imageUrl": "/images/legislators/L000601.jpg"
-  },
-  "directOrderName": "Greg Landsman",
-  "district": 1,
-  "firstName": "Greg",
-  "honorificName": "Mr.",
-  "invertedOrderName": "Landsman, Greg",
+  "bioguide": "L000601",
+  "displayName": "Greg Landsman",
   "lastName": "Landsman",
-  "officialWebsiteUrl": "https://landsman.house.gov",
+  "sortName": "landsman greg john",
+  "knownAs": [],
+  "chamber": "house",
+  "state": "OH",
+  "party": "D",
   "partyHistory": [
     {
-      "partyAbbreviation": "D",
-      "partyName": "Democratic",
-      "startYear": 2023
+      "party": "D",
+      "start": "2023-01-03"
     }
   ],
-  "previousNames": [
-    {
-      "directOrderName": "Greg Landsman",
-      "endDate": "2024-06-03T03:59:59Z",
-      "firstName": "Greg",
-      "honorificName": "Mr.",
-      "invertedOrderName": "Landsman, Greg",
-      "lastName": "Landsman",
-      "startDate": "2023-01-03T17:00:00Z"
-    },
-    {
-      "directOrderName": "Greg Landsman",
-      "endDate": "2025-01-17T04:59:59Z",
-      "firstName": "Greg",
-      "honorificName": "Mr.",
-      "invertedOrderName": "Landsman, Greg",
-      "lastName": "Landsman",
-      "startDate": "2024-06-03T04:00:00Z"
-    },
-    {
-      "directOrderName": "Greg Landsman",
-      "firstName": "Greg",
-      "honorificName": "Mr.",
-      "invertedOrderName": "Landsman, Greg",
-      "lastName": "Landsman",
-      "startDate": "2025-01-17T05:00:00Z"
-    }
-  ],
-  "sponsoredLegislation": {
-    "count": 41,
-    "url": "https://api.congress.gov/v3/member/L000601/sponsored-legislation"
+  "current": true,
+  "portrait": {
+    "file": "portraits/L000601.jpg",
+    "sourceUrl": "https://www.congress.gov/img/member/l000601_200.jpg",
+    "attribution": "Image courtesy of the Member"
   },
-  "state": "Ohio",
-  "terms": [
+  "sources": [
     {
-      "chamber": "House of Representatives",
-      "congress": 118,
-      "district": 1,
-      "endYear": 2025,
-      "memberType": "Representative",
-      "startYear": 2023,
-      "stateCode": "OH",
-      "stateName": "Ohio"
+      "url": "https://raw.githubusercontent.com/unitedstates/congress-legislators/main/legislators-historical.yaml",
+      "retrieved": "2026-12-14T02:22:17.006Z",
+      "sha256": "1f0363d15fe61482002cc34bfeec629d5bfda6e1cf51ed911b0dfeeb2e6e7170"
     },
     {
-      "chamber": "House of Representatives",
-      "congress": 119,
-      "district": 1,
-      "memberType": "Representative",
-      "startYear": 2025,
-      "stateCode": "OH",
-      "stateName": "Ohio"
+      "url": "https://raw.githubusercontent.com/unitedstates/congress-legislators/main/legislators-current.yaml",
+      "retrieved": "2026-12-14T02:22:16.533Z",
+      "sha256": "1758d2f9070b812a31430b92f5bf7f1f4ee67781a9200a65332af40cfebfc06e"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/unitedstates/congress-legislators/main/legislators-social-media.yaml",
+      "retrieved": "2026-12-14T02:22:16.496Z",
+      "sha256": "b469a0f3641099f473f08c2c505aa2dc7307fa16064924893c56cc10c4829bb6"
+    },
+    {
+      "url": "https://api.congress.gov/v3/member/L000601?format=json",
+      "retrieved": "2026-12-13T15:33:04.685Z",
+      "sha256": "18a3df36a912dec35383f93e6521d50cbba3c3d3c6e052b20118496c24bd4171"
     }
   ],
-  "updateDate": "2025-09-24T07:40:18Z",
-  "id": {
-    "bioguide": "L000601",
-    "fec": [
-      "H2OH01194"
-    ],
+  "firstName": "Greg",
+  "district": 1,
+  "officialWebsiteUrl": "https://landsman.house.gov",
+  "ids": {
+    "fec": "H2OH01194",
     "govtrack": 456928,
     "opensecrets": "N00049718",
     "wikidata": "Q115180677",
@@ -98,34 +53,11 @@
     "votesmart": 186237,
     "google_entity_id": "kg:/g/11rn585y5q",
     "pictorial": 13195,
-    "ballotpedia": "Greg Landsman",
+    "ballotpedia": "Greg Landsman"
+  },
+  "social": {
     "twitter": "repgreglandsman",
     "facebook": "RepGregLandsman",
-    "instagram": "repgreglandsman",
-    "bluesky": "repgreglandsman.bsky.social",
-    "threads": "repgreglandsman",
-    "tiktok": "greglandsmanoh"
-  },
-  "name": {
-    "first": "Greg",
-    "middle": "John",
-    "last": "Landsman",
-    "official_full": "Greg Landsman"
-  },
-  "bio": {
-    "gender": "M",
-    "birthday": "1976-12-04"
-  },
-  "latest_term": {
-    "type": "rep",
-    "start": "2025-01-03",
-    "end": "2027-01-03",
-    "state": "OH",
-    "district": 1,
-    "party": "Democrat",
-    "url": "https://landsman.house.gov",
-    "address": "2244 Rayburn House Office Building Washington DC 20515-3501",
-    "office": "2244 Rayburn House Office Building",
-    "phone": "202-225-2216"
+    "instagram": "repgreglandsman"
   }
 }

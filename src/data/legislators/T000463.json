@@ -1,205 +1,70 @@
 {
-  "addressInformation": {
-    "city": "Washington",
-    "district": "DC",
-    "officeAddress": "2183 Rayburn House Office Building",
-    "phoneNumber": "(202) 225-6465",
-    "zipCode": 20515
-  },
-  "bioguideId": "T000463",
-  "birthYear": "1960",
-  "cosponsoredLegislation": {
-    "count": 2137,
-    "url": "https://api.congress.gov/v3/member/T000463/cosponsored-legislation"
-  },
-  "currentMember": true,
-  "depiction": {
-    "attribution": "Image courtesy of the Member",
-    "imageUrl": "/images/legislators/T000463.jpg"
-  },
-  "directOrderName": "Michael R. Turner",
-  "district": 10,
-  "firstName": "Michael",
-  "honorificName": "Mr.",
-  "invertedOrderName": "Turner, Michael R.",
+  "bioguide": "T000463",
+  "displayName": "Michael R. Turner",
   "lastName": "Turner",
-  "middleName": "R.",
-  "officialWebsiteUrl": "https://turner.house.gov/",
+  "sortName": "turner michael r",
+  "knownAs": [],
+  "chamber": "house",
+  "state": "OH",
+  "party": "R",
   "partyHistory": [
     {
-      "partyAbbreviation": "R",
-      "partyName": "Republican",
-      "startYear": 2003
-    }
-  ],
-  "previousNames": [
-    {
-      "directOrderName": "Michael R. Turner",
-      "endDate": "2023-06-01T03:59:59Z",
-      "firstName": "Michael",
-      "honorificName": "Mr.",
-      "invertedOrderName": "Turner, Michael R.",
-      "lastName": "Turner",
-      "middleName": "R.",
-      "startDate": "2003-01-03T05:00:00Z"
+      "party": "R",
+      "start": "2003-01-07",
+      "end": "2009-01-03"
     },
     {
-      "directOrderName": "Michael R. Turner",
-      "endDate": "2024-06-03T03:59:59Z",
-      "firstName": "Michael",
-      "honorificName": "Mr.",
-      "invertedOrderName": "Turner, Michael R.",
-      "lastName": "Turner",
-      "middleName": "R.",
-      "startDate": "2023-06-01T04:00:00Z"
+      "party": "R",
+      "start": "2009-01-06",
+      "end": "2011-01-03"
     },
     {
-      "directOrderName": "Michael R. Turner",
-      "firstName": "Michael",
-      "honorificName": "Mr.",
-      "invertedOrderName": "Turner, Michael R.",
-      "lastName": "Turner",
-      "middleName": "R.",
-      "startDate": "2024-06-03T04:00:00Z"
+      "party": "R",
+      "start": "2011-01-05",
+      "end": "2015-01-03"
+    },
+    {
+      "party": "R",
+      "start": "2015-01-06"
     }
   ],
-  "sponsoredLegislation": {
-    "count": 189,
-    "url": "https://api.congress.gov/v3/member/T000463/sponsored-legislation"
+  "current": true,
+  "portrait": {
+    "file": "portraits/T000463.jpg",
+    "sourceUrl": "https://www.congress.gov/img/member/68014c674e51529406f18e56_200.jpg",
+    "attribution": "Image courtesy of the Member"
   },
-  "state": "Ohio",
-  "terms": [
+  "sources": [
     {
-      "chamber": "House of Representatives",
-      "congress": 108,
-      "district": 3,
-      "endYear": 2005,
-      "memberType": "Representative",
-      "startYear": 2003,
-      "stateCode": "OH",
-      "stateName": "Ohio"
+      "url": "https://raw.githubusercontent.com/unitedstates/congress-legislators/main/legislators-historical.yaml",
+      "retrieved": "2026-12-14T02:22:17.006Z",
+      "sha256": "1f0363d15fe61482002cc34bfeec629d5bfda6e1cf51ed911b0dfeeb2e6e7170"
     },
     {
-      "chamber": "House of Representatives",
-      "congress": 109,
-      "district": 3,
-      "endYear": 2007,
-      "memberType": "Representative",
-      "startYear": 2005,
-      "stateCode": "OH",
-      "stateName": "Ohio"
+      "url": "https://raw.githubusercontent.com/unitedstates/congress-legislators/main/legislators-current.yaml",
+      "retrieved": "2026-12-14T02:22:16.533Z",
+      "sha256": "1758d2f9070b812a31430b92f5bf7f1f4ee67781a9200a65332af40cfebfc06e"
     },
     {
-      "chamber": "House of Representatives",
-      "congress": 110,
-      "district": 3,
-      "endYear": 2009,
-      "memberType": "Representative",
-      "startYear": 2007,
-      "stateCode": "OH",
-      "stateName": "Ohio"
+      "url": "https://raw.githubusercontent.com/unitedstates/congress-legislators/main/legislators-social-media.yaml",
+      "retrieved": "2026-12-14T02:22:16.496Z",
+      "sha256": "b469a0f3641099f473f08c2c505aa2dc7307fa16064924893c56cc10c4829bb6"
     },
     {
-      "chamber": "House of Representatives",
-      "congress": 111,
-      "district": 3,
-      "endYear": 2011,
-      "memberType": "Representative",
-      "startYear": 2009,
-      "stateCode": "OH",
-      "stateName": "Ohio"
-    },
-    {
-      "chamber": "House of Representatives",
-      "congress": 112,
-      "district": 3,
-      "endYear": 2013,
-      "memberType": "Representative",
-      "startYear": 2011,
-      "stateCode": "OH",
-      "stateName": "Ohio"
-    },
-    {
-      "chamber": "House of Representatives",
-      "congress": 113,
-      "district": 10,
-      "endYear": 2015,
-      "memberType": "Representative",
-      "startYear": 2013,
-      "stateCode": "OH",
-      "stateName": "Ohio"
-    },
-    {
-      "chamber": "House of Representatives",
-      "congress": 114,
-      "district": 10,
-      "endYear": 2017,
-      "memberType": "Representative",
-      "startYear": 2015,
-      "stateCode": "OH",
-      "stateName": "Ohio"
-    },
-    {
-      "chamber": "House of Representatives",
-      "congress": 115,
-      "district": 10,
-      "endYear": 2019,
-      "memberType": "Representative",
-      "startYear": 2017,
-      "stateCode": "OH",
-      "stateName": "Ohio"
-    },
-    {
-      "chamber": "House of Representatives",
-      "congress": 116,
-      "district": 10,
-      "endYear": 2021,
-      "memberType": "Representative",
-      "startYear": 2019,
-      "stateCode": "OH",
-      "stateName": "Ohio"
-    },
-    {
-      "chamber": "House of Representatives",
-      "congress": 117,
-      "district": 10,
-      "endYear": 2023,
-      "memberType": "Representative",
-      "startYear": 2021,
-      "stateCode": "OH",
-      "stateName": "Ohio"
-    },
-    {
-      "chamber": "House of Representatives",
-      "congress": 118,
-      "district": 10,
-      "endYear": 2025,
-      "memberType": "Representative",
-      "startYear": 2023,
-      "stateCode": "OH",
-      "stateName": "Ohio"
-    },
-    {
-      "chamber": "House of Representatives",
-      "congress": 119,
-      "district": 10,
-      "memberType": "Representative",
-      "startYear": 2025,
-      "stateCode": "OH",
-      "stateName": "Ohio"
+      "url": "https://api.congress.gov/v3/member/T000463?format=json",
+      "retrieved": "2026-12-13T15:35:28.045Z",
+      "sha256": "488a26bae5963ff317cb86d42d0f2708d27c3495b6ff5d59daac29c8c04db142"
     }
   ],
-  "updateDate": "2025-09-24T07:40:14Z",
-  "id": {
-    "bioguide": "T000463",
+  "firstName": "Michael",
+  "district": 10,
+  "officialWebsiteUrl": "https://turner.house.gov/",
+  "ids": {
     "thomas": "01741",
     "govtrack": 400411,
     "opensecrets": "N00025175",
     "votesmart": 45519,
-    "fec": [
-      "H2OH03067",
-      "H2OH03091"
-    ],
+    "fec": "H2OH03067,H2OH03091",
     "cspan": 1003607,
     "wikipedia": "Mike Turner",
     "ballotpedia": "Michael Turner (Ohio)",
@@ -208,34 +73,11 @@
     "house_history": 23206,
     "wikidata": "Q505722",
     "google_entity_id": "kg:/m/03440l",
-    "pictorial": 13204,
+    "pictorial": 13204
+  },
+  "social": {
     "twitter": "RepMikeTurner",
     "facebook": "RepMikeTurner",
-    "youtube_id": "UCxbpjLbEoYvOIfuRmfR7CWQ",
-    "twitter_id": 51228911,
     "instagram": "repmiketurner"
-  },
-  "name": {
-    "first": "Michael",
-    "middle": "R.",
-    "last": "Turner",
-    "official_full": "Michael R. Turner"
-  },
-  "bio": {
-    "birthday": "1960-01-11",
-    "gender": "M"
-  },
-  "latest_term": {
-    "type": "rep",
-    "start": "2025-01-03",
-    "end": "2027-01-03",
-    "state": "OH",
-    "district": 10,
-    "party": "Republican",
-    "url": "https://turner.house.gov",
-    "rss_url": "http://turner.house.gov/news/rss.aspx",
-    "address": "2183 Rayburn House Office Building Washington DC 20515-3510",
-    "office": "2183 Rayburn House Office Building",
-    "phone": "202-225-6465"
   }
 }

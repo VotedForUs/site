@@ -1,120 +1,51 @@
 {
-  "addressInformation": {
-    "city": "Washington",
-    "district": "DC",
-    "officeAddress": "2402 Rayburn House Office Building",
-    "phoneNumber": "(202) 225-2132",
-    "zipCode": 20515
-  },
-  "bioguideId": "B000740",
-  "birthYear": "1973",
-  "cosponsoredLegislation": {
-    "count": 758,
-    "url": "https://api.congress.gov/v3/member/B000740/cosponsored-legislation"
-  },
-  "currentMember": true,
-  "depiction": {
-    "attribution": "Image courtesy of the Member",
-    "imageUrl": "/images/legislators/B000740.jpg"
-  },
-  "directOrderName": "Stephanie I. Bice",
-  "district": 5,
-  "firstName": "Stephanie",
-  "honorificName": "Mrs.",
-  "invertedOrderName": "Bice, Stephanie I.",
+  "bioguide": "B000740",
+  "displayName": "Stephanie I. Bice",
   "lastName": "Bice",
-  "middleName": "I.",
-  "officialWebsiteUrl": "https://bice.house.gov",
+  "sortName": "bice stephanie i",
+  "knownAs": [],
+  "chamber": "house",
+  "state": "OK",
+  "party": "R",
   "partyHistory": [
     {
-      "partyAbbreviation": "R",
-      "partyName": "Republican",
-      "startYear": 2021
+      "party": "R",
+      "start": "2021-01-03"
     }
   ],
-  "previousNames": [
-    {
-      "directOrderName": "Stephanie I. Bice",
-      "endDate": "2023-06-01T03:59:59Z",
-      "firstName": "Stephanie",
-      "honorificName": "Mrs.",
-      "invertedOrderName": "Bice, Stephanie I.",
-      "lastName": "Bice",
-      "middleName": "I.",
-      "startDate": "2021-01-03T17:00:00Z"
-    },
-    {
-      "directOrderName": "Stephanie I. Bice",
-      "endDate": "2024-06-03T03:59:59Z",
-      "firstName": "Stephanie",
-      "honorificName": "Mrs.",
-      "invertedOrderName": "Bice, Stephanie I.",
-      "lastName": "Bice",
-      "middleName": "I.",
-      "startDate": "2023-06-01T04:00:00Z"
-    },
-    {
-      "directOrderName": "Stephanie I. Bice",
-      "endDate": "2025-01-17T04:59:59Z",
-      "firstName": "Stephanie",
-      "honorificName": "Mrs.",
-      "invertedOrderName": "Bice, Stephanie I.",
-      "lastName": "Bice",
-      "middleName": "I.",
-      "startDate": "2024-06-03T04:00:00Z"
-    },
-    {
-      "directOrderName": "Stephanie I. Bice",
-      "firstName": "Stephanie",
-      "honorificName": "Mrs.",
-      "invertedOrderName": "Bice, Stephanie I.",
-      "lastName": "Bice",
-      "middleName": "I.",
-      "startDate": "2025-01-17T05:00:00Z"
-    }
-  ],
-  "sponsoredLegislation": {
-    "count": 79,
-    "url": "https://api.congress.gov/v3/member/B000740/sponsored-legislation"
+  "current": true,
+  "portrait": {
+    "file": "portraits/B000740.jpg",
+    "sourceUrl": "https://www.congress.gov/img/member/b000740_200.jpg",
+    "attribution": "Image courtesy of the Member"
   },
-  "state": "Oklahoma",
-  "terms": [
+  "sources": [
     {
-      "chamber": "House of Representatives",
-      "congress": 117,
-      "district": 5,
-      "endYear": 2023,
-      "memberType": "Representative",
-      "startYear": 2021,
-      "stateCode": "OK",
-      "stateName": "Oklahoma"
+      "url": "https://raw.githubusercontent.com/unitedstates/congress-legislators/main/legislators-historical.yaml",
+      "retrieved": "2026-12-14T02:22:17.006Z",
+      "sha256": "1f0363d15fe61482002cc34bfeec629d5bfda6e1cf51ed911b0dfeeb2e6e7170"
     },
     {
-      "chamber": "House of Representatives",
-      "congress": 118,
-      "district": 5,
-      "endYear": 2025,
-      "memberType": "Representative",
-      "startYear": 2023,
-      "stateCode": "OK",
-      "stateName": "Oklahoma"
+      "url": "https://raw.githubusercontent.com/unitedstates/congress-legislators/main/legislators-current.yaml",
+      "retrieved": "2026-12-14T02:22:16.533Z",
+      "sha256": "1758d2f9070b812a31430b92f5bf7f1f4ee67781a9200a65332af40cfebfc06e"
     },
     {
-      "chamber": "House of Representatives",
-      "congress": 119,
-      "district": 5,
-      "memberType": "Representative",
-      "startYear": 2025,
-      "stateCode": "OK",
-      "stateName": "Oklahoma"
+      "url": "https://raw.githubusercontent.com/unitedstates/congress-legislators/main/legislators-social-media.yaml",
+      "retrieved": "2026-12-14T02:22:16.496Z",
+      "sha256": "b469a0f3641099f473f08c2c505aa2dc7307fa16064924893c56cc10c4829bb6"
+    },
+    {
+      "url": "https://api.congress.gov/v3/member/B000740?format=json",
+      "retrieved": "2026-12-13T15:29:06.121Z",
+      "sha256": "b0907a26e52f40a1471a4bb5891e50ec99e307e8ff9345b1d0420d5e1f0c03c6"
     }
   ],
-  "updateDate": "2025-09-24T07:40:16Z",
-  "id": {
-    "bioguide": "B000740",
-    "fec": [
-      "H0OK05205"
-    ],
+  "firstName": "Stephanie",
+  "district": 5,
+  "officialWebsiteUrl": "https://bice.house.gov",
+  "ids": {
+    "fec": "H0OK05205",
     "opensecrets": "N00044579",
     "govtrack": 456841,
     "wikidata": "Q60190894",
@@ -122,31 +53,10 @@
     "google_entity_id": "kg:/g/11h2hmkrv8",
     "ballotpedia": "Stephanie Bice",
     "pictorial": 13214,
-    "votesmart": 152294,
+    "votesmart": 152294
+  },
+  "social": {
     "twitter": "RepBice",
-    "twitter_id": 1344260196227555300,
     "facebook": "RepStephanieBice"
-  },
-  "name": {
-    "first": "Stephanie",
-    "middle": "I.",
-    "last": "Bice",
-    "official_full": "Stephanie I. Bice"
-  },
-  "bio": {
-    "gender": "F",
-    "birthday": "1973-11-11"
-  },
-  "latest_term": {
-    "type": "rep",
-    "start": "2025-01-03",
-    "end": "2027-01-03",
-    "state": "OK",
-    "district": 5,
-    "party": "Republican",
-    "url": "https://bice.house.gov",
-    "address": "2402 Rayburn House Office Building Washington DC 20515-3605",
-    "office": "2402 Rayburn House Office Building",
-    "phone": "202-225-2132"
   }
 }

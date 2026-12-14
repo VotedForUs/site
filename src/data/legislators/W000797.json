@@ -1,190 +1,70 @@
 {
-  "addressInformation": {
-    "city": "Washington",
-    "district": "DC",
-    "officeAddress": "270 Cannon House Office Building",
-    "phoneNumber": "(202) 225-7931",
-    "zipCode": 20515
-  },
-  "bioguideId": "W000797",
-  "birthYear": "1966",
-  "cosponsoredLegislation": {
-    "count": 4378,
-    "url": "https://api.congress.gov/v3/member/W000797/cosponsored-legislation"
-  },
-  "currentMember": true,
-  "depiction": {
-    "attribution": "Congressional Pictorial Directory",
-    "imageUrl": "/images/legislators/W000797.jpg"
-  },
-  "directOrderName": "Debbie Wasserman Schultz",
-  "district": 25,
-  "firstName": "Debbie",
-  "honorificName": "Ms.",
-  "invertedOrderName": "Wasserman Schultz, Debbie",
+  "bioguide": "W000797",
+  "displayName": "Debbie Wasserman Schultz",
   "lastName": "Wasserman Schultz",
-  "officialWebsiteUrl": "https://wassermanschultz.house.gov/",
+  "sortName": "wasserman schultz debbie",
+  "knownAs": [],
+  "chamber": "house",
+  "state": "FL",
+  "party": "D",
   "partyHistory": [
     {
-      "partyAbbreviation": "D",
-      "partyName": "Democratic",
-      "startYear": 2005
-    }
-  ],
-  "previousNames": [
-    {
-      "directOrderName": "Debbie Wasserman Schultz",
-      "endDate": "2023-06-01T03:59:59Z",
-      "firstName": "Debbie",
-      "honorificName": "Ms.",
-      "invertedOrderName": "Wasserman Schultz, Debbie",
-      "lastName": "Wasserman Schultz",
-      "startDate": "2005-01-03T05:00:00Z"
+      "party": "D",
+      "start": "2005-01-04",
+      "end": "2009-01-03"
     },
     {
-      "directOrderName": "Debbie Wasserman Schultz",
-      "endDate": "2024-06-03T03:59:59Z",
-      "firstName": "Debbie",
-      "honorificName": "Ms.",
-      "invertedOrderName": "Wasserman Schultz, Debbie",
-      "lastName": "Wasserman Schultz",
-      "startDate": "2023-06-01T04:00:00Z"
+      "party": "D",
+      "start": "2009-01-06",
+      "end": "2011-01-03"
     },
     {
-      "directOrderName": "Debbie Wasserman Schultz",
-      "firstName": "Debbie",
-      "honorificName": "Ms.",
-      "invertedOrderName": "Wasserman Schultz, Debbie",
-      "lastName": "Wasserman Schultz",
-      "startDate": "2024-06-03T04:00:00Z"
+      "party": "D",
+      "start": "2011-01-05",
+      "end": "2015-01-03"
+    },
+    {
+      "party": "D",
+      "start": "2015-01-06"
     }
   ],
-  "sponsoredLegislation": {
-    "count": 172,
-    "url": "https://api.congress.gov/v3/member/W000797/sponsored-legislation"
+  "current": true,
+  "portrait": {
+    "file": "portraits/W000797.jpg",
+    "sourceUrl": "https://www.congress.gov/img/member/116_rp_fl_23_wassermanschultz_debbie_200.jpg",
+    "attribution": "Congressional Pictorial Directory"
   },
-  "state": "Florida",
-  "terms": [
+  "sources": [
     {
-      "chamber": "House of Representatives",
-      "congress": 109,
-      "district": 20,
-      "endYear": 2007,
-      "memberType": "Representative",
-      "startYear": 2005,
-      "stateCode": "FL",
-      "stateName": "Florida"
+      "url": "https://raw.githubusercontent.com/unitedstates/congress-legislators/main/legislators-historical.yaml",
+      "retrieved": "2026-12-14T02:22:17.006Z",
+      "sha256": "1f0363d15fe61482002cc34bfeec629d5bfda6e1cf51ed911b0dfeeb2e6e7170"
     },
     {
-      "chamber": "House of Representatives",
-      "congress": 110,
-      "district": 20,
-      "endYear": 2009,
-      "memberType": "Representative",
-      "startYear": 2007,
-      "stateCode": "FL",
-      "stateName": "Florida"
+      "url": "https://raw.githubusercontent.com/unitedstates/congress-legislators/main/legislators-current.yaml",
+      "retrieved": "2026-12-14T02:22:16.533Z",
+      "sha256": "1758d2f9070b812a31430b92f5bf7f1f4ee67781a9200a65332af40cfebfc06e"
     },
     {
-      "chamber": "House of Representatives",
-      "congress": 111,
-      "district": 20,
-      "endYear": 2011,
-      "memberType": "Representative",
-      "startYear": 2009,
-      "stateCode": "FL",
-      "stateName": "Florida"
+      "url": "https://raw.githubusercontent.com/unitedstates/congress-legislators/main/legislators-social-media.yaml",
+      "retrieved": "2026-12-14T02:22:16.496Z",
+      "sha256": "b469a0f3641099f473f08c2c505aa2dc7307fa16064924893c56cc10c4829bb6"
     },
     {
-      "chamber": "House of Representatives",
-      "congress": 112,
-      "district": 20,
-      "endYear": 2013,
-      "memberType": "Representative",
-      "startYear": 2011,
-      "stateCode": "FL",
-      "stateName": "Florida"
-    },
-    {
-      "chamber": "House of Representatives",
-      "congress": 113,
-      "district": 23,
-      "endYear": 2015,
-      "memberType": "Representative",
-      "startYear": 2013,
-      "stateCode": "FL",
-      "stateName": "Florida"
-    },
-    {
-      "chamber": "House of Representatives",
-      "congress": 114,
-      "district": 23,
-      "endYear": 2017,
-      "memberType": "Representative",
-      "startYear": 2015,
-      "stateCode": "FL",
-      "stateName": "Florida"
-    },
-    {
-      "chamber": "House of Representatives",
-      "congress": 115,
-      "district": 23,
-      "endYear": 2019,
-      "memberType": "Representative",
-      "startYear": 2017,
-      "stateCode": "FL",
-      "stateName": "Florida"
-    },
-    {
-      "chamber": "House of Representatives",
-      "congress": 116,
-      "district": 23,
-      "endYear": 2021,
-      "memberType": "Representative",
-      "startYear": 2019,
-      "stateCode": "FL",
-      "stateName": "Florida"
-    },
-    {
-      "chamber": "House of Representatives",
-      "congress": 117,
-      "district": 23,
-      "endYear": 2023,
-      "memberType": "Representative",
-      "startYear": 2021,
-      "stateCode": "FL",
-      "stateName": "Florida"
-    },
-    {
-      "chamber": "House of Representatives",
-      "congress": 118,
-      "district": 25,
-      "endYear": 2025,
-      "memberType": "Representative",
-      "startYear": 2023,
-      "stateCode": "FL",
-      "stateName": "Florida"
-    },
-    {
-      "chamber": "House of Representatives",
-      "congress": 119,
-      "district": 25,
-      "memberType": "Representative",
-      "startYear": 2025,
-      "stateCode": "FL",
-      "stateName": "Florida"
+      "url": "https://api.congress.gov/v3/member/W000797?format=json",
+      "retrieved": "2026-12-13T15:35:55.814Z",
+      "sha256": "3bae7dc5368fca6317846a3bcdae58e1d9b9063a34dbdfa7c9fb61258d950c11"
     }
   ],
-  "updateDate": "2025-09-24T07:40:18Z",
-  "id": {
-    "bioguide": "W000797",
+  "firstName": "Debbie",
+  "district": 25,
+  "officialWebsiteUrl": "https://wassermanschultz.house.gov/",
+  "ids": {
     "thomas": "01777",
     "govtrack": 400623,
     "opensecrets": "N00026106",
     "votesmart": 24301,
-    "fec": [
-      "H4FL20023"
-    ],
+    "fec": "H4FL20023",
     "cspan": 86882,
     "wikipedia": "Debbie Wasserman Schultz",
     "ballotpedia": "Debbie Wasserman Schultz",
@@ -193,34 +73,12 @@
     "house_history": 24177,
     "wikidata": "Q50104",
     "google_entity_id": "kg:/m/04cmyw",
-    "pictorial": 13006,
+    "pictorial": 13006
+  },
+  "social": {
     "twitter": "RepDWStweets",
     "facebook": "RepDWS",
     "youtube": "RepWassermanSchultz",
-    "youtube_id": "UCfHQiJVvMlYbVAxrMSLdO4w",
-    "instagram": "repdws",
-    "twitter_id": 1140648348
-  },
-  "name": {
-    "first": "Debbie",
-    "last": "Wasserman Schultz",
-    "official_full": "Debbie Wasserman Schultz"
-  },
-  "bio": {
-    "birthday": "1966-09-27",
-    "gender": "F"
-  },
-  "latest_term": {
-    "type": "rep",
-    "start": "2025-01-03",
-    "end": "2027-01-03",
-    "state": "FL",
-    "district": 25,
-    "party": "Democrat",
-    "url": "https://wassermanschultz.house.gov",
-    "rss_url": "http://wassermanschultz.house.gov/atom.xml",
-    "address": "270 Cannon House Office Building Washington DC 20515-0925",
-    "office": "270 Cannon House Office Building",
-    "phone": "202-225-7931"
+    "instagram": "repdws"
   }
 }

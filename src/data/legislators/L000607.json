@@ -1,130 +1,60 @@
 {
-  "addressInformation": {
-    "city": "Washington",
-    "district": "DC",
-    "officeAddress": "1117 Longworth House Office Building",
-    "phoneNumber": "(202) 225-8104",
-    "zipCode": 20515
-  },
-  "bioguideId": "L000607",
-  "birthYear": "1970",
-  "cosponsoredLegislation": {
-    "count": 139,
-    "url": "https://api.congress.gov/v3/member/L000607/cosponsored-legislation"
-  },
-  "currentMember": true,
-  "depiction": {
-    "attribution": "Image courtesy of the Member",
-    "imageUrl": "/images/legislators/L000607.jpg"
-  },
-  "directOrderName": "Sam T. Liccardo",
-  "district": 16,
-  "firstName": "Sam",
-  "honorificName": "Mr.",
-  "invertedOrderName": "Liccardo, Sam T.",
+  "bioguide": "L000607",
+  "displayName": "Sam T. Liccardo",
   "lastName": "Liccardo",
-  "middleName": "T.",
-  "officialWebsiteUrl": "https://liccardo.house.gov/",
+  "sortName": "liccardo sam theodore",
+  "knownAs": [],
+  "chamber": "house",
+  "state": "CA",
+  "party": "D",
   "partyHistory": [
     {
-      "partyAbbreviation": "D",
-      "partyName": "Democratic",
-      "startYear": 2025
+      "party": "D",
+      "start": "2025-01-03"
     }
   ],
-  "previousNames": [
-    {
-      "directOrderName": "Sam Liccardo",
-      "endDate": "2025-01-17T04:59:59Z",
-      "firstName": "Sam",
-      "honorificName": "Mr.",
-      "invertedOrderName": "Liccardo, Sam",
-      "lastName": "Liccardo",
-      "middleName": "T.",
-      "startDate": "2025-01-10T17:36:19Z"
-    },
-    {
-      "directOrderName": "Sam Liccardo",
-      "endDate": "2025-04-28T13:04:14Z",
-      "firstName": "Sam",
-      "honorificName": "Mr.",
-      "invertedOrderName": "Liccardo, Sam",
-      "lastName": "Liccardo",
-      "middleName": "T.",
-      "startDate": "2025-01-17T05:00:00Z"
-    },
-    {
-      "directOrderName": "Sam Liccardo",
-      "endDate": "2025-01-10T17:36:18Z",
-      "firstName": "Sam",
-      "honorificName": "Mr.",
-      "invertedOrderName": "Liccardo, Sam",
-      "lastName": "Liccardo",
-      "middleName": "T.",
-      "startDate": "2025-01-03T17:00:00Z"
-    },
-    {
-      "directOrderName": "Sam T. Liccardo",
-      "firstName": "Sam",
-      "honorificName": "Mr.",
-      "invertedOrderName": "Liccardo, Sam T.",
-      "lastName": "Liccardo",
-      "middleName": "T.",
-      "startDate": "2025-04-28T13:04:15Z"
-    }
-  ],
-  "sponsoredLegislation": {
-    "count": 12,
-    "url": "https://api.congress.gov/v3/member/L000607/sponsored-legislation"
+  "current": true,
+  "portrait": {
+    "file": "portraits/L000607.jpg",
+    "sourceUrl": "https://www.congress.gov/img/member/6774305d0b34857ecc90910d_200.jpg",
+    "attribution": "Image courtesy of the Member"
   },
-  "state": "California",
-  "terms": [
+  "sources": [
     {
-      "chamber": "House of Representatives",
-      "congress": 119,
-      "district": 16,
-      "memberType": "Representative",
-      "startYear": 2025,
-      "stateCode": "CA",
-      "stateName": "California"
+      "url": "https://raw.githubusercontent.com/unitedstates/congress-legislators/main/legislators-historical.yaml",
+      "retrieved": "2026-12-14T02:22:17.006Z",
+      "sha256": "1f0363d15fe61482002cc34bfeec629d5bfda6e1cf51ed911b0dfeeb2e6e7170"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/unitedstates/congress-legislators/main/legislators-current.yaml",
+      "retrieved": "2026-12-14T02:22:16.533Z",
+      "sha256": "1758d2f9070b812a31430b92f5bf7f1f4ee67781a9200a65332af40cfebfc06e"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/unitedstates/congress-legislators/main/legislators-social-media.yaml",
+      "retrieved": "2026-12-14T02:22:16.496Z",
+      "sha256": "b469a0f3641099f473f08c2c505aa2dc7307fa16064924893c56cc10c4829bb6"
+    },
+    {
+      "url": "https://api.congress.gov/v3/member/L000607?format=json",
+      "retrieved": "2026-12-13T15:33:07.691Z",
+      "sha256": "8c7c82e346594cfa342a23239ff53e8361cc2fab116ea265665b4258ec8476d8"
     }
   ],
-  "updateDate": "2025-09-24T07:40:12Z",
-  "id": {
-    "bioguide": "L000607",
-    "fec": [
-      "H4CA16197"
-    ],
+  "firstName": "Sam",
+  "district": 16,
+  "officialWebsiteUrl": "https://liccardo.house.gov/",
+  "ids": {
+    "fec": "H4CA16197",
     "govtrack": 456976,
     "opensecrets": "N00054265",
     "wikipedia": "Sam Liccardo",
     "wikidata": "Q16731481",
     "votesmart": 70450,
-    "ballotpedia": "Sam Liccardo",
+    "ballotpedia": "Sam Liccardo"
+  },
+  "social": {
     "twitter": "repliccardo",
-    "instagram": "repliccardo",
-    "bluesky": "liccardo.house.gov"
-  },
-  "name": {
-    "first": "Sam",
-    "middle": "Theodore",
-    "last": "Liccardo",
-    "official_full": "Sam T. Liccardo"
-  },
-  "bio": {
-    "gender": "M",
-    "birthday": "1970-04-16"
-  },
-  "latest_term": {
-    "type": "rep",
-    "start": "2025-01-03",
-    "end": "2027-01-03",
-    "state": "CA",
-    "district": 16,
-    "party": "Democrat",
-    "address": "1117 Longworth House Office Building Washington DC 20515-0516",
-    "office": "1117 Longworth House Office Building",
-    "phone": "202-225-8104",
-    "url": "https://liccardo.house.gov"
+    "instagram": "repliccardo"
   }
 }

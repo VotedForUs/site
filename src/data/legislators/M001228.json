@@ -1,113 +1,51 @@
 {
-  "addressInformation": {
-    "city": "Washington",
-    "district": "DC",
-    "officeAddress": "249 Cannon House Office Building",
-    "phoneNumber": "(202) 225-9730",
-    "zipCode": 20515
-  },
-  "bioguideId": "M001228",
-  "birthYear": "1981",
-  "cosponsoredLegislation": {
-    "count": 180,
-    "url": "https://api.congress.gov/v3/member/M001228/cosponsored-legislation"
-  },
-  "currentMember": true,
-  "depiction": {
-    "attribution": "Image courtesy of the Member",
-    "imageUrl": "/images/legislators/M001228.jpg"
-  },
-  "directOrderName": "Celeste Maloy",
-  "district": 2,
-  "firstName": "Celeste",
-  "honorificName": "Ms.",
-  "invertedOrderName": "Maloy, Celeste",
+  "bioguide": "M001228",
+  "displayName": "Celeste Maloy",
   "lastName": "Maloy",
-  "officialWebsiteUrl": "https://maloy.house.gov",
+  "sortName": "maloy celeste",
+  "knownAs": [],
+  "chamber": "house",
+  "state": "UT",
+  "party": "R",
   "partyHistory": [
     {
-      "partyAbbreviation": "R",
-      "partyName": "Republican",
-      "startYear": 2023
+      "party": "R",
+      "start": "2023-11-21"
     }
   ],
-  "previousNames": [
-    {
-      "directOrderName": "Celeste Maloy",
-      "endDate": "2024-02-27T13:20:59Z",
-      "firstName": "Celeste",
-      "invertedOrderName": "Maloy, Celeste",
-      "lastName": "Maloy",
-      "startDate": "2023-11-28T05:00:00Z"
-    },
-    {
-      "directOrderName": "Celeste Maloy",
-      "endDate": "2024-03-04T19:26:35Z",
-      "firstName": "Celeste",
-      "honorificName": "Ms.",
-      "invertedOrderName": "Maloy, Celeste",
-      "lastName": "Maloy",
-      "startDate": "2024-02-27T13:21:00Z"
-    },
-    {
-      "directOrderName": "Celeste Maloy",
-      "endDate": "2024-06-03T03:59:59Z",
-      "firstName": "Celeste",
-      "honorificName": "Ms.",
-      "invertedOrderName": "Maloy, Celeste",
-      "lastName": "Maloy",
-      "startDate": "2024-03-04T19:26:36Z"
-    },
-    {
-      "directOrderName": "Celeste Maloy",
-      "endDate": "2025-01-17T04:59:59Z",
-      "firstName": "Celeste",
-      "honorificName": "Ms.",
-      "invertedOrderName": "Maloy, Celeste",
-      "lastName": "Maloy",
-      "startDate": "2024-06-03T04:00:00Z"
-    },
-    {
-      "directOrderName": "Celeste Maloy",
-      "firstName": "Celeste",
-      "honorificName": "Ms.",
-      "invertedOrderName": "Maloy, Celeste",
-      "lastName": "Maloy",
-      "startDate": "2025-01-17T05:00:00Z"
-    }
-  ],
-  "sponsoredLegislation": {
-    "count": 37,
-    "url": "https://api.congress.gov/v3/member/M001228/sponsored-legislation"
+  "current": true,
+  "portrait": {
+    "file": "portraits/M001228.jpg",
+    "sourceUrl": "https://www.congress.gov/img/member/m001228_200.jpg",
+    "attribution": "Image courtesy of the Member"
   },
-  "state": "Utah",
-  "terms": [
+  "sources": [
     {
-      "chamber": "House of Representatives",
-      "congress": 118,
-      "district": 2,
-      "endYear": 2025,
-      "memberType": "Representative",
-      "startYear": 2023,
-      "stateCode": "UT",
-      "stateName": "Utah"
+      "url": "https://raw.githubusercontent.com/unitedstates/congress-legislators/main/legislators-historical.yaml",
+      "retrieved": "2026-12-14T02:22:17.006Z",
+      "sha256": "1f0363d15fe61482002cc34bfeec629d5bfda6e1cf51ed911b0dfeeb2e6e7170"
     },
     {
-      "chamber": "House of Representatives",
-      "congress": 119,
-      "district": 2,
-      "memberType": "Representative",
-      "startYear": 2025,
-      "stateCode": "UT",
-      "stateName": "Utah"
+      "url": "https://raw.githubusercontent.com/unitedstates/congress-legislators/main/legislators-current.yaml",
+      "retrieved": "2026-12-14T02:22:16.533Z",
+      "sha256": "1758d2f9070b812a31430b92f5bf7f1f4ee67781a9200a65332af40cfebfc06e"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/unitedstates/congress-legislators/main/legislators-social-media.yaml",
+      "retrieved": "2026-12-14T02:22:16.496Z",
+      "sha256": "b469a0f3641099f473f08c2c505aa2dc7307fa16064924893c56cc10c4829bb6"
+    },
+    {
+      "url": "https://api.congress.gov/v3/member/M001228?format=json",
+      "retrieved": "2026-12-13T15:33:43.713Z",
+      "sha256": "a472c86de529e996b8efa1be37c360d57c97ff4c4687ab885ac2506016385f71"
     }
   ],
-  "updateDate": "2025-09-24T07:40:19Z",
-  "id": {
-    "bioguide": "M001228",
-    "fec": [
-      "H4UT02296"
-    ],
+  "firstName": "Celeste",
+  "district": 2,
+  "officialWebsiteUrl": "https://maloy.house.gov",
+  "ids": {
+    "fec": "H4UT02296",
     "govtrack": 456956,
     "opensecrets": "N00052817",
     "wikipedia": "Celeste Maloy",
@@ -115,31 +53,12 @@
     "ballotpedia": "Celeste Maloy",
     "pictorial": 13297,
     "votesmart": 212289,
-    "google_entity_id": "kg:/g/11svnq8sm0",
+    "google_entity_id": "kg:/g/11svnq8sm0"
+  },
+  "social": {
     "twitter": "RepMaloyUtah",
     "facebook": "61555755717517",
-    "instagram": "RepCelesteMaloy",
-    "youtube": "RepCelesteMaloy"
-  },
-  "name": {
-    "first": "Celeste",
-    "last": "Maloy",
-    "official_full": "Celeste Maloy"
-  },
-  "bio": {
-    "gender": "F",
-    "birthday": "1981-05-22"
-  },
-  "latest_term": {
-    "type": "rep",
-    "start": "2025-01-03",
-    "end": "2027-01-03",
-    "state": "UT",
-    "district": 2,
-    "party": "Republican",
-    "url": "https://maloy.house.gov",
-    "address": "249 Cannon House Office Building Washington DC 20515-4402",
-    "office": "249 Cannon House Office Building",
-    "phone": "202-225-9730"
+    "youtube": "RepCelesteMaloy",
+    "instagram": "RepCelesteMaloy"
   }
 }

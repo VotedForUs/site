@@ -1,134 +1,51 @@
 {
-  "addressInformation": {
-    "city": "Washington",
-    "district": "DC",
-    "officeAddress": "520 Hart Senate Office Building  Washington, DC 20510",
-    "phoneNumber": "(202) 224-4744",
-    "zipCode": 20515
-  },
-  "bioguideId": "K000394",
-  "birthYear": "1982",
-  "cosponsoredLegislation": {
-    "count": 1877,
-    "url": "https://api.congress.gov/v3/member/K000394/cosponsored-legislation"
-  },
-  "currentMember": true,
-  "depiction": {
-    "attribution": "Official U.S. Senate Photo",
-    "imageUrl": "/images/legislators/K000394.jpg"
-  },
-  "directOrderName": "Andy Kim",
-  "firstName": "Andy",
-  "honorificName": "Mr.",
-  "invertedOrderName": "Kim, Andy",
+  "bioguide": "K000394",
+  "displayName": "Andy Kim",
   "lastName": "Kim",
-  "officialWebsiteUrl": "https://www.kim.senate.gov/",
+  "sortName": "kim andy",
+  "knownAs": [],
+  "chamber": "senate",
+  "state": "NJ",
+  "party": "D",
   "partyHistory": [
     {
-      "partyAbbreviation": "D",
-      "partyName": "Democratic",
-      "startYear": 2019
+      "party": "D",
+      "start": "2019-01-03"
     }
   ],
-  "previousNames": [
-    {
-      "directOrderName": "Andy Kim",
-      "endDate": "2024-06-03T03:59:59Z",
-      "firstName": "Andy",
-      "honorificName": "Mr.",
-      "invertedOrderName": "Kim, Andy",
-      "lastName": "Kim",
-      "startDate": "2019-01-03T05:00:00Z"
-    },
-    {
-      "directOrderName": "Andy Kim",
-      "endDate": "2024-12-10T09:44:59Z",
-      "firstName": "Andy",
-      "honorificName": "Mr.",
-      "invertedOrderName": "Kim, Andy",
-      "lastName": "Kim",
-      "startDate": "2024-06-03T04:00:00Z"
-    },
-    {
-      "directOrderName": "Andy Kim",
-      "endDate": "2025-03-27T08:44:59Z",
-      "firstName": "Andy",
-      "honorificName": "Mr.",
-      "invertedOrderName": "Kim, Andy",
-      "lastName": "Kim",
-      "startDate": "2024-12-10T09:45:00Z"
-    },
-    {
-      "directOrderName": "Andy Kim",
-      "firstName": "Andy",
-      "honorificName": "Mr.",
-      "invertedOrderName": "Kim, Andy",
-      "lastName": "Kim",
-      "startDate": "2025-03-27T08:45:00Z"
-    }
-  ],
-  "sponsoredLegislation": {
-    "count": 174,
-    "url": "https://api.congress.gov/v3/member/K000394/sponsored-legislation"
+  "current": true,
+  "portrait": {
+    "file": "portraits/K000394.jpg",
+    "sourceUrl": "https://www.congress.gov/img/member/677d84cbfdb6cf36bbb649a1_200.jpg",
+    "attribution": "Official U.S. Senate Photo"
   },
-  "state": "New Jersey",
-  "terms": [
+  "sources": [
     {
-      "chamber": "House of Representatives",
-      "congress": 116,
-      "district": 3,
-      "endYear": 2021,
-      "memberType": "Representative",
-      "startYear": 2019,
-      "stateCode": "NJ",
-      "stateName": "New Jersey"
+      "url": "https://raw.githubusercontent.com/unitedstates/congress-legislators/main/legislators-historical.yaml",
+      "retrieved": "2026-12-14T02:22:17.006Z",
+      "sha256": "1f0363d15fe61482002cc34bfeec629d5bfda6e1cf51ed911b0dfeeb2e6e7170"
     },
     {
-      "chamber": "House of Representatives",
-      "congress": 117,
-      "district": 3,
-      "endYear": 2023,
-      "memberType": "Representative",
-      "startYear": 2021,
-      "stateCode": "NJ",
-      "stateName": "New Jersey"
+      "url": "https://raw.githubusercontent.com/unitedstates/congress-legislators/main/legislators-current.yaml",
+      "retrieved": "2026-12-14T02:22:16.533Z",
+      "sha256": "1758d2f9070b812a31430b92f5bf7f1f4ee67781a9200a65332af40cfebfc06e"
     },
     {
-      "chamber": "House of Representatives",
-      "congress": 118,
-      "district": 3,
-      "endYear": 2024,
-      "memberType": "Representative",
-      "startYear": 2023,
-      "stateCode": "NJ",
-      "stateName": "New Jersey"
+      "url": "https://raw.githubusercontent.com/unitedstates/congress-legislators/main/legislators-social-media.yaml",
+      "retrieved": "2026-12-14T02:22:16.496Z",
+      "sha256": "b469a0f3641099f473f08c2c505aa2dc7307fa16064924893c56cc10c4829bb6"
     },
     {
-      "chamber": "Senate",
-      "congress": 118,
-      "endYear": 2025,
-      "memberType": "Senator",
-      "startYear": 2024,
-      "stateCode": "NJ",
-      "stateName": "New Jersey"
-    },
-    {
-      "chamber": "Senate",
-      "congress": 119,
-      "memberType": "Senator",
-      "startYear": 2025,
-      "stateCode": "NJ",
-      "stateName": "New Jersey"
+      "url": "https://api.congress.gov/v3/member/K000394?format=json",
+      "retrieved": "2026-12-13T15:32:39.445Z",
+      "sha256": "523bc7f33bbcbecf0b5dc60b4d1828d95b41cd643e9d37e905a4fda8d3a4e5b1"
     }
   ],
-  "updateDate": "2026-03-08T10:31:43Z",
-  "id": {
-    "bioguide": "K000394",
-    "lis": "S426",
-    "fec": [
-      "H8NJ03206",
-      "S4NJ00466"
-    ],
+  "firstName": "Andy",
+  "lis": "S426",
+  "officialWebsiteUrl": "https://www.kim.senate.gov/",
+  "ids": {
+    "fec": "H8NJ03206,S4NJ00466",
     "govtrack": 412797,
     "wikipedia": "Andy Kim",
     "wikidata": "Q55639180",
@@ -137,57 +54,10 @@
     "google_entity_id": "kg:/g/11f730yxds",
     "ballotpedia": "Andrew Kim (New Jersey)",
     "votesmart": 179640,
-    "pictorial": 13152,
+    "pictorial": 13152
+  },
+  "social": {
     "facebook": "SenatorAndyKim",
-    "instagram": "SenatorAndyKim",
-    "bluesky": "kim.senate.gov",
-    "threads": "senatorandykim",
-    "substack": "senatorandykim"
-  },
-  "name": {
-    "first": "Andy",
-    "last": "Kim",
-    "official_full": "Andy Kim"
-  },
-  "bio": {
-    "gender": "M",
-    "birthday": "1982-07-12"
-  },
-  "latest_term": {
-    "type": "sen",
-    "start": "2025-01-03",
-    "end": "2031-01-03",
-    "state": "NJ",
-    "class": 1,
-    "state_rank": "junior",
-    "party": "Democrat",
-    "url": "https://www.kim.senate.gov",
-    "address": "520 Hart Senate Office Building Washington DC 20510",
-    "office": "520 Hart Senate Office Building",
-    "phone": "202-224-4744",
-    "contact_form": "https://www.kim.senate.gov/contact/"
-  },
-  "lis_member_id": "S426",
-  "committees": [
-    {
-      "name": "Special Committee on Aging",
-      "code": "SPAG00"
-    },
-    {
-      "name": "Committee on Commerce, Science, and Transportation",
-      "code": "SSCM00"
-    },
-    {
-      "name": "Committee on Homeland Security and Governmental Affairs",
-      "code": "SSGA00"
-    },
-    {
-      "name": "Committee on Health, Education, Labor, and Pensions",
-      "code": "SSHR00"
-    },
-    {
-      "name": "Committee on Banking, Housing, and Urban Affairs",
-      "code": "SSBK00"
-    }
-  ]
+    "instagram": "SenatorAndyKim"
+  }
 }

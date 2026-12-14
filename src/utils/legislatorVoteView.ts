@@ -232,7 +232,7 @@ export function toVotedCardProps(view: LegislatorVoteView): VotedCardProps {
     schemaDescription: view.display.proc
       ? view.display.actionLabel
       : view.vote.title,
-    billUrl: billPath(view.ids.billId.split('-')[0] ?? '', view.bill.type, view.bill.number),
+    billUrl: billPath(view.ids.billId),
   };
 }
 

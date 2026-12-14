@@ -1,104 +1,86 @@
 /**
- * Turning one member's votes into the bills they have voted on.
- *
- * The member routes hand `MemberRecord.astro` resolved props; this is the
- * resolving, kept pure so it can be tested without a collection or a page.
+ * A member's record: the bills they voted on, newest first, each with their
+ * most recent cast on it and how many of its votes they cast on.
  */
+import type { VoteFile } from '@votedforus/votes/types';
 import type { MemberBill } from '../components/MemberRecord.astro';
-import { memberCastsForDisplay } from './memberCastsForDisplay.js';
+import { getBestBillTitle } from './billTitle.js';
+import { formatLegislationIdentifier } from './billLegislationFormat.js';
+import { displayCast } from './memberCastsForDisplay.js';
+import { memberCasts, voteDay, type VotesData } from './votesData.js';
 
-/** One row of the `legislatorVotes` collection, as far as this needs it. */
+/** One of a member's casts, with the bill it was on. */
 export type MemberVoteEntry = {
-  bioguideId: string;
   voteId: string;
-  vote: string;
   billId: string;
-  billType: string;
-  billNumber: string | number;
-  congress: string | number;
+  identifier: string;
   billTitle: string;
-  actionDate: string;
+  /** The day of the vote, YYYY-MM-DD. */
+  date: string;
+  /** The cast as the site shows it. */
+  cast: string;
+  /** The vote's kind, shown with a consent cast. */
+  kind: VoteFile['kind'];
 };
 
 /**
- * The bills a member has voted on, newest first.
+ * Every cast a member made on a vote the site shows, oldest first.
+ */
+export function memberVoteEntries(data: VotesData, bioguideId: string): MemberVoteEntry[] {
+  const titles = new Map<string, { identifier: string; title: string }>();
+  const entries: MemberVoteEntry[] = [];
+  for (const [voteId, cast] of memberCasts(data).get(bioguideId) ?? []) {
+    const vote = data.voteById.get(voteId);
+    const billId = data.billOfVote.get(voteId);
+    const bill = billId ? data.bills.get(billId) : undefined;
+    if (!vote || !billId || !bill) continue;
+    let named = titles.get(billId);
+    if (!named) {
+      named = { identifier: formatLegislationIdentifier(bill.type, String(bill.number)), title: getBestBillTitle(bill) };
+      titles.set(billId, named);
+    }
+    entries.push({
+      voteId,
+      billId,
+      identifier: named.identifier,
+      billTitle: named.title,
+      date: voteDay(vote),
+      cast: displayCast(cast),
+      kind: vote.kind,
+    });
+  }
+  return entries;
+}
+
+/**
+ * One row per bill, newest first; each carries the member's cast on their
+ * latest vote on it.
  *
- * A bill is dated by the member's most recent vote on it, and tagged with the
- * cast from that same vote: the list answers "when did they last act on this,
- * and what did they do", not "what happened to the bill".
+ * @param entries - Oldest first, as {@link memberVoteEntries} returns them
  */
 export function groupMemberBills(entries: MemberVoteEntry[]): MemberBill[] {
   const byBill = new Map<string, MemberBill>();
-
   for (const entry of entries) {
     const existing = byBill.get(entry.billId);
     if (!existing) {
       byBill.set(entry.billId, {
         billId: entry.billId,
-        term: entry.congress,
-        billType: entry.billType,
-        billNumber: entry.billNumber,
+        identifier: entry.identifier,
         title: entry.billTitle,
-        date: entry.actionDate,
-        cast: entry.vote,
+        date: entry.date,
+        cast: entry.cast,
+        kind: entry.kind,
         votes: 1,
       });
       continue;
     }
     existing.votes += 1;
-    if (entry.actionDate >= existing.date) {
-      existing.date = entry.actionDate;
-      existing.cast = entry.vote;
+    if (entry.date >= existing.date) {
+      existing.date = entry.date;
+      existing.cast = entry.cast;
+      existing.kind = entry.kind;
     }
   }
-
   return [...byBill.values()].sort((a, b) =>
     a.date === b.date ? a.billId.localeCompare(b.billId) : (a.date < b.date ? 1 : -1));
-}
-
-/** One recorded vote, as far as picking a member's votes needs it. */
-export type BillVote = {
-  billId: string;
-  actionDate?: string;
-  date?: string;
-  votes?: Record<string, string>;
-  recordType?: string;
-  membersAtAction?: string[];
-};
-
-/**
- * Bioguide ids that appear in the legislator-vote index.
- *
- * Finder rows and `/members/[id]` use the same set: a page exists only when
- * there is at least one display cast (roll-call map or consent membership).
- *
- * @param entries - `legislatorVotes` rows, or anything with a bioguide id
- * @returns Unique ids that have a cast
- */
-export function bioguideIdsWithCasts(entries: Iterable<{ bioguideId: string }>): Set<string> {
-  const ids = new Set<string>();
-  for (const entry of entries) {
-    if (entry.bioguideId) ids.add(entry.bioguideId);
-  }
-  return ids;
-}
-
-/**
- * The votes on one bill that a member actually cast on, newest first.
- *
- * Their casts are the chamber filter: a senator is not in a House roll's map,
- * so a senator never sees a House roll, and the five members who served in
- * both chambers this Congress keep the votes from each. UC/voice use
- * {@link memberCastsForDisplay}, so consent membership counts. Nothing here
- * reads a member's current chamber, which is what would get those five wrong.
- *
- * @param votes - Recorded votes on any bill
- * @param bioguideId - Member to keep
- * @param billId - Bill to keep
- * @returns That member's votes on that bill, newest first
- */
-export function memberVotesOnBill<T extends BillVote>(votes: T[], bioguideId: string, billId: string): T[] {
-  return votes
-    .filter(vote => vote.billId === billId && Boolean(memberCastsForDisplay(vote)[bioguideId]))
-    .sort((a, b) => ((a.actionDate ?? a.date ?? '') < (b.actionDate ?? b.date ?? '') ? 1 : -1));
 }

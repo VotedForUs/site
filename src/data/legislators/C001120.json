@@ -1,116 +1,51 @@
 {
-  "addressInformation": {
-    "city": "Washington",
-    "district": "DC",
-    "officeAddress": "248 Cannon House Office Building",
-    "phoneNumber": "(202) 225-6565",
-    "zipCode": 20515
-  },
-  "bioguideId": "C001120",
-  "birthYear": "1984",
-  "cosponsoredLegislation": {
-    "count": 1247,
-    "url": "https://api.congress.gov/v3/member/C001120/cosponsored-legislation"
-  },
-  "currentMember": true,
-  "depiction": {
-    "attribution": "Image courtesy of the Member",
-    "imageUrl": "/images/legislators/C001120.jpg"
-  },
-  "directOrderName": "Dan Crenshaw",
-  "district": 2,
-  "firstName": "Dan",
-  "honorificName": "Mr.",
-  "invertedOrderName": "Crenshaw, Dan",
+  "bioguide": "C001120",
+  "displayName": "Dan Crenshaw",
   "lastName": "Crenshaw",
-  "officialWebsiteUrl": "https://crenshaw.house.gov/",
+  "sortName": "crenshaw dan",
+  "knownAs": [],
+  "chamber": "house",
+  "state": "TX",
+  "party": "R",
   "partyHistory": [
     {
-      "partyAbbreviation": "R",
-      "partyName": "Republican",
-      "startYear": 2019
+      "party": "R",
+      "start": "2019-01-03"
     }
   ],
-  "previousNames": [
-    {
-      "directOrderName": "Dan Crenshaw",
-      "endDate": "2023-06-01T03:59:59Z",
-      "firstName": "Dan",
-      "honorificName": "Mr.",
-      "invertedOrderName": "Crenshaw, Dan",
-      "lastName": "Crenshaw",
-      "startDate": "2019-01-03T05:00:00Z"
-    },
-    {
-      "directOrderName": "Dan Crenshaw",
-      "endDate": "2024-06-03T03:59:59Z",
-      "firstName": "Dan",
-      "honorificName": "Mr.",
-      "invertedOrderName": "Crenshaw, Dan",
-      "lastName": "Crenshaw",
-      "startDate": "2023-06-01T04:00:00Z"
-    },
-    {
-      "directOrderName": "Dan Crenshaw",
-      "firstName": "Dan",
-      "honorificName": "Mr.",
-      "invertedOrderName": "Crenshaw, Dan",
-      "lastName": "Crenshaw",
-      "startDate": "2024-06-03T04:00:00Z"
-    }
-  ],
-  "sponsoredLegislation": {
-    "count": 96,
-    "url": "https://api.congress.gov/v3/member/C001120/sponsored-legislation"
+  "current": true,
+  "portrait": {
+    "file": "portraits/C001120.jpg",
+    "sourceUrl": "https://www.congress.gov/img/member/698a13d0a7af728d4e6c2038_200.jpg",
+    "attribution": "Image courtesy of the Member"
   },
-  "state": "Texas",
-  "terms": [
+  "sources": [
     {
-      "chamber": "House of Representatives",
-      "congress": 116,
-      "district": 2,
-      "endYear": 2021,
-      "memberType": "Representative",
-      "startYear": 2019,
-      "stateCode": "TX",
-      "stateName": "Texas"
+      "url": "https://raw.githubusercontent.com/unitedstates/congress-legislators/main/legislators-historical.yaml",
+      "retrieved": "2026-12-14T02:22:17.006Z",
+      "sha256": "1f0363d15fe61482002cc34bfeec629d5bfda6e1cf51ed911b0dfeeb2e6e7170"
     },
     {
-      "chamber": "House of Representatives",
-      "congress": 117,
-      "district": 2,
-      "endYear": 2023,
-      "memberType": "Representative",
-      "startYear": 2021,
-      "stateCode": "TX",
-      "stateName": "Texas"
+      "url": "https://raw.githubusercontent.com/unitedstates/congress-legislators/main/legislators-current.yaml",
+      "retrieved": "2026-12-14T02:22:16.533Z",
+      "sha256": "1758d2f9070b812a31430b92f5bf7f1f4ee67781a9200a65332af40cfebfc06e"
     },
     {
-      "chamber": "House of Representatives",
-      "congress": 118,
-      "district": 2,
-      "endYear": 2025,
-      "memberType": "Representative",
-      "startYear": 2023,
-      "stateCode": "TX",
-      "stateName": "Texas"
+      "url": "https://raw.githubusercontent.com/unitedstates/congress-legislators/main/legislators-social-media.yaml",
+      "retrieved": "2026-12-14T02:22:16.496Z",
+      "sha256": "b469a0f3641099f473f08c2c505aa2dc7307fa16064924893c56cc10c4829bb6"
     },
     {
-      "chamber": "House of Representatives",
-      "congress": 119,
-      "district": 2,
-      "memberType": "Representative",
-      "startYear": 2025,
-      "stateCode": "TX",
-      "stateName": "Texas"
+      "url": "https://api.congress.gov/v3/member/C001120?format=json",
+      "retrieved": "2026-12-13T15:30:11.108Z",
+      "sha256": "ccc07067686de945e59177e7895cf8ef8b4f036c7781a4417adc09210a76f8f8"
     }
   ],
-  "updateDate": "2026-02-09T17:22:01Z",
-  "id": {
-    "bioguide": "C001120",
-    "fec": [
-      "H8TX02166"
-    ],
+  "firstName": "Dan",
+  "district": 2,
+  "officialWebsiteUrl": "https://crenshaw.house.gov/",
+  "ids": {
+    "fec": "H8TX02166",
     "govtrack": 412820,
     "wikipedia": "Dan Crenshaw",
     "wikidata": "Q58301995",
@@ -119,32 +54,11 @@
     "votesmart": 177270,
     "icpsr": 21911,
     "ballotpedia": "Daniel Crenshaw",
-    "pictorial": 13259,
+    "pictorial": 13259
+  },
+  "social": {
     "twitter": "RepDanCrenshaw",
-    "twitter_id": 1080894931311431700,
     "facebook": "RepDanCrenshaw",
-    "instagram": "dancrenshawtx",
-    "youtube_id": "UC2XDiCjAHtJqnSEzrHAY5IQ"
-  },
-  "name": {
-    "first": "Dan",
-    "last": "Crenshaw",
-    "official_full": "Dan Crenshaw"
-  },
-  "bio": {
-    "gender": "M",
-    "birthday": "1984-03-14"
-  },
-  "latest_term": {
-    "type": "rep",
-    "start": "2025-01-03",
-    "end": "2027-01-03",
-    "state": "TX",
-    "district": 2,
-    "party": "Republican",
-    "url": "https://crenshaw.house.gov",
-    "address": "248 Cannon House Office Building Washington DC 20515-4302",
-    "office": "248 Cannon House Office Building",
-    "phone": "202-225-6565"
+    "instagram": "dancrenshawtx"
   }
 }

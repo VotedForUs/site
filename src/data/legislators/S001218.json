@@ -1,110 +1,51 @@
 {
-  "addressInformation": {
-    "city": "Washington",
-    "district": "DC",
-    "officeAddress": "1421 Longworth House Office Building",
-    "phoneNumber": "(202) 225-6316",
-    "zipCode": 20515
-  },
-  "bioguideId": "S001218",
-  "birthYear": "1979",
-  "cosponsoredLegislation": {
-    "count": 1462,
-    "url": "https://api.congress.gov/v3/member/S001218/cosponsored-legislation"
-  },
-  "currentMember": true,
-  "depiction": {
-    "attribution": "Image courtesy of the Member",
-    "imageUrl": "/images/legislators/S001218.jpg"
-  },
-  "directOrderName": "Melanie A. Stansbury",
-  "district": 1,
-  "firstName": "Melanie",
-  "honorificName": "Ms.",
-  "invertedOrderName": "Stansbury, Melanie A.",
+  "bioguide": "S001218",
+  "displayName": "Melanie A. Stansbury",
   "lastName": "Stansbury",
-  "middleName": "A.",
-  "officialWebsiteUrl": "https://stansbury.house.gov/",
+  "sortName": "stansbury melanie ann",
+  "knownAs": [],
+  "chamber": "house",
+  "state": "NM",
+  "party": "D",
   "partyHistory": [
     {
-      "partyAbbreviation": "D",
-      "partyName": "Democratic",
-      "startYear": 2021
+      "party": "D",
+      "start": "2021-06-14"
     }
   ],
-  "previousNames": [
-    {
-      "directOrderName": "Melanie A. Stansbury",
-      "endDate": "2024-06-03T03:59:59Z",
-      "firstName": "Melanie",
-      "honorificName": "Ms.",
-      "invertedOrderName": "Stansbury, Melanie A.",
-      "lastName": "Stansbury",
-      "middleName": "A.",
-      "startDate": "2024-02-27T13:20:56Z"
-    },
-    {
-      "directOrderName": "Melanie Stansbury",
-      "endDate": "2024-02-27T13:20:55Z",
-      "firstName": "Melanie",
-      "honorificName": "Ms.",
-      "invertedOrderName": "Stansbury, Melanie Ann",
-      "lastName": "Stansbury",
-      "middleName": "Ann",
-      "startDate": "2021-06-13T16:00:00Z"
-    },
-    {
-      "directOrderName": "Melanie A. Stansbury",
-      "firstName": "Melanie",
-      "honorificName": "Ms.",
-      "invertedOrderName": "Stansbury, Melanie A.",
-      "lastName": "Stansbury",
-      "middleName": "A.",
-      "startDate": "2024-06-03T04:00:00Z"
-    }
-  ],
-  "sponsoredLegislation": {
-    "count": 50,
-    "url": "https://api.congress.gov/v3/member/S001218/sponsored-legislation"
+  "current": true,
+  "portrait": {
+    "file": "portraits/S001218.jpg",
+    "sourceUrl": "https://www.congress.gov/img/member/s001218_200.jpg",
+    "attribution": "Image courtesy of the Member"
   },
-  "state": "New Mexico",
-  "terms": [
+  "sources": [
     {
-      "chamber": "House of Representatives",
-      "congress": 117,
-      "district": 1,
-      "endYear": 2023,
-      "memberType": "Representative",
-      "startYear": 2021,
-      "stateCode": "NM",
-      "stateName": "New Mexico"
+      "url": "https://raw.githubusercontent.com/unitedstates/congress-legislators/main/legislators-historical.yaml",
+      "retrieved": "2026-12-14T02:22:17.006Z",
+      "sha256": "1f0363d15fe61482002cc34bfeec629d5bfda6e1cf51ed911b0dfeeb2e6e7170"
     },
     {
-      "chamber": "House of Representatives",
-      "congress": 118,
-      "district": 1,
-      "endYear": 2025,
-      "memberType": "Representative",
-      "startYear": 2023,
-      "stateCode": "NM",
-      "stateName": "New Mexico"
+      "url": "https://raw.githubusercontent.com/unitedstates/congress-legislators/main/legislators-current.yaml",
+      "retrieved": "2026-12-14T02:22:16.533Z",
+      "sha256": "1758d2f9070b812a31430b92f5bf7f1f4ee67781a9200a65332af40cfebfc06e"
     },
     {
-      "chamber": "House of Representatives",
-      "congress": 119,
-      "district": 1,
-      "memberType": "Representative",
-      "startYear": 2025,
-      "stateCode": "NM",
-      "stateName": "New Mexico"
+      "url": "https://raw.githubusercontent.com/unitedstates/congress-legislators/main/legislators-social-media.yaml",
+      "retrieved": "2026-12-14T02:22:16.496Z",
+      "sha256": "b469a0f3641099f473f08c2c505aa2dc7307fa16064924893c56cc10c4829bb6"
+    },
+    {
+      "url": "https://api.congress.gov/v3/member/S001218?format=json",
+      "retrieved": "2026-12-13T15:35:14.537Z",
+      "sha256": "1a279ce4d401e885eea6fdb2732f5b9bb66957409df6e61643fbe42962434402"
     }
   ],
-  "updateDate": "2025-09-24T07:40:17Z",
-  "id": {
-    "bioguide": "S001218",
-    "fec": [
-      "H2NM01144"
-    ],
+  "firstName": "Melanie",
+  "district": 1,
+  "officialWebsiteUrl": "https://stansbury.house.gov/",
+  "ids": {
+    "fec": "H2NM01144",
     "opensecrets": "N00047871",
     "govtrack": 456861,
     "wikipedia": "Melanie Stansbury",
@@ -112,34 +53,10 @@
     "ballotpedia": "Melanie Ann Stansbury",
     "votesmart": 180789,
     "google_entity_id": "kg:/g/11f_jwp_yr",
-    "pictorial": 13162,
+    "pictorial": 13162
+  },
+  "social": {
     "twitter": "Rep_Stansbury",
-    "twitter_id": 1404519992582942700,
-    "facebook": "RepStansbury",
-    "bluesky": "repstansbury.bsky.social",
-    "threads": "repstansbury",
-    "medium": "repmelaniestansbury"
-  },
-  "name": {
-    "first": "Melanie",
-    "middle": "Ann",
-    "last": "Stansbury",
-    "official_full": "Melanie A. Stansbury"
-  },
-  "bio": {
-    "gender": "F",
-    "birthday": "1979-01-31"
-  },
-  "latest_term": {
-    "type": "rep",
-    "start": "2025-01-03",
-    "end": "2027-01-03",
-    "state": "NM",
-    "district": 1,
-    "party": "Democrat",
-    "url": "https://stansbury.house.gov",
-    "address": "1421 Longworth House Office Building Washington DC 20515-3101",
-    "office": "1421 Longworth House Office Building",
-    "phone": "202-225-6316"
+    "facebook": "RepStansbury"
   }
 }

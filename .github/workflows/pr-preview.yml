@@ -12,8 +12,8 @@ name: PR Preview
 # Needs two repository secrets: CLOUDFLARE_API_TOKEN (permission to edit
 # Workers Scripts) and CLOUDFLARE_ACCOUNT_ID.
 #
-# A preview is a full build with three differences from production:
-#   - the bill and legislator data is whatever is on main, not the branch's;
+# A preview is a full build of the PR's own code and vote data, with two
+# differences from production:
 #   - the share-card images for SHARE_SAMPLE_BILLS (src/shareConfig.ts) are
 #     drawn here, on every run — the step summary reports how long that took
 #     and what the same rate means for every cast;
@@ -75,12 +75,6 @@ jobs:
           fi
           echo "origin=https://$PREVIEW_NAME-$WORKER_NAME.$subdomain.workers.dev" >> "$GITHUB_OUTPUT"
 
-      - name: Use the bill data on main
-        run: |
-          git fetch --depth=1 origin main
-          rm -rf src/data public/images/legislators
-          git checkout FETCH_HEAD -- src/data public/images/legislators
-
       - uses: actions/setup-node@v7
         with:
           node-version-file: .nvmrc
@@ -109,13 +103,10 @@ jobs:
       - name: Draw the sample share cards
         run: npm run social-cards
 
-      # A full build, never an incremental one: a preview has no previous
-      # build of its own to merge with.
       - name: Build the site
         env:
           SITE_URL: ${{ steps.address.outputs.origin }}
           SITE_NOINDEX: 'true'
-          FORCE_FULL_REBUILD: 'true'
           NODE_OPTIONS: '--max-old-space-size=8192'
         run: |
           started=$(date +%s)
@@ -166,7 +157,7 @@ jobs:
           gh pr comment "${{ github.event.number }}" --edit-last --create-if-none --body \
             "**Preview:** $URL
 
-          Built from \`${{ github.event.pull_request.head.sha }}\` with the data on \`main\`. Updated on every push; removed when this pull request closes."
+          Built from \`${{ github.event.pull_request.head.sha }}\` with its own vote data. Updated on every push; removed when this pull request closes."
 
   cleanup:
     if: >-

@@ -1,7 +1,7 @@
 /**
  * @file build-share-stubs.ts
  * @description Writes the share stubs: one small HTML file per member×vote
- * cast, at `dist/bills/{term}/{type}/{number}/{vote}/{bioguide}/index.html`.
+ * cast, at `dist/votes/{voteId}/{bioguide}/index.html`.
  *
  * One member's cast on one vote is not a page — the card opens in place over
  * the roll. But a link preview is built by a crawler that reads the HTML at
@@ -29,8 +29,10 @@ import { formatLegislationIdentifier } from '../src/utils/billLegislationFormat.
 import { getEditorialVoteAction } from '../src/utils/editorial.js';
 import { buildLegislatorVoteDisplay } from '../src/utils/legislatorVoteDisplay.js';
 import { memberCastsForDisplay } from '../src/utils/memberCastsForDisplay.js';
-import { normalizeLegislatorForCollection } from '../src/utils/normalizeLegislatorForCollection.js';
 import { stateNameFromCode } from '../src/utils/stateNames.js';
+import { memberTitle } from '../src/utils/voteRollRows.js';
+import { partyName } from '../src/utils/partyName.js';
+import { loadVotesData, rosterFor, type VotesData } from '../src/utils/votesData.js';
 import { voteCardPath, voteSharePath } from '../src/utils/voteLinks.js';
 import { withBaseUrl } from '../src/utils/withBaseUrl.js';
 import {
@@ -41,7 +43,6 @@ import {
   cardImagePath,
 } from '../src/shareConfig.js';
 import { seoConfig } from '../utils/seoConfig.js';
-import { readBills, type RawBill } from './build-finder-index.js';
 
 const REPO_ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
 
@@ -57,15 +58,6 @@ export type ShareStub = {
   image: string;
   /** True when `image` is this cast's own card rather than the site default. */
   ownImage: boolean;
-};
-
-/** The member fields a stub's title needs. */
-export type StubMember = {
-  nameTitle: string;
-  party: string;
-  state: string;
-  chamber: 'sen' | 'rep';
-  district?: number;
 };
 
 /** Marks a file as a stub, so a rebuild may replace it but never a real page. */
@@ -116,29 +108,8 @@ export function renderStub(stub: ShareStub, options: { origin: string; base: str
   ].join('');
 }
 
-/** A bill's id as the sample list spells it: `119-HR-4405`. */
-export function billIdOf(bill: RawBill): string {
-  return bill.id ?? `${bill.congress}-${String(bill.type).toUpperCase()}-${bill.number}`;
-}
-
-/**
- * Every cast in the data, as stubs. A generator, because under
- * `SHARE_STUBS=all` there are about 350,000 and none needs to outlive its write.
- *
- * The card-image generator enumerates casts through this too, so a cast has
- * an image exactly when it has a stub.
- *
- * @param bills - Raw bill files
- * @param members - Member fields by bioguide id
- * @param options.origin - Site origin for absolute image URLs
- * @param options.base - Deployment base, when the site is not at the origin's root
- * @param options.hasImage - Whether a cast has its own card image
- * @param options.imageBase - Where card images are served from; this site when unset
- * @param options.bills - When set, only casts on these bill ids are yielded
- */
 export function* stubsFor(
-  bills: RawBill[],
-  members: Map<string, StubMember>,
+  data: VotesData,
   options: {
     origin: string;
     base?: string;
@@ -151,66 +122,47 @@ export function* stubsFor(
   // Images on this site sit under its base; images on a host of their own do not.
   const imageBase = options.imageBase ?? `${origin}${withBaseUrl('/', options.base).replace(/\/$/, '')}`;
   const defaultImage = `${origin}${withBaseUrl(DEFAULT_CARD_PATH, options.base)}`;
-  for (const bill of bills) {
-    if (options.bills && !options.bills.has(billIdOf(bill))) continue;
-    const billTitle = getBestBillTitle(bill as Parameters<typeof getBestBillTitle>[0]);
-    const identifier = formatLegislationIdentifier(String(bill.type).toLowerCase(), String(bill.number));
-    for (const action of bill.actions?.actions ?? []) {
-      for (const vote of action.recordedVotes ?? []) {
-        if (!vote.id) continue;
-        const question = getEditorialVoteAction(vote.id) ?? vote.question ?? action.text ?? 'Recorded vote';
-        for (const [bioguideId, cast] of Object.entries(memberCastsForDisplay(vote))) {
-          const member = members.get(bioguideId);
-          if (!member) continue; // a cast by someone with no legislator file has no card either
-          const display = buildLegislatorVoteDisplay({
-            voteCast: cast,
-            recordType: vote.recordType,
-            nameTitle: member.nameTitle,
-            party: member.party,
-            stateName: stateNameFromCode(member.state),
-            chamber: member.chamber,
-            state: member.state,
-            district: member.district,
-          });
-          const ownImage = options.hasImage(vote.id, bioguideId);
-          yield {
-            voteId: vote.id,
-            bioguideId,
-            title: `${display.displayName} ${display.voteVerb} ${display.actionLabel}`,
-            description: `${question} · ${billTitle} (${identifier})`,
-            image: ownImage ? `${imageBase}${cardImagePath(vote.id, bioguideId)}` : defaultImage,
-            ownImage,
-          };
-        }
-      }
+  for (const vote of data.votes) {
+    const billId = data.billOfVote.get(vote.id) as string;
+    if (options.bills && !options.bills.has(billId)) continue;
+    const bill = data.bills.get(billId);
+    if (!bill) continue;
+    const billTitle = getBestBillTitle(bill);
+    const identifier = formatLegislationIdentifier(bill.type, String(bill.number));
+    const question = getEditorialVoteAction(vote.id) ?? (vote.kind === 'roll-call' ? vote.question : vote.actionText);
+    const roster = rosterFor(data, vote);
+    for (const [bioguideId, cast] of Object.entries(memberCastsForDisplay(data, vote))) {
+      const leg = data.legislators.get(bioguideId);
+      if (!leg) continue; // a cast by someone with no legislator file has no card either
+      const seat = roster.seatOn(bioguideId, vote.date);
+      const state = seat?.state ?? leg.state;
+      const display = buildLegislatorVoteDisplay({
+        voteCast: cast,
+        recordType: vote.kind,
+        nameTitle: `${memberTitle(vote.chamber, seat)} ${leg.displayName}`,
+        party: partyName(seat?.party ?? leg.party),
+        stateName: stateNameFromCode(state),
+        chamber: vote.chamber === 'senate' ? 'sen' : 'rep',
+        state,
+        district: seat?.district ?? leg.district,
+      });
+      const ownImage = options.hasImage(vote.id, bioguideId);
+      yield {
+        voteId: vote.id,
+        bioguideId,
+        title: `${display.displayName} ${display.voteVerb} ${display.actionLabel}`,
+        description: `${question} · ${billTitle} (${identifier})`,
+        image: ownImage ? `${imageBase}${cardImagePath(vote.id, bioguideId)}` : defaultImage,
+        ownImage,
+      };
     }
   }
 }
 
-/** Member fields for every legislator file under `src/data/legislators`. */
-export function readStubMembers(dataDir: string): Map<string, StubMember> {
-  const dir = path.join(dataDir, 'legislators');
-  const members = new Map<string, StubMember>();
-  if (!fs.existsSync(dir)) return members;
-  for (const file of fs.readdirSync(dir).filter((f) => f.endsWith('.json'))) {
-    const id = path.basename(file, '.json');
-    const raw = JSON.parse(fs.readFileSync(path.join(dir, file), 'utf8')) as Record<string, unknown>;
-    const leg = normalizeLegislatorForCollection(raw, id);
-    members.set(id, {
-      nameTitle: leg.nameTitle ?? id,
-      party: leg.party ?? '',
-      state: leg.state ?? '',
-      chamber: leg.type === 'sen' ? 'sen' : 'rep',
-      district: typeof leg.district === 'number' ? leg.district : undefined,
-    });
-  }
-  return members;
-}
-
 /**
  * Write stubs under `outDir`. An earlier stub at the same path is replaced —
- * an incremental build restores them from `dist-cache` — but any other file
- * there is a real page, and a stub must not silently take its place.
+ * running the stub script twice over one build leaves them there — but any
+ * other file there is a real page, and a stub must not silently take its place.
  *
  * @returns How many were written, and their total size
  */
@@ -247,7 +199,7 @@ function writeStubFile(file: string, html: string): void {
     if (!head.includes(STUB_MARKER)) {
       throw new Error(
         `${file} already holds a page that is not a share stub — ` +
-        'a stale build is in dist/ or dist-cache/; run a full rebuild (npm run build:full)',
+        'a stale build is in dist/; delete it and run npm run build',
       );
     }
     fs.writeFileSync(file, html);
@@ -258,8 +210,8 @@ function writeStubFile(file: string, html: string): void {
 export type ShareStubBuild = {
   /** A finished build to write into. */
   outDir: string;
-  /** `src/data` — bills and legislators. */
-  dataDir: string;
+  /** The vote data (`loadVotesData()`). */
+  data: VotesData;
   /** `public/` — where locally drawn card images are looked for. */
   publicDir: string;
   /** Site origin for absolute URLs. */
@@ -286,7 +238,7 @@ export function buildShareStubs(build: ShareStubBuild): { count: number; bytes: 
     throw new Error(`${build.outDir} does not exist — share stubs are written into a finished build`);
   }
   let withImage = 0;
-  const stubs = stubsFor(readBills(build.dataDir), readStubMembers(build.dataDir), {
+  const stubs = stubsFor(build.data, {
     origin: build.origin,
     base: build.base,
     // Served from elsewhere, every cast has one; served from here, only the files we hold.
@@ -307,7 +259,7 @@ function main() {
   const started = Date.now();
   const { count, bytes, withImage } = buildShareStubs({
     outDir: path.join(REPO_ROOT, 'dist'),
-    dataDir: path.join(REPO_ROOT, 'src', 'data'),
+    data: loadVotesData(),
     publicDir: path.join(REPO_ROOT, 'public'),
     origin: seoConfig.baseURL,
     base: process.env.BASE_URL ?? '/',

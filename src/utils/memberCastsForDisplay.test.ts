@@ -1,49 +1,49 @@
-import assert from 'node:assert/strict';
-import test from 'node:test';
+/**
+ * Member casts as the site shows them, on real `vfu votes-sync` output.
+ */
+import { describe, it } from 'node:test';
+import { strict as assert } from 'node:assert';
+import * as path from 'node:path';
+import { fileURLToPath } from 'node:url';
+import type { RollCallVoteFile } from '@votedforus/votes/types';
+import { NO_RECORDED_OBJECTION, readVotesData } from './votesData.js';
 import {
   DISPLAY_CAST_CONSENT_YEA,
+  displayCast,
   isConsentMembershipVote,
   memberCastsForDisplay,
-  memberIdsForDisplay,
 } from './memberCastsForDisplay.js';
 
-test('roll-call uses the recorded votes map', () => {
-  const vote = {
-    recordType: 'roll-call' as const,
-    votes: { A000001: 'Yea', B000001: 'Nay' },
-  };
-  assert.equal(isConsentMembershipVote(vote), false);
-  assert.deepEqual(memberCastsForDisplay(vote), { A000001: 'Yea', B000001: 'Nay' });
-  assert.deepEqual(memberIdsForDisplay(vote), ['A000001', 'B000001']);
-});
+const data = readVotesData(path.resolve(path.dirname(fileURLToPath(import.meta.url)), '../../scripts/fixtures/votes'));
+const roll = data.voteById.get('119-s-2-251') as RollCallVoteFile;
+const consent = data.voteById.get('119-s-20251008-s254-uc')!;
 
-test('unanimous-consent maps membersAtAction to Yea', () => {
-  const vote = {
-    recordType: 'unanimous-consent' as const,
-    votes: {},
-    membersAtAction: ['C000127', 'S000033'],
-  };
-  assert.equal(isConsentMembershipVote(vote), true);
-  assert.deepEqual(memberCastsForDisplay(vote), {
-    C000127: DISPLAY_CAST_CONSENT_YEA,
-    S000033: DISPLAY_CAST_CONSENT_YEA,
+describe('displayCast', () => {
+  it('shows no recorded objection as a Yea by consent, and any recorded cast as it is', () => {
+    assert.equal(displayCast(NO_RECORDED_OBJECTION), DISPLAY_CAST_CONSENT_YEA);
+    for (const cast of ['Yea', 'Nay', 'Present', 'Not Voting', 'Aye', 'No']) assert.equal(displayCast(cast), cast);
   });
 });
 
-test('voice maps membersAtAction to Yea', () => {
-  const vote = {
-    recordType: 'voice' as const,
-    votes: {},
-    membersAtAction: ['A000055'],
-  };
-  assert.deepEqual(memberCastsForDisplay(vote), { A000055: DISPLAY_CAST_CONSENT_YEA });
+describe('isConsentMembershipVote', () => {
+  it('is every vote that is not a roll call', () => {
+    assert.equal(isConsentMembershipVote(roll), false);
+    assert.equal(isConsentMembershipVote(consent), true);
+  });
 });
 
-test('empty votes plus membersAtAction is treated as consent membership', () => {
-  const vote = {
-    votes: {},
-    membersAtAction: ['X000001'],
-  };
-  assert.equal(isConsentMembershipVote(vote), true);
-  assert.deepEqual(memberIdsForDisplay(vote), ['X000001']);
+describe('memberCastsForDisplay', () => {
+  it('is each member’s recorded position on a roll call', () => {
+    const casts = memberCastsForDisplay(data, roll);
+    for (const [cast, ids] of Object.entries(roll.positions)) {
+      for (const id of ids) assert.equal(casts[id], cast);
+    }
+    assert.equal(Object.keys(casts).length, Object.values(roll.positions).flat().length);
+  });
+
+  it('is a Yea by consent for every senator seated on a consent vote, and nothing else', () => {
+    const casts = memberCastsForDisplay(data, consent);
+    assert.equal(Object.keys(casts).length, 100);
+    assert.ok(Object.values(casts).every((cast) => cast === DISPLAY_CAST_CONSENT_YEA));
+  });
 });

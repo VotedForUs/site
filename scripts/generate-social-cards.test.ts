@@ -26,9 +26,11 @@ import {
   type CaptureSurface,
   type CardJob,
 } from './generate-social-cards.js';
-import { readStubMembers, stubsFor } from './build-share-stubs.js';
-import { readBills } from './build-finder-index.js';
-import { makeDataDir } from './fixtures/dataDir.js';
+import { fileURLToPath } from 'node:url';
+import { stubsFor } from './build-share-stubs.js';
+import { readVotesData } from '../src/utils/votesData.js';
+
+const data = readVotesData(path.resolve(path.dirname(fileURLToPath(import.meta.url)), 'fixtures', 'votes'));
 
 describe('parseCardArgs', () => {
   it('is the sample and the default image when nothing is named', () => {
@@ -36,9 +38,12 @@ describe('parseCardArgs', () => {
   });
 
   it('reads bill ids and single casts, and then draws only those', () => {
-    assert.deepEqual(parseCardArgs(['119-HR-4405', '119-HCONRES-22-1/A000382']), {
-      bills: ['119-HR-4405'],
-      casts: [{ voteId: '119-HCONRES-22-1', bioguideId: 'A000382' }],
+    assert.deepEqual(parseCardArgs(['119-hr-4405', '119-s-20251008-s254-uc/A000382', '119-h-2-123/B001230']), {
+      bills: ['119-hr-4405'],
+      casts: [
+        { voteId: '119-s-20251008-s254-uc', bioguideId: 'A000382' },
+        { voteId: '119-h-2-123', bioguideId: 'B001230' },
+      ],
       onlyDefault: false,
       includeDefault: false,
     });
@@ -50,67 +55,49 @@ describe('parseCardArgs', () => {
 
   it('refuses anything else rather than guessing', () => {
     assert.throws(() => parseCardArgs(['hr-4405']), /neither a bill id .* nor a cast/);
+    assert.throws(() => parseCardArgs(['119-HR-4405']), /neither a bill id/);
     assert.throws(() => parseCardArgs(['../x/y']), /neither a bill id/);
+    assert.throws(() => parseCardArgs(['119-hr-1/A000382']), /neither a bill id/);
   });
 });
 
 describe('castsOnBills', () => {
   it('is every cast on the named bills that has a legislator file', () => {
-    const { dataDir, cleanup } = makeDataDir();
-    const casts = castsOnBills(readBills(dataDir), readStubMembers(dataDir), ['999-HR-26']);
-    assert.deepEqual(casts, [
-      { voteId: '999-HR-26-1', bioguideId: 'A000055' },
-      { voteId: '999-HR-26-1', bioguideId: 'R000579' },
-      { voteId: '999-HR-26-2', bioguideId: 'S000033' },
-    ]);
-    cleanup();
+    const casts = castsOnBills(data, ['119-sjres-197']);
+    assert.equal(casts.length, 100);
+    assert.ok(casts.every((c) => c.voteId === '119-s-2-251'));
   });
 
   it('is exactly the casts the stub script writes a stub for', () => {
-    const { dataDir, cleanup } = makeDataDir();
-    const bills = readBills(dataDir);
-    const members = readStubMembers(dataDir);
-    const stubs = [...stubsFor(bills, members, { origin: 'https://votedfor.us', hasImage: () => false, bills: new Set(['999-HR-26']) })];
-    assert.deepEqual(
-      castsOnBills(bills, members, ['999-HR-26']),
-      stubs.map(({ voteId, bioguideId }) => ({ voteId, bioguideId })),
-    );
-    cleanup();
+    const stubs = [...stubsFor(data, { origin: 'https://votedfor.us', hasImage: () => false, bills: new Set(['119-s-254']) })];
+    assert.deepEqual(castsOnBills(data, ['119-s-254']), stubs.map(({ voteId, bioguideId }) => ({ voteId, bioguideId })));
   });
 
-  it('is empty for a bill that is not in the data', () => {
-    const { dataDir, cleanup } = makeDataDir();
-    assert.deepEqual(castsOnBills(readBills(dataDir), readStubMembers(dataDir), ['119-HR-1']), []);
-    cleanup();
+  it('is every cast in the data when no bill is named, and none for a bill not in it', () => {
+    assert.ok(castsOnBills(data).length > castsOnBills(data, ['119-sjres-197']).length);
+    assert.deepEqual(castsOnBills(data, ['119-hr-1']), []);
   });
 });
 
 describe('planCasts', () => {
-  const plan = (args: string[], sample: string[] = ['999-HR-26']) => {
-    const { dataDir, cleanup } = makeDataDir();
-    try {
-      return planCasts(parseCardArgs(args), readBills(dataDir), readStubMembers(dataDir), sample);
-    } finally {
-      cleanup();
-    }
-  };
+  const plan = (args: string[], sample: string[] = ['119-sjres-197']) => planCasts(parseCardArgs(args), data, sample);
 
   it('draws the sample bills when nothing is named', () => {
-    assert.equal(plan([]).length, 3);
+    assert.equal(plan([]).length, 100);
   });
 
   it('draws only what is named, the sample set aside', () => {
-    assert.deepEqual(plan(['999-HR-26-1/R000579'], ['119-HR-1']), [{ voteId: '999-HR-26-1', bioguideId: 'R000579' }]);
-    assert.equal(plan(['999-HR-26'], ['119-HR-1']).length, 3);
+    assert.deepEqual(plan(['119-s-2-251/A000382'], ['119-hr-1']), [{ voteId: '119-s-2-251', bioguideId: 'A000382' }]);
+    assert.equal(plan(['119-sjres-197'], ['119-hr-1']).length, 100);
   });
 
   it('draws no casts under --default', () => {
     assert.deepEqual(plan(['--default']), []);
   });
 
-  it('fails on a sample bill with no recorded votes in the data — a typo must not pass as zero work', () => {
-    assert.throws(() => plan([], ['999-HR-26', '999-HR-27']), /no recorded votes found for: 999-HR-27/);
-    assert.throws(() => plan(['999-S-5']), /no recorded votes found for: 999-S-5/);
+  it('fails on a sample bill with no votes in the data — a typo must not pass as zero work', () => {
+    assert.throws(() => plan([], ['119-sjres-197', '119-sjres-198']), /no recorded votes found for: 119-sjres-198/);
+    assert.throws(() => plan(['119-s-5']), /no recorded votes found for: 119-s-5/);
   });
 });
 
@@ -135,15 +122,15 @@ describe('toJobs', () => {
   const cast = (voteId: string, n: number) => ({ voteId, bioguideId: `M${String(n).padStart(6, '0')}` });
 
   it('groups casts by vote: one page load serves a whole vote', () => {
-    const jobs = toJobs([cast('119-S-5-1', 1), cast('119-S-5-2', 1), cast('119-S-5-1', 2)]);
+    const jobs = toJobs([cast('119-s-1-1', 1), cast('119-s-1-2', 1), cast('119-s-1-1', 2)]);
     assert.deepEqual(jobs, [
-      { voteId: '119-S-5-1', members: ['M000001', 'M000002'] },
-      { voteId: '119-S-5-2', members: ['M000001'] },
+      { voteId: '119-s-1-1', members: ['M000001', 'M000002'] },
+      { voteId: '119-s-1-2', members: ['M000001'] },
     ]);
   });
 
   it('splits a large vote so every worker can draw from it', () => {
-    const house = Array.from({ length: 435 }, (_, n) => cast('119-HR-1-1', n));
+    const house = Array.from({ length: 435 }, (_, n) => cast('119-h-1-1', n));
     const jobs = toJobs(house);
     assert.equal(jobs.length, Math.ceil(435 / CASTS_PER_JOB));
     assert.ok(jobs.every(job => job.members.length <= CASTS_PER_JOB));
@@ -151,7 +138,7 @@ describe('toJobs', () => {
   });
 
   it('draws a cast named twice once', () => {
-    assert.deepEqual(toJobs([cast('119-S-5-1', 1), cast('119-S-5-1', 1)]), [{ voteId: '119-S-5-1', members: ['M000001'] }]);
+    assert.deepEqual(toJobs([cast('119-s-1-1', 1), cast('119-s-1-1', 1)]), [{ voteId: '119-s-1-1', members: ['M000001'] }]);
   });
 
   it('has no jobs for no casts', () => {
@@ -212,8 +199,8 @@ function fakeSurface(behaviour: {
 describe('drawJobs', () => {
   const outDir = () => fs.mkdtempSync(path.join(os.tmpdir(), 'vfu-cards-'));
   const jobs: CardJob[] = [
-    { voteId: '119-S-5-1', members: ['A000001', 'B000002'] },
-    { voteId: '119-S-5-2', members: ['A000001'] },
+    { voteId: '119-s-1-1', members: ['A000001', 'B000002'] },
+    { voteId: '119-s-1-2', members: ['A000001'] },
   ];
 
   it('loads each vote once and writes one PNG per cast where its stub points', async () => {
@@ -223,9 +210,9 @@ describe('drawJobs', () => {
     assert.equal(report.drawn, 3);
     assert.equal(report.bytes, 3000);
     assert.deepEqual(report.failed, []);
-    assert.deepEqual(log.opened, ['voteId=119-S-5-1', 'voteId=119-S-5-2']);
-    assert.ok(fs.existsSync(path.join(dir, 'social-cards/119-S-5-1/B000002.png')));
-    assert.ok(fs.existsSync(path.join(dir, 'social-cards/119-S-5-2/A000001.png')));
+    assert.deepEqual(log.opened, ['voteId=119-s-1-1', 'voteId=119-s-1-2']);
+    assert.ok(fs.existsSync(path.join(dir, 'social-cards/119-s-1-1/B000002.png')));
+    assert.ok(fs.existsSync(path.join(dir, 'social-cards/119-s-1-2/A000001.png')));
     fs.rmSync(dir, { recursive: true });
   });
 
@@ -251,8 +238,8 @@ describe('drawJobs', () => {
     const { newSurface } = fakeSurface({ missing: new Set(['B000002']) });
     const report = await drawJobs(jobs, { workers: 1, outDir: dir, newSurface });
     assert.equal(report.drawn, 2);
-    assert.deepEqual(report.failed, [{ label: '119-S-5-1/B000002', reason: 'no such cast on this vote' }]);
-    assert.ok(!fs.existsSync(path.join(dir, 'social-cards/119-S-5-1/B000002.png')));
+    assert.deepEqual(report.failed, [{ label: '119-s-1-1/B000002', reason: 'no such cast on this vote' }]);
+    assert.ok(!fs.existsSync(path.join(dir, 'social-cards/119-s-1-1/B000002.png')));
     fs.rmSync(dir, { recursive: true });
   });
 
@@ -260,17 +247,17 @@ describe('drawJobs', () => {
     const dir = outDir();
     const { newSurface } = fakeSurface({ shootThrows: new Set(['B000002']) });
     const report = await drawJobs(jobs, { workers: 1, outDir: dir, newSurface });
-    assert.deepEqual(report.failed, [{ label: '119-S-5-1/B000002', reason: 'disk full' }]);
+    assert.deepEqual(report.failed, [{ label: '119-s-1-1/B000002', reason: 'disk full' }]);
     fs.rmSync(dir, { recursive: true });
   });
 
   it('fails every cast on a vote whose page does not load, and draws the others', async () => {
     const dir = outDir();
-    const { log, newSurface } = fakeSurface({ status: q => (q.endsWith('119-S-5-1') ? 404 : 200) });
+    const { log, newSurface } = fakeSurface({ status: q => (q.endsWith('119-s-1-1') ? 404 : 200) });
     const report = await drawJobs(jobs, { workers: 1, outDir: dir, newSurface });
     assert.equal(report.drawn, 1);
     assert.deepEqual(report.failed.map(f => `${f.label}: ${f.reason}`), [
-      '119-S-5-1/A000001: HTTP 404', '119-S-5-1/B000002: HTTP 404',
+      '119-s-1-1/A000001: HTTP 404', '119-s-1-1/B000002: HTTP 404',
     ]);
     assert.deepEqual(log.shown, ['A000001']);
     fs.rmSync(dir, { recursive: true });
@@ -333,7 +320,7 @@ describe('formatSummary', () => {
   });
 
   it('lists the first ten failures and counts the rest', () => {
-    const failed = Array.from({ length: 12 }, (_, n) => ({ label: `119-S-5-1/M${n}`, reason: 'HTTP 404' }));
+    const failed = Array.from({ length: 12 }, (_, n) => ({ label: `119-s-1-1/M${n}`, reason: 'HTTP 404' }));
     const text = formatSummary({ ...report, failed }, { workers: 4, totalCasts: 360_000 });
     assert.match(text, /\*\*Failed:\*\* 12/);
     assert.equal(text.split('\n').filter(line => line.includes('HTTP 404')).length, 10);

@@ -1,210 +1,80 @@
 {
-  "addressInformation": {
-    "city": "Washington",
-    "district": "DC",
-    "officeAddress": "2108 Rayburn House Office Building",
-    "phoneNumber": "(202) 225-5672",
-    "zipCode": 20515
-  },
-  "bioguideId": "I000056",
-  "birthYear": "1953",
-  "cosponsoredLegislation": {
-    "count": 2467,
-    "url": "https://api.congress.gov/v3/member/I000056/cosponsored-legislation"
-  },
-  "currentMember": true,
-  "depiction": {
-    "attribution": "Collection of the U.S. House of Representatives <a href=\"http://history.house.gov/Collection/Detail/15032430738?ret=True\">About this object</a>",
-    "imageUrl": "/images/legislators/I000056.jpg"
-  },
-  "directOrderName": "Darrell Issa",
-  "district": 48,
-  "firstName": "Darrell",
-  "honorificName": "Mr.",
-  "invertedOrderName": "Issa, Darrell",
+  "bioguide": "I000056",
+  "displayName": "Darrell Issa",
   "lastName": "Issa",
-  "officialWebsiteUrl": "https://issa.house.gov",
+  "sortName": "issa darrell e",
+  "knownAs": [],
+  "chamber": "house",
+  "state": "CA",
+  "party": "R",
   "partyHistory": [
     {
-      "partyAbbreviation": "R",
-      "partyName": "Republican",
-      "startYear": 2001
+      "party": "R",
+      "start": "2001-01-03",
+      "end": "2003-01-03"
+    },
+    {
+      "party": "R",
+      "start": "2003-01-07",
+      "end": "2009-01-03"
+    },
+    {
+      "party": "R",
+      "start": "2009-01-06",
+      "end": "2011-01-03"
+    },
+    {
+      "party": "R",
+      "start": "2011-01-05",
+      "end": "2015-01-03"
+    },
+    {
+      "party": "R",
+      "start": "2015-01-06",
+      "end": "2019-01-03"
+    },
+    {
+      "party": "R",
+      "start": "2021-01-03"
     }
   ],
-  "previousNames": [
-    {
-      "directOrderName": "Darrell E. Issa",
-      "endDate": "2023-06-01T03:59:59Z",
-      "firstName": "DARRELL",
-      "invertedOrderName": "Issa, Darrell E.",
-      "lastName": "ISSA",
-      "middleName": "E.",
-      "startDate": "2001-01-03T17:00:00Z"
-    },
-    {
-      "directOrderName": "Darrell E. Issa",
-      "endDate": "2024-02-27T13:20:48Z",
-      "firstName": "DARRELL",
-      "invertedOrderName": "Issa, Darrell E.",
-      "lastName": "ISSA",
-      "middleName": "E.",
-      "startDate": "2023-06-01T04:00:00Z"
-    },
-    {
-      "directOrderName": "Darrell Issa",
-      "endDate": "2024-06-03T03:59:59Z",
-      "firstName": "Darrell",
-      "honorificName": "Mr.",
-      "invertedOrderName": "Issa, Darrell",
-      "lastName": "Issa",
-      "startDate": "2024-02-27T13:20:49Z"
-    },
-    {
-      "directOrderName": "Darrell Issa",
-      "firstName": "Darrell",
-      "honorificName": "Mr.",
-      "invertedOrderName": "Issa, Darrell",
-      "lastName": "Issa",
-      "startDate": "2024-06-03T04:00:00Z"
-    }
-  ],
-  "sponsoredLegislation": {
-    "count": 389,
-    "url": "https://api.congress.gov/v3/member/I000056/sponsored-legislation"
+  "current": true,
+  "portrait": {
+    "file": "portraits/I000056.jpg",
+    "sourceUrl": "https://www.congress.gov/img/member/i000056_200.jpg",
+    "attribution": "Collection of the U.S. House of Representatives <a href=\"http://history.house.gov/Collection/Detail/15032430738?ret=True\">About this object</a>"
   },
-  "state": "California",
-  "terms": [
+  "sources": [
     {
-      "chamber": "House of Representatives",
-      "congress": 107,
-      "district": 48,
-      "endYear": 2003,
-      "memberType": "Representative",
-      "startYear": 2001,
-      "stateCode": "CA",
-      "stateName": "California"
+      "url": "https://raw.githubusercontent.com/unitedstates/congress-legislators/main/legislators-historical.yaml",
+      "retrieved": "2026-12-14T02:22:17.006Z",
+      "sha256": "1f0363d15fe61482002cc34bfeec629d5bfda6e1cf51ed911b0dfeeb2e6e7170"
     },
     {
-      "chamber": "House of Representatives",
-      "congress": 108,
-      "district": 49,
-      "endYear": 2005,
-      "memberType": "Representative",
-      "startYear": 2003,
-      "stateCode": "CA",
-      "stateName": "California"
+      "url": "https://raw.githubusercontent.com/unitedstates/congress-legislators/main/legislators-current.yaml",
+      "retrieved": "2026-12-14T02:22:16.533Z",
+      "sha256": "1758d2f9070b812a31430b92f5bf7f1f4ee67781a9200a65332af40cfebfc06e"
     },
     {
-      "chamber": "House of Representatives",
-      "congress": 109,
-      "district": 49,
-      "endYear": 2007,
-      "memberType": "Representative",
-      "startYear": 2005,
-      "stateCode": "CA",
-      "stateName": "California"
+      "url": "https://raw.githubusercontent.com/unitedstates/congress-legislators/main/legislators-social-media.yaml",
+      "retrieved": "2026-12-14T02:22:16.496Z",
+      "sha256": "b469a0f3641099f473f08c2c505aa2dc7307fa16064924893c56cc10c4829bb6"
     },
     {
-      "chamber": "House of Representatives",
-      "congress": 110,
-      "district": 49,
-      "endYear": 2009,
-      "memberType": "Representative",
-      "startYear": 2007,
-      "stateCode": "CA",
-      "stateName": "California"
-    },
-    {
-      "chamber": "House of Representatives",
-      "congress": 111,
-      "district": 49,
-      "endYear": 2011,
-      "memberType": "Representative",
-      "startYear": 2009,
-      "stateCode": "CA",
-      "stateName": "California"
-    },
-    {
-      "chamber": "House of Representatives",
-      "congress": 112,
-      "district": 49,
-      "endYear": 2013,
-      "memberType": "Representative",
-      "startYear": 2011,
-      "stateCode": "CA",
-      "stateName": "California"
-    },
-    {
-      "chamber": "House of Representatives",
-      "congress": 113,
-      "district": 49,
-      "endYear": 2015,
-      "memberType": "Representative",
-      "startYear": 2013,
-      "stateCode": "CA",
-      "stateName": "California"
-    },
-    {
-      "chamber": "House of Representatives",
-      "congress": 114,
-      "district": 49,
-      "endYear": 2017,
-      "memberType": "Representative",
-      "startYear": 2015,
-      "stateCode": "CA",
-      "stateName": "California"
-    },
-    {
-      "chamber": "House of Representatives",
-      "congress": 115,
-      "district": 49,
-      "endYear": 2019,
-      "memberType": "Representative",
-      "startYear": 2017,
-      "stateCode": "CA",
-      "stateName": "California"
-    },
-    {
-      "chamber": "House of Representatives",
-      "congress": 117,
-      "district": 50,
-      "endYear": 2023,
-      "memberType": "Representative",
-      "startYear": 2021,
-      "stateCode": "CA",
-      "stateName": "California"
-    },
-    {
-      "chamber": "House of Representatives",
-      "congress": 118,
-      "district": 48,
-      "endYear": 2025,
-      "memberType": "Representative",
-      "startYear": 2023,
-      "stateCode": "CA",
-      "stateName": "California"
-    },
-    {
-      "chamber": "House of Representatives",
-      "congress": 119,
-      "district": 48,
-      "memberType": "Representative",
-      "startYear": 2025,
-      "stateCode": "CA",
-      "stateName": "California"
+      "url": "https://api.congress.gov/v3/member/I000056?format=json",
+      "retrieved": "2026-12-13T15:32:15.816Z",
+      "sha256": "7357c98fd4ec68e57317bc1540a9620f6a8851ffbd295b4532878a8a2ad05887"
     }
   ],
-  "updateDate": "2025-09-24T07:40:17Z",
-  "id": {
-    "bioguide": "I000056",
+  "firstName": "Darrell",
+  "district": 48,
+  "officialWebsiteUrl": "https://issa.house.gov",
+  "ids": {
     "thomas": "01640",
     "govtrack": 400196,
     "opensecrets": "N00007017",
     "votesmart": 16553,
-    "fec": [
-      "H0CA48024",
-      "S8CA00135"
-    ],
+    "fec": "H0CA48024,S8CA00135",
     "cspan": 90066,
     "wikipedia": "Darrell Issa",
     "house_history": 15689,
@@ -213,32 +83,10 @@
     "icpsr": 20107,
     "wikidata": "Q1166592",
     "google_entity_id": "kg:/m/01r7wc",
-    "pictorial": 12962,
+    "pictorial": 12962
+  },
+  "social": {
     "twitter": "repdarrellissa",
-    "twitter_id": 63650107,
     "facebook": "congressmandarrellissa"
-  },
-  "name": {
-    "first": "Darrell",
-    "last": "Issa",
-    "official_full": "Darrell Issa",
-    "middle": "E."
-  },
-  "bio": {
-    "birthday": "1953-11-01",
-    "gender": "M"
-  },
-  "latest_term": {
-    "type": "rep",
-    "start": "2025-01-03",
-    "end": "2027-01-03",
-    "state": "CA",
-    "district": 48,
-    "party": "Republican",
-    "url": "https://issa.house.gov",
-    "rss_url": "http://issa.house.gov/feed/",
-    "address": "2108 Rayburn House Office Building Washington DC 20515-0548",
-    "office": "2108 Rayburn House Office Building",
-    "phone": "202-225-5672"
   }
 }

@@ -1,99 +1,51 @@
 {
-  "addressInformation": {
-    "city": "Washington",
-    "district": "DC",
-    "officeAddress": "1523 Longworth House Office Building",
-    "phoneNumber": "(202) 225-5701",
-    "zipCode": 20515
-  },
-  "bioguideId": "R000617",
-  "birthYear": "1983",
-  "cosponsoredLegislation": {
-    "count": 1018,
-    "url": "https://api.congress.gov/v3/member/R000617/cosponsored-legislation"
-  },
-  "currentMember": true,
-  "depiction": {
-    "attribution": "Image courtesy of the Member",
-    "imageUrl": "/images/legislators/R000617.jpg"
-  },
-  "directOrderName": "Delia C. Ramirez",
-  "district": 3,
-  "firstName": "Delia",
-  "honorificName": "Mrs.",
-  "invertedOrderName": "Ramirez, Delia C.",
+  "bioguide": "R000617",
+  "displayName": "Delia C. Ramirez",
   "lastName": "Ramirez",
-  "middleName": "C.",
-  "officialWebsiteUrl": "https://ramirez.house.gov",
+  "sortName": "ramirez delia catalina",
+  "knownAs": [],
+  "chamber": "house",
+  "state": "IL",
+  "party": "D",
   "partyHistory": [
     {
-      "partyAbbreviation": "D",
-      "partyName": "Democratic",
-      "startYear": 2023
+      "party": "D",
+      "start": "2023-01-03"
     }
   ],
-  "previousNames": [
-    {
-      "directOrderName": "Delia C. Ramirez",
-      "endDate": "2024-06-03T03:59:59Z",
-      "firstName": "Delia",
-      "honorificName": "Mrs.",
-      "invertedOrderName": "Ramirez, Delia C.",
-      "lastName": "Ramirez",
-      "middleName": "C.",
-      "startDate": "2024-02-27T13:20:51Z"
-    },
-    {
-      "directOrderName": "Delia C. Ramirez",
-      "endDate": "2024-02-27T13:20:50Z",
-      "firstName": "Delia",
-      "invertedOrderName": "Ramirez, Delia C.",
-      "lastName": "Ramirez",
-      "middleName": "C.",
-      "startDate": "2023-01-03T17:00:00Z"
-    },
-    {
-      "directOrderName": "Delia C. Ramirez",
-      "firstName": "Delia",
-      "honorificName": "Mrs.",
-      "invertedOrderName": "Ramirez, Delia C.",
-      "lastName": "Ramirez",
-      "middleName": "C.",
-      "startDate": "2024-06-03T04:00:00Z"
-    }
-  ],
-  "sponsoredLegislation": {
-    "count": 40,
-    "url": "https://api.congress.gov/v3/member/R000617/sponsored-legislation"
+  "current": true,
+  "portrait": {
+    "file": "portraits/R000617.jpg",
+    "sourceUrl": "https://www.congress.gov/img/member/684c2356333714e4aee2e1fd_200.jpg",
+    "attribution": "Image courtesy of the Member"
   },
-  "state": "Illinois",
-  "terms": [
+  "sources": [
     {
-      "chamber": "House of Representatives",
-      "congress": 118,
-      "district": 3,
-      "endYear": 2025,
-      "memberType": "Representative",
-      "startYear": 2023,
-      "stateCode": "IL",
-      "stateName": "Illinois"
+      "url": "https://raw.githubusercontent.com/unitedstates/congress-legislators/main/legislators-historical.yaml",
+      "retrieved": "2026-12-14T02:22:17.006Z",
+      "sha256": "1f0363d15fe61482002cc34bfeec629d5bfda6e1cf51ed911b0dfeeb2e6e7170"
     },
     {
-      "chamber": "House of Representatives",
-      "congress": 119,
-      "district": 3,
-      "memberType": "Representative",
-      "startYear": 2025,
-      "stateCode": "IL",
-      "stateName": "Illinois"
+      "url": "https://raw.githubusercontent.com/unitedstates/congress-legislators/main/legislators-current.yaml",
+      "retrieved": "2026-12-14T02:22:16.533Z",
+      "sha256": "1758d2f9070b812a31430b92f5bf7f1f4ee67781a9200a65332af40cfebfc06e"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/unitedstates/congress-legislators/main/legislators-social-media.yaml",
+      "retrieved": "2026-12-14T02:22:16.496Z",
+      "sha256": "b469a0f3641099f473f08c2c505aa2dc7307fa16064924893c56cc10c4829bb6"
+    },
+    {
+      "url": "https://api.congress.gov/v3/member/R000617?format=json",
+      "retrieved": "2026-12-13T15:34:37.756Z",
+      "sha256": "5ce21eaa5b92da6ae1b0f51c1a0ef9e24a593f4984c5cde67da7304b6c775065"
     }
   ],
-  "updateDate": "2025-09-24T07:40:18Z",
-  "id": {
-    "bioguide": "R000617",
-    "fec": [
-      "H2IL03162"
-    ],
+  "firstName": "Delia",
+  "district": 3,
+  "officialWebsiteUrl": "https://ramirez.house.gov",
+  "ids": {
+    "fec": "H2IL03162",
     "govtrack": 456900,
     "opensecrets": "N00049548",
     "wikidata": "Q58416610",
@@ -101,32 +53,11 @@
     "google_entity_id": "kg:/g/11fgm72s6f",
     "votesmart": 177128,
     "pictorial": 13035,
-    "ballotpedia": "Delia Ramirez",
+    "ballotpedia": "Delia Ramirez"
+  },
+  "social": {
     "twitter": "repdeliaramirez",
     "facebook": "Repdeliaramirez",
-    "instagram": "repdeliaramirez",
-    "bluesky": "ramirez.house.gov"
-  },
-  "name": {
-    "first": "Delia",
-    "middle": "Catalina",
-    "last": "Ramirez",
-    "official_full": "Delia C. Ramirez"
-  },
-  "bio": {
-    "gender": "F",
-    "birthday": "1983-06-02"
-  },
-  "latest_term": {
-    "type": "rep",
-    "start": "2025-01-03",
-    "end": "2027-01-03",
-    "state": "IL",
-    "district": 3,
-    "party": "Democrat",
-    "url": "https://ramirez.house.gov",
-    "address": "1523 Longworth House Office Building Washington DC 20515-1303",
-    "office": "1523 Longworth House Office Building",
-    "phone": "202-225-5701"
+    "instagram": "repdeliaramirez"
   }
 }

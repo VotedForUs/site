@@ -1,95 +1,51 @@
 {
-  "addressInformation": {
-    "city": "Washington",
-    "district": "DC",
-    "officeAddress": "151 Cannon House Office Building",
-    "phoneNumber": "(202) 225-4311",
-    "zipCode": 20515
-  },
-  "bioguideId": "O000175",
-  "birthYear": "1971",
-  "cosponsoredLegislation": {
-    "count": 656,
-    "url": "https://api.congress.gov/v3/member/O000175/cosponsored-legislation"
-  },
-  "currentMember": true,
-  "depiction": {
-    "attribution": "Image courtesy of the Member",
-    "imageUrl": "/images/legislators/O000175.jpg"
-  },
-  "directOrderName": "Andrew Ogles",
-  "district": 5,
-  "firstName": "Andrew",
-  "honorificName": "Mr.",
-  "invertedOrderName": "Ogles, Andrew",
+  "bioguide": "O000175",
+  "displayName": "Andrew Ogles",
   "lastName": "Ogles",
-  "officialWebsiteUrl": "https://ogles.house.gov",
+  "sortName": "ogles andrew",
+  "knownAs": [],
+  "chamber": "house",
+  "state": "TN",
+  "party": "R",
   "partyHistory": [
     {
-      "partyAbbreviation": "R",
-      "partyName": "Republican",
-      "startYear": 2023
+      "party": "R",
+      "start": "2023-01-03"
     }
   ],
-  "previousNames": [
-    {
-      "directOrderName": "Andrew Ogles",
-      "endDate": "2024-02-27T13:20:57Z",
-      "firstName": "Andrew",
-      "invertedOrderName": "Ogles, Andrew",
-      "lastName": "Ogles",
-      "startDate": "2023-01-03T17:00:00Z"
-    },
-    {
-      "directOrderName": "Andrew Ogles",
-      "endDate": "2024-06-03T03:59:59Z",
-      "firstName": "Andrew",
-      "honorificName": "Mr.",
-      "invertedOrderName": "Ogles, Andrew",
-      "lastName": "Ogles",
-      "startDate": "2024-02-27T13:20:58Z"
-    },
-    {
-      "directOrderName": "Andrew Ogles",
-      "firstName": "Andrew",
-      "honorificName": "Mr.",
-      "invertedOrderName": "Ogles, Andrew",
-      "lastName": "Ogles",
-      "startDate": "2024-06-03T04:00:00Z"
-    }
-  ],
-  "sponsoredLegislation": {
-    "count": 198,
-    "url": "https://api.congress.gov/v3/member/O000175/sponsored-legislation"
+  "current": true,
+  "portrait": {
+    "file": "portraits/O000175.jpg",
+    "sourceUrl": "https://www.congress.gov/img/member/o000175_200.jpg",
+    "attribution": "Image courtesy of the Member"
   },
-  "state": "Tennessee",
-  "terms": [
+  "sources": [
     {
-      "chamber": "House of Representatives",
-      "congress": 118,
-      "district": 5,
-      "endYear": 2025,
-      "memberType": "Representative",
-      "startYear": 2023,
-      "stateCode": "TN",
-      "stateName": "Tennessee"
+      "url": "https://raw.githubusercontent.com/unitedstates/congress-legislators/main/legislators-historical.yaml",
+      "retrieved": "2026-12-14T02:22:17.006Z",
+      "sha256": "1f0363d15fe61482002cc34bfeec629d5bfda6e1cf51ed911b0dfeeb2e6e7170"
     },
     {
-      "chamber": "House of Representatives",
-      "congress": 119,
-      "district": 5,
-      "memberType": "Representative",
-      "startYear": 2025,
-      "stateCode": "TN",
-      "stateName": "Tennessee"
+      "url": "https://raw.githubusercontent.com/unitedstates/congress-legislators/main/legislators-current.yaml",
+      "retrieved": "2026-12-14T02:22:16.533Z",
+      "sha256": "1758d2f9070b812a31430b92f5bf7f1f4ee67781a9200a65332af40cfebfc06e"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/unitedstates/congress-legislators/main/legislators-social-media.yaml",
+      "retrieved": "2026-12-14T02:22:16.496Z",
+      "sha256": "b469a0f3641099f473f08c2c505aa2dc7307fa16064924893c56cc10c4829bb6"
+    },
+    {
+      "url": "https://api.congress.gov/v3/member/O000175?format=json",
+      "retrieved": "2026-12-13T15:34:08.485Z",
+      "sha256": "96623ec20e73eb04f7a431edd18ca51b19423cf3c4f5582c099fd71a6bca2b03"
     }
   ],
-  "updateDate": "2025-09-24T07:40:19Z",
-  "id": {
-    "bioguide": "O000175",
-    "fec": [
-      "H2TN05446"
-    ],
+  "firstName": "Andrew",
+  "district": 5,
+  "officialWebsiteUrl": "https://ogles.house.gov",
+  "ids": {
+    "fec": "H2TN05446",
     "govtrack": 456939,
     "opensecrets": "N00050943",
     "wikidata": "Q111623114",
@@ -97,31 +53,11 @@
     "votesmart": 48673,
     "ballotpedia": "Andy Ogles",
     "pictorial": 13253,
-    "google_entity_id": "kg:/g/11sw_sm6s3",
+    "google_entity_id": "kg:/g/11sw_sm6s3"
+  },
+  "social": {
     "twitter": "repogles",
     "facebook": "RepAndyOgles",
     "instagram": "repandyogles"
-  },
-  "name": {
-    "first": "Andrew",
-    "last": "Ogles",
-    "suffix": "IV",
-    "official_full": "Andrew Ogles"
-  },
-  "bio": {
-    "gender": "M",
-    "birthday": "1971-06-18"
-  },
-  "latest_term": {
-    "type": "rep",
-    "start": "2025-01-03",
-    "end": "2027-01-03",
-    "state": "TN",
-    "district": 5,
-    "party": "Republican",
-    "url": "https://ogles.house.gov",
-    "address": "151 Cannon House Office Building Washington DC 20515-4205",
-    "office": "151 Cannon House Office Building",
-    "phone": "202-225-4311"
   }
 }

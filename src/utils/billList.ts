@@ -21,7 +21,7 @@ export const BILL_STATUS_ORDER = ['becameLaw', 'inProgress', 'rejected'] as cons
 export type BillGroup = { status: string; label: string; rows: BillRow[] };
 export type TypeLink = { type: string | null; label: string; count: number; href: string; current: boolean };
 
-/** The congress a row belongs to — the first part of `119-HR-1`. */
+/** The congress a row belongs to — the first part of `119-hr-1`. */
 export function termOf(row: BillRow): string {
   return row.i.split('-')[0];
 }

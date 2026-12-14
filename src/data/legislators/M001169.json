@@ -1,158 +1,65 @@
 {
-  "addressInformation": {
-    "city": "Washington",
-    "district": "DC",
-    "officeAddress": "136 Hart Senate Office Building  Washington, DC 20510",
-    "phoneNumber": "(202) 224-4041",
-    "zipCode": 20515
-  },
-  "bioguideId": "M001169",
-  "birthYear": "1973",
-  "cosponsoredLegislation": {
-    "count": 3401,
-    "url": "https://api.congress.gov/v3/member/M001169/cosponsored-legislation"
-  },
-  "currentMember": true,
-  "depiction": {
-    "attribution": "<a href=\"http://www.senate.gov/artandhistory/history/common/generic/Photo_Collection_of_the_Senate_Historical_Office.htm\">Courtesy U.S. Senate Historical Office</a>",
-    "imageUrl": "/images/legislators/M001169.jpg"
-  },
-  "directOrderName": "Christopher Murphy",
-  "firstName": "Christopher",
-  "honorificName": "Mr.",
-  "invertedOrderName": "Murphy, Christopher",
+  "bioguide": "M001169",
+  "displayName": "Christopher Murphy",
   "lastName": "Murphy",
-  "middleName": "S.",
-  "officialWebsiteUrl": "https://www.murphy.senate.gov/",
+  "sortName": "murphy christopher s",
+  "knownAs": [],
+  "chamber": "senate",
+  "state": "CT",
+  "party": "D",
   "partyHistory": [
     {
-      "partyAbbreviation": "D",
-      "partyName": "Democratic",
-      "startYear": 2007
-    }
-  ],
-  "previousNames": [
+      "party": "D",
+      "start": "2007-01-04",
+      "end": "2009-01-03"
+    },
     {
-      "directOrderName": "Christopher Murphy",
-      "firstName": "Christopher",
-      "honorificName": "Mr.",
-      "invertedOrderName": "Murphy, Christopher",
-      "lastName": "Murphy",
-      "middleName": "S.",
-      "startDate": "2007-01-03T05:00:00Z"
+      "party": "D",
+      "start": "2009-01-06",
+      "end": "2011-01-03"
+    },
+    {
+      "party": "D",
+      "start": "2011-01-05"
     }
   ],
-  "sponsoredLegislation": {
-    "count": 597,
-    "url": "https://api.congress.gov/v3/member/M001169/sponsored-legislation"
+  "current": true,
+  "portrait": {
+    "file": "portraits/M001169.jpg",
+    "sourceUrl": "https://www.congress.gov/img/member/m001169_200.jpg",
+    "attribution": "<a href=\"http://www.senate.gov/artandhistory/history/common/generic/Photo_Collection_of_the_Senate_Historical_Office.htm\">Courtesy U.S. Senate Historical Office</a>"
   },
-  "state": "Connecticut",
-  "terms": [
+  "sources": [
     {
-      "chamber": "House of Representatives",
-      "congress": 110,
-      "district": 5,
-      "endYear": 2009,
-      "memberType": "Representative",
-      "startYear": 2007,
-      "stateCode": "CT",
-      "stateName": "Connecticut"
+      "url": "https://raw.githubusercontent.com/unitedstates/congress-legislators/main/legislators-historical.yaml",
+      "retrieved": "2026-12-14T02:22:17.006Z",
+      "sha256": "1f0363d15fe61482002cc34bfeec629d5bfda6e1cf51ed911b0dfeeb2e6e7170"
     },
     {
-      "chamber": "House of Representatives",
-      "congress": 111,
-      "district": 5,
-      "endYear": 2011,
-      "memberType": "Representative",
-      "startYear": 2009,
-      "stateCode": "CT",
-      "stateName": "Connecticut"
+      "url": "https://raw.githubusercontent.com/unitedstates/congress-legislators/main/legislators-current.yaml",
+      "retrieved": "2026-12-14T02:22:16.533Z",
+      "sha256": "1758d2f9070b812a31430b92f5bf7f1f4ee67781a9200a65332af40cfebfc06e"
     },
     {
-      "chamber": "House of Representatives",
-      "congress": 112,
-      "district": 5,
-      "endYear": 2013,
-      "memberType": "Representative",
-      "startYear": 2011,
-      "stateCode": "CT",
-      "stateName": "Connecticut"
+      "url": "https://raw.githubusercontent.com/unitedstates/congress-legislators/main/legislators-social-media.yaml",
+      "retrieved": "2026-12-14T02:22:16.496Z",
+      "sha256": "b469a0f3641099f473f08c2c505aa2dc7307fa16064924893c56cc10c4829bb6"
     },
     {
-      "chamber": "Senate",
-      "congress": 113,
-      "endYear": 2015,
-      "memberType": "Senator",
-      "startYear": 2013,
-      "stateCode": "CT",
-      "stateName": "Connecticut"
-    },
-    {
-      "chamber": "Senate",
-      "congress": 114,
-      "endYear": 2017,
-      "memberType": "Senator",
-      "startYear": 2015,
-      "stateCode": "CT",
-      "stateName": "Connecticut"
-    },
-    {
-      "chamber": "Senate",
-      "congress": 115,
-      "endYear": 2019,
-      "memberType": "Senator",
-      "startYear": 2017,
-      "stateCode": "CT",
-      "stateName": "Connecticut"
-    },
-    {
-      "chamber": "Senate",
-      "congress": 116,
-      "endYear": 2021,
-      "memberType": "Senator",
-      "startYear": 2019,
-      "stateCode": "CT",
-      "stateName": "Connecticut"
-    },
-    {
-      "chamber": "Senate",
-      "congress": 117,
-      "endYear": 2023,
-      "memberType": "Senator",
-      "startYear": 2021,
-      "stateCode": "CT",
-      "stateName": "Connecticut"
-    },
-    {
-      "chamber": "Senate",
-      "congress": 118,
-      "endYear": 2025,
-      "memberType": "Senator",
-      "startYear": 2023,
-      "stateCode": "CT",
-      "stateName": "Connecticut"
-    },
-    {
-      "chamber": "Senate",
-      "congress": 119,
-      "memberType": "Senator",
-      "startYear": 2025,
-      "stateCode": "CT",
-      "stateName": "Connecticut"
+      "url": "https://api.congress.gov/v3/member/M001169?format=json",
+      "retrieved": "2026-12-13T15:33:20.441Z",
+      "sha256": "718525ca7d280f979ea6abf5462f852b01c98aeabf7659a589decfd93bfa2933"
     }
   ],
-  "updateDate": "2026-03-08T10:32:11Z",
-  "id": {
-    "bioguide": "M001169",
+  "firstName": "Christopher",
+  "lis": "S364",
+  "officialWebsiteUrl": "https://www.murphy.senate.gov/",
+  "ids": {
     "thomas": "01837",
-    "lis": "S364",
     "govtrack": 412194,
     "opensecrets": "N00027566",
     "votesmart": 17189,
-    "fec": [
-      "H6CT05124",
-      "S2CT00132"
-    ],
+    "fec": "H6CT05124,S2CT00132",
     "cspan": 1021270,
     "wikipedia": "Chris Murphy",
     "house_history": 18809,
@@ -161,53 +68,12 @@
     "icpsr": 20707,
     "wikidata": "Q1077594",
     "google_entity_id": "kg:/m/0cy_dh",
-    "pictorial": 13344,
-    "facebook": "chrismurphyct",
+    "pictorial": 13344
+  },
+  "social": {
     "twitter": "SenMurphyOffice",
+    "facebook": "chrismurphyct",
     "youtube": "senchrismurphy",
-    "youtube_id": "UCbcEa40PIFpLpdDe06n3F3Q",
-    "twitter_id": 2853793517,
-    "instagram": "senchrismurphy",
-    "flickr": "senatormurphy"
-  },
-  "name": {
-    "first": "Christopher",
-    "middle": "S.",
-    "last": "Murphy",
-    "official_full": "Christopher Murphy"
-  },
-  "bio": {
-    "birthday": "1973-08-03",
-    "gender": "M"
-  },
-  "latest_term": {
-    "type": "sen",
-    "start": "2025-01-03",
-    "end": "2031-01-03",
-    "state": "CT",
-    "class": 1,
-    "state_rank": "junior",
-    "party": "Democrat",
-    "url": "https://www.murphy.senate.gov",
-    "rss_url": "http://www.theday.com/article/20121216/nws12/312169935/1069/rss",
-    "contact_form": "https://www.murphy.senate.gov/contact",
-    "address": "136 Hart Senate Office Building Washington DC 20510",
-    "office": "136 Hart Senate Office Building",
-    "phone": "202-224-4041"
-  },
-  "lis_member_id": "S364",
-  "committees": [
-    {
-      "name": "Committee on Appropriations",
-      "code": "SSAP00"
-    },
-    {
-      "name": "Committee on Foreign Relations",
-      "code": "SSFR00"
-    },
-    {
-      "name": "Committee on Health, Education, Labor, and Pensions",
-      "code": "SSHR00"
-    }
-  ]
+    "instagram": "senchrismurphy"
+  }
 }

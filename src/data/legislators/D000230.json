@@ -1,130 +1,62 @@
 {
-  "addressInformation": {
-    "city": "Washington",
-    "district": "DC",
-    "officeAddress": "1123 Longworth House Office Building",
-    "phoneNumber": "(202) 225-3101",
-    "zipCode": 20515
-  },
-  "bioguideId": "D000230",
-  "birthYear": "1971",
-  "cosponsoredLegislation": {
-    "count": 1410,
-    "url": "https://api.congress.gov/v3/member/D000230/cosponsored-legislation"
-  },
-  "currentMember": true,
-  "depiction": {
-    "attribution": "Image courtesy of the Member",
-    "imageUrl": "/images/legislators/D000230.jpg"
-  },
-  "directOrderName": "Donald G. Davis",
-  "district": 1,
-  "firstName": "Donald",
-  "honorificName": "Mr.",
-  "invertedOrderName": "Davis, Donald G.",
+  "bioguide": "D000230",
+  "displayName": "Donald G. Davis",
   "lastName": "Davis",
-  "middleName": "G.",
-  "officialWebsiteUrl": "https://dondavis.house.gov",
+  "sortName": "davis donald gene",
+  "knownAs": [],
+  "chamber": "house",
+  "state": "NC",
+  "party": "D",
   "partyHistory": [
     {
-      "partyAbbreviation": "D",
-      "partyName": "Democratic",
-      "startYear": 2023
+      "party": "D",
+      "start": "2023-01-03"
     }
   ],
-  "previousNames": [
-    {
-      "directOrderName": "Donald G. Davis",
-      "endDate": "2024-02-27T13:20:53Z",
-      "firstName": "Donald",
-      "invertedOrderName": "Davis, Donald G.",
-      "lastName": "Davis",
-      "middleName": "G.",
-      "startDate": "2023-01-03T17:00:00Z"
-    },
-    {
-      "directOrderName": "Donald G. Davis",
-      "endDate": "2024-06-03T03:59:59Z",
-      "firstName": "Donald",
-      "honorificName": "Mr.",
-      "invertedOrderName": "Davis, Donald G.",
-      "lastName": "Davis",
-      "middleName": "G.",
-      "startDate": "2024-02-27T13:20:54Z"
-    },
-    {
-      "directOrderName": "Donald G. Davis",
-      "firstName": "Donald",
-      "honorificName": "Mr.",
-      "invertedOrderName": "Davis, Donald G.",
-      "lastName": "Davis",
-      "middleName": "G.",
-      "startDate": "2024-06-03T04:00:00Z"
-    }
-  ],
-  "sponsoredLegislation": {
-    "count": 53,
-    "url": "https://api.congress.gov/v3/member/D000230/sponsored-legislation"
+  "current": true,
+  "portrait": {
+    "file": "portraits/D000230.jpg",
+    "sourceUrl": "https://www.congress.gov/img/member/d000230_200.jpg",
+    "attribution": "Image courtesy of the Member"
   },
-  "state": "North Carolina",
-  "terms": [
+  "sources": [
     {
-      "chamber": "House of Representatives",
-      "congress": 118,
-      "district": 1,
-      "endYear": 2025,
-      "memberType": "Representative",
-      "startYear": 2023,
-      "stateCode": "NC",
-      "stateName": "North Carolina"
+      "url": "https://raw.githubusercontent.com/unitedstates/congress-legislators/main/legislators-historical.yaml",
+      "retrieved": "2026-12-14T02:22:17.006Z",
+      "sha256": "1f0363d15fe61482002cc34bfeec629d5bfda6e1cf51ed911b0dfeeb2e6e7170"
     },
     {
-      "chamber": "House of Representatives",
-      "congress": 119,
-      "district": 1,
-      "memberType": "Representative",
-      "startYear": 2025,
-      "stateCode": "NC",
-      "stateName": "North Carolina"
+      "url": "https://raw.githubusercontent.com/unitedstates/congress-legislators/main/legislators-current.yaml",
+      "retrieved": "2026-12-14T02:22:16.533Z",
+      "sha256": "1758d2f9070b812a31430b92f5bf7f1f4ee67781a9200a65332af40cfebfc06e"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/unitedstates/congress-legislators/main/legislators-social-media.yaml",
+      "retrieved": "2026-12-14T02:22:16.496Z",
+      "sha256": "b469a0f3641099f473f08c2c505aa2dc7307fa16064924893c56cc10c4829bb6"
+    },
+    {
+      "url": "https://api.congress.gov/v3/member/D000230?format=json",
+      "retrieved": "2026-12-13T15:30:26.873Z",
+      "sha256": "fba9db91df8d1fdf387bd543f7ff2e123482bd4ea5522515c0e9a1f04c0334ed"
     }
   ],
-  "updateDate": "2025-09-24T07:40:18Z",
-  "id": {
-    "bioguide": "D000230",
-    "fec": [
-      "H2NC02287"
-    ],
+  "firstName": "Donald",
+  "district": 1,
+  "officialWebsiteUrl": "https://dondavis.house.gov",
+  "ids": {
+    "fec": "H2NC02287",
     "govtrack": 456912,
     "opensecrets": "N00049636",
     "wikidata": "Q5294403",
     "wikipedia": "Don Davis (North Carolina politician)",
     "votesmart": 102950,
     "pictorial": 13130,
-    "ballotpedia": "Donald Davis",
+    "ballotpedia": "Donald Davis"
+  },
+  "social": {
     "twitter": "RepDonDavis",
     "facebook": "RepDonDavis",
     "instagram": "RepDonDavis"
-  },
-  "name": {
-    "first": "Donald",
-    "middle": "Gene",
-    "last": "Davis",
-    "official_full": "Donald G. Davis"
-  },
-  "bio": {
-    "gender": "M",
-    "birthday": "1971-08-29"
-  },
-  "latest_term": {
-    "type": "rep",
-    "start": "2025-01-03",
-    "end": "2027-01-03",
-    "state": "NC",
-    "district": 1,
-    "party": "Democrat",
-    "url": "https://dondavis.house.gov",
-    "address": "1123 Longworth House Office Building Washington DC 20515-3301",
-    "office": "1123 Longworth House Office Building",
-    "phone": "202-225-3101"
   }
 }

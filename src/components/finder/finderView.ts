@@ -18,6 +18,7 @@ import {
   type MemberRow,
 } from '../../utils/finderMatch/index.js';
 import { stateNameFromCode } from '../../utils/stateNames.js';
+import { PARTY_NAMES } from '../../utils/partyName.js';
 
 export type Mode = 'members' | 'bills';
 export type Filters = { state: string[]; type: string[]; status: string[] };
@@ -61,10 +62,6 @@ export const STATUS_LABELS: Record<string, string> = {
   becameLaw: 'became law',
   inProgress: 'in progress',
   rejected: 'failed',
-};
-
-const PARTY_NAMES: Record<string, string> = {
-  D: 'Democrat', R: 'Republican', I: 'Independent', L: 'Libertarian',
 };
 
 export const MODE_COPY: Record<Mode, { button: string; placeholder: string; hint: string }> = {
@@ -139,8 +136,7 @@ export function memberHref(row: MemberRow, base = '/'): string {
 }
 
 export function billHref(row: BillRow, base = '/'): string {
-  const [congress] = row.i.split('-');
-  return joinBase(base, `/bills/${congress}/${row.y}/${row.n}`);
+  return joinBase(base, `/bills/${row.i}`);
 }
 
 function joinBase(base: string, path: string): string {

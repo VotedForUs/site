@@ -1,130 +1,51 @@
 {
-  "addressInformation": {
-    "city": "Washington",
-    "district": "DC",
-    "officeAddress": "570 Cannon House Office Building",
-    "phoneNumber": "(202) 225-3615",
-    "zipCode": 20515
-  },
-  "bioguideId": "M001206",
-  "birthYear": "1957",
-  "cosponsoredLegislation": {
-    "count": 1805,
-    "url": "https://api.congress.gov/v3/member/M001206/cosponsored-legislation"
-  },
-  "currentMember": true,
-  "depiction": {
-    "attribution": "Image courtesy of the Member",
-    "imageUrl": "/images/legislators/M001206.jpg"
-  },
-  "directOrderName": "Joseph D. Morelle",
-  "district": 25,
-  "firstName": "Joseph",
-  "honorificName": "Mr.",
-  "invertedOrderName": "Morelle, Joseph D.",
+  "bioguide": "M001206",
+  "displayName": "Joseph D. Morelle",
   "lastName": "Morelle",
-  "middleName": "D.",
-  "officialWebsiteUrl": "https://morelle.house.gov",
+  "sortName": "morelle joseph d",
+  "knownAs": [],
+  "chamber": "house",
+  "state": "NY",
+  "party": "D",
   "partyHistory": [
     {
-      "partyAbbreviation": "D",
-      "partyName": "Democratic",
-      "startYear": 2018
+      "party": "D",
+      "start": "2018-11-13"
     }
   ],
-  "previousNames": [
-    {
-      "directOrderName": "Joseph D. Morelle",
-      "endDate": "2023-06-01T03:59:59Z",
-      "firstName": "Joseph",
-      "honorificName": "Mr.",
-      "invertedOrderName": "Morelle, Joseph D.",
-      "lastName": "Morelle",
-      "middleName": "D.",
-      "startDate": "2018-11-13T00:00:00Z"
-    },
-    {
-      "directOrderName": "Joseph D. Morelle",
-      "endDate": "2024-06-03T03:59:59Z",
-      "firstName": "Joseph",
-      "honorificName": "Mr.",
-      "invertedOrderName": "Morelle, Joseph D.",
-      "lastName": "Morelle",
-      "middleName": "D.",
-      "startDate": "2023-06-01T04:00:00Z"
-    },
-    {
-      "directOrderName": "Joseph D. Morelle",
-      "firstName": "Joseph",
-      "honorificName": "Mr.",
-      "invertedOrderName": "Morelle, Joseph D.",
-      "lastName": "Morelle",
-      "middleName": "D.",
-      "startDate": "2024-06-03T04:00:00Z"
-    }
-  ],
-  "sponsoredLegislation": {
-    "count": 131,
-    "url": "https://api.congress.gov/v3/member/M001206/sponsored-legislation"
+  "current": true,
+  "portrait": {
+    "file": "portraits/M001206.jpg",
+    "sourceUrl": "https://www.congress.gov/img/member/67ffc962f22eaf56065817bb_200.jpg",
+    "attribution": "Image courtesy of the Member"
   },
-  "state": "New York",
-  "terms": [
+  "sources": [
     {
-      "chamber": "House of Representatives",
-      "congress": 115,
-      "district": 25,
-      "endYear": 2019,
-      "memberType": "Representative",
-      "startYear": 2018,
-      "stateCode": "NY",
-      "stateName": "New York"
+      "url": "https://raw.githubusercontent.com/unitedstates/congress-legislators/main/legislators-historical.yaml",
+      "retrieved": "2026-12-14T02:22:17.006Z",
+      "sha256": "1f0363d15fe61482002cc34bfeec629d5bfda6e1cf51ed911b0dfeeb2e6e7170"
     },
     {
-      "chamber": "House of Representatives",
-      "congress": 116,
-      "district": 25,
-      "endYear": 2021,
-      "memberType": "Representative",
-      "startYear": 2019,
-      "stateCode": "NY",
-      "stateName": "New York"
+      "url": "https://raw.githubusercontent.com/unitedstates/congress-legislators/main/legislators-current.yaml",
+      "retrieved": "2026-12-14T02:22:16.533Z",
+      "sha256": "1758d2f9070b812a31430b92f5bf7f1f4ee67781a9200a65332af40cfebfc06e"
     },
     {
-      "chamber": "House of Representatives",
-      "congress": 117,
-      "district": 25,
-      "endYear": 2023,
-      "memberType": "Representative",
-      "startYear": 2021,
-      "stateCode": "NY",
-      "stateName": "New York"
+      "url": "https://raw.githubusercontent.com/unitedstates/congress-legislators/main/legislators-social-media.yaml",
+      "retrieved": "2026-12-14T02:22:16.496Z",
+      "sha256": "b469a0f3641099f473f08c2c505aa2dc7307fa16064924893c56cc10c4829bb6"
     },
     {
-      "chamber": "House of Representatives",
-      "congress": 118,
-      "district": 25,
-      "endYear": 2025,
-      "memberType": "Representative",
-      "startYear": 2023,
-      "stateCode": "NY",
-      "stateName": "New York"
-    },
-    {
-      "chamber": "House of Representatives",
-      "congress": 119,
-      "district": 25,
-      "memberType": "Representative",
-      "startYear": 2025,
-      "stateCode": "NY",
-      "stateName": "New York"
+      "url": "https://api.congress.gov/v3/member/M001206?format=json",
+      "retrieved": "2026-12-13T15:33:29.454Z",
+      "sha256": "dd19d192bf8df84e59fbbde75e74534a19e8ab88ffa80925b0224f9a59d46b6d"
     }
   ],
-  "updateDate": "2025-09-24T07:40:15Z",
-  "id": {
-    "bioguide": "M001206",
-    "fec": [
-      "H8NY25105"
-    ],
+  "firstName": "Joseph",
+  "district": 25,
+  "officialWebsiteUrl": "https://morelle.house.gov",
+  "ids": {
+    "fec": "H8NY25105",
     "govtrack": 412749,
     "wikipedia": "Joseph Morelle",
     "wikidata": "Q6285623",
@@ -133,32 +54,10 @@
     "google_entity_id": "kg:/m/03d820m",
     "votesmart": 4362,
     "icpsr": 21761,
-    "pictorial": 13193,
+    "pictorial": 13193
+  },
+  "social": {
     "twitter": "RepJoeMorelle",
-    "twitter_id": 1064595993222615000,
-    "facebook": "RepJoeMorelle",
-    "bluesky": "morelle.house.gov"
-  },
-  "name": {
-    "first": "Joseph",
-    "middle": "D.",
-    "last": "Morelle",
-    "official_full": "Joseph D. Morelle"
-  },
-  "bio": {
-    "gender": "M",
-    "birthday": "1957-04-29"
-  },
-  "latest_term": {
-    "type": "rep",
-    "start": "2025-01-03",
-    "end": "2027-01-03",
-    "state": "NY",
-    "district": 25,
-    "party": "Democrat",
-    "url": "https://morelle.house.gov",
-    "address": "570 Cannon House Office Building Washington DC 20515-3225",
-    "office": "570 Cannon House Office Building",
-    "phone": "202-225-3615"
+    "facebook": "RepJoeMorelle"
   }
 }

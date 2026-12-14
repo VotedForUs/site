@@ -1,181 +1,70 @@
 {
-  "addressInformation": {
-    "city": "Washington",
-    "district": "DC",
-    "officeAddress": "2347 Rayburn House Office Building",
-    "phoneNumber": "(202) 225-7508",
-    "zipCode": 20515
-  },
-  "bioguideId": "G000553",
-  "birthYear": "1947",
-  "cosponsoredLegislation": {
-    "count": 3917,
-    "url": "https://api.congress.gov/v3/member/G000553/cosponsored-legislation"
-  },
-  "currentMember": true,
-  "depiction": {
-    "attribution": "Congressional Pictorial Directory",
-    "imageUrl": "/images/legislators/G000553.jpg"
-  },
-  "directOrderName": "Al Green",
-  "district": 9,
-  "firstName": "Al",
-  "honorificName": "Mr.",
-  "invertedOrderName": "Green, Al",
+  "bioguide": "G000553",
+  "displayName": "Al Green",
   "lastName": "Green",
-  "officialWebsiteUrl": "https://algreen.house.gov",
+  "sortName": "green al",
+  "knownAs": [],
+  "chamber": "house",
+  "state": "TX",
+  "party": "D",
   "partyHistory": [
     {
-      "partyAbbreviation": "D",
-      "partyName": "Democratic",
-      "startYear": 2005
-    }
-  ],
-  "previousNames": [
-    {
-      "directOrderName": "Al Green",
-      "endDate": "2024-06-03T03:59:59Z",
-      "firstName": "Al",
-      "honorificName": "Mr.",
-      "invertedOrderName": "Green, Al",
-      "lastName": "Green",
-      "startDate": "2005-01-03T05:00:00Z"
+      "party": "D",
+      "start": "2005-01-04",
+      "end": "2009-01-03"
     },
     {
-      "directOrderName": "Al Green",
-      "firstName": "Al",
-      "honorificName": "Mr.",
-      "invertedOrderName": "Green, Al",
-      "lastName": "Green",
-      "startDate": "2024-06-03T04:00:00Z"
+      "party": "D",
+      "start": "2009-01-06",
+      "end": "2011-01-03"
+    },
+    {
+      "party": "D",
+      "start": "2011-01-05",
+      "end": "2015-01-03"
+    },
+    {
+      "party": "D",
+      "start": "2015-01-06"
     }
   ],
-  "sponsoredLegislation": {
-    "count": 357,
-    "url": "https://api.congress.gov/v3/member/G000553/sponsored-legislation"
+  "current": true,
+  "portrait": {
+    "file": "portraits/G000553.jpg",
+    "sourceUrl": "https://www.congress.gov/img/member/116_rp_tx_9_green_al_200.jpg",
+    "attribution": "Congressional Pictorial Directory"
   },
-  "state": "Texas",
-  "terms": [
+  "sources": [
     {
-      "chamber": "House of Representatives",
-      "congress": 109,
-      "district": 9,
-      "endYear": 2007,
-      "memberType": "Representative",
-      "startYear": 2005,
-      "stateCode": "TX",
-      "stateName": "Texas"
+      "url": "https://raw.githubusercontent.com/unitedstates/congress-legislators/main/legislators-historical.yaml",
+      "retrieved": "2026-12-14T02:22:17.006Z",
+      "sha256": "1f0363d15fe61482002cc34bfeec629d5bfda6e1cf51ed911b0dfeeb2e6e7170"
     },
     {
-      "chamber": "House of Representatives",
-      "congress": 110,
-      "district": 9,
-      "endYear": 2009,
-      "memberType": "Representative",
-      "startYear": 2007,
-      "stateCode": "TX",
-      "stateName": "Texas"
+      "url": "https://raw.githubusercontent.com/unitedstates/congress-legislators/main/legislators-current.yaml",
+      "retrieved": "2026-12-14T02:22:16.533Z",
+      "sha256": "1758d2f9070b812a31430b92f5bf7f1f4ee67781a9200a65332af40cfebfc06e"
     },
     {
-      "chamber": "House of Representatives",
-      "congress": 111,
-      "district": 9,
-      "endYear": 2011,
-      "memberType": "Representative",
-      "startYear": 2009,
-      "stateCode": "TX",
-      "stateName": "Texas"
+      "url": "https://raw.githubusercontent.com/unitedstates/congress-legislators/main/legislators-social-media.yaml",
+      "retrieved": "2026-12-14T02:22:16.496Z",
+      "sha256": "b469a0f3641099f473f08c2c505aa2dc7307fa16064924893c56cc10c4829bb6"
     },
     {
-      "chamber": "House of Representatives",
-      "congress": 112,
-      "district": 9,
-      "endYear": 2013,
-      "memberType": "Representative",
-      "startYear": 2011,
-      "stateCode": "TX",
-      "stateName": "Texas"
-    },
-    {
-      "chamber": "House of Representatives",
-      "congress": 113,
-      "district": 9,
-      "endYear": 2015,
-      "memberType": "Representative",
-      "startYear": 2013,
-      "stateCode": "TX",
-      "stateName": "Texas"
-    },
-    {
-      "chamber": "House of Representatives",
-      "congress": 114,
-      "district": 9,
-      "endYear": 2017,
-      "memberType": "Representative",
-      "startYear": 2015,
-      "stateCode": "TX",
-      "stateName": "Texas"
-    },
-    {
-      "chamber": "House of Representatives",
-      "congress": 115,
-      "district": 9,
-      "endYear": 2019,
-      "memberType": "Representative",
-      "startYear": 2017,
-      "stateCode": "TX",
-      "stateName": "Texas"
-    },
-    {
-      "chamber": "House of Representatives",
-      "congress": 116,
-      "district": 9,
-      "endYear": 2021,
-      "memberType": "Representative",
-      "startYear": 2019,
-      "stateCode": "TX",
-      "stateName": "Texas"
-    },
-    {
-      "chamber": "House of Representatives",
-      "congress": 117,
-      "district": 9,
-      "endYear": 2023,
-      "memberType": "Representative",
-      "startYear": 2021,
-      "stateCode": "TX",
-      "stateName": "Texas"
-    },
-    {
-      "chamber": "House of Representatives",
-      "congress": 118,
-      "district": 9,
-      "endYear": 2025,
-      "memberType": "Representative",
-      "startYear": 2023,
-      "stateCode": "TX",
-      "stateName": "Texas"
-    },
-    {
-      "chamber": "House of Representatives",
-      "congress": 119,
-      "district": 9,
-      "memberType": "Representative",
-      "startYear": 2025,
-      "stateCode": "TX",
-      "stateName": "Texas"
+      "url": "https://api.congress.gov/v3/member/G000553?format=json",
+      "retrieved": "2026-12-13T15:31:22.939Z",
+      "sha256": "eb82570a74358739bdb792fa49ad0430a51ea23fbfb27cc860646496d2bed4bf"
     }
   ],
-  "updateDate": "2025-09-24T07:40:19Z",
-  "id": {
-    "bioguide": "G000553",
+  "firstName": "Al",
+  "district": 9,
+  "officialWebsiteUrl": "https://algreen.house.gov",
+  "ids": {
     "thomas": "01803",
     "govtrack": 400653,
     "opensecrets": "N00026686",
     "votesmart": 49680,
-    "fec": [
-      "H4TX09095"
-    ],
+    "fec": "H4TX09095",
     "cspan": 1012969,
     "wikipedia": "Al Green (politician)",
     "house_history": 14265,
@@ -184,34 +73,12 @@
     "icpsr": 20529,
     "wikidata": "Q749039",
     "google_entity_id": "kg:/m/02kn0_",
-    "pictorial": 13266,
+    "pictorial": 13266
+  },
+  "social": {
     "twitter": "RepAlGreen",
     "facebook": "repalgreen",
     "youtube": "RepAlGreen",
-    "youtube_id": "UCFtgMZm1YUXaZ8OtOj-GDjA",
-    "twitter_id": 156333623,
     "instagram": "repalgreen"
-  },
-  "name": {
-    "first": "Al",
-    "last": "Green",
-    "official_full": "Al Green"
-  },
-  "bio": {
-    "birthday": "1947-09-01",
-    "gender": "M"
-  },
-  "latest_term": {
-    "type": "rep",
-    "start": "2025-01-03",
-    "end": "2027-01-03",
-    "state": "TX",
-    "district": 9,
-    "party": "Democrat",
-    "url": "https://algreen.house.gov",
-    "rss_url": "http://algreen.house.gov/rss.xml",
-    "address": "2347 Rayburn House Office Building Washington DC 20515-4309",
-    "office": "2347 Rayburn House Office Building",
-    "phone": "202-225-7508"
   }
 }

@@ -1,115 +1,51 @@
 {
-  "addressInformation": {
-    "city": "Washington",
-    "district": "DC",
-    "officeAddress": "2348 Rayburn House Office Building",
-    "phoneNumber": "(202) 225-2040",
-    "zipCode": 20515
-  },
-  "bioguideId": "J000305",
-  "birthYear": "1989",
-  "cosponsoredLegislation": {
-    "count": 1313,
-    "url": "https://api.congress.gov/v3/member/J000305/cosponsored-legislation"
-  },
-  "currentMember": true,
-  "depiction": {
-    "attribution": "Image courtesy of the Member",
-    "imageUrl": "/images/legislators/J000305.jpg"
-  },
-  "directOrderName": "Sara Jacobs",
-  "district": 51,
-  "firstName": "Sara",
-  "honorificName": "Ms.",
-  "invertedOrderName": "Jacobs, Sara",
+  "bioguide": "J000305",
+  "displayName": "Sara Jacobs",
   "lastName": "Jacobs",
-  "officialWebsiteUrl": "https://sarajacobs.house.gov",
+  "sortName": "jacobs sara",
+  "knownAs": [],
+  "chamber": "house",
+  "state": "CA",
+  "party": "D",
   "partyHistory": [
     {
-      "partyAbbreviation": "D",
-      "partyName": "Democratic",
-      "startYear": 2021
+      "party": "D",
+      "start": "2021-01-03"
     }
   ],
-  "previousNames": [
-    {
-      "directOrderName": "Sara Jacobs",
-      "endDate": "2024-06-03T03:59:59Z",
-      "firstName": "Sara",
-      "honorificName": "Ms.",
-      "invertedOrderName": "Jacobs, Sara",
-      "lastName": "Jacobs",
-      "startDate": "2023-06-01T04:00:00Z"
-    },
-    {
-      "directOrderName": "Sara Jacobs",
-      "endDate": "2023-06-01T03:59:59Z",
-      "firstName": "Sara",
-      "honorificName": "Ms.",
-      "invertedOrderName": "Jacobs, Sara",
-      "lastName": "Jacobs",
-      "startDate": "2021-01-03T17:00:00Z"
-    },
-    {
-      "directOrderName": "Sara Jacobs",
-      "endDate": "2025-01-17T04:59:59Z",
-      "firstName": "Sara",
-      "honorificName": "Ms.",
-      "invertedOrderName": "Jacobs, Sara",
-      "lastName": "Jacobs",
-      "startDate": "2024-06-03T04:00:00Z"
-    },
-    {
-      "directOrderName": "Sara Jacobs",
-      "firstName": "Sara",
-      "honorificName": "Ms.",
-      "invertedOrderName": "Jacobs, Sara",
-      "lastName": "Jacobs",
-      "startDate": "2025-01-17T05:00:00Z"
-    }
-  ],
-  "sponsoredLegislation": {
-    "count": 72,
-    "url": "https://api.congress.gov/v3/member/J000305/sponsored-legislation"
+  "current": true,
+  "portrait": {
+    "file": "portraits/J000305.jpg",
+    "sourceUrl": "https://www.congress.gov/img/member/j000305_200.jpg",
+    "attribution": "Image courtesy of the Member"
   },
-  "state": "California",
-  "terms": [
+  "sources": [
     {
-      "chamber": "House of Representatives",
-      "congress": 117,
-      "district": 53,
-      "endYear": 2023,
-      "memberType": "Representative",
-      "startYear": 2021,
-      "stateCode": "CA",
-      "stateName": "California"
+      "url": "https://raw.githubusercontent.com/unitedstates/congress-legislators/main/legislators-historical.yaml",
+      "retrieved": "2026-12-14T02:22:17.006Z",
+      "sha256": "1f0363d15fe61482002cc34bfeec629d5bfda6e1cf51ed911b0dfeeb2e6e7170"
     },
     {
-      "chamber": "House of Representatives",
-      "congress": 118,
-      "district": 51,
-      "endYear": 2025,
-      "memberType": "Representative",
-      "startYear": 2023,
-      "stateCode": "CA",
-      "stateName": "California"
+      "url": "https://raw.githubusercontent.com/unitedstates/congress-legislators/main/legislators-current.yaml",
+      "retrieved": "2026-12-14T02:22:16.533Z",
+      "sha256": "1758d2f9070b812a31430b92f5bf7f1f4ee67781a9200a65332af40cfebfc06e"
     },
     {
-      "chamber": "House of Representatives",
-      "congress": 119,
-      "district": 51,
-      "memberType": "Representative",
-      "startYear": 2025,
-      "stateCode": "CA",
-      "stateName": "California"
+      "url": "https://raw.githubusercontent.com/unitedstates/congress-legislators/main/legislators-social-media.yaml",
+      "retrieved": "2026-12-14T02:22:16.496Z",
+      "sha256": "b469a0f3641099f473f08c2c505aa2dc7307fa16064924893c56cc10c4829bb6"
+    },
+    {
+      "url": "https://api.congress.gov/v3/member/J000305?format=json",
+      "retrieved": "2026-12-13T15:32:25.835Z",
+      "sha256": "5f04eeed8d2f5cad9ef7b09ca85d9797b2d69f61e47086cb9d0164a01f939fc3"
     }
   ],
-  "updateDate": "2025-09-24T07:40:17Z",
-  "id": {
-    "bioguide": "J000305",
-    "fec": [
-      "H8CA49074"
-    ],
+  "firstName": "Sara",
+  "district": 51,
+  "officialWebsiteUrl": "https://sarajacobs.house.gov",
+  "ids": {
+    "fec": "H8CA49074",
     "opensecrets": "N00042081",
     "govtrack": 456804,
     "wikidata": "Q50825637",
@@ -117,33 +53,11 @@
     "google_entity_id": "kg:/g/11ghs2x3tm",
     "pictorial": 12965,
     "votesmart": 179414,
-    "ballotpedia": "Sara Jacobs",
+    "ballotpedia": "Sara Jacobs"
+  },
+  "social": {
     "twitter": "RepSaraJacobs",
-    "twitter_id": 1345103905869455400,
     "facebook": "RepSaraJacobs",
-    "instagram": "repsarajacobs",
-    "mastodon": "@RepSaraJacobs@mastodon.social",
-    "bluesky": "sarajacobs.house.gov"
-  },
-  "name": {
-    "first": "Sara",
-    "last": "Jacobs",
-    "official_full": "Sara Jacobs"
-  },
-  "bio": {
-    "gender": "F",
-    "birthday": "1989-02-01"
-  },
-  "latest_term": {
-    "type": "rep",
-    "start": "2025-01-03",
-    "end": "2027-01-03",
-    "state": "CA",
-    "district": 51,
-    "party": "Democrat",
-    "url": "https://sarajacobs.house.gov",
-    "address": "2348 Rayburn House Office Building Washington DC 20515-0551",
-    "office": "2348 Rayburn House Office Building",
-    "phone": "202-225-2040"
+    "instagram": "repsarajacobs"
   }
 }

@@ -38,7 +38,7 @@ export const DEFAULT_CARD_PATH = '/social-card-default.png';
 /**
  * A cast's card image, relative to wherever the images are served from.
  *
- * @param voteId - Recorded vote id (`119-HR-1-3`)
+ * @param voteId - Vote id (`119-s-1-3`)
  * @param bioguideId - Member id
  * @returns `/social-cards/{voteId}/{bioguideId}.png`
  */
@@ -57,10 +57,10 @@ export function cardImagePath(voteId: string, bioguideId: string): string {
  * Add a bill id to widen the sample; the build cost follows.
  */
 export const SHARE_SAMPLE_BILLS: readonly string[] = [
-  '119-HR-4405', // Epstein Files Transparency Act — House roll call, Senate unanimous consent
-  '119-S-5', // Laken Riley Act — five roll calls across both chambers
-  '119-HCONRES-73', // a House voice vote
-  '119-SJRES-3', // two Senate roll calls
+  '119-hr-4405', // Epstein Files Transparency Act — House roll call, Senate unanimous consent
+  '119-s-5', // Laken Riley Act — five roll calls across both chambers
+  '119-hconres-73', // a House voice vote
+  '119-sjres-3', // two Senate roll calls
 ];
 
 /**

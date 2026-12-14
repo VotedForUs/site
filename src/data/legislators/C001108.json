@@ -1,129 +1,53 @@
 {
-  "addressInformation": {
-    "city": "Washington",
-    "district": "DC",
-    "officeAddress": "2410 Rayburn House Office Building",
-    "phoneNumber": "(202) 225-3115",
-    "zipCode": 20515
-  },
-  "bioguideId": "C001108",
-  "birthYear": "1972",
-  "cosponsoredLegislation": {
-    "count": 609,
-    "url": "https://api.congress.gov/v3/member/C001108/cosponsored-legislation"
-  },
-  "currentMember": true,
-  "depiction": {
-    "attribution": "Image courtesy of the Member",
-    "imageUrl": "/images/legislators/C001108.jpg"
-  },
-  "directOrderName": "James Comer",
-  "district": 1,
-  "firstName": "James",
-  "honorificName": "Mr.",
-  "invertedOrderName": "Comer, James",
+  "bioguide": "C001108",
+  "displayName": "James Comer",
   "lastName": "Comer",
-  "officialWebsiteUrl": "https://comer.house.gov/",
+  "sortName": "comer james",
+  "knownAs": [],
+  "chamber": "house",
+  "state": "KY",
+  "party": "R",
   "partyHistory": [
     {
-      "partyAbbreviation": "R",
-      "partyName": "Republican",
-      "startYear": 2016
+      "party": "R",
+      "start": "2016-11-14"
     }
   ],
-  "previousNames": [
-    {
-      "directOrderName": "James Comer",
-      "endDate": "2024-06-03T03:59:59Z",
-      "firstName": "James",
-      "honorificName": "Mr.",
-      "invertedOrderName": "Comer, James",
-      "lastName": "Comer",
-      "startDate": "2016-11-14T00:00:00Z"
-    },
-    {
-      "directOrderName": "James Comer",
-      "firstName": "James",
-      "honorificName": "Mr.",
-      "invertedOrderName": "Comer, James",
-      "lastName": "Comer",
-      "startDate": "2024-06-03T04:00:00Z"
-    }
-  ],
-  "sponsoredLegislation": {
-    "count": 48,
-    "url": "https://api.congress.gov/v3/member/C001108/sponsored-legislation"
+  "current": true,
+  "portrait": {
+    "file": "portraits/C001108.jpg",
+    "sourceUrl": "https://www.congress.gov/img/member/c001108_200.jpg",
+    "attribution": "Image courtesy of the Member"
   },
-  "state": "Kentucky",
-  "terms": [
+  "sources": [
     {
-      "chamber": "House of Representatives",
-      "congress": 114,
-      "district": 1,
-      "endYear": 2017,
-      "memberType": "Representative",
-      "startYear": 2016,
-      "stateCode": "KY",
-      "stateName": "Kentucky"
+      "url": "https://raw.githubusercontent.com/unitedstates/congress-legislators/main/legislators-historical.yaml",
+      "retrieved": "2026-12-14T02:22:17.006Z",
+      "sha256": "1f0363d15fe61482002cc34bfeec629d5bfda6e1cf51ed911b0dfeeb2e6e7170"
     },
     {
-      "chamber": "House of Representatives",
-      "congress": 115,
-      "district": 1,
-      "endYear": 2019,
-      "memberType": "Representative",
-      "startYear": 2017,
-      "stateCode": "KY",
-      "stateName": "Kentucky"
+      "url": "https://raw.githubusercontent.com/unitedstates/congress-legislators/main/legislators-current.yaml",
+      "retrieved": "2026-12-14T02:22:16.533Z",
+      "sha256": "1758d2f9070b812a31430b92f5bf7f1f4ee67781a9200a65332af40cfebfc06e"
     },
     {
-      "chamber": "House of Representatives",
-      "congress": 116,
-      "district": 1,
-      "endYear": 2021,
-      "memberType": "Representative",
-      "startYear": 2019,
-      "stateCode": "KY",
-      "stateName": "Kentucky"
+      "url": "https://raw.githubusercontent.com/unitedstates/congress-legislators/main/legislators-social-media.yaml",
+      "retrieved": "2026-12-14T02:22:16.496Z",
+      "sha256": "b469a0f3641099f473f08c2c505aa2dc7307fa16064924893c56cc10c4829bb6"
     },
     {
-      "chamber": "House of Representatives",
-      "congress": 117,
-      "district": 1,
-      "endYear": 2023,
-      "memberType": "Representative",
-      "startYear": 2021,
-      "stateCode": "KY",
-      "stateName": "Kentucky"
-    },
-    {
-      "chamber": "House of Representatives",
-      "congress": 118,
-      "district": 1,
-      "endYear": 2025,
-      "memberType": "Representative",
-      "startYear": 2023,
-      "stateCode": "KY",
-      "stateName": "Kentucky"
-    },
-    {
-      "chamber": "House of Representatives",
-      "congress": 119,
-      "district": 1,
-      "memberType": "Representative",
-      "startYear": 2025,
-      "stateCode": "KY",
-      "stateName": "Kentucky"
+      "url": "https://api.congress.gov/v3/member/C001108?format=json",
+      "retrieved": "2026-12-13T15:30:02.419Z",
+      "sha256": "cdb3abd179055d56ae2dab0fd9441c5518610bdc06a2eda1415df00342e112ce"
     }
   ],
-  "updateDate": "2025-09-24T07:40:14Z",
-  "id": {
-    "bioguide": "C001108",
+  "firstName": "James",
+  "district": 1,
+  "officialWebsiteUrl": "https://comer.house.gov/",
+  "ids": {
     "govtrack": 412676,
     "opensecrets": "N00038260",
-    "fec": [
-      "H6KY01110"
-    ],
+    "fec": "H6KY01110",
     "cspan": 76619,
     "wikipedia": "James Comer",
     "ballotpedia": "James Comer Jr.",
@@ -132,32 +56,11 @@
     "votesmart": 35169,
     "maplight": 2166,
     "icpsr": 21565,
-    "pictorial": 13063,
-    "facebook": "congressmancomer",
-    "instagram": "congressmancomer",
+    "pictorial": 13063
+  },
+  "social": {
     "twitter": "RepJamesComer",
-    "twitter_id": 1274852794206388200
-  },
-  "name": {
-    "first": "James",
-    "last": "Comer",
-    "official_full": "James Comer"
-  },
-  "bio": {
-    "birthday": "1972-08-19",
-    "gender": "M"
-  },
-  "latest_term": {
-    "type": "rep",
-    "start": "2025-01-03",
-    "end": "2027-01-03",
-    "state": "KY",
-    "district": 1,
-    "party": "Republican",
-    "url": "https://comer.house.gov",
-    "rss_url": "https://comer.house.gov/rss.xml",
-    "address": "2410 Rayburn House Office Building Washington DC 20515-1701",
-    "office": "2410 Rayburn House Office Building",
-    "phone": "202-225-3115"
+    "facebook": "congressmancomer",
+    "instagram": "congressmancomer"
   }
 }

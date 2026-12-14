@@ -1,5 +1,5 @@
 /**
- * Analyzes bill titles from `src/data/bills` (API only, no editorial) and
+ * Analyzes bill titles from the vote data's `{congress}/bills/` (API only, no editorial) and
  * writes `docs/bill-title-shortening.md`: how long the titles are, which
  * prefixes and phrases repeat, and so which shortening rules would pay.
  *
@@ -17,16 +17,17 @@ import { fileURLToPath } from 'node:url';
 import { cleanDisapprovalTitle } from '../src/utils/cleanDisapprovalTitle.js';
 import { applyAcronyms, type AcronymEntry } from '../src/utils/applyAcronyms.js';
 import { shortenBillTitleBoilerplate } from '../src/utils/shortenBillTitleBoilerplate.js';
+import { VOTES_DATA_DIR } from '../src/utils/votesData.js';
 
 const SITE_ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
-const BILLS_DIR = path.join(SITE_ROOT, 'src', 'data', 'bills');
+const DATA_DIR = VOTES_DATA_DIR;
 const ACRONYMS_PATH = path.join(SITE_ROOT, 'src', 'content', 'editorial', 'acronyms.json');
 const REPORT_PATH = path.join(SITE_ROOT, 'docs', 'bill-title-shortening.md');
 
 export type BillTitleEntry = { title?: string; titleType?: string; updateDate?: string };
 export type BillFromData = {
   title?: string;
-  titles?: { titles?: BillTitleEntry[] };
+  titles?: BillTitleEntry[];
 };
 
 /** What one run counted. */
@@ -61,7 +62,7 @@ export function loadAcronyms(file = ACRONYMS_PATH): AcronymEntry[] {
  */
 export function getEffectiveTitleFromApiOnly(bill: BillFromData): string {
   const defaultTitle = bill.title?.trim() || 'Untitled Bill';
-  const titles = bill.titles?.titles;
+  const titles = bill.titles;
   if (!titles?.length) return defaultTitle;
 
   const popular = titles.find((t) => t.titleType === 'Popular Titles');
@@ -81,41 +82,27 @@ export function getEffectiveTitleFromApiOnly(bill: BillFromData): string {
 /**
  * The effective title of every bill file under a bills directory.
  *
- * @param billsDir - `src/data/bills`
+ * @param dataDir - The vote data directory (`{congress}/bills/*.json`)
  * @param acronyms - Acronyms to substitute
  * @returns One cleaned title per readable bill file
  */
-export function collectAllTitles(billsDir = BILLS_DIR, acronyms: AcronymEntry[] = loadAcronyms()): string[] {
+export function collectAllTitles(dataDir = DATA_DIR, acronyms: AcronymEntry[] = loadAcronyms()): string[] {
   const out: string[] = [];
-  if (!fs.existsSync(billsDir)) return out;
+  if (!fs.existsSync(dataDir)) return out;
 
-  const congressDirs = fs.readdirSync(billsDir, { withFileTypes: true })
+  const congressDirs = fs.readdirSync(dataDir, { withFileTypes: true })
     .filter((d) => d.isDirectory() && /^\d+$/.test(d.name))
     .map((d) => d.name);
 
   for (const congress of congressDirs) {
-    const congressPath = path.join(billsDir, congress);
-    const billTypeDirs = fs.readdirSync(congressPath, { withFileTypes: true })
-      .filter((d) => d.isDirectory())
-      .map((d) => d.name);
-
-    for (const billType of billTypeDirs) {
-      const billTypePath = path.join(congressPath, billType);
-      const files = fs.readdirSync(billTypePath).filter((f) => f.endsWith('.json'));
-
-      for (const file of files) {
-        const filePath = path.join(billTypePath, file);
-        try {
-          const content = fs.readFileSync(filePath, 'utf8');
-          const bill = JSON.parse(content) as BillFromData;
-          const raw = getEffectiveTitleFromApiOnly(bill);
-          const cleaned = shortenBillTitleBoilerplate(
-            applyAcronyms(cleanDisapprovalTitle(raw), acronyms)
-          );
-          out.push(cleaned);
-        } catch {
-          // skip invalid files
-        }
+    const billsDir = path.join(dataDir, congress, 'bills');
+    if (!fs.existsSync(billsDir)) continue;
+    for (const file of fs.readdirSync(billsDir).filter((f) => f.endsWith('.json'))) {
+      try {
+        const bill = JSON.parse(fs.readFileSync(path.join(billsDir, file), 'utf8')) as BillFromData;
+        out.push(shortenBillTitleBoilerplate(applyAcronyms(cleanDisapprovalTitle(getEffectiveTitleFromApiOnly(bill)), acronyms)));
+      } catch {
+        // skip invalid files
       }
     }
   }
@@ -228,7 +215,7 @@ export function renderReport(analysis: TitleAnalysis): string {
   const lines: string[] = [
     '# Bill title shortening analysis',
     '',
-    'Data source: `src/data/bills` (API only, no editorial).',
+    'Data source: the vote data’s `{congress}/bills/` (API only, no editorial).',
     'Effective title = best of Popular / Short Title / bill.title → cleanDisapprovalTitle → applyAcronyms.',
     '',
     '## Summary',
@@ -287,34 +274,34 @@ export function renderReport(analysis: TitleAnalysis): string {
 export const EMPTY_REPORT = [
   '# Bill title shortening analysis',
   '',
-  'No data. Generate bill data first: `npm run voted-bills-sync:generate` or `npm run build-from-cache`.',
+  'No data. Sync the vote data first: `npm run votes:sync` (needs CONGRESS_API_KEY).',
   '',
-  'Data source: `src/data/bills` (API only, no editorial).',
+  'Data source: the vote data’s `{congress}/bills/` (API only, no editorial).',
   '',
 ].join('\n');
 
 /**
  * Analyze every bill title and write the report.
  *
- * @param options.billsDir - `src/data/bills`
+ * @param options.dataDir - The vote data directory (`VOTES_DATA_DIR`)
  * @param options.reportPath - Where the Markdown report goes
  * @param options.acronyms - Acronyms to substitute
  * @returns How many titles were analyzed, and where the report was written
  */
 export function analyzeBillTitles(options: {
-  billsDir?: string;
+  dataDir?: string;
   reportPath?: string;
   acronyms?: AcronymEntry[];
 } = {}): { titles: number; reportPath: string; empty: boolean } {
-  const billsDir = options.billsDir ?? BILLS_DIR;
+  const dataDir = options.dataDir ?? DATA_DIR;
   const reportPath = options.reportPath ?? REPORT_PATH;
   fs.mkdirSync(path.dirname(reportPath), { recursive: true });
 
-  if (!fs.existsSync(billsDir)) {
+  if (!fs.existsSync(dataDir)) {
     fs.writeFileSync(reportPath, EMPTY_REPORT, 'utf8');
     return { titles: 0, reportPath, empty: true };
   }
-  const titles = collectAllTitles(billsDir, options.acronyms ?? loadAcronyms());
+  const titles = collectAllTitles(dataDir, options.acronyms ?? loadAcronyms());
   fs.writeFileSync(reportPath, renderReport(runAnalysis(titles)), 'utf8');
   return { titles: titles.length, reportPath, empty: false };
 }
@@ -322,7 +309,7 @@ export function analyzeBillTitles(options: {
 if (process.argv[1] && import.meta.url === `file://${process.argv[1]}`) {
   const result = analyzeBillTitles();
   if (result.empty) {
-    console.error(`Bills directory not found: ${BILLS_DIR}`);
+    console.error(`Vote data directory not found: ${DATA_DIR}`);
     console.log(`Wrote empty report to ${result.reportPath}`);
   } else {
     console.log(`Analyzed ${result.titles} titles. Report written to ${result.reportPath}`);

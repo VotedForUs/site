@@ -1,359 +1,97 @@
 {
-  "addressInformation": {
-    "city": "Washington",
-    "district": "DC",
-    "officeAddress": "711 Hart Senate Office Building  Washington, DC 20510",
-    "phoneNumber": "(202) 224-2152",
-    "zipCode": 20515
-  },
-  "bioguideId": "D000563",
-  "birthYear": "1944",
-  "cosponsoredLegislation": {
-    "count": 10401,
-    "url": "https://api.congress.gov/v3/member/D000563/cosponsored-legislation"
-  },
-  "currentMember": true,
-  "depiction": {
-    "attribution": "<a href=\"http://www.senate.gov/artandhistory/history/common/generic/Photo_Collection_of_the_Senate_Historical_Office.htm\">Courtesy U.S. Senate Historical Office</a>",
-    "imageUrl": "/images/legislators/D000563.jpg"
-  },
-  "directOrderName": "Richard J. Durbin",
-  "firstName": "Richard",
-  "honorificName": "Mr.",
-  "invertedOrderName": "Durbin, Richard J.",
+  "bioguide": "D000563",
+  "displayName": "Richard J. Durbin",
   "lastName": "Durbin",
-  "leadership": [
-    {
-      "congress": 114,
-      "type": "Assistant Democratic Leader"
-    },
-    {
-      "congress": 113,
-      "type": "Assistant Majority Leader"
-    },
-    {
-      "congress": 115,
-      "type": "Whip"
-    },
-    {
-      "congress": 112,
-      "type": "Assistant Majority Leader"
-    },
-    {
-      "congress": 117,
-      "type": "Majority Whip"
-    },
-    {
-      "congress": 117,
-      "type": "Democratic Whip"
-    },
-    {
-      "congress": 118,
-      "type": "Majority Whip"
-    },
-    {
-      "congress": 119,
-      "current": true,
-      "type": "Democratic Whip"
-    }
-  ],
-  "middleName": "J.",
-  "officialWebsiteUrl": "https://www.durbin.senate.gov",
+  "sortName": "durbin richard j",
+  "knownAs": [],
+  "chamber": "senate",
+  "state": "IL",
+  "party": "D",
   "partyHistory": [
     {
-      "partyAbbreviation": "D",
-      "partyName": "Democratic",
-      "startYear": 1983
-    }
-  ],
-  "previousNames": [
+      "party": "D",
+      "start": "1983-01-03",
+      "end": "1987-01-03"
+    },
     {
-      "directOrderName": "Richard J. Durbin",
-      "firstName": "Richard",
-      "honorificName": "Mr.",
-      "invertedOrderName": "Durbin, Richard J.",
-      "lastName": "Durbin",
-      "middleName": "J.",
-      "startDate": "1983-01-03T05:00:00Z"
+      "party": "D",
+      "start": "1987-01-06",
+      "end": "1993-01-03"
+    },
+    {
+      "party": "D",
+      "start": "1993-01-05",
+      "end": "1997-01-03"
+    },
+    {
+      "party": "D",
+      "start": "1997-01-07",
+      "end": "2003-01-03"
+    },
+    {
+      "party": "D",
+      "start": "2003-01-07",
+      "end": "2009-01-03"
+    },
+    {
+      "party": "D",
+      "start": "2009-01-06",
+      "end": "2015-01-03"
+    },
+    {
+      "party": "D",
+      "start": "2015-01-06"
     }
   ],
-  "sponsoredLegislation": {
-    "count": 2115,
-    "url": "https://api.congress.gov/v3/member/D000563/sponsored-legislation"
+  "current": true,
+  "portrait": {
+    "file": "portraits/D000563.jpg",
+    "sourceUrl": "https://www.congress.gov/img/member/d000563_200.jpg",
+    "attribution": "<a href=\"http://www.senate.gov/artandhistory/history/common/generic/Photo_Collection_of_the_Senate_Historical_Office.htm\">Courtesy U.S. Senate Historical Office</a>"
   },
-  "state": "Illinois",
-  "terms": [
+  "sources": [
     {
-      "chamber": "House of Representatives",
-      "congress": 98,
-      "district": 20,
-      "endYear": 1985,
-      "memberType": "Representative",
-      "startYear": 1983,
-      "stateCode": "IL",
-      "stateName": "Illinois"
+      "url": "https://raw.githubusercontent.com/unitedstates/congress-legislators/main/legislators-historical.yaml",
+      "retrieved": "2026-12-14T02:22:17.006Z",
+      "sha256": "1f0363d15fe61482002cc34bfeec629d5bfda6e1cf51ed911b0dfeeb2e6e7170"
     },
     {
-      "chamber": "House of Representatives",
-      "congress": 99,
-      "district": 20,
-      "endYear": 1987,
-      "memberType": "Representative",
-      "startYear": 1985,
-      "stateCode": "IL",
-      "stateName": "Illinois"
+      "url": "https://raw.githubusercontent.com/unitedstates/congress-legislators/main/legislators-current.yaml",
+      "retrieved": "2026-12-14T02:22:16.533Z",
+      "sha256": "1758d2f9070b812a31430b92f5bf7f1f4ee67781a9200a65332af40cfebfc06e"
     },
     {
-      "chamber": "House of Representatives",
-      "congress": 100,
-      "district": 20,
-      "endYear": 1989,
-      "memberType": "Representative",
-      "startYear": 1987,
-      "stateCode": "IL",
-      "stateName": "Illinois"
+      "url": "https://raw.githubusercontent.com/unitedstates/congress-legislators/main/legislators-social-media.yaml",
+      "retrieved": "2026-12-14T02:22:16.496Z",
+      "sha256": "b469a0f3641099f473f08c2c505aa2dc7307fa16064924893c56cc10c4829bb6"
     },
     {
-      "chamber": "House of Representatives",
-      "congress": 101,
-      "district": 20,
-      "endYear": 1991,
-      "memberType": "Representative",
-      "startYear": 1989,
-      "stateCode": "IL",
-      "stateName": "Illinois"
-    },
-    {
-      "chamber": "House of Representatives",
-      "congress": 102,
-      "district": 20,
-      "endYear": 1993,
-      "memberType": "Representative",
-      "startYear": 1991,
-      "stateCode": "IL",
-      "stateName": "Illinois"
-    },
-    {
-      "chamber": "House of Representatives",
-      "congress": 103,
-      "district": 20,
-      "endYear": 1995,
-      "memberType": "Representative",
-      "startYear": 1993,
-      "stateCode": "IL",
-      "stateName": "Illinois"
-    },
-    {
-      "chamber": "House of Representatives",
-      "congress": 104,
-      "district": 20,
-      "endYear": 1997,
-      "memberType": "Representative",
-      "startYear": 1995,
-      "stateCode": "IL",
-      "stateName": "Illinois"
-    },
-    {
-      "chamber": "Senate",
-      "congress": 105,
-      "endYear": 1999,
-      "memberType": "Senator",
-      "startYear": 1997,
-      "stateCode": "IL",
-      "stateName": "Illinois"
-    },
-    {
-      "chamber": "Senate",
-      "congress": 106,
-      "endYear": 2001,
-      "memberType": "Senator",
-      "startYear": 1999,
-      "stateCode": "IL",
-      "stateName": "Illinois"
-    },
-    {
-      "chamber": "Senate",
-      "congress": 107,
-      "endYear": 2003,
-      "memberType": "Senator",
-      "startYear": 2001,
-      "stateCode": "IL",
-      "stateName": "Illinois"
-    },
-    {
-      "chamber": "Senate",
-      "congress": 108,
-      "endYear": 2005,
-      "memberType": "Senator",
-      "startYear": 2003,
-      "stateCode": "IL",
-      "stateName": "Illinois"
-    },
-    {
-      "chamber": "Senate",
-      "congress": 109,
-      "endYear": 2007,
-      "memberType": "Senator",
-      "startYear": 2005,
-      "stateCode": "IL",
-      "stateName": "Illinois"
-    },
-    {
-      "chamber": "Senate",
-      "congress": 110,
-      "endYear": 2009,
-      "memberType": "Senator",
-      "startYear": 2007,
-      "stateCode": "IL",
-      "stateName": "Illinois"
-    },
-    {
-      "chamber": "Senate",
-      "congress": 111,
-      "endYear": 2011,
-      "memberType": "Senator",
-      "startYear": 2009,
-      "stateCode": "IL",
-      "stateName": "Illinois"
-    },
-    {
-      "chamber": "Senate",
-      "congress": 112,
-      "endYear": 2013,
-      "memberType": "Senator",
-      "startYear": 2011,
-      "stateCode": "IL",
-      "stateName": "Illinois"
-    },
-    {
-      "chamber": "Senate",
-      "congress": 113,
-      "endYear": 2015,
-      "memberType": "Senator",
-      "startYear": 2013,
-      "stateCode": "IL",
-      "stateName": "Illinois"
-    },
-    {
-      "chamber": "Senate",
-      "congress": 114,
-      "endYear": 2017,
-      "memberType": "Senator",
-      "startYear": 2015,
-      "stateCode": "IL",
-      "stateName": "Illinois"
-    },
-    {
-      "chamber": "Senate",
-      "congress": 115,
-      "endYear": 2019,
-      "memberType": "Senator",
-      "startYear": 2017,
-      "stateCode": "IL",
-      "stateName": "Illinois"
-    },
-    {
-      "chamber": "Senate",
-      "congress": 116,
-      "endYear": 2021,
-      "memberType": "Senator",
-      "startYear": 2019,
-      "stateCode": "IL",
-      "stateName": "Illinois"
-    },
-    {
-      "chamber": "Senate",
-      "congress": 117,
-      "endYear": 2023,
-      "memberType": "Senator",
-      "startYear": 2021,
-      "stateCode": "IL",
-      "stateName": "Illinois"
-    },
-    {
-      "chamber": "Senate",
-      "congress": 118,
-      "endYear": 2025,
-      "memberType": "Senator",
-      "startYear": 2023,
-      "stateCode": "IL",
-      "stateName": "Illinois"
-    },
-    {
-      "chamber": "Senate",
-      "congress": 119,
-      "memberType": "Senator",
-      "startYear": 2025,
-      "stateCode": "IL",
-      "stateName": "Illinois"
+      "url": "https://api.congress.gov/v3/member/D000563?format=json",
+      "retrieved": "2026-12-13T15:30:29.122Z",
+      "sha256": "b2fdeb60f26838a905f2e566af39f858a1859d8c9e2860f6eaf5911b5d640c68"
     }
   ],
-  "updateDate": "2026-03-08T10:31:07Z",
-  "id": {
-    "bioguide": "D000563",
+  "firstName": "Richard",
+  "lis": "S253",
+  "officialWebsiteUrl": "https://www.durbin.senate.gov",
+  "ids": {
     "thomas": "00326",
-    "lis": "S253",
     "govtrack": 300038,
     "opensecrets": "N00004981",
     "votesmart": 26847,
     "icpsr": 15021,
-    "fec": [
-      "S6IL00151",
-      "H2IL20026"
-    ],
+    "fec": "S6IL00151,H2IL20026",
     "cspan": 6741,
     "wikipedia": "Dick Durbin",
     "house_history": 12527,
     "ballotpedia": "Dick Durbin",
     "maplight": 563,
     "wikidata": "Q434804",
-    "google_entity_id": "kg:/m/01xcd1",
+    "google_entity_id": "kg:/m/01xcd1"
+  },
+  "social": {
     "twitter": "SenatorDurbin",
     "facebook": "SenatorDurbin",
-    "youtube": "SenatorDurbin",
-    "youtube_id": "UCkbixlNCxcKAffEhe3X5-lw",
-    "twitter_id": 247334603,
-    "bluesky": "durbin.senate.gov",
-    "flickr": "senatordurbin"
-  },
-  "name": {
-    "first": "Richard",
-    "middle": "J.",
-    "last": "Durbin",
-    "official_full": "Richard J. Durbin"
-  },
-  "bio": {
-    "birthday": "1944-11-21",
-    "gender": "M"
-  },
-  "latest_term": {
-    "type": "sen",
-    "start": "2021-01-03",
-    "end": "2027-01-03",
-    "state": "IL",
-    "class": 2,
-    "state_rank": "senior",
-    "party": "Democrat",
-    "url": "https://www.durbin.senate.gov",
-    "rss_url": "http://durbin.senate.gov/public/index.cfm/rss/feed",
-    "contact_form": "https://www.durbin.senate.gov/contact/",
-    "address": "711 Hart Senate Office Building Washington DC 20510",
-    "office": "711 Hart Senate Office Building",
-    "phone": "202-224-2152"
-  },
-  "lis_member_id": "S253",
-  "committees": [
-    {
-      "name": "Committee on Appropriations",
-      "code": "SSAP00"
-    },
-    {
-      "name": "Committee on Agriculture, Nutrition, and Forestry",
-      "code": "SSAF00"
-    },
-    {
-      "name": "Committee on the Judiciary",
-      "code": "SSJU00"
-    }
-  ]
+    "youtube": "SenatorDurbin"
+  }
 }

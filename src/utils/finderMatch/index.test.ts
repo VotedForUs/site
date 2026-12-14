@@ -104,7 +104,7 @@ describe('searchBills — chips, counts and the empty-type signal', () => {
     const { typeFilter, emptyTypes, buckets } = searchBills(bills, 'veterans');
     assert.deepEqual(typeFilter, []);
     assert.deepEqual(emptyTypes, []);
-    assert.deepEqual(ids(buckets['title-text']), ['119-HR-224']);
+    assert.deepEqual(ids(buckets['title-text']), ['119-hr-224']);
   });
 });
 
@@ -112,7 +112,7 @@ describe('exact id and id contains', () => {
   it('resolves a bill number to one bill', () => {
     // A bare bill number resolves to one bill.
     const buckets = matchBills(bills, '4405');
-    assert.deepEqual(ids(buckets['exact-id']), ['119-HR-4405']);
+    assert.deepEqual(ids(buckets['exact-id']), ['119-hr-4405']);
     assert.equal(countBuckets(buckets).total, 1);
   });
 
@@ -120,8 +120,8 @@ describe('exact id and id contains', () => {
     // "hr 26", "hr26" and "119-hr-26" are the same query.
     for (const q of ['hr 26', 'hr26', '119-hr-26']) {
       const buckets = matchBills(bills, q);
-      assert.deepEqual(ids(buckets['exact-id']), ['119-HR-26'], q);
-      assert.deepEqual(ids(buckets['id-contains']), ['119-HR-260', '119-HR-2616'], q);
+      assert.deepEqual(ids(buckets['exact-id']), ['119-hr-26'], q);
+      assert.deepEqual(ids(buckets['id-contains']), ['119-hr-260', '119-hr-2616'], q);
       assert.equal(countBuckets(buckets).total, 3, q);
     }
   });
@@ -138,8 +138,8 @@ describe('numeric queries stop at ids', () => {
   it('never falls through to a title carrying the same digits', () => {
     // "Continuing Appropriations Act, 2026" must not answer "26".
     const buckets = matchBills(bills, '26');
-    assert.deepEqual(ids(buckets['exact-id']), ['119-HR-26']);
-    assert.deepEqual(ids(buckets['id-contains']), ['119-HR-260', '119-HR-2616']);
+    assert.deepEqual(ids(buckets['exact-id']), ['119-hr-26']);
+    assert.deepEqual(ids(buckets['id-contains']), ['119-hr-260', '119-hr-2616']);
     assert.deepEqual(ids(buckets['title-text']), []);
   });
 
@@ -154,7 +154,7 @@ describe('id appears in title', () => {
     // H. Con. Res. 14 exists only in the official title, so the group reads
     // `cites`, never `h`.
     for (const q of ['hconres 14', 'hconres14', '119-hconres-14']) {
-      assert.deepEqual(ids(matchBills(bills, q)['id-in-title']), ['119-HR-1'], q);
+      assert.deepEqual(ids(matchBills(bills, q)['id-in-title']), ['119-hr-1'], q);
     }
   });
 
@@ -165,7 +165,7 @@ describe('id appears in title', () => {
 
   it('still finds the cited bill itself under its own id', () => {
     const buckets = matchBills(bills, 'hconres 14');
-    assert.deepEqual(ids(buckets['exact-id']), ['119-HCONRES-14']);
+    assert.deepEqual(ids(buckets['exact-id']), ['119-hconres-14']);
   });
 });
 
@@ -209,30 +209,30 @@ describe('alias — the authored nickname field', () => {
   it('finds H.R. 1 by "obbb"', () => {
     // The named case: a reader typing obbb means one bill.
     const buckets = matchBills(bills, 'obbb');
-    assert.deepEqual(ids(buckets['alias']), ['119-HR-1']);
+    assert.deepEqual(ids(buckets['alias']), ['119-hr-1']);
     assert.equal(countBuckets(buckets).total, 1);
   });
 
   it('matches a nickname by prefix while it is still being typed', () => {
-    assert.deepEqual(ids(matchBills(bills, 'ob')['alias']), ['119-HR-1']);
-    assert.deepEqual(ids(matchBills(bills, 'fbm')['alias']), ['119-HR-8467']);
+    assert.deepEqual(ids(matchBills(bills, 'ob')['alias']), ['119-hr-1']);
+    assert.deepEqual(ids(matchBills(bills, 'fbm')['alias']), ['119-hr-8467']);
   });
 
   it('ranks above title text — the alias group takes the bill, the title group does not', () => {
     const buckets = matchBills(bills, 'farm bill');
-    assert.deepEqual(ids(buckets['alias']), ['119-HR-8467']);
+    assert.deepEqual(ids(buckets['alias']), ['119-hr-8467']);
     assert.deepEqual(ids(buckets['title-text']), [], 'a bill lands in at most one group');
   });
 
   it('leaves a bill with no aliases to the other groups', () => {
-    assert.deepEqual(ids(matchBills(bills, 'one big beautiful')['title-text']), ['119-HR-1']);
+    assert.deepEqual(ids(matchBills(bills, 'one big beautiful')['title-text']), ['119-hr-1']);
     assert.deepEqual(ids(matchBills(bills, 'one big beautiful')['alias']), []);
   });
 
   it('treats an empty alias array as the normal row, not a gap', () => {
     const noAliases = bills.filter((b) => b.a.length === 0);
     assert.ok(noAliases.length > 0);
-    assert.deepEqual(ids(matchBills(noAliases, 'veterans')['title-text']), ['119-HR-224']);
+    assert.deepEqual(ids(matchBills(noAliases, 'veterans')['title-text']), ['119-hr-224']);
   });
 });
 
@@ -248,13 +248,13 @@ describe('title text', () => {
   it('matches a substring inside a word', () => {
     // The cost of narrowing from the first character: "form" reaches both
     // "Reforming" and "Reform", where the whole-word rule reached neither.
-    assert.deepEqual(ids(matchBills(bills, 'form')['title-text']), ['119-HR-9238', '119-HR-3617']);
-    assert.deepEqual(ids(matchBills(bills, 'reform')['title-text']), ['119-HR-9238', '119-HR-3617']);
+    assert.deepEqual(ids(matchBills(bills, 'form')['title-text']), ['119-hr-9238', '119-hr-3617']);
+    assert.deepEqual(ids(matchBills(bills, 'reform')['title-text']), ['119-hr-9238', '119-hr-3617']);
   });
 
   it('matches a phrase as a substring', () => {
-    assert.deepEqual(ids(matchBills(bills, 'defense authorization')['title-text']), ['119-HRES-282']);
-    assert.deepEqual(ids(matchBills(bills, 'business rural')['title-text']), ['119-HR-7788']);
+    assert.deepEqual(ids(matchBills(bills, 'defense authorization')['title-text']), ['119-hres-282']);
+    assert.deepEqual(ids(matchBills(bills, 'business rural')['title-text']), ['119-hr-7788']);
   });
 
   it('matches a common word rather than blanking the list', () => {
@@ -265,7 +265,7 @@ describe('title text', () => {
   });
 
   it('a phrase spanning a common word still matches', () => {
-    assert.deepEqual(ids(matchBills(bills, 'files transparency act')['title-text']), ['119-HR-4405']);
+    assert.deepEqual(ids(matchBills(bills, 'files transparency act')['title-text']), ['119-hr-4405']);
   });
 
   it('produces the empty state rather than a guess', () => {
@@ -281,11 +281,11 @@ describe('title text', () => {
 
 describe('a bill lands in at most one group', () => {
   for (const [q, id] of [
-    ['hr 26', '119-HR-26'],
-    ['hconres 14', '119-HR-1'],
-    ['obbb', '119-HR-1'],
-    ['farm bill', '119-HR-8467'],
-    ['veterans', '119-HR-224'],
+    ['hr 26', '119-hr-26'],
+    ['hconres 14', '119-hr-1'],
+    ['obbb', '119-hr-1'],
+    ['farm bill', '119-hr-8467'],
+    ['veterans', '119-hr-224'],
   ] as const) {
     it(`"${q}" puts ${id} in exactly one bucket`, () => {
       assert.equal(groupsFor(q, id).length, 1);

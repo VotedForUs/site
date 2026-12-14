@@ -1,174 +1,70 @@
 {
-  "addressInformation": {
-    "city": "Washington",
-    "district": "DC",
-    "officeAddress": "2055 Rayburn House Office Building",
-    "phoneNumber": "(202) 225-4261",
-    "zipCode": 20515
-  },
-  "bioguideId": "W000804",
-  "birthYear": "1959",
-  "cosponsoredLegislation": {
-    "count": 2831,
-    "url": "https://api.congress.gov/v3/member/W000804/cosponsored-legislation"
-  },
-  "currentMember": true,
-  "depiction": {
-    "attribution": "Image courtesy of the Member",
-    "imageUrl": "/images/legislators/W000804.jpg"
-  },
-  "directOrderName": "Robert J. Wittman",
-  "district": 1,
-  "firstName": "Robert",
-  "honorificName": "Mr.",
-  "invertedOrderName": "Wittman, Robert J.",
+  "bioguide": "W000804",
+  "displayName": "Robert J. Wittman",
   "lastName": "Wittman",
-  "middleName": "J.",
-  "officialWebsiteUrl": "https://wittman.house.gov/",
+  "sortName": "wittman robert j",
+  "knownAs": [],
+  "chamber": "house",
+  "state": "VA",
+  "party": "R",
   "partyHistory": [
     {
-      "partyAbbreviation": "R",
-      "partyName": "Republican",
-      "startYear": 2007
-    }
-  ],
-  "previousNames": [
-    {
-      "directOrderName": "Robert J. Wittman",
-      "endDate": "2024-06-03T03:59:59Z",
-      "firstName": "Robert",
-      "honorificName": "Mr.",
-      "invertedOrderName": "Wittman, Robert J.",
-      "lastName": "Wittman",
-      "middleName": "J.",
-      "startDate": "2007-12-13T00:00:00Z"
+      "party": "R",
+      "start": "2007-12-13",
+      "end": "2009-01-03"
     },
     {
-      "directOrderName": "Robert J. Wittman",
-      "firstName": "Robert",
-      "honorificName": "Mr.",
-      "invertedOrderName": "Wittman, Robert J.",
-      "lastName": "Wittman",
-      "middleName": "J.",
-      "startDate": "2024-06-03T04:00:00Z"
+      "party": "R",
+      "start": "2009-01-06",
+      "end": "2011-01-03"
+    },
+    {
+      "party": "R",
+      "start": "2011-01-05",
+      "end": "2015-01-03"
+    },
+    {
+      "party": "R",
+      "start": "2015-01-06"
     }
   ],
-  "sponsoredLegislation": {
-    "count": 210,
-    "url": "https://api.congress.gov/v3/member/W000804/sponsored-legislation"
+  "current": true,
+  "portrait": {
+    "file": "portraits/W000804.jpg",
+    "sourceUrl": "https://www.congress.gov/img/member/w000804_200.jpg",
+    "attribution": "Image courtesy of the Member"
   },
-  "state": "Virginia",
-  "terms": [
+  "sources": [
     {
-      "chamber": "House of Representatives",
-      "congress": 110,
-      "district": 1,
-      "endYear": 2009,
-      "memberType": "Representative",
-      "startYear": 2007,
-      "stateCode": "VA",
-      "stateName": "Virginia"
+      "url": "https://raw.githubusercontent.com/unitedstates/congress-legislators/main/legislators-historical.yaml",
+      "retrieved": "2026-12-14T02:22:17.006Z",
+      "sha256": "1f0363d15fe61482002cc34bfeec629d5bfda6e1cf51ed911b0dfeeb2e6e7170"
     },
     {
-      "chamber": "House of Representatives",
-      "congress": 111,
-      "district": 1,
-      "endYear": 2011,
-      "memberType": "Representative",
-      "startYear": 2009,
-      "stateCode": "VA",
-      "stateName": "Virginia"
+      "url": "https://raw.githubusercontent.com/unitedstates/congress-legislators/main/legislators-current.yaml",
+      "retrieved": "2026-12-14T02:22:16.533Z",
+      "sha256": "1758d2f9070b812a31430b92f5bf7f1f4ee67781a9200a65332af40cfebfc06e"
     },
     {
-      "chamber": "House of Representatives",
-      "congress": 112,
-      "district": 1,
-      "endYear": 2013,
-      "memberType": "Representative",
-      "startYear": 2011,
-      "stateCode": "VA",
-      "stateName": "Virginia"
+      "url": "https://raw.githubusercontent.com/unitedstates/congress-legislators/main/legislators-social-media.yaml",
+      "retrieved": "2026-12-14T02:22:16.496Z",
+      "sha256": "b469a0f3641099f473f08c2c505aa2dc7307fa16064924893c56cc10c4829bb6"
     },
     {
-      "chamber": "House of Representatives",
-      "congress": 113,
-      "district": 1,
-      "endYear": 2015,
-      "memberType": "Representative",
-      "startYear": 2013,
-      "stateCode": "VA",
-      "stateName": "Virginia"
-    },
-    {
-      "chamber": "House of Representatives",
-      "congress": 114,
-      "district": 1,
-      "endYear": 2017,
-      "memberType": "Representative",
-      "startYear": 2015,
-      "stateCode": "VA",
-      "stateName": "Virginia"
-    },
-    {
-      "chamber": "House of Representatives",
-      "congress": 115,
-      "district": 1,
-      "endYear": 2019,
-      "memberType": "Representative",
-      "startYear": 2017,
-      "stateCode": "VA",
-      "stateName": "Virginia"
-    },
-    {
-      "chamber": "House of Representatives",
-      "congress": 116,
-      "district": 1,
-      "endYear": 2021,
-      "memberType": "Representative",
-      "startYear": 2019,
-      "stateCode": "VA",
-      "stateName": "Virginia"
-    },
-    {
-      "chamber": "House of Representatives",
-      "congress": 117,
-      "district": 1,
-      "endYear": 2023,
-      "memberType": "Representative",
-      "startYear": 2021,
-      "stateCode": "VA",
-      "stateName": "Virginia"
-    },
-    {
-      "chamber": "House of Representatives",
-      "congress": 118,
-      "district": 1,
-      "endYear": 2025,
-      "memberType": "Representative",
-      "startYear": 2023,
-      "stateCode": "VA",
-      "stateName": "Virginia"
-    },
-    {
-      "chamber": "House of Representatives",
-      "congress": 119,
-      "district": 1,
-      "memberType": "Representative",
-      "startYear": 2025,
-      "stateCode": "VA",
-      "stateName": "Virginia"
+      "url": "https://api.congress.gov/v3/member/W000804?format=json",
+      "retrieved": "2026-12-13T15:35:58.816Z",
+      "sha256": "629ef87a4563347032442df9c6a30f79030bdfad6900bb310dc14b979f590b3c"
     }
   ],
-  "updateDate": "2025-09-24T07:40:13Z",
-  "id": {
-    "bioguide": "W000804",
+  "firstName": "Robert",
+  "district": 1,
+  "officialWebsiteUrl": "https://wittman.house.gov/",
+  "ids": {
     "thomas": "01886",
     "govtrack": 412255,
     "opensecrets": "N00029459",
     "votesmart": 58133,
-    "fec": [
-      "H8VA01147"
-    ],
+    "fec": "H8VA01147",
     "cspan": 1028089,
     "wikipedia": "Rob Wittman",
     "ballotpedia": "Robert J. Wittman",
@@ -177,35 +73,12 @@
     "house_history": 24189,
     "wikidata": "Q541251",
     "google_entity_id": "kg:/m/03cx7ld",
-    "pictorial": 13300,
+    "pictorial": 13300
+  },
+  "social": {
     "twitter": "RobWittman",
     "facebook": "RepRobWittman",
     "youtube": "RobWittman",
-    "youtube_id": "UCIqIb-OaTbkIdU426eYIdPg",
-    "twitter_id": 15356407,
     "instagram": "reprobwittman"
-  },
-  "name": {
-    "first": "Robert",
-    "middle": "J.",
-    "last": "Wittman",
-    "official_full": "Robert J. Wittman"
-  },
-  "bio": {
-    "birthday": "1959-02-03",
-    "gender": "M"
-  },
-  "latest_term": {
-    "type": "rep",
-    "start": "2025-01-03",
-    "end": "2027-01-03",
-    "state": "VA",
-    "district": 1,
-    "party": "Republican",
-    "url": "https://wittman.house.gov",
-    "rss_url": "http://www.wittman.house.gov/index.php?format=feed&amp;type=rss",
-    "address": "2055 Rayburn House Office Building Washington DC 20515-4601",
-    "office": "2055 Rayburn House Office Building",
-    "phone": "202-225-4261"
   }
 }

@@ -1,164 +1,67 @@
 {
-  "addressInformation": {
-    "city": "Washington",
-    "district": "DC",
-    "officeAddress": "2137 Rayburn House Office Building",
-    "phoneNumber": "(202) 225-5541",
-    "zipCode": 20515
-  },
-  "bioguideId": "H001047",
-  "birthYear": "1966",
-  "cosponsoredLegislation": {
-    "count": 2526,
-    "url": "https://api.congress.gov/v3/member/H001047/cosponsored-legislation"
-  },
-  "currentMember": true,
-  "depiction": {
-    "attribution": "Image courtesy of the Member",
-    "imageUrl": "/images/legislators/H001047.jpg"
-  },
-  "directOrderName": "James A. Himes",
-  "district": 4,
-  "firstName": "James",
-  "honorificName": "Mr.",
-  "invertedOrderName": "Himes, James A.",
+  "bioguide": "H001047",
+  "displayName": "James A. Himes",
   "lastName": "Himes",
-  "middleName": "A.",
-  "officialWebsiteUrl": "https://himes.house.gov/",
+  "sortName": "himes james a",
+  "knownAs": [
+    "Jim"
+  ],
+  "chamber": "house",
+  "state": "CT",
+  "party": "D",
   "partyHistory": [
     {
-      "partyAbbreviation": "D",
-      "partyName": "Democratic",
-      "startYear": 2009
-    }
-  ],
-  "previousNames": [
-    {
-      "directOrderName": "James A. Himes",
-      "endDate": "2024-06-03T03:59:59Z",
-      "firstName": "James",
-      "honorificName": "Mr.",
-      "invertedOrderName": "Himes, James A.",
-      "lastName": "Himes",
-      "middleName": "A.",
-      "startDate": "2009-01-03T05:00:00Z"
+      "party": "D",
+      "start": "2009-01-06",
+      "end": "2011-01-03"
     },
     {
-      "directOrderName": "James A. Himes",
-      "firstName": "James",
-      "honorificName": "Mr.",
-      "invertedOrderName": "Himes, James A.",
-      "lastName": "Himes",
-      "middleName": "A.",
-      "startDate": "2024-06-03T04:00:00Z"
+      "party": "D",
+      "start": "2011-01-05",
+      "end": "2015-01-03"
+    },
+    {
+      "party": "D",
+      "start": "2015-01-06"
     }
   ],
-  "sponsoredLegislation": {
-    "count": 110,
-    "url": "https://api.congress.gov/v3/member/H001047/sponsored-legislation"
+  "current": true,
+  "portrait": {
+    "file": "portraits/H001047.jpg",
+    "sourceUrl": "https://www.congress.gov/img/member/h001047_200.jpg",
+    "attribution": "Image courtesy of the Member"
   },
-  "state": "Connecticut",
-  "terms": [
+  "sources": [
     {
-      "chamber": "House of Representatives",
-      "congress": 111,
-      "district": 4,
-      "endYear": 2011,
-      "memberType": "Representative",
-      "startYear": 2009,
-      "stateCode": "CT",
-      "stateName": "Connecticut"
+      "url": "https://raw.githubusercontent.com/unitedstates/congress-legislators/main/legislators-historical.yaml",
+      "retrieved": "2026-12-14T02:22:17.006Z",
+      "sha256": "1f0363d15fe61482002cc34bfeec629d5bfda6e1cf51ed911b0dfeeb2e6e7170"
     },
     {
-      "chamber": "House of Representatives",
-      "congress": 112,
-      "district": 4,
-      "endYear": 2013,
-      "memberType": "Representative",
-      "startYear": 2011,
-      "stateCode": "CT",
-      "stateName": "Connecticut"
+      "url": "https://raw.githubusercontent.com/unitedstates/congress-legislators/main/legislators-current.yaml",
+      "retrieved": "2026-12-14T02:22:16.533Z",
+      "sha256": "1758d2f9070b812a31430b92f5bf7f1f4ee67781a9200a65332af40cfebfc06e"
     },
     {
-      "chamber": "House of Representatives",
-      "congress": 113,
-      "district": 4,
-      "endYear": 2015,
-      "memberType": "Representative",
-      "startYear": 2013,
-      "stateCode": "CT",
-      "stateName": "Connecticut"
+      "url": "https://raw.githubusercontent.com/unitedstates/congress-legislators/main/legislators-social-media.yaml",
+      "retrieved": "2026-12-14T02:22:16.496Z",
+      "sha256": "b469a0f3641099f473f08c2c505aa2dc7307fa16064924893c56cc10c4829bb6"
     },
     {
-      "chamber": "House of Representatives",
-      "congress": 114,
-      "district": 4,
-      "endYear": 2017,
-      "memberType": "Representative",
-      "startYear": 2015,
-      "stateCode": "CT",
-      "stateName": "Connecticut"
-    },
-    {
-      "chamber": "House of Representatives",
-      "congress": 115,
-      "district": 4,
-      "endYear": 2019,
-      "memberType": "Representative",
-      "startYear": 2017,
-      "stateCode": "CT",
-      "stateName": "Connecticut"
-    },
-    {
-      "chamber": "House of Representatives",
-      "congress": 116,
-      "district": 4,
-      "endYear": 2021,
-      "memberType": "Representative",
-      "startYear": 2019,
-      "stateCode": "CT",
-      "stateName": "Connecticut"
-    },
-    {
-      "chamber": "House of Representatives",
-      "congress": 117,
-      "district": 4,
-      "endYear": 2023,
-      "memberType": "Representative",
-      "startYear": 2021,
-      "stateCode": "CT",
-      "stateName": "Connecticut"
-    },
-    {
-      "chamber": "House of Representatives",
-      "congress": 118,
-      "district": 4,
-      "endYear": 2025,
-      "memberType": "Representative",
-      "startYear": 2023,
-      "stateCode": "CT",
-      "stateName": "Connecticut"
-    },
-    {
-      "chamber": "House of Representatives",
-      "congress": 119,
-      "district": 4,
-      "memberType": "Representative",
-      "startYear": 2025,
-      "stateCode": "CT",
-      "stateName": "Connecticut"
+      "url": "https://api.congress.gov/v3/member/H001047?format=json",
+      "retrieved": "2026-12-13T15:31:54.603Z",
+      "sha256": "c15a48bcc4e4e61a53a9a7ba7912700b98006206d3ee6a17d83049a12e00757d"
     }
   ],
-  "updateDate": "2025-09-24T07:40:13Z",
-  "id": {
-    "bioguide": "H001047",
+  "firstName": "James",
+  "district": 4,
+  "officialWebsiteUrl": "https://himes.house.gov/",
+  "ids": {
     "thomas": "01913",
     "govtrack": 412282,
     "opensecrets": "N00029070",
     "votesmart": 106744,
-    "fec": [
-      "H8CT04172"
-    ],
+    "fec": "H8CT04172",
     "cspan": 1031341,
     "wikipedia": "Jim Himes",
     "house_history": 15590,
@@ -167,37 +70,12 @@
     "icpsr": 20907,
     "wikidata": "Q1689111",
     "google_entity_id": "kg:/m/03w9x9v",
-    "pictorial": 12978,
+    "pictorial": 12978
+  },
+  "social": {
+    "twitter": "jahimes",
     "facebook": "repjimhimes",
     "youtube": "RepJimHimes",
-    "youtube_id": "UCCeB6czh6nhCHxOMCk_V4yA",
-    "mastodon": "@RepJimHimes@mastodon.social",
-    "twitter": "jahimes",
-    "instagram": "repjimhimes",
-    "substack": "repjimhimes"
-  },
-  "name": {
-    "first": "James",
-    "nickname": "Jim",
-    "middle": "A.",
-    "last": "Himes",
-    "official_full": "James A. Himes"
-  },
-  "bio": {
-    "birthday": "1966-07-05",
-    "gender": "M"
-  },
-  "latest_term": {
-    "type": "rep",
-    "start": "2025-01-03",
-    "end": "2027-01-03",
-    "state": "CT",
-    "district": 4,
-    "party": "Democrat",
-    "url": "https://himes.house.gov",
-    "rss_url": "http://himes.house.gov/rss.xml",
-    "address": "2137 Rayburn House Office Building Washington DC 20515-0704",
-    "office": "2137 Rayburn House Office Building",
-    "phone": "202-225-5541"
+    "instagram": "repjimhimes"
   }
 }

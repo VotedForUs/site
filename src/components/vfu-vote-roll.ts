@@ -32,6 +32,7 @@ export class VfuVoteRoll extends HTMLElement {
   #silentCardClose = false;
 
   get voteId(): string { return this.getAttribute('vote-id') ?? ''; }
+  get billId(): string { return this.getAttribute('bill-id') ?? ''; }
   get base(): string { return this.getAttribute('base') || '/'; }
 
   /** Wire sort buttons, the find field and the card, then open what the URL names. */
@@ -115,6 +116,7 @@ export class VfuVoteRoll extends HTMLElement {
 
     applyVoteCard(this.#card, rollVoteCardFields({
       voteId: this.voteId,
+      billId: this.billId,
       bioguideId,
       voteCast: row.dataset.vote ?? '',
       recordType: this.getAttribute('record-type') ?? undefined,
