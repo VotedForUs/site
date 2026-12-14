@@ -1,0 +1,77 @@
+{
+  "id": "119-samdt-3761",
+  "congress": 119,
+  "type": "samdt",
+  "number": 3761,
+  "timeline": [
+    {
+      "actionDate": "2025-09-03",
+      "actor": null,
+      "text": "Senate amendment submitted",
+      "voteIds": []
+    },
+    {
+      "actionDate": "2025-10-09",
+      "actor": null,
+      "text": "Roll call votes on amendments in Senate: Amendment SA 3761, under the order of 10/9/2025, not having achieved 60 votes in the affirmative, not agreed to in Senate by Yea-Nay Vote. 14 - 83. Record Vote Number: 562.",
+      "voteIds": [
+        "119-s-1-562"
+      ]
+    },
+    {
+      "actionDate": "2025-10-09",
+      "actor": null,
+      "text": "Senate amendment not agreed to: Amendment SA 3761, under the order of 10/9/2025, not having achieved 60 votes in the affirmative, not agreed to in Senate by Yea-Nay Vote. 14 - 83. Record Vote Number: 562.",
+      "voteIds": [
+        "119-s-1-562"
+      ]
+    },
+    {
+      "actionDate": "2025-10-09",
+      "actor": null,
+      "text": "Senate amendment proposed (on the floor): Amendment SA 3761 proposed by Senator Paul to Amendment SA 3748.",
+      "voteIds": []
+    },
+    {
+      "actionDate": "2025-10-09",
+      "actor": "Senate",
+      "text": "Amendment SA 3761 proposed by Senator Paul to Amendment SA 3748. (consideration: CR S7062-7063)",
+      "voteIds": []
+    },
+    {
+      "actionDate": "2025-10-09",
+      "actor": "Senate",
+      "text": "Amendment SA 3761, under the order of 10/9/2025, not having achieved 60 votes in the affirmative, not agreed to in Senate by Yea-Nay Vote. 14 - 83. Record Vote Number: 562.",
+      "voteIds": [
+        "119-s-1-562"
+      ]
+    }
+  ],
+  "voteIds": [
+    "119-s-1-562"
+  ],
+  "updateDate": "2026-06-17T11:08:31Z",
+  "sources": [
+    {
+      "url": "https://api.congress.gov/v3/amendment/119/samdt/3761?format=json",
+      "retrieved": "2026-12-14T03:06:04.533Z",
+      "sha256": "9d4937fa1edd8a06997b13011e7f7bc9b99f41cb9c460b6096456a65e800acb0"
+    },
+    {
+      "url": "https://api.congress.gov/v3/amendment/119/samdt/3761/actions?format=json&limit=250&offset=0",
+      "retrieved": "2026-12-14T03:06:03.794Z",
+      "sha256": "0f4208cba60371f3597f03e9c6a342fef8ebc0caba8fdfb76f1b24ee3d961b02"
+    }
+  ],
+  "chamber": "senate",
+  "purpose": "To prohibit earnings on balances maintained at a Federal Reserve bank by or on behalf of a depository institution.",
+  "sponsor": "P000603",
+  "amends": {
+    "type": "amendment",
+    "id": "119-samdt-3748"
+  },
+  "latestAction": {
+    "actionDate": "2025-10-09",
+    "text": "Amendment SA 3761, under the order of 10/9/2025, not having achieved 60 votes in the affirmative, not agreed to in Senate by Yea-Nay Vote. 14 - 83. Record Vote Number: 562."
+  }
+}

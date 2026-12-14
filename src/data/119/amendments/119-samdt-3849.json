@@ -1,0 +1,81 @@
+{
+  "id": "119-samdt-3849",
+  "congress": 119,
+  "type": "samdt",
+  "number": 3849,
+  "timeline": [
+    {
+      "actionDate": "2025-09-10",
+      "actor": null,
+      "text": "Senate amendment submitted",
+      "voteIds": []
+    },
+    {
+      "actionDate": "2025-09-10",
+      "actor": null,
+      "text": "Senate amendment proposed (on the floor): Amendment SA 3849 proposed by Senator Schumer to language proposed to be stricken by amendment no. 3748.",
+      "voteIds": []
+    },
+    {
+      "actionDate": "2025-09-10",
+      "actor": null,
+      "text": "Roll call votes on amendments in Senate: Motion to table amendment SA 3849 agreed to in Senate by Yea-Nay Vote. 51 - 49. Record Vote Number: 512.",
+      "voteIds": [
+        "119-s-1-512"
+      ]
+    },
+    {
+      "actionDate": "2025-09-10",
+      "actor": "Senate",
+      "text": "Amendment SA 3849 proposed by Senator Schumer to language proposed to be stricken by amendment no. 3748. (consideration: CR S6512) To direct the Attorney General to make publicly available documents related to Jeffrey Epstein.",
+      "voteIds": []
+    },
+    {
+      "actionDate": "2025-09-10",
+      "actor": "Senate",
+      "text": "Cloture motion on SA 3849 presented in Senate. (CR S6512)",
+      "voteIds": []
+    },
+    {
+      "actionDate": "2025-09-10",
+      "actor": "Senate",
+      "text": "Motion to table amendment SA 3849 agreed to in Senate by Yea-Nay Vote. 51 - 49. Record Vote Number: 512.",
+      "voteIds": [
+        "119-s-1-512"
+      ]
+    },
+    {
+      "actionDate": "2025-09-10",
+      "actor": "Senate",
+      "text": "Cloture motion on SA 3849 rendered moot in Senate.",
+      "voteIds": []
+    }
+  ],
+  "voteIds": [
+    "119-s-1-512"
+  ],
+  "updateDate": "2026-03-12T15:11:46Z",
+  "sources": [
+    {
+      "url": "https://api.congress.gov/v3/amendment/119/samdt/3849?format=json",
+      "retrieved": "2026-12-14T03:06:06.029Z",
+      "sha256": "96333778c379645c05ae00e1b8e20d0e130bb6deedd1016ea3ee8a8d05e2f839"
+    },
+    {
+      "url": "https://api.congress.gov/v3/amendment/119/samdt/3849/actions?format=json&limit=250&offset=0",
+      "retrieved": "2026-12-14T03:06:05.286Z",
+      "sha256": "2ca94001e14ddb0f9836e45d22fed417b87a439db24cacafb6f9ad5b518edda5"
+    }
+  ],
+  "chamber": "senate",
+  "purpose": "To direct the Attorney General to make publicly available documents related to Jeffrey Epstein.",
+  "sponsor": "S000148",
+  "amends": {
+    "type": "bill",
+    "id": "119-s-2296"
+  },
+  "latestAction": {
+    "actionDate": "2025-09-10",
+    "text": "Cloture motion on SA 3849 rendered moot in Senate."
+  }
+}

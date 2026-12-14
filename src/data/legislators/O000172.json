@@ -1,0 +1,63 @@
+{
+  "bioguide": "O000172",
+  "displayName": "Alexandria Ocasio-Cortez",
+  "lastName": "Ocasio-Cortez",
+  "sortName": "ocasio cortez alexandria",
+  "knownAs": [],
+  "chamber": "house",
+  "state": "NY",
+  "party": "D",
+  "partyHistory": [
+    {
+      "party": "D",
+      "start": "2019-01-03"
+    }
+  ],
+  "current": true,
+  "portrait": {
+    "file": "portraits/O000172.jpg",
+    "sourceUrl": "https://www.congress.gov/img/member/o000172_200.jpg",
+    "attribution": "Image courtesy of the Member"
+  },
+  "sources": [
+    {
+      "url": "https://raw.githubusercontent.com/unitedstates/congress-legislators/main/legislators-historical.yaml",
+      "retrieved": "2026-12-14T02:22:17.006Z",
+      "sha256": "1f0363d15fe61482002cc34bfeec629d5bfda6e1cf51ed911b0dfeeb2e6e7170"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/unitedstates/congress-legislators/main/legislators-current.yaml",
+      "retrieved": "2026-12-14T02:22:16.533Z",
+      "sha256": "1758d2f9070b812a31430b92f5bf7f1f4ee67781a9200a65332af40cfebfc06e"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/unitedstates/congress-legislators/main/legislators-social-media.yaml",
+      "retrieved": "2026-12-14T02:22:16.496Z",
+      "sha256": "b469a0f3641099f473f08c2c505aa2dc7307fa16064924893c56cc10c4829bb6"
+    },
+    {
+      "url": "https://api.congress.gov/v3/member/O000172?format=json",
+      "retrieved": "2026-12-13T15:34:06.230Z",
+      "sha256": "ab2a5de09431734c56c3fb1a76346b2e5fe85bfbd1003eb89b0f02b3a83a5c3a"
+    }
+  ],
+  "firstName": "Alexandria",
+  "district": 14,
+  "officialWebsiteUrl": "https://ocasio-cortez.house.gov/",
+  "ids": {
+    "fec": "H8NY15148",
+    "govtrack": 412804,
+    "wikipedia": "Alexandria Ocasio-Cortez",
+    "wikidata": "Q55223040",
+    "opensecrets": "N00041162",
+    "votesmart": 180416,
+    "ballotpedia": "Alexandria Ocasio-Cortez",
+    "icpsr": 21949,
+    "google_entity_id": "kg:/g/11f6y3nqg6",
+    "pictorial": 13182
+  },
+  "social": {
+    "twitter": "RepAOC",
+    "facebook": "repaoc"
+  }
+}

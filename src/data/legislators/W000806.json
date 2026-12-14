@@ -1,0 +1,73 @@
+{
+  "bioguide": "W000806",
+  "displayName": "Daniel Webster",
+  "lastName": "Webster",
+  "sortName": "webster daniel",
+  "knownAs": [],
+  "chamber": "house",
+  "state": "FL",
+  "party": "R",
+  "partyHistory": [
+    {
+      "party": "R",
+      "start": "2011-01-05",
+      "end": "2015-01-03"
+    },
+    {
+      "party": "R",
+      "start": "2015-01-06"
+    }
+  ],
+  "current": true,
+  "portrait": {
+    "file": "portraits/W000806.jpg",
+    "sourceUrl": "https://www.congress.gov/img/member/w000806_200.jpg",
+    "attribution": "Image courtesy of the Member"
+  },
+  "sources": [
+    {
+      "url": "https://raw.githubusercontent.com/unitedstates/congress-legislators/main/legislators-historical.yaml",
+      "retrieved": "2026-12-14T02:22:17.006Z",
+      "sha256": "1f0363d15fe61482002cc34bfeec629d5bfda6e1cf51ed911b0dfeeb2e6e7170"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/unitedstates/congress-legislators/main/legislators-current.yaml",
+      "retrieved": "2026-12-14T02:22:16.533Z",
+      "sha256": "1758d2f9070b812a31430b92f5bf7f1f4ee67781a9200a65332af40cfebfc06e"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/unitedstates/congress-legislators/main/legislators-social-media.yaml",
+      "retrieved": "2026-12-14T02:22:16.496Z",
+      "sha256": "b469a0f3641099f473f08c2c505aa2dc7307fa16064924893c56cc10c4829bb6"
+    },
+    {
+      "url": "https://api.congress.gov/v3/member/W000806?format=json",
+      "retrieved": "2026-12-13T15:36:00.320Z",
+      "sha256": "c7f88052caded7342133784aebbeed4b13e15930dc326b696e15f34839cc1be6"
+    }
+  ],
+  "firstName": "Daniel",
+  "district": 11,
+  "officialWebsiteUrl": "https://webster.house.gov/",
+  "ids": {
+    "thomas": "02002",
+    "govtrack": 412410,
+    "opensecrets": "N00026335",
+    "votesmart": 24302,
+    "fec": "H0FL08208,S4FL00256",
+    "cspan": 30504,
+    "wikipedia": "Daniel Webster (Florida politician)",
+    "ballotpedia": "Daniel Webster",
+    "maplight": 1422,
+    "icpsr": 21116,
+    "house_history": 24192,
+    "wikidata": "Q1163099",
+    "google_entity_id": "kg:/m/03cg47l",
+    "pictorial": 12992
+  },
+  "social": {
+    "twitter": "RepWebster",
+    "facebook": "RepWebster",
+    "youtube": "repdanwebster"
+  }
+}

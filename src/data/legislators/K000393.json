@@ -1,0 +1,66 @@
+{
+  "bioguide": "K000393",
+  "displayName": "John Kennedy",
+  "lastName": "Kennedy",
+  "sortName": "kennedy john neely",
+  "knownAs": [],
+  "chamber": "senate",
+  "state": "LA",
+  "party": "R",
+  "partyHistory": [
+    {
+      "party": "R",
+      "start": "2017-01-03"
+    }
+  ],
+  "current": true,
+  "portrait": {
+    "file": "portraits/K000393.jpg",
+    "sourceUrl": "https://www.congress.gov/img/member/k000393_200.jpg",
+    "attribution": "<a href=\"http://www.senate.gov/artandhistory/history/common/generic/Photo_Collection_of_the_Senate_Historical_Office.htm\">Courtesy U.S. Senate Historical Office</a>"
+  },
+  "sources": [
+    {
+      "url": "https://raw.githubusercontent.com/unitedstates/congress-legislators/main/legislators-historical.yaml",
+      "retrieved": "2026-12-14T02:22:17.006Z",
+      "sha256": "1f0363d15fe61482002cc34bfeec629d5bfda6e1cf51ed911b0dfeeb2e6e7170"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/unitedstates/congress-legislators/main/legislators-current.yaml",
+      "retrieved": "2026-12-14T02:22:16.533Z",
+      "sha256": "1758d2f9070b812a31430b92f5bf7f1f4ee67781a9200a65332af40cfebfc06e"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/unitedstates/congress-legislators/main/legislators-social-media.yaml",
+      "retrieved": "2026-12-14T02:22:16.496Z",
+      "sha256": "b469a0f3641099f473f08c2c505aa2dc7307fa16064924893c56cc10c4829bb6"
+    },
+    {
+      "url": "https://api.congress.gov/v3/member/K000393?format=json",
+      "retrieved": "2026-12-13T15:32:38.693Z",
+      "sha256": "90221179e389abd0a47a3fbcbd8cb4ef548f9296a82766caadba864c1a15291e"
+    }
+  ],
+  "firstName": "John",
+  "lis": "S389",
+  "officialWebsiteUrl": "https://www.kennedy.senate.gov",
+  "ids": {
+    "fec": "S4LA00065",
+    "govtrack": 412679,
+    "votesmart": 35496,
+    "wikipedia": "John Kennedy (Louisiana politician)",
+    "ballotpedia": "John Neely Kennedy",
+    "wikidata": "Q6250211",
+    "opensecrets": "N00026823",
+    "maplight": 2191,
+    "google_entity_id": "kg:/m/0fl2sv",
+    "cspan": 1011723,
+    "icpsr": 41703,
+    "pictorial": 13429
+  },
+  "social": {
+    "twitter": "SenJohnKennedy",
+    "facebook": "JohnKennedyLouisiana",
+    "instagram": "SenJohnKennedy"
+  }
+}

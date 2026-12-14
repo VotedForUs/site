@@ -1,0 +1,77 @@
+{
+  "id": "119-samdt-2849",
+  "congress": 119,
+  "type": "samdt",
+  "number": 2849,
+  "timeline": [
+    {
+      "actionDate": "2025-07-01",
+      "actor": null,
+      "text": "Roll call votes on amendments in Senate: Amendment SA 2849 not agreed to in Senate by Yea-Nay Vote. 45 - 55. Record Vote Number: 369.",
+      "voteIds": [
+        "119-s-1-369"
+      ]
+    },
+    {
+      "actionDate": "2025-07-01",
+      "actor": null,
+      "text": "Senate amendment not agreed to: Amendment SA 2849 not agreed to in Senate by Yea-Nay Vote. 45 - 55. Record Vote Number: 369.",
+      "voteIds": [
+        "119-s-1-369"
+      ]
+    },
+    {
+      "actionDate": "2025-07-01",
+      "actor": null,
+      "text": "Senate amendment submitted",
+      "voteIds": []
+    },
+    {
+      "actionDate": "2025-07-01",
+      "actor": null,
+      "text": "Senate amendment proposed (on the floor): Amendment SA 2849 proposed by Senator Klobuchar to Amendment SA 2848.",
+      "voteIds": []
+    },
+    {
+      "actionDate": "2025-07-01",
+      "actor": "Senate",
+      "text": "Amendment SA 2849 proposed by Senator Klobuchar to Amendment SA 2848. (consideration: CR S4072-4073) To strike a provision relating to delayed implementation of the supplemental nutrition assistance program matching funds requirements.",
+      "voteIds": []
+    },
+    {
+      "actionDate": "2025-07-01",
+      "actor": "Senate",
+      "text": "Amendment SA 2849 not agreed to in Senate by Yea-Nay Vote. 45 - 55. Record Vote Number: 369.",
+      "voteIds": [
+        "119-s-1-369"
+      ]
+    }
+  ],
+  "voteIds": [
+    "119-s-1-369"
+  ],
+  "updateDate": "2026-03-12T15:06:53Z",
+  "sources": [
+    {
+      "url": "https://api.congress.gov/v3/amendment/119/samdt/2849?format=json",
+      "retrieved": "2026-12-14T03:05:36.633Z",
+      "sha256": "48ae67dfa4a9ebed4635d472f71c2a7d2ebdc21f880c174efe306c5edb601406"
+    },
+    {
+      "url": "https://api.congress.gov/v3/amendment/119/samdt/2849/actions?format=json&limit=250&offset=0",
+      "retrieved": "2026-12-14T03:05:35.595Z",
+      "sha256": "b3fbc2a66ccd663f9492cffc92455a1ea3752d93a4a20ae55b97111124986a80"
+    }
+  ],
+  "chamber": "senate",
+  "purpose": "To strike a provision relating to delayed implementation of the supplemental nutrition assistance program matching funds requirements.",
+  "sponsor": "K000367",
+  "amends": {
+    "type": "amendment",
+    "id": "119-samdt-2848"
+  },
+  "latestAction": {
+    "actionDate": "2025-07-01",
+    "text": "Amendment SA 2849 not agreed to in Senate by Yea-Nay Vote. 45 - 55. Record Vote Number: 369."
+  }
+}

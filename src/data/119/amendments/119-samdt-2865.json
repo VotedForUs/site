@@ -1,0 +1,77 @@
+{
+  "id": "119-samdt-2865",
+  "congress": 119,
+  "type": "samdt",
+  "number": 2865,
+  "timeline": [
+    {
+      "actionDate": "2025-07-16",
+      "actor": null,
+      "text": "Senate amendment submitted",
+      "voteIds": []
+    },
+    {
+      "actionDate": "2025-07-17",
+      "actor": null,
+      "text": "Roll call votes on amendments in Senate: Amendment SA 2865 not agreed to in Senate by Yea-Nay Vote. 47 - 51. Record Vote Number: 406.",
+      "voteIds": [
+        "119-s-1-406"
+      ]
+    },
+    {
+      "actionDate": "2025-07-17",
+      "actor": null,
+      "text": "Senate amendment not agreed to: Amendment SA 2865 not agreed to in Senate by Yea-Nay Vote. 47 - 51. Record Vote Number: 406.",
+      "voteIds": [
+        "119-s-1-406"
+      ]
+    },
+    {
+      "actionDate": "2025-07-17",
+      "actor": null,
+      "text": "Senate amendment proposed (on the floor): Amendment SA 2865 proposed by Senator Murkowski to Amendment SA 2853.",
+      "voteIds": []
+    },
+    {
+      "actionDate": "2025-07-17",
+      "actor": "Senate",
+      "text": "Amendment SA 2865 proposed by Senator Murkowski to Amendment SA 2853. (consideration: CR S4410) To improve the bill.",
+      "voteIds": []
+    },
+    {
+      "actionDate": "2025-07-17",
+      "actor": "Senate",
+      "text": "Amendment SA 2865 not agreed to in Senate by Yea-Nay Vote. 47 - 51. Record Vote Number: 406.",
+      "voteIds": [
+        "119-s-1-406"
+      ]
+    }
+  ],
+  "voteIds": [
+    "119-s-1-406"
+  ],
+  "updateDate": "2025-07-17T05:20:18Z",
+  "sources": [
+    {
+      "url": "https://api.congress.gov/v3/amendment/119/samdt/2865?format=json",
+      "retrieved": "2026-12-14T03:05:46.602Z",
+      "sha256": "2557c731cf0026ebde13bb2514519bf98e1469d16a5e34738cc1357ae07f629e"
+    },
+    {
+      "url": "https://api.congress.gov/v3/amendment/119/samdt/2865/actions?format=json&limit=250&offset=0",
+      "retrieved": "2026-12-14T03:05:45.912Z",
+      "sha256": "ca565fe90b6d79ad7e078d09fe88f0aacf9c2181eb7c62611cac59a12d1e2455"
+    }
+  ],
+  "chamber": "senate",
+  "purpose": "To improve the bill.",
+  "sponsor": "M001153",
+  "amends": {
+    "type": "amendment",
+    "id": "119-samdt-2853"
+  },
+  "latestAction": {
+    "actionDate": "2025-07-17",
+    "text": "Amendment SA 2865 not agreed to in Senate by Yea-Nay Vote. 47 - 51. Record Vote Number: 406."
+  }
+}

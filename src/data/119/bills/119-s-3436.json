@@ -1,0 +1,131 @@
+{
+  "id": "119-s-3436",
+  "congress": 119,
+  "type": "s",
+  "number": 3436,
+  "title": "Caring for Veterans and Strengthening National Security Act",
+  "titles": [
+    {
+      "title": "Caring for Veterans and Strengthening National Security Act",
+      "titleType": "Display Title"
+    },
+    {
+      "title": "Caring for Veterans and Strengthening National Security Act",
+      "titleType": "Short Title(s) as Passed Senate",
+      "chamberName": "Senate",
+      "billTextVersionCode": "ES"
+    },
+    {
+      "title": "A bill to amend title 38, United States Code, to require the provision of certain services to veterans in the Freely Associated States, and for other purposes.",
+      "titleType": "Official Title as Introduced",
+      "billTextVersionCode": "IS"
+    },
+    {
+      "title": "Caring for Veterans and Strengthening National Security Act",
+      "titleType": "Short Title(s) as Introduced",
+      "billTextVersionCode": "IS"
+    }
+  ],
+  "crsSummaries": [],
+  "relatedBills": [
+    {
+      "id": "119-s-2296",
+      "relationships": [
+        {
+          "identifiedBy": "CRS",
+          "type": "Related bill"
+        }
+      ]
+    }
+  ],
+  "laws": [],
+  "status": "inProgress",
+  "timeline": [
+    {
+      "actionDate": "2025-12-11",
+      "actor": null,
+      "text": "Introduced in Senate",
+      "voteIds": []
+    },
+    {
+      "actionDate": "2025-12-11",
+      "actor": "Senate",
+      "text": "Read twice and referred to the Committee on Veterans' Affairs.",
+      "voteIds": []
+    },
+    {
+      "actionDate": "2025-12-17",
+      "actor": "Senate",
+      "text": "Senate Committee on Veterans' Affairs discharged by Unanimous Consent.",
+      "voteIds": []
+    },
+    {
+      "actionDate": "2025-12-17",
+      "actor": "Senate",
+      "text": "Passed Senate without amendment by Unanimous Consent. (consideration: CR S8874; text: CR S8874)",
+      "voteIds": [
+        "119-s-20251217-s3436-uc"
+      ]
+    },
+    {
+      "actionDate": "2025-12-18",
+      "actor": "Senate",
+      "text": "Message on Senate action sent to the House.",
+      "voteIds": []
+    },
+    {
+      "actionDate": "2025-12-18",
+      "actor": "House",
+      "text": "Received in the House.",
+      "voteIds": [],
+      "actionTime": "09:57:08"
+    },
+    {
+      "actionDate": "2025-12-18",
+      "actor": "House",
+      "text": "Held at the desk.",
+      "voteIds": [],
+      "actionTime": "10:04:33"
+    }
+  ],
+  "finalVotes": {},
+  "voteIds": [
+    "119-s-20251217-s3436-uc"
+  ],
+  "sources": [
+    {
+      "url": "https://api.congress.gov/v3/bill/119/s/3436?format=json",
+      "retrieved": "2026-12-14T02:58:09.972Z",
+      "sha256": "2ae076067fbaad0fe3b4566d9f42129a895a6371f4dbc0ef2def8a5aee8a8deb"
+    },
+    {
+      "url": "https://api.congress.gov/v3/bill/119/s/3436/actions?format=json&limit=250&offset=0",
+      "retrieved": "2026-12-14T02:58:09.274Z",
+      "sha256": "c5bec58277a98aae00bf69ba37f3e397da3df4c8055e8e44a4c9ad50711d377b"
+    },
+    {
+      "url": "https://api.congress.gov/v3/bill/119/s/3436/titles?format=json&limit=250",
+      "retrieved": "2026-12-14T02:58:10.445Z",
+      "sha256": "17891ff98a1524c41f46e7efaf7dea498a8d32bb2635b9388c3f463dd28c31d4"
+    },
+    {
+      "url": "https://api.congress.gov/v3/bill/119/s/3436/summaries?format=json&limit=250&offset=0",
+      "retrieved": "2026-12-14T02:58:11.328Z",
+      "sha256": "a84290cd99d4ad766c553bf24785fd2d71cb55649ab3d186e8b246fd82b3c0c7"
+    },
+    {
+      "url": "https://api.congress.gov/v3/bill/119/s/3436/relatedbills?format=json&limit=250&offset=0",
+      "retrieved": "2026-12-14T02:58:13.275Z",
+      "sha256": "c22c4d986564cff3e1c950e2d1df225872466861251fff9314ba4f35e063a430"
+    }
+  ],
+  "introducedDate": "2025-12-11",
+  "originChamber": "senate",
+  "sponsor": "M000934",
+  "policyArea": "Armed Forces and National Security",
+  "latestAction": {
+    "actionDate": "2025-12-18",
+    "text": "Held at the desk."
+  },
+  "updateDate": "2025-12-19T17:32:05Z"
+}

@@ -1,0 +1,69 @@
+{
+  "bioguide": "V000133",
+  "displayName": "Jefferson Van Drew",
+  "lastName": "Van Drew",
+  "sortName": "van drew jefferson",
+  "knownAs": [],
+  "chamber": "house",
+  "state": "NJ",
+  "party": "R",
+  "partyHistory": [
+    {
+      "party": "D",
+      "start": "2019-01-03",
+      "end": "2019-12-18"
+    },
+    {
+      "party": "R",
+      "start": "2019-12-19"
+    }
+  ],
+  "current": true,
+  "portrait": {
+    "file": "portraits/V000133.jpg",
+    "sourceUrl": "https://www.congress.gov/img/member/67c0c39d53fe81a4b3c0cac1_200.jpg",
+    "attribution": "Image courtesy of the Member"
+  },
+  "sources": [
+    {
+      "url": "https://raw.githubusercontent.com/unitedstates/congress-legislators/main/legislators-historical.yaml",
+      "retrieved": "2026-12-14T02:22:17.006Z",
+      "sha256": "1f0363d15fe61482002cc34bfeec629d5bfda6e1cf51ed911b0dfeeb2e6e7170"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/unitedstates/congress-legislators/main/legislators-current.yaml",
+      "retrieved": "2026-12-14T02:22:16.533Z",
+      "sha256": "1758d2f9070b812a31430b92f5bf7f1f4ee67781a9200a65332af40cfebfc06e"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/unitedstates/congress-legislators/main/legislators-social-media.yaml",
+      "retrieved": "2026-12-14T02:22:16.496Z",
+      "sha256": "b469a0f3641099f473f08c2c505aa2dc7307fa16064924893c56cc10c4829bb6"
+    },
+    {
+      "url": "https://api.congress.gov/v3/member/V000133?format=json",
+      "retrieved": "2026-12-13T15:35:46.054Z",
+      "sha256": "a13d78c012431948bd415f7f370777201736583f636b19e08f12a32324751ea4"
+    }
+  ],
+  "firstName": "Jefferson",
+  "district": 2,
+  "officialWebsiteUrl": "https://vandrew.house.gov",
+  "ids": {
+    "fec": "H8NJ02166",
+    "govtrack": 412796,
+    "wikipedia": "Jeff Van Drew",
+    "wikidata": "Q6175202",
+    "opensecrets": "N00042164",
+    "google_entity_id": "kg:/m/08h3sl",
+    "votesmart": 24685,
+    "icpsr": 21980,
+    "ballotpedia": "Jeff Van Drew",
+    "pictorial": 13151
+  },
+  "social": {
+    "twitter": "Congressman_JVD",
+    "facebook": "CongressmanJVD",
+    "instagram": "jeffvandrew"
+  }
+}

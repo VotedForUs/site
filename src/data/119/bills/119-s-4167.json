@@ -1,0 +1,131 @@
+{
+  "id": "119-s-4167",
+  "congress": 119,
+  "type": "s",
+  "number": 4167,
+  "title": "HBCU Research Capacity Act",
+  "titles": [
+    {
+      "title": "HBCU Research Capacity Act",
+      "titleType": "Display Title"
+    },
+    {
+      "title": "HBCU Research Capacity Act",
+      "titleType": "Short Title(s) as Passed Senate",
+      "chamberName": "Senate",
+      "billTextVersionCode": "ES"
+    },
+    {
+      "title": "HBCU Research Capacity Act",
+      "titleType": "Short Title(s) as Introduced",
+      "billTextVersionCode": "IS"
+    },
+    {
+      "title": "A bill to establish the Federal Clearinghouse on Grant Opportunities for Historically Black Colleges and Universities, and for other purposes.",
+      "titleType": "Official Title as Introduced",
+      "billTextVersionCode": "IS"
+    }
+  ],
+  "crsSummaries": [],
+  "relatedBills": [
+    {
+      "id": "119-hr-8264",
+      "relationships": [
+        {
+          "identifiedBy": "CRS",
+          "type": "Identical bill"
+        }
+      ]
+    }
+  ],
+  "laws": [],
+  "status": "inProgress",
+  "timeline": [
+    {
+      "actionDate": "2026-03-24",
+      "actor": null,
+      "text": "Introduced in Senate",
+      "voteIds": []
+    },
+    {
+      "actionDate": "2026-03-24",
+      "actor": "Senate",
+      "text": "Read twice and referred to the Committee on Health, Education, Labor, and Pensions.",
+      "voteIds": []
+    },
+    {
+      "actionDate": "2026-12-10",
+      "actor": "Senate",
+      "text": "Senate Committee on Health, Education, Labor, and Pensions discharged by Unanimous Consent.",
+      "voteIds": []
+    },
+    {
+      "actionDate": "2026-12-10",
+      "actor": "Senate",
+      "text": "Passed Senate without amendment by Voice Vote. (consideration: CR S6152; text: CR S6152)",
+      "voteIds": [
+        "119-s-20261210-s4167-vv"
+      ]
+    },
+    {
+      "actionDate": "2026-12-11",
+      "actor": "Senate",
+      "text": "Message on Senate action sent to the House.",
+      "voteIds": []
+    },
+    {
+      "actionDate": "2026-12-11",
+      "actor": "House",
+      "text": "Received in the House.",
+      "voteIds": [],
+      "actionTime": "09:52:32"
+    },
+    {
+      "actionDate": "2026-12-11",
+      "actor": "House",
+      "text": "Held at the desk.",
+      "voteIds": [],
+      "actionTime": "09:58:10"
+    }
+  ],
+  "finalVotes": {},
+  "voteIds": [
+    "119-s-20261210-s4167-vv"
+  ],
+  "sources": [
+    {
+      "url": "https://api.congress.gov/v3/bill/119/s/4167?format=json",
+      "retrieved": "2026-12-14T02:59:17.490Z",
+      "sha256": "90fdc5baea615edca404e6a93a1570ca49e530f1d85e9eedc1a5f4df3d561cea"
+    },
+    {
+      "url": "https://api.congress.gov/v3/bill/119/s/4167/actions?format=json&limit=250&offset=0",
+      "retrieved": "2026-12-14T02:59:16.742Z",
+      "sha256": "ffb8f386894fb75fa40dd8f8e16dd49790ba6bcd3004a7e6976fc5337b935c1e"
+    },
+    {
+      "url": "https://api.congress.gov/v3/bill/119/s/4167/titles?format=json&limit=250",
+      "retrieved": "2026-12-14T02:59:18.242Z",
+      "sha256": "462d3c7aa995d442330355cf597cb32d66d607c529176363d64026473c992da3"
+    },
+    {
+      "url": "https://api.congress.gov/v3/bill/119/s/4167/summaries?format=json&limit=250&offset=0",
+      "retrieved": "2026-12-14T02:59:18.991Z",
+      "sha256": "e7d70eacc45515ed1cd1871e21714d2057127ada33744770c09dff24f3198ce0"
+    },
+    {
+      "url": "https://api.congress.gov/v3/bill/119/s/4167/relatedbills?format=json&limit=250&offset=0",
+      "retrieved": "2026-12-14T02:59:19.747Z",
+      "sha256": "aef4f91608703e5a7612da5350db5de8652b593a7f81b5cbc606e12a1613b6a1"
+    }
+  ],
+  "introducedDate": "2026-03-24",
+  "originChamber": "senate",
+  "sponsor": "W000790",
+  "policyArea": "Education",
+  "latestAction": {
+    "actionDate": "2026-12-11",
+    "text": "Held at the desk."
+  },
+  "updateDate": "2026-12-12T12:36:24Z"
+}

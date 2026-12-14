@@ -1,0 +1,77 @@
+{
+  "id": "119-hamdt-253",
+  "congress": 119,
+  "type": "hamdt",
+  "number": 253,
+  "timeline": [
+    {
+      "actionDate": "2026-07-21",
+      "actor": null,
+      "text": "House Amendment Offered",
+      "voteIds": [],
+      "actionTime": "19:05:53"
+    },
+    {
+      "actionDate": "2026-07-21",
+      "actor": null,
+      "text": "Amendment (A012) offered by Mr. Crank. (consideration: CR H4999-5000, H5015; text: CR H4999)",
+      "voteIds": [],
+      "actionTime": "19:05:53"
+    },
+    {
+      "actionDate": "2026-07-21",
+      "actor": null,
+      "text": "Roll call votes on amendments in House",
+      "voteIds": [
+        "119-h-2-265"
+      ],
+      "actionTime": "21:41:23"
+    },
+    {
+      "actionDate": "2026-07-21",
+      "actor": null,
+      "text": "House amendment agreed to: On agreeing to the Crank amendment (A012) Agreed to by recorded vote: 215 - 214 (Roll no. 265).",
+      "voteIds": [
+        "119-h-2-265"
+      ],
+      "actionTime": "21:41:23"
+    },
+    {
+      "actionDate": "2026-07-21",
+      "actor": null,
+      "text": "On agreeing to the Crank amendment (A012) Agreed to by recorded vote: 215 - 214 (Roll no. 265).",
+      "voteIds": [
+        "119-h-2-265"
+      ],
+      "actionTime": "21:41:23"
+    }
+  ],
+  "voteIds": [
+    "119-h-2-265"
+  ],
+  "updateDate": "2026-07-23T16:40:31Z",
+  "sources": [
+    {
+      "url": "https://api.congress.gov/v3/amendment/119/hamdt/253?format=json",
+      "retrieved": "2026-12-14T02:25:37.894Z",
+      "sha256": "5c45fbd744ab3e188e29e81b75cdd1f084b9b30fe7f691289138f86c1f987efc"
+    },
+    {
+      "url": "https://api.congress.gov/v3/amendment/119/hamdt/253/actions?format=json&limit=250&offset=0",
+      "retrieved": "2026-12-14T02:25:37.357Z",
+      "sha256": "ed057f06551f3e450295bf2d9379e4a8f86de5a373d3d59df6d49697e51e1b2b"
+    }
+  ],
+  "chamber": "house",
+  "purpose": "Amendment establishes a presumption of approval for qualified Department of Defense servicemembers and civilian employees seeking authorization from their facility commander to carry personal firearms on military installations.",
+  "description": "An amendment numbered 17 printed in Part A of House Report 119-755 to establish a presumption of approval for qualified DoD servicemembers and civilian employees seeking authorization from their facility commander to carry personal firearms on military installations.",
+  "sponsor": "C001137",
+  "amends": {
+    "type": "bill",
+    "id": "119-hr-8800"
+  },
+  "latestAction": {
+    "actionDate": "2026-07-21",
+    "text": "On agreeing to the Crank amendment (A012) Agreed to by recorded vote: 215 - 214 (Roll no. 265)."
+  }
+}

@@ -1,0 +1,76 @@
+{
+  "id": "119-samdt-5740",
+  "congress": 119,
+  "type": "samdt",
+  "number": 5740,
+  "timeline": [
+    {
+      "actionDate": "2026-06-04",
+      "actor": null,
+      "text": "Senate amendment submitted",
+      "voteIds": []
+    },
+    {
+      "actionDate": "2026-06-05",
+      "actor": null,
+      "text": "Roll call votes on amendments in Senate: Motion to waive all budgetary discipline with respect to amendment SA 5740, not having achieved 60 votes in the affirmative, rejected in Senate by Yea-Nay Vote. 51 - 48. Record Vote Number: 162.",
+      "voteIds": [
+        "119-s-2-162"
+      ]
+    },
+    {
+      "actionDate": "2026-06-05",
+      "actor": null,
+      "text": "Senate amendment proposed (on the floor): Amendment SA 5740 proposed by Senator Schiff to Amendment SA 5453.",
+      "voteIds": []
+    },
+    {
+      "actionDate": "2026-06-05",
+      "actor": "Senate",
+      "text": "Amendment SA 5740 proposed by Senator Schiff to Amendment SA 5453. To provide for limitations on judgments, awards, and compromise settlements under section 1304 of title 31, United States Code.",
+      "voteIds": []
+    },
+    {
+      "actionDate": "2026-06-05",
+      "actor": "Senate",
+      "text": "Point of order that the amendment violates section 313(b)(1)(D) of the CBA raised in Senate with respect to amendment SA 5740.",
+      "voteIds": []
+    },
+    {
+      "actionDate": "2026-06-05",
+      "actor": "Senate",
+      "text": "Motion to waive all budgetary discipline with respect to amendment SA 5740, not having achieved 60 votes in the affirmative, rejected in Senate by Yea-Nay Vote. 51 - 48. Record Vote Number: 162.",
+      "voteIds": [
+        "119-s-2-162"
+      ]
+    },
+    {
+      "actionDate": "2026-06-05",
+      "actor": "Senate",
+      "text": "Amendment SA 5740 ruled out of order by the chair.",
+      "voteIds": []
+    }
+  ],
+  "voteIds": [
+    "119-s-2-162"
+  ],
+  "updateDate": "2026-10-08T19:45:23Z",
+  "sources": [
+    {
+      "url": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/s/BILLSTATUS-119s2.xml",
+      "retrieved": "2026-12-14T02:24:35.422Z",
+      "sha256": "320224873910017695464be7c47fdc7313467e35b9ccc41d587cdf7222a72750"
+    }
+  ],
+  "chamber": "senate",
+  "purpose": "To provide for limitations on judgments, awards, and compromise settlements under section 1304 of title 31, United States Code.",
+  "sponsor": "S001150",
+  "amends": {
+    "type": "amendment",
+    "id": "119-samdt-5453"
+  },
+  "latestAction": {
+    "actionDate": "2026-06-05",
+    "text": "Amendment SA 5740 ruled out of order by the chair."
+  }
+}

@@ -1,0 +1,61 @@
+{
+  "bioguide": "M001242",
+  "displayName": "Bernie Moreno",
+  "lastName": "Moreno",
+  "sortName": "moreno bernie",
+  "knownAs": [],
+  "chamber": "senate",
+  "state": "OH",
+  "party": "R",
+  "partyHistory": [
+    {
+      "party": "R",
+      "start": "2025-01-03"
+    }
+  ],
+  "current": true,
+  "portrait": {
+    "file": "portraits/M001242.jpg",
+    "sourceUrl": "https://www.congress.gov/img/member/67c8694e6159152e59828afb_200.jpg",
+    "attribution": "Official U.S. Senate Photo"
+  },
+  "sources": [
+    {
+      "url": "https://raw.githubusercontent.com/unitedstates/congress-legislators/main/legislators-historical.yaml",
+      "retrieved": "2026-12-14T02:22:17.006Z",
+      "sha256": "1f0363d15fe61482002cc34bfeec629d5bfda6e1cf51ed911b0dfeeb2e6e7170"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/unitedstates/congress-legislators/main/legislators-current.yaml",
+      "retrieved": "2026-12-14T02:22:16.533Z",
+      "sha256": "1758d2f9070b812a31430b92f5bf7f1f4ee67781a9200a65332af40cfebfc06e"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/unitedstates/congress-legislators/main/legislators-social-media.yaml",
+      "retrieved": "2026-12-14T02:22:16.496Z",
+      "sha256": "b469a0f3641099f473f08c2c505aa2dc7307fa16064924893c56cc10c4829bb6"
+    },
+    {
+      "url": "https://api.congress.gov/v3/member/M001242?format=json",
+      "retrieved": "2026-12-13T15:33:54.222Z",
+      "sha256": "1b1dc8a27b05cb07286151016cd7ee2e5c0ecbd1e00626c007dcb066f99e052f"
+    }
+  ],
+  "firstName": "Bernie",
+  "lis": "S434",
+  "officialWebsiteUrl": "https://www.moreno.senate.gov",
+  "ids": {
+    "fec": "S4OH00192",
+    "govtrack": 456967,
+    "opensecrets": "N00048437",
+    "wikipedia": "Bernie Moreno",
+    "wikidata": "Q124858476",
+    "votesmart": 201791,
+    "ballotpedia": "Bernie Moreno",
+    "google_entity_id": "kg:/g/11r97h3rzn"
+  },
+  "social": {
+    "twitter": "berniemoreno",
+    "instagram": "Berniemorenoforohio"
+  }
+}

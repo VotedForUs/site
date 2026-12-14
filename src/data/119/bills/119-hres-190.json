@@ -1,0 +1,126 @@
+{
+  "id": "119-hres-190",
+  "congress": 119,
+  "type": "hres",
+  "number": 190,
+  "title": "Electing Members to the Joint Committee of Congress on the Library and the Joint Committee on Printing.",
+  "titles": [
+    {
+      "title": "Electing Members to the Joint Committee of Congress on the Library and the Joint Committee on Printing.",
+      "titleType": "Display Title"
+    },
+    {
+      "title": "Electing Members to the Joint Committee of Congress on the Library and the Joint Committee on Printing.",
+      "titleType": "Official Title from EH (Engrossed in House) bill text",
+      "chamberName": "House",
+      "billTextVersionCode": "EH"
+    },
+    {
+      "title": "Electing Members to the Joint Committee of Congress on the Library and the Joint Committee on Printing.",
+      "titleType": "Official Title as Introduced",
+      "billTextVersionCode": "IH"
+    }
+  ],
+  "crsSummaries": [
+    {
+      "actionDate": "2025-03-05",
+      "actionDesc": "Introduced in House",
+      "text": "<p>This resolution elects designated Members of the House of Representatives to the Joint Committee of Congress on the Library and the Joint Committee on Printing.</p>",
+      "updateDate": "2025-05-07T14:01:47Z",
+      "versionCode": "00"
+    }
+  ],
+  "relatedBills": [],
+  "laws": [],
+  "status": "inProgress",
+  "timeline": [
+    {
+      "actionDate": "2025-03-05",
+      "actor": null,
+      "text": "Submitted in House",
+      "voteIds": []
+    },
+    {
+      "actionDate": "2025-03-05",
+      "actor": "House",
+      "text": "Referred to the House Committee on House Administration.",
+      "voteIds": []
+    },
+    {
+      "actionDate": "2025-03-06",
+      "actor": "House",
+      "text": "Committee on House Administration discharged.",
+      "voteIds": []
+    },
+    {
+      "actionDate": "2025-03-06",
+      "actor": "House",
+      "text": "Mrs. Miller (IL) asked unanimous consent to discharge from committee and consider.",
+      "voteIds": [],
+      "actionTime": "10:58:00"
+    },
+    {
+      "actionDate": "2025-03-06",
+      "actor": "House",
+      "text": "Considered by unanimous consent. (consideration: CR H1020)",
+      "voteIds": [],
+      "actionTime": "10:58:02"
+    },
+    {
+      "actionDate": "2025-03-06",
+      "actor": "House",
+      "text": "On agreeing to the resolution Agreed to without objection. (text: CR H1020)",
+      "voteIds": [
+        "119-h-20250306-hres190-uc"
+      ],
+      "actionTime": "10:58:28"
+    },
+    {
+      "actionDate": "2025-03-06",
+      "actor": "House",
+      "text": "Motion to reconsider laid on the table Agreed to without objection.",
+      "voteIds": [],
+      "actionTime": "10:58:29"
+    }
+  ],
+  "finalVotes": {},
+  "voteIds": [
+    "119-h-20250306-hres190-uc"
+  ],
+  "sources": [
+    {
+      "url": "https://api.congress.gov/v3/bill/119/hres/190?format=json",
+      "retrieved": "2026-12-14T02:50:25.331Z",
+      "sha256": "0db7946c478a3085d7b06729094a8cc27b01f6e63760b7c3b941fa3de71054c5"
+    },
+    {
+      "url": "https://api.congress.gov/v3/bill/119/hres/190/actions?format=json&limit=250&offset=0",
+      "retrieved": "2026-12-14T02:50:24.913Z",
+      "sha256": "8a2e6972eecfc969b1c822b883e43425f708ce6d296d00479e84e250b4b6c864"
+    },
+    {
+      "url": "https://api.congress.gov/v3/bill/119/hres/190/titles?format=json&limit=250",
+      "retrieved": "2026-12-14T02:50:26.090Z",
+      "sha256": "5a9603dab489fa06c59ae386a93a1bfd256d6b8215367960a5262cdb04c0fb86"
+    },
+    {
+      "url": "https://api.congress.gov/v3/bill/119/hres/190/summaries?format=json&limit=250&offset=0",
+      "retrieved": "2026-12-14T02:50:26.758Z",
+      "sha256": "3a8ba7d746124365c89c030a4ae6775434f81b8272968fa3dc92981cce0e4e06"
+    },
+    {
+      "url": "https://api.congress.gov/v3/bill/119/hres/190/relatedbills?format=json&limit=250&offset=0",
+      "retrieved": "2026-12-14T02:50:27.470Z",
+      "sha256": "94cb505ac9095fbc8126375300accd649858cd080e02400d724ab637ef5845b1"
+    }
+  ],
+  "introducedDate": "2025-03-05",
+  "originChamber": "house",
+  "sponsor": "S001213",
+  "policyArea": "Congress",
+  "latestAction": {
+    "actionDate": "2025-03-06",
+    "text": "Motion to reconsider laid on the table Agreed to without objection."
+  },
+  "updateDate": "2026-07-11T21:24:27Z"
+}

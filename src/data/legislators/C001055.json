@@ -1,0 +1,72 @@
+{
+  "bioguide": "C001055",
+  "displayName": "Ed Case",
+  "lastName": "Case",
+  "sortName": "case ed",
+  "knownAs": [],
+  "chamber": "house",
+  "state": "HI",
+  "party": "D",
+  "partyHistory": [
+    {
+      "party": "D",
+      "start": "2003-01-07",
+      "end": "2007-01-03"
+    },
+    {
+      "party": "D",
+      "start": "2019-01-03"
+    }
+  ],
+  "current": true,
+  "portrait": {
+    "file": "portraits/C001055.jpg",
+    "sourceUrl": "https://www.congress.gov/img/member/c001055_200.jpg",
+    "attribution": "Image courtesy of the Member"
+  },
+  "sources": [
+    {
+      "url": "https://raw.githubusercontent.com/unitedstates/congress-legislators/main/legislators-historical.yaml",
+      "retrieved": "2026-12-14T02:22:17.006Z",
+      "sha256": "1f0363d15fe61482002cc34bfeec629d5bfda6e1cf51ed911b0dfeeb2e6e7170"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/unitedstates/congress-legislators/main/legislators-current.yaml",
+      "retrieved": "2026-12-14T02:22:16.533Z",
+      "sha256": "1758d2f9070b812a31430b92f5bf7f1f4ee67781a9200a65332af40cfebfc06e"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/unitedstates/congress-legislators/main/legislators-social-media.yaml",
+      "retrieved": "2026-12-14T02:22:16.496Z",
+      "sha256": "b469a0f3641099f473f08c2c505aa2dc7307fa16064924893c56cc10c4829bb6"
+    },
+    {
+      "url": "https://api.congress.gov/v3/member/C001055?format=json",
+      "retrieved": "2026-12-13T15:29:46.654Z",
+      "sha256": "9578aef6ecb272164424f3bd49a9293b6ab5fc2ff9d32841490fa17c1785ae1f"
+    }
+  ],
+  "firstName": "Ed",
+  "district": 1,
+  "officialWebsiteUrl": "https://case.house.gov/",
+  "ids": {
+    "fec": "H2HI02128",
+    "thomas": "01693",
+    "govtrack": 400069,
+    "opensecrets": "N00025882",
+    "house_history": 11776,
+    "icpsr": 20322,
+    "wikipedia": "Ed Case",
+    "wikidata": "Q597613",
+    "google_entity_id": "kg:/m/0255s6",
+    "ballotpedia": "Ed Case",
+    "pictorial": 13025,
+    "votesmart": 3422
+  },
+  "social": {
+    "twitter": "RepEdCase",
+    "facebook": "RepEdCase",
+    "youtube": "RepEdCase",
+    "instagram": "repedcase"
+  }
+}

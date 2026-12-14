@@ -1,0 +1,81 @@
+{
+  "id": "119-samdt-1690",
+  "congress": 119,
+  "type": "samdt",
+  "number": 1690,
+  "timeline": [
+    {
+      "actionDate": "2025-04-03",
+      "actor": null,
+      "text": "Senate amendment submitted",
+      "voteIds": []
+    },
+    {
+      "actionDate": "2025-04-05",
+      "actor": null,
+      "text": "Roll call votes on amendments in Senate: Motion to waive all applicable budgetary discipline with respect to amendment SA 1690 rejected in Senate by Yea-Nay Vote. 49 - 50. Record Vote Number: 185.",
+      "voteIds": [
+        "119-s-1-185"
+      ]
+    },
+    {
+      "actionDate": "2025-04-05",
+      "actor": null,
+      "text": "Senate amendment proposed (on the floor): Amendment SA 1690 proposed by Senator Cortez Masto to Amendment SA 1717.",
+      "voteIds": []
+    },
+    {
+      "actionDate": "2025-04-05",
+      "actor": "Senate",
+      "text": "Amendment SA 1690 proposed by Senator Cortez Masto to Amendment SA 1717. (consideration: CR S2355-2356) To create a point of order against legislation that would increase drug costs for seniors and people with disabilities on Medicare.",
+      "voteIds": []
+    },
+    {
+      "actionDate": "2025-04-05",
+      "actor": "Senate",
+      "text": "Point of order that the amendment violates section 305(b)(2) of the CBA raised in Senate with respect to amendment SA 1690.",
+      "voteIds": []
+    },
+    {
+      "actionDate": "2025-04-05",
+      "actor": "Senate",
+      "text": "Motion to waive all applicable budgetary discipline with respect to amendment SA 1690 rejected in Senate by Yea-Nay Vote. 49 - 50. Record Vote Number: 185.",
+      "voteIds": [
+        "119-s-1-185"
+      ]
+    },
+    {
+      "actionDate": "2025-04-05",
+      "actor": "Senate",
+      "text": "Amendment SA 1690 ruled out of order by the chair.",
+      "voteIds": []
+    }
+  ],
+  "voteIds": [
+    "119-s-1-185"
+  ],
+  "updateDate": "2025-04-05T05:18:20Z",
+  "sources": [
+    {
+      "url": "https://api.congress.gov/v3/amendment/119/samdt/1690?format=json",
+      "retrieved": "2026-12-14T03:04:33.186Z",
+      "sha256": "75eafbe7c3bf276a108c5afe58bc2fbdae7a0c002b59f914126086152dbe9df2"
+    },
+    {
+      "url": "https://api.congress.gov/v3/amendment/119/samdt/1690/actions?format=json&limit=250&offset=0",
+      "retrieved": "2026-12-14T03:04:32.324Z",
+      "sha256": "519110ae7223f65b766923ceadb89cf1f9b094bccd42b1cf08b621a2c585c805"
+    }
+  ],
+  "chamber": "senate",
+  "purpose": "To create a point of order against legislation that would increase drug costs for seniors and people with disabilities on Medicare.",
+  "sponsor": "C001113",
+  "amends": {
+    "type": "amendment",
+    "id": "119-samdt-1717"
+  },
+  "latestAction": {
+    "actionDate": "2025-04-05",
+    "text": "Amendment SA 1690 ruled out of order by the chair."
+  }
+}

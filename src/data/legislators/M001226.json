@@ -1,0 +1,63 @@
+{
+  "bioguide": "M001226",
+  "displayName": "Robert Menendez",
+  "lastName": "Menendez",
+  "sortName": "menendez robert jacobsen",
+  "knownAs": [],
+  "chamber": "house",
+  "state": "NJ",
+  "party": "D",
+  "partyHistory": [
+    {
+      "party": "D",
+      "start": "2023-01-03"
+    }
+  ],
+  "current": true,
+  "portrait": {
+    "file": "portraits/M001226.jpg",
+    "sourceUrl": "https://www.congress.gov/img/member/681231f6246d1b6bd8d9f6b4_200.jpg",
+    "attribution": "Image courtesy of the Member"
+  },
+  "sources": [
+    {
+      "url": "https://raw.githubusercontent.com/unitedstates/congress-legislators/main/legislators-historical.yaml",
+      "retrieved": "2026-12-14T02:22:17.006Z",
+      "sha256": "1f0363d15fe61482002cc34bfeec629d5bfda6e1cf51ed911b0dfeeb2e6e7170"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/unitedstates/congress-legislators/main/legislators-current.yaml",
+      "retrieved": "2026-12-14T02:22:16.533Z",
+      "sha256": "1758d2f9070b812a31430b92f5bf7f1f4ee67781a9200a65332af40cfebfc06e"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/unitedstates/congress-legislators/main/legislators-social-media.yaml",
+      "retrieved": "2026-12-14T02:22:16.496Z",
+      "sha256": "b469a0f3641099f473f08c2c505aa2dc7307fa16064924893c56cc10c4829bb6"
+    },
+    {
+      "url": "https://api.congress.gov/v3/member/M001226?format=json",
+      "retrieved": "2026-12-13T15:33:42.210Z",
+      "sha256": "61f502e12f3bb1b41a917f3ca1b189fbfa0234811edb87b2266566ec55a094e3"
+    }
+  ],
+  "firstName": "Robert",
+  "district": 8,
+  "officialWebsiteUrl": "https://menendez.house.gov",
+  "ids": {
+    "fec": "H2NJ08232",
+    "govtrack": 456918,
+    "opensecrets": "N00049686",
+    "wikidata": "Q115137457",
+    "wikipedia": "Rob Menendez",
+    "votesmart": 205678,
+    "pictorial": 13157,
+    "ballotpedia": "Rob Menendez (New Jersey)",
+    "google_entity_id": "kg:/g/11snp9md7d"
+  },
+  "social": {
+    "twitter": "RepMenendez",
+    "facebook": "repmenendez",
+    "instagram": "repmenendez"
+  }
+}

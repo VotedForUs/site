@@ -321,38 +321,24 @@
     }
   ],
   "finalVotes": {
-    "senate": "119-s-1-3"
+    "senate": "119-s-1-7",
+    "house": "119-h-1-23"
   },
   "voteIds": [
     "119-s-1-1",
     "119-s-1-2",
-    "119-s-1-3"
+    "119-s-1-3",
+    "119-s-1-4",
+    "119-s-1-5",
+    "119-s-1-6",
+    "119-s-1-7",
+    "119-h-1-23"
   ],
   "sources": [
     {
-      "url": "https://api.congress.gov/v3/bill/119/s/5?format=json",
-      "retrieved": "2026-12-12T02:08:46.932Z",
-      "sha256": "5d59b3c3b306ed200ef3bb2180d59545ae6d84fd114aad750844f559010900f3"
-    },
-    {
-      "url": "https://api.congress.gov/v3/bill/119/s/5/actions?format=json&limit=250&offset=0",
-      "retrieved": "2026-12-12T02:08:46.835Z",
-      "sha256": "7f214427266487fe4a9f7d9c5476bc171c01d396e5ab4954dbaa9f319a8d1d4e"
-    },
-    {
-      "url": "https://api.congress.gov/v3/bill/119/s/5/titles?format=json&limit=250",
-      "retrieved": "2026-12-12T02:08:47.683Z",
-      "sha256": "5acd0688d1df73d61576c6ecf0833cd3c66b351faf1ef67f16a48492fdfb10a1"
-    },
-    {
-      "url": "https://api.congress.gov/v3/bill/119/s/5/summaries?format=json&limit=250&offset=0",
-      "retrieved": "2026-12-12T02:08:49.260Z",
-      "sha256": "0edc258f6e3a6944c9275283f72d384625666d63c72d9ce82d058cc5c0f23f03"
-    },
-    {
-      "url": "https://api.congress.gov/v3/bill/119/s/5/relatedbills?format=json&limit=250&offset=0",
-      "retrieved": "2026-12-12T02:08:49.683Z",
-      "sha256": "1d88448e841665d3471846e4eafec6d2ec25e6d86e137028b5aacf23b1f430e1"
+      "url": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/s/BILLSTATUS-119s5.xml",
+      "retrieved": "2026-12-14T02:24:35.422Z",
+      "sha256": "3ce74523eb3494f0279b55b8f1ee64e04a777b71ffa5dfd39fcd98f721654551"
     }
   ],
   "introducedDate": "2025-01-06",

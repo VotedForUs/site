@@ -1,0 +1,77 @@
+{
+  "id": "119-samdt-2107",
+  "congress": 119,
+  "type": "samdt",
+  "number": 2107,
+  "timeline": [
+    {
+      "actionDate": "2025-04-04",
+      "actor": null,
+      "text": "Senate amendment submitted",
+      "voteIds": []
+    },
+    {
+      "actionDate": "2025-04-04",
+      "actor": null,
+      "text": "Senate amendment proposed (on the floor): Amendment SA 2107 proposed by Senator Hickenlooper to Amendment SA 1717.",
+      "voteIds": []
+    },
+    {
+      "actionDate": "2025-04-04",
+      "actor": "Senate",
+      "text": "Amendment SA 2107 proposed by Senator Hickenlooper to Amendment SA 1717. (consideration: CR S2352-2353) To establish a deficit-neutral reserve fund relating to preventing the use of proceeds from public land sales to reduce the Federal deficit.",
+      "voteIds": []
+    },
+    {
+      "actionDate": "2025-04-05",
+      "actor": null,
+      "text": "Roll call votes on amendments in Senate: Amendment SA 2107 not agreed to in Senate by Yea-Nay Vote. 48 - 51. Record Vote Number: 181.",
+      "voteIds": [
+        "119-s-1-181"
+      ]
+    },
+    {
+      "actionDate": "2025-04-05",
+      "actor": null,
+      "text": "Senate amendment not agreed to: Amendment SA 2107 not agreed to in Senate by Yea-Nay Vote. 48 - 51. Record Vote Number: 181.",
+      "voteIds": [
+        "119-s-1-181"
+      ]
+    },
+    {
+      "actionDate": "2025-04-05",
+      "actor": "Senate",
+      "text": "Amendment SA 2107 not agreed to in Senate by Yea-Nay Vote. 48 - 51. Record Vote Number: 181.",
+      "voteIds": [
+        "119-s-1-181"
+      ]
+    }
+  ],
+  "voteIds": [
+    "119-s-1-181"
+  ],
+  "updateDate": "2025-04-05T04:00:43Z",
+  "sources": [
+    {
+      "url": "https://api.congress.gov/v3/amendment/119/samdt/2107?format=json",
+      "retrieved": "2026-12-14T03:04:50.140Z",
+      "sha256": "2ea1325f13219e324c5fa696776e9e4e94ec7d7a80affd6b19e4b51f43e447a7"
+    },
+    {
+      "url": "https://api.congress.gov/v3/amendment/119/samdt/2107/actions?format=json&limit=250&offset=0",
+      "retrieved": "2026-12-14T03:04:49.335Z",
+      "sha256": "821e1ec156da91fbe9a0318ca9bc057ae1b7888d4d02a76de92e05b3b3f67c29"
+    }
+  ],
+  "chamber": "senate",
+  "purpose": "To establish a deficit-neutral reserve fund relating to preventing the use of proceeds from public land sales to reduce the Federal deficit.",
+  "sponsor": "H000273",
+  "amends": {
+    "type": "amendment",
+    "id": "119-samdt-1717"
+  },
+  "latestAction": {
+    "actionDate": "2025-04-05",
+    "text": "Amendment SA 2107 not agreed to in Senate by Yea-Nay Vote. 48 - 51. Record Vote Number: 181."
+  }
+}

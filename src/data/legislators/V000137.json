@@ -1,0 +1,56 @@
+{
+  "bioguide": "V000137",
+  "displayName": "J.D. Vance",
+  "lastName": "Vance",
+  "sortName": "vance james david",
+  "knownAs": [
+    "James David"
+  ],
+  "chamber": "senate",
+  "state": "OH",
+  "party": "R",
+  "partyHistory": [
+    {
+      "party": "R",
+      "start": "2023-01-03",
+      "end": "2025-01-09"
+    }
+  ],
+  "current": false,
+  "portrait": {
+    "file": "portraits/V000137.jpg",
+    "sourceUrl": "https://www.congress.gov/img/member/v000137_200.jpg",
+    "attribution": "Official U.S. Senate Photo"
+  },
+  "sources": [
+    {
+      "url": "https://raw.githubusercontent.com/unitedstates/congress-legislators/main/legislators-historical.yaml",
+      "retrieved": "2026-12-14T02:22:17.006Z",
+      "sha256": "1f0363d15fe61482002cc34bfeec629d5bfda6e1cf51ed911b0dfeeb2e6e7170"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/unitedstates/congress-legislators/main/legislators-current.yaml",
+      "retrieved": "2026-12-14T02:22:16.533Z",
+      "sha256": "1758d2f9070b812a31430b92f5bf7f1f4ee67781a9200a65332af40cfebfc06e"
+    },
+    {
+      "url": "https://api.congress.gov/v3/member/V000137?format=json",
+      "retrieved": "2026-12-13T15:35:49.060Z",
+      "sha256": "284f3ae4952598f7440c94da9edac60262b59fb4e282117bce9c08eac14f5885"
+    }
+  ],
+  "firstName": "James David",
+  "lis": "S421",
+  "officialWebsiteUrl": "https://www.vance.senate.gov",
+  "ids": {
+    "fec": "S2OH00436",
+    "govtrack": 456876,
+    "opensecrets": "N00048832",
+    "wikidata": "Q28935729",
+    "wikipedia": "JD Vance",
+    "google_entity_id": "kg:/g/11c6v_wj1r",
+    "ballotpedia": "J.D. Vance",
+    "pictorial": 13348,
+    "votesmart": 201794
+  }
+}

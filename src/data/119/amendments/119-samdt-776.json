@@ -1,0 +1,81 @@
+{
+  "id": "119-samdt-776",
+  "congress": 119,
+  "type": "samdt",
+  "number": 776,
+  "timeline": [
+    {
+      "actionDate": "2025-02-20",
+      "actor": null,
+      "text": "Roll call votes on amendments in Senate: Motion to waive all applicable budgetary discipline with respect to amendment SA 776 rejected in Senate by Yea-Nay Vote. 49 - 51. Record Vote Number: 71.",
+      "voteIds": [
+        "119-s-1-71"
+      ]
+    },
+    {
+      "actionDate": "2025-02-20",
+      "actor": null,
+      "text": "Senate amendment submitted",
+      "voteIds": []
+    },
+    {
+      "actionDate": "2025-02-20",
+      "actor": null,
+      "text": "Senate amendment proposed (on the floor): Amendment SA 776 proposed by Senator Schumer.",
+      "voteIds": []
+    },
+    {
+      "actionDate": "2025-02-20",
+      "actor": "Senate",
+      "text": "Amendment SA 776 proposed by Senator Schumer. (consideration: CR S1105-1106) To prevent tax cuts for the wealthy if a single dollar of Medicaid funding is cut.",
+      "voteIds": []
+    },
+    {
+      "actionDate": "2025-02-20",
+      "actor": "Senate",
+      "text": "Point of order that the amendment violates section 305(b)(2) of the CBA raised in Senate with respect to amendment SA 776.",
+      "voteIds": []
+    },
+    {
+      "actionDate": "2025-02-20",
+      "actor": "Senate",
+      "text": "Motion to waive all applicable budgetary discipline with respect to amendment SA 776 rejected in Senate by Yea-Nay Vote. 49 - 51. Record Vote Number: 71.",
+      "voteIds": [
+        "119-s-1-71"
+      ]
+    },
+    {
+      "actionDate": "2025-02-20",
+      "actor": "Senate",
+      "text": "Amendment SA 776 ruled out of order by the chair.",
+      "voteIds": []
+    }
+  ],
+  "voteIds": [
+    "119-s-1-71"
+  ],
+  "updateDate": "2026-03-12T15:03:12Z",
+  "sources": [
+    {
+      "url": "https://api.congress.gov/v3/amendment/119/samdt/776?format=json",
+      "retrieved": "2026-12-14T03:06:27.022Z",
+      "sha256": "a98760ec8c4d1ed04febab196661583e7509a927e943da97d6c97175e9a75b87"
+    },
+    {
+      "url": "https://api.congress.gov/v3/amendment/119/samdt/776/actions?format=json&limit=250&offset=0",
+      "retrieved": "2026-12-14T03:06:26.223Z",
+      "sha256": "afd2d4f7da728e1a0f7aa0b87393d73c600e01d4776aa1d8b01891b337daf088"
+    }
+  ],
+  "chamber": "senate",
+  "purpose": "To prevent tax cuts for the wealthy if a single dollar of Medicaid funding is cut.",
+  "sponsor": "S000148",
+  "amends": {
+    "type": "bill",
+    "id": "119-sconres-7"
+  },
+  "latestAction": {
+    "actionDate": "2025-02-20",
+    "text": "Amendment SA 776 ruled out of order by the chair."
+  }
+}

@@ -1,0 +1,155 @@
+{
+  "id": "119-hr-4499",
+  "congress": 119,
+  "type": "hr",
+  "number": 4499,
+  "title": "To make technical amendments to update statutory references to provisions reclassified to title 34, United States Code, and to correct related technical errors.",
+  "titles": [
+    {
+      "title": "To make technical amendments to update statutory references to provisions reclassified to title 34, United States Code, and to correct related technical errors.",
+      "titleType": "Display Title"
+    },
+    {
+      "title": "To make technical amendments to update statutory references to provisions reclassified to title 34, United States Code, and to correct related technical errors.",
+      "titleType": "Official Title from EH (Engrossed in House) bill text",
+      "chamberName": "House",
+      "billTextVersionCode": "EH"
+    },
+    {
+      "title": "To make technical amendments to update statutory references to provisions reclassified to title 34, United States Code, and to correct related technical errors.",
+      "titleType": "Official Title as Introduced",
+      "billTextVersionCode": "IH"
+    }
+  ],
+  "crsSummaries": [
+    {
+      "actionDate": "2025-07-17",
+      "actionDesc": "Introduced in House",
+      "text": "<p>This bill makes technical amendments to the <em>U.S. Code</em> to revise references to statutory provisions reclassified to Title 34 (Crime Control and Law Enforcement).</p>",
+      "updateDate": "2025-09-10T15:36:19Z",
+      "versionCode": "00"
+    }
+  ],
+  "relatedBills": [
+    {
+      "id": "118-hr-3578",
+      "relationships": [
+        {
+          "identifiedBy": "CRS",
+          "type": "Cross-Congress related bill"
+        }
+      ]
+    }
+  ],
+  "laws": [],
+  "status": "inProgress",
+  "timeline": [
+    {
+      "actionDate": "2025-07-17",
+      "actor": null,
+      "text": "Introduced in House",
+      "voteIds": []
+    },
+    {
+      "actionDate": "2025-07-17",
+      "actor": "House",
+      "text": "Referred to the House Committee on the Judiciary.",
+      "voteIds": []
+    },
+    {
+      "actionDate": "2025-09-10",
+      "actor": "House",
+      "text": "Committee Consideration and Mark-up Session Held",
+      "voteIds": []
+    },
+    {
+      "actionDate": "2025-09-10",
+      "actor": "House",
+      "text": "Ordered to be Reported by Voice Vote.",
+      "voteIds": []
+    },
+    {
+      "actionDate": "2026-08-31",
+      "actor": "House",
+      "text": "Mr. Harris (NC) moved to suspend the rules and pass the bill, as amended.",
+      "voteIds": [],
+      "actionTime": "17:15:31"
+    },
+    {
+      "actionDate": "2026-08-31",
+      "actor": "House",
+      "text": "Considered under suspension of the rules. (consideration: CR H5275-5281)",
+      "voteIds": [],
+      "actionTime": "17:15:45"
+    },
+    {
+      "actionDate": "2026-08-31",
+      "actor": "House",
+      "text": "DEBATE - The House proceeded with forty minutes of debate on H.R. 4499.",
+      "voteIds": [],
+      "actionTime": "17:15:47"
+    },
+    {
+      "actionDate": "2026-08-31",
+      "actor": "House",
+      "text": "On motion to suspend the rules and pass the bill, as amended Agreed to by voice vote. (text: CR H5275-5280)",
+      "voteIds": [
+        "119-h-20260831-hr4499-vv"
+      ],
+      "actionTime": "17:20:42"
+    },
+    {
+      "actionDate": "2026-08-31",
+      "actor": "House",
+      "text": "Motion to reconsider laid on the table Agreed to without objection.",
+      "voteIds": [],
+      "actionTime": "17:20:44"
+    },
+    {
+      "actionDate": "2026-09-14",
+      "actor": "Senate",
+      "text": "Received in the Senate and Read twice and referred to the Committee on the Judiciary.",
+      "voteIds": []
+    }
+  ],
+  "finalVotes": {},
+  "voteIds": [
+    "119-h-20260831-hr4499-vv"
+  ],
+  "sources": [
+    {
+      "url": "https://api.congress.gov/v3/bill/119/hr/4499?format=json",
+      "retrieved": "2026-12-14T02:38:43.548Z",
+      "sha256": "a7f29cc13dc87ba0171350f3d610c513ea1bdb2a48161d9160f96f870c03a3a4"
+    },
+    {
+      "url": "https://api.congress.gov/v3/bill/119/hr/4499/actions?format=json&limit=250&offset=0",
+      "retrieved": "2026-12-14T02:38:43.043Z",
+      "sha256": "3fc42d963ae8fe898665bf332954df4999321dc36f3ab1d094611116e79a0bc3"
+    },
+    {
+      "url": "https://api.congress.gov/v3/bill/119/hr/4499/titles?format=json&limit=250",
+      "retrieved": "2026-12-14T02:38:44.113Z",
+      "sha256": "e3856b61eecfdfacc325de1e3f7bae500ba0e959c77e2f49af3f517b40a576d9"
+    },
+    {
+      "url": "https://api.congress.gov/v3/bill/119/hr/4499/summaries?format=json&limit=250&offset=0",
+      "retrieved": "2026-12-14T02:38:44.854Z",
+      "sha256": "5e4ec35fafa53d79beb628c605c5b7366835a7303004908ec35ad9b406d3349c"
+    },
+    {
+      "url": "https://api.congress.gov/v3/bill/119/hr/4499/relatedbills?format=json&limit=250&offset=0",
+      "retrieved": "2026-12-14T02:38:45.627Z",
+      "sha256": "4477428bfa00d4047283ce6b233e7c399757b4b33075baa113e346e9c19526b9"
+    }
+  ],
+  "introducedDate": "2025-07-17",
+  "originChamber": "house",
+  "sponsor": "H001102",
+  "policyArea": "Crime and Law Enforcement",
+  "latestAction": {
+    "actionDate": "2026-09-14",
+    "text": "Received in the Senate and Read twice and referred to the Committee on the Judiciary."
+  },
+  "updateDate": "2026-09-15T10:56:38Z"
+}

@@ -1,0 +1,77 @@
+{
+  "id": "119-samdt-2717",
+  "congress": 119,
+  "type": "samdt",
+  "number": 2717,
+  "timeline": [
+    {
+      "actionDate": "2025-06-30",
+      "actor": null,
+      "text": "Senate amendment submitted",
+      "voteIds": []
+    },
+    {
+      "actionDate": "2025-07-01",
+      "actor": null,
+      "text": "Roll call votes on amendments in Senate: Amendment SA 2717 not agreed to in Senate by Yea-Nay Vote. 47 - 53. Record Vote Number: 364.",
+      "voteIds": [
+        "119-s-1-364"
+      ]
+    },
+    {
+      "actionDate": "2025-07-01",
+      "actor": null,
+      "text": "Senate amendment not agreed to: Amendment SA 2717 not agreed to in Senate by Yea-Nay Vote. 47 - 53. Record Vote Number: 364.",
+      "voteIds": [
+        "119-s-1-364"
+      ]
+    },
+    {
+      "actionDate": "2025-07-01",
+      "actor": null,
+      "text": "Senate amendment proposed (on the floor): Amendment SA 2717 proposed by Senator Rosen to Amendment SA 2360.",
+      "voteIds": []
+    },
+    {
+      "actionDate": "2025-07-01",
+      "actor": "Senate",
+      "text": "Amendment SA 2717 proposed by Senator Rosen to Amendment SA 2360. (consideration: CR S4068-4069) To maintain parity for wind and solar facilities under the Internal Revenue Code of 1986.",
+      "voteIds": []
+    },
+    {
+      "actionDate": "2025-07-01",
+      "actor": "Senate",
+      "text": "Amendment SA 2717 not agreed to in Senate by Yea-Nay Vote. 47 - 53. Record Vote Number: 364.",
+      "voteIds": [
+        "119-s-1-364"
+      ]
+    }
+  ],
+  "voteIds": [
+    "119-s-1-364"
+  ],
+  "updateDate": "2026-03-12T15:06:51Z",
+  "sources": [
+    {
+      "url": "https://api.congress.gov/v3/amendment/119/samdt/2717?format=json",
+      "retrieved": "2026-12-14T03:05:15.532Z",
+      "sha256": "f9806c95af34601a320ca27aed01d75f90aadea67b7959beeb5dbfccdbdb274b"
+    },
+    {
+      "url": "https://api.congress.gov/v3/amendment/119/samdt/2717/actions?format=json&limit=250&offset=0",
+      "retrieved": "2026-12-14T03:05:14.812Z",
+      "sha256": "20868855662475670d1c875739da7aa02eb69541a9f9e0395d2473b1000f40d5"
+    }
+  ],
+  "chamber": "senate",
+  "purpose": "To maintain parity for wind and solar facilities under the Internal Revenue Code of 1986.",
+  "sponsor": "R000608",
+  "amends": {
+    "type": "amendment",
+    "id": "119-samdt-2360"
+  },
+  "latestAction": {
+    "actionDate": "2025-07-01",
+    "text": "Amendment SA 2717 not agreed to in Senate by Yea-Nay Vote. 47 - 53. Record Vote Number: 364."
+  }
+}

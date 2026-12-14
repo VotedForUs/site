@@ -1,0 +1,82 @@
+{
+  "id": "119-samdt-4732",
+  "congress": 119,
+  "type": "samdt",
+  "number": 4732,
+  "timeline": [
+    {
+      "actionDate": "2026-03-20",
+      "actor": null,
+      "text": "Senate amendment submitted",
+      "voteIds": []
+    },
+    {
+      "actionDate": "2026-03-24",
+      "actor": null,
+      "text": "Senate amendment proposed (on the floor): Amendment SA 4732 proposed by Senator Thune for Senator Husted to Amendment SA 4420.",
+      "voteIds": []
+    },
+    {
+      "actionDate": "2026-03-24",
+      "actor": "Senate",
+      "text": "Amendment SA 4732 proposed by Senator Thune for Senator Husted to Amendment SA 4420. (consideration: CR S1569)",
+      "voteIds": []
+    },
+    {
+      "actionDate": "2026-03-24",
+      "actor": "Senate",
+      "text": "Cloture motion on amendment SA 4732, to the motion to concur in the House message to accompany S. 1383 with amendment SA 4420, presented in Senate. (CR S1569)",
+      "voteIds": []
+    },
+    {
+      "actionDate": "2026-03-25",
+      "actor": "Senate",
+      "text": "Considered by Senate (Message from the House considered). (consideration: CR S1589)",
+      "voteIds": []
+    },
+    {
+      "actionDate": "2026-03-26",
+      "actor": null,
+      "text": "Roll call votes on amendments in Senate: Cloture on amendment SA 4732 not invoked in Senate by Yea-Nay Vote. 53 - 47. Record Vote Number: 73.",
+      "voteIds": [
+        "119-s-2-73"
+      ]
+    },
+    {
+      "actionDate": "2026-03-26",
+      "actor": "Senate",
+      "text": "Considered by Senate (Message from the House considered). (consideration: CR S1647)",
+      "voteIds": []
+    },
+    {
+      "actionDate": "2026-03-26",
+      "actor": "Senate",
+      "text": "Cloture on amendment SA 4732 not invoked in Senate by Yea-Nay Vote. 53 - 47. Record Vote Number: 73. (CR S1651)",
+      "voteIds": [
+        "119-s-2-73"
+      ]
+    }
+  ],
+  "voteIds": [
+    "119-s-2-73"
+  ],
+  "updateDate": "2026-03-27T19:19:59Z",
+  "sources": [
+    {
+      "url": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/s/BILLSTATUS-119s1383.xml",
+      "retrieved": "2026-12-14T02:24:35.422Z",
+      "sha256": "29d18efa3209e2450766b11b58d0325a0396cb8256b180b5fecda8b4b9f790c5"
+    }
+  ],
+  "chamber": "senate",
+  "purpose": "To require voters to provide photo identification.",
+  "sponsor": "H001104",
+  "amends": {
+    "type": "amendment",
+    "id": "119-samdt-4420"
+  },
+  "latestAction": {
+    "actionDate": "2026-03-26",
+    "text": "Cloture on amendment SA 4732 not invoked in Senate by Yea-Nay Vote. 53 - 47. Record Vote Number: 73. (CR S1651)"
+  }
+}

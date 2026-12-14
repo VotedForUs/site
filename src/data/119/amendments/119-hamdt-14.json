@@ -1,0 +1,77 @@
+{
+  "id": "119-hamdt-14",
+  "congress": 119,
+  "type": "hamdt",
+  "number": 14,
+  "timeline": [
+    {
+      "actionDate": "2025-03-25",
+      "actor": null,
+      "text": "House Amendment Offered",
+      "voteIds": [],
+      "actionTime": "15:39:49"
+    },
+    {
+      "actionDate": "2025-03-25",
+      "actor": null,
+      "text": "Amendment (A005) offered by Ms. Tlaib. (consideration: CR H1258-1259; text: CR H1258)",
+      "voteIds": [],
+      "actionTime": "15:39:49"
+    },
+    {
+      "actionDate": "2025-03-27",
+      "actor": null,
+      "text": "Roll call votes on amendments in House",
+      "voteIds": [
+        "119-h-1-81"
+      ],
+      "actionTime": "10:42:38"
+    },
+    {
+      "actionDate": "2025-03-27",
+      "actor": null,
+      "text": "House amendment not agreed to: On agreeing to the Tlaib amendment (A005) Failed by recorded vote: 3 - 410 (Roll no. 81).",
+      "voteIds": [
+        "119-h-1-81"
+      ],
+      "actionTime": "10:42:38"
+    },
+    {
+      "actionDate": "2025-03-27",
+      "actor": null,
+      "text": "On agreeing to the Tlaib amendment (A005) Failed by recorded vote: 3 - 410 (Roll no. 81).",
+      "voteIds": [
+        "119-h-1-81"
+      ],
+      "actionTime": "10:42:38"
+    }
+  ],
+  "voteIds": [
+    "119-h-1-81"
+  ],
+  "updateDate": "2025-07-16T08:09:13Z",
+  "sources": [
+    {
+      "url": "https://api.congress.gov/v3/amendment/119/hamdt/14?format=json",
+      "retrieved": "2026-12-14T02:25:01.179Z",
+      "sha256": "e2d789ca3d88ff69eb36f3671796912faaf5fc7cf349290d373aeab5cb625522"
+    },
+    {
+      "url": "https://api.congress.gov/v3/amendment/119/hamdt/14/actions?format=json&limit=250&offset=0",
+      "retrieved": "2026-12-14T02:25:00.454Z",
+      "sha256": "5403fc8f7f7efdbb85e2b40c3c2f6f4992a708ceddce2ade0ae2d7623dc1cc03"
+    }
+  ],
+  "chamber": "house",
+  "purpose": "Amendment sought to amend the definition of \"Foreign Country Of Concern\".",
+  "description": "An amendment numbered 5 printed in House Report 119-38 to amend the definition of \"Foreign Country Of Concern\" to include any country that is defending a case before the International Court of Justice relating to an alleged violation of the Geneva Conventions of 1949 or their Additional Protocols or the Convention on the Prevention and Punishment of the Crime of Genocide; and to include any country the government of which includes officials that have outstanding arrest warrants issued by the International Criminal Court.",
+  "sponsor": "T000481",
+  "amends": {
+    "type": "bill",
+    "id": "119-hr-1048"
+  },
+  "latestAction": {
+    "actionDate": "2025-03-27",
+    "text": "On agreeing to the Tlaib amendment (A005) Failed by recorded vote: 3 - 410 (Roll no. 81)."
+  }
+}

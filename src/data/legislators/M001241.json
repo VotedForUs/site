@@ -1,0 +1,62 @@
+{
+  "bioguide": "M001241",
+  "displayName": "Dave Min",
+  "lastName": "Min",
+  "sortName": "min dave kunnghee",
+  "knownAs": [],
+  "chamber": "house",
+  "state": "CA",
+  "party": "D",
+  "partyHistory": [
+    {
+      "party": "D",
+      "start": "2025-01-03"
+    }
+  ],
+  "current": true,
+  "portrait": {
+    "file": "portraits/M001241.jpg",
+    "sourceUrl": "https://www.congress.gov/img/member/67744ed90b34857ecc909155_200.jpg",
+    "attribution": "Image courtesy of the Member"
+  },
+  "sources": [
+    {
+      "url": "https://raw.githubusercontent.com/unitedstates/congress-legislators/main/legislators-historical.yaml",
+      "retrieved": "2026-12-14T02:22:17.006Z",
+      "sha256": "1f0363d15fe61482002cc34bfeec629d5bfda6e1cf51ed911b0dfeeb2e6e7170"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/unitedstates/congress-legislators/main/legislators-current.yaml",
+      "retrieved": "2026-12-14T02:22:16.533Z",
+      "sha256": "1758d2f9070b812a31430b92f5bf7f1f4ee67781a9200a65332af40cfebfc06e"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/unitedstates/congress-legislators/main/legislators-social-media.yaml",
+      "retrieved": "2026-12-14T02:22:16.496Z",
+      "sha256": "b469a0f3641099f473f08c2c505aa2dc7307fa16064924893c56cc10c4829bb6"
+    },
+    {
+      "url": "https://api.congress.gov/v3/member/M001241?format=json",
+      "retrieved": "2026-12-13T15:33:53.472Z",
+      "sha256": "b6aade7fda1a0d3c2ae27ee8b110e7d4a443652c4419984beaedc800a5a601db"
+    }
+  ],
+  "firstName": "Dave",
+  "district": 47,
+  "officialWebsiteUrl": "https://min.house.gov/",
+  "ids": {
+    "fec": "H4CA47085",
+    "govtrack": 456981,
+    "opensecrets": "N00040866",
+    "wikipedia": "Dave Min",
+    "wikidata": "Q31213321",
+    "votesmart": 179392,
+    "ballotpedia": "Dave Min",
+    "google_entity_id": "kg:/g/11fx8l8rg9"
+  },
+  "social": {
+    "twitter": "CongressMin",
+    "facebook": "thecongressmin",
+    "instagram": "repdavemin"
+  }
+}

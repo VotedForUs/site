@@ -1,0 +1,81 @@
+{
+  "id": "119-samdt-1156",
+  "congress": 119,
+  "type": "samdt",
+  "number": 1156,
+  "timeline": [
+    {
+      "actionDate": "2025-02-20",
+      "actor": null,
+      "text": "Roll call votes on amendments in Senate: Motion to waive all applicable budgetary discipline with respect to amendment SA 1156 rejected in Senate by Yea-Nay Vote. 47 - 53. Record Vote Number: 73.",
+      "voteIds": [
+        "119-s-1-73"
+      ]
+    },
+    {
+      "actionDate": "2025-02-20",
+      "actor": null,
+      "text": "Senate amendment submitted",
+      "voteIds": []
+    },
+    {
+      "actionDate": "2025-02-20",
+      "actor": null,
+      "text": "Senate amendment proposed (on the floor): Amendment SA 1156 proposed by Senator Wyden.",
+      "voteIds": []
+    },
+    {
+      "actionDate": "2025-02-20",
+      "actor": "Senate",
+      "text": "Amendment SA 1156 proposed by Senator Wyden. (consideration: CR S1106-1107) To prevent millions of Americans from being kicked off their health coverage, suffering needlessly, getting sicker, and dying sooner.",
+      "voteIds": []
+    },
+    {
+      "actionDate": "2025-02-20",
+      "actor": "Senate",
+      "text": "Point of order that the amendment violates section 305(b)(2) of the CBA raised in Senate with respect to amendment SA 1156.",
+      "voteIds": []
+    },
+    {
+      "actionDate": "2025-02-20",
+      "actor": "Senate",
+      "text": "Motion to waive all applicable budgetary discipline with respect to amendment SA 1156 rejected in Senate by Yea-Nay Vote. 47 - 53. Record Vote Number: 73.",
+      "voteIds": [
+        "119-s-1-73"
+      ]
+    },
+    {
+      "actionDate": "2025-02-20",
+      "actor": "Senate",
+      "text": "Amendment SA 1156 ruled out of order by the chair.",
+      "voteIds": []
+    }
+  ],
+  "voteIds": [
+    "119-s-1-73"
+  ],
+  "updateDate": "2025-02-21T04:51:06Z",
+  "sources": [
+    {
+      "url": "https://api.congress.gov/v3/amendment/119/samdt/1156?format=json",
+      "retrieved": "2026-12-14T03:04:17.078Z",
+      "sha256": "5584b46a98002e3f0c61bf85933867515e1bd7abcbf054117098deb17ae75914"
+    },
+    {
+      "url": "https://api.congress.gov/v3/amendment/119/samdt/1156/actions?format=json&limit=250&offset=0",
+      "retrieved": "2026-12-14T03:04:16.061Z",
+      "sha256": "e6e7841f831c410f7c81ee985b0d52ff7a7c9ab5abfaab5b42f0f3ad504b63fd"
+    }
+  ],
+  "chamber": "senate",
+  "purpose": "To prevent millions of Americans from being kicked off their health coverage, suffering needlessly, getting sicker, and dying sooner.",
+  "sponsor": "W000779",
+  "amends": {
+    "type": "bill",
+    "id": "119-sconres-7"
+  },
+  "latestAction": {
+    "actionDate": "2025-02-20",
+    "text": "Amendment SA 1156 ruled out of order by the chair."
+  }
+}

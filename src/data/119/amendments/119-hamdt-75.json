@@ -1,0 +1,72 @@
+{
+  "id": "119-hamdt-75",
+  "congress": 119,
+  "type": "hamdt",
+  "number": 75,
+  "timeline": [
+    {
+      "actionDate": "2025-09-04",
+      "actor": null,
+      "text": "House Amendment Offered",
+      "voteIds": [],
+      "actionTime": "09:30:46"
+    },
+    {
+      "actionDate": "2025-09-04",
+      "actor": null,
+      "text": "Amendment (A013) offered by Mr. Perry. (consideration: CR H3836-3837, H3839-3840; text: CR H3835)",
+      "voteIds": [],
+      "actionTime": "09:30:46"
+    },
+    {
+      "actionDate": "2025-09-04",
+      "actor": null,
+      "text": "Roll call votes on amendments in House",
+      "voteIds": [
+        "119-h-1-236"
+      ],
+      "actionTime": "10:28:35"
+    },
+    {
+      "actionDate": "2025-09-04",
+      "actor": null,
+      "text": "House amendment not agreed to: On agreeing to the Perry amendment (A013) Failed by recorded vote: 127 - 297 (Roll no. 236).",
+      "voteIds": [
+        "119-h-1-236"
+      ],
+      "actionTime": "10:28:35"
+    },
+    {
+      "actionDate": "2025-09-04",
+      "actor": null,
+      "text": "On agreeing to the Perry amendment (A013) Failed by recorded vote: 127 - 297 (Roll no. 236).",
+      "voteIds": [
+        "119-h-1-236"
+      ],
+      "actionTime": "10:28:35"
+    }
+  ],
+  "voteIds": [
+    "119-h-1-236"
+  ],
+  "updateDate": "2025-09-24T17:23:16Z",
+  "sources": [
+    {
+      "url": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/hr/BILLSTATUS-119hr4553.xml",
+      "retrieved": "2026-12-14T02:24:09.184Z",
+      "sha256": "a9aa3c602858d3df1d49f337658a2e89b0894d622cd5eeab0e2a62c342327536"
+    }
+  ],
+  "chamber": "house",
+  "purpose": "Amendment sought to strike all funding for the Office of Energy Efficiency and Renewable Energy.",
+  "description": "An amendment numbered 32 printed in House Report 119-232 to strike all funding for the Office of Energy Efficiency and Renewable Energy.",
+  "sponsor": "P000605",
+  "amends": {
+    "type": "bill",
+    "id": "119-hr-4553"
+  },
+  "latestAction": {
+    "actionDate": "2025-09-04",
+    "text": "On agreeing to the Perry amendment (A013) Failed by recorded vote: 127 - 297 (Roll no. 236)."
+  }
+}
