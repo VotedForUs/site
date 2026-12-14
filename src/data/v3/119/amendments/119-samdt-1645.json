@@ -1,0 +1,77 @@
+{
+  "id": "119-samdt-1645",
+  "congress": 119,
+  "type": "samdt",
+  "number": 1645,
+  "timeline": [
+    {
+      "actionDate": "2025-04-03",
+      "actor": null,
+      "text": "Senate amendment submitted",
+      "voteIds": []
+    },
+    {
+      "actionDate": "2025-04-04",
+      "actor": null,
+      "text": "Roll call votes on amendments in Senate: Amendment SA 1645 not agreed to in Senate by Yea-Nay Vote. 48 - 51. Record Vote Number: 172.",
+      "voteIds": [
+        "119-s-1-172"
+      ]
+    },
+    {
+      "actionDate": "2025-04-04",
+      "actor": null,
+      "text": "Senate amendment not agreed to: Amendment SA 1645 not agreed to in Senate by Yea-Nay Vote. 48 - 51. Record Vote Number: 172.",
+      "voteIds": [
+        "119-s-1-172"
+      ]
+    },
+    {
+      "actionDate": "2025-04-04",
+      "actor": null,
+      "text": "Senate amendment proposed (on the floor): Amendment SA 1645 proposed by Senator Reed to Amendment SA 1717.",
+      "voteIds": []
+    },
+    {
+      "actionDate": "2025-04-04",
+      "actor": "Senate",
+      "text": "Amendment SA 1645 proposed by Senator Reed to Amendment SA 1717. (consideration: CR S2344-2345) To establish a deficit-neutral reserve fund relating to preventing reduction in enrollment or benefits for individuals enrolled in Medicaid, including seniors, children, families, individuals with disabilities, veterans, and military families.",
+      "voteIds": []
+    },
+    {
+      "actionDate": "2025-04-04",
+      "actor": "Senate",
+      "text": "Amendment SA 1645 not agreed to in Senate by Yea-Nay Vote. 48 - 51. Record Vote Number: 172.",
+      "voteIds": [
+        "119-s-1-172"
+      ]
+    }
+  ],
+  "voteIds": [
+    "119-s-1-172"
+  ],
+  "updateDate": "2026-03-12T15:04:57Z",
+  "sources": [
+    {
+      "url": "https://api.congress.gov/v3/amendment/119/samdt/1645?format=json",
+      "retrieved": "2026-12-14T03:04:29.283Z",
+      "sha256": "d07cf779746f67dd550a3e4ba4bf62a167213a1f6b770db5d9408c684759e316"
+    },
+    {
+      "url": "https://api.congress.gov/v3/amendment/119/samdt/1645/actions?format=json&limit=250&offset=0",
+      "retrieved": "2026-12-14T03:04:28.435Z",
+      "sha256": "974b051643dd5b44360690920adf8d8f01c49081d17aad76e505ca2123ba56ad"
+    }
+  ],
+  "chamber": "senate",
+  "purpose": "To establish a deficit-neutral reserve fund relating to preventing reduction in enrollment or benefits for individuals enrolled in Medicaid, including seniors, children, families, individuals with disabilities, veterans, and military families.",
+  "sponsor": "R000122",
+  "amends": {
+    "type": "amendment",
+    "id": "119-samdt-1717"
+  },
+  "latestAction": {
+    "actionDate": "2025-04-04",
+    "text": "Amendment SA 1645 not agreed to in Senate by Yea-Nay Vote. 48 - 51. Record Vote Number: 172."
+  }
+}

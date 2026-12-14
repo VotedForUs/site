@@ -1,0 +1,66 @@
+{
+  "bioguide": "S001203",
+  "displayName": "Tina Smith",
+  "lastName": "Smith",
+  "sortName": "smith tina flint",
+  "knownAs": [],
+  "chamber": "senate",
+  "state": "MN",
+  "party": "D",
+  "partyHistory": [
+    {
+      "party": "D",
+      "start": "2018-01-03"
+    }
+  ],
+  "current": true,
+  "portrait": {
+    "file": "portraits/S001203.jpg",
+    "sourceUrl": "https://www.congress.gov/img/member/s001203_200.jpg",
+    "attribution": "<a href=\"http://www.senate.gov/artandhistory/history/common/generic/Photo_Collection_of_the_Senate_Historical_Office.htm\">Courtesy U.S. Senate Historical Office</a>"
+  },
+  "sources": [
+    {
+      "url": "https://raw.githubusercontent.com/unitedstates/congress-legislators/main/legislators-historical.yaml",
+      "retrieved": "2026-12-14T02:22:17.006Z",
+      "sha256": "1f0363d15fe61482002cc34bfeec629d5bfda6e1cf51ed911b0dfeeb2e6e7170"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/unitedstates/congress-legislators/main/legislators-current.yaml",
+      "retrieved": "2026-12-14T02:22:16.533Z",
+      "sha256": "1758d2f9070b812a31430b92f5bf7f1f4ee67781a9200a65332af40cfebfc06e"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/unitedstates/congress-legislators/main/legislators-social-media.yaml",
+      "retrieved": "2026-12-14T02:22:16.496Z",
+      "sha256": "b469a0f3641099f473f08c2c505aa2dc7307fa16064924893c56cc10c4829bb6"
+    },
+    {
+      "url": "https://api.congress.gov/v3/member/S001203?format=json",
+      "retrieved": "2026-12-13T15:35:06.278Z",
+      "sha256": "485fe9bb79c057fabfea29bd89a9b62b67af9edc51eae25318908c982395d18c"
+    }
+  ],
+  "firstName": "Tina",
+  "lis": "S394",
+  "officialWebsiteUrl": "https://www.smith.senate.gov",
+  "ids": {
+    "govtrack": 412742,
+    "votesmart": 152968,
+    "fec": "S8MN00578",
+    "cspan": 111313,
+    "icpsr": 41706,
+    "wikipedia": "Tina Smith",
+    "ballotpedia": "Tina Smith",
+    "wikidata": "Q18631509",
+    "google_entity_id": "kg:/m/0127xvy3",
+    "maplight": 2253,
+    "opensecrets": "N00042353",
+    "pictorial": 13389
+  },
+  "social": {
+    "twitter": "SenTinaSmith",
+    "facebook": "USSenTinaSmith",
+    "instagram": "senatortinasmith"
+  }
+}

@@ -1,0 +1,128 @@
+{
+  "id": "119-sconres-12",
+  "congress": 119,
+  "type": "sconres",
+  "number": 12,
+  "title": "A concurrent resolution authorizing the use of Emancipation Hall in the Capitol Visitor Center for a ceremony to present the Congressional Gold Medal, collectively, to the United States Army Rangers Veterans of World War II.",
+  "titles": [
+    {
+      "title": "A concurrent resolution authorizing the use of Emancipation Hall in the Capitol Visitor Center for a ceremony to present the Congressional Gold Medal, collectively, to the United States Army Rangers Veterans of World War II.",
+      "titleType": "Display Title"
+    },
+    {
+      "title": "A concurrent resolution authorizing the use of Emancipation Hall in the Capitol Visitor Center for a ceremony to present the Congressional Gold Medal, collectively, to the United States Army Rangers Veterans of World War II.",
+      "titleType": "Official Title as Introduced"
+    }
+  ],
+  "crsSummaries": [],
+  "relatedBills": [],
+  "laws": [],
+  "status": "inProgress",
+  "timeline": [
+    {
+      "actionDate": "2025-05-05",
+      "actor": null,
+      "text": "Introduced in Senate",
+      "voteIds": []
+    },
+    {
+      "actionDate": "2025-05-05",
+      "actor": "Senate",
+      "text": "Submitted in the Senate, considered, and agreed to without amendment by Unanimous Consent. (consideration: CR S2753; text: CR S2760)",
+      "voteIds": [
+        "119-s-20250505-sconres12-uc"
+      ]
+    },
+    {
+      "actionDate": "2025-05-07",
+      "actor": "Senate",
+      "text": "Message on Senate action sent to the House.",
+      "voteIds": []
+    },
+    {
+      "actionDate": "2025-05-07",
+      "actor": "House",
+      "text": "Received in the House.",
+      "voteIds": [],
+      "actionTime": "12:15:52"
+    },
+    {
+      "actionDate": "2025-05-07",
+      "actor": "House",
+      "text": "Held at the desk.",
+      "voteIds": [],
+      "actionTime": "12:24:18"
+    },
+    {
+      "actionDate": "2025-05-08",
+      "actor": "House",
+      "text": "Mr. Steil asked unanimous consent to take from the Speaker's table and consider.",
+      "voteIds": [],
+      "actionTime": "10:48:18"
+    },
+    {
+      "actionDate": "2025-05-08",
+      "actor": "House",
+      "text": "Considered by unanimous consent. (consideration: CR H1921-1922)",
+      "voteIds": [],
+      "actionTime": "10:48:47"
+    },
+    {
+      "actionDate": "2025-05-08",
+      "actor": "House",
+      "text": "On agreeing to the resolution Agreed to without objection. (text: CR H1922)",
+      "voteIds": [
+        "119-h-20250508-sconres12-uc"
+      ],
+      "actionTime": "10:48:50"
+    },
+    {
+      "actionDate": "2025-05-08",
+      "actor": "House",
+      "text": "Motion to reconsider laid on the table Agreed to without objection.",
+      "voteIds": [],
+      "actionTime": "10:48:54"
+    }
+  ],
+  "finalVotes": {},
+  "voteIds": [
+    "119-s-20250505-sconres12-uc",
+    "119-h-20250508-sconres12-uc"
+  ],
+  "sources": [
+    {
+      "url": "https://api.congress.gov/v3/bill/119/sconres/12?format=json",
+      "retrieved": "2026-12-14T03:06:40.959Z",
+      "sha256": "cb2771bdad34d75a4903ec78499d0965727ba6994c6a0e1bd966bd422525a70d"
+    },
+    {
+      "url": "https://api.congress.gov/v3/bill/119/sconres/12/actions?format=json&limit=250&offset=0",
+      "retrieved": "2026-12-14T03:06:40.570Z",
+      "sha256": "6658689d19150c678befbc8dd4a0877b111b3391ea37375a04d1c87d4069c6b3"
+    },
+    {
+      "url": "https://api.congress.gov/v3/bill/119/sconres/12/titles?format=json&limit=250",
+      "retrieved": "2026-12-14T03:06:41.839Z",
+      "sha256": "481ed597e92cf8165e0189e0edc1b0b395d5d0d04acac9314b691cde1e6597a9"
+    },
+    {
+      "url": "https://api.congress.gov/v3/bill/119/sconres/12/summaries?format=json&limit=250&offset=0",
+      "retrieved": "2026-12-14T03:06:42.597Z",
+      "sha256": "76b46e718d2234bd862c56e103ffc09311320821848e267bacd8f5c493c0b44f"
+    },
+    {
+      "url": "https://api.congress.gov/v3/bill/119/sconres/12/relatedbills?format=json&limit=250&offset=0",
+      "retrieved": "2026-12-14T03:06:43.343Z",
+      "sha256": "139db97f926d37b8f61b225e039b24d56ddeffadb2ee2c49df19476810abd2b2"
+    }
+  ],
+  "introducedDate": "2025-05-05",
+  "originChamber": "senate",
+  "sponsor": "M000355",
+  "policyArea": "Congress",
+  "latestAction": {
+    "actionDate": "2025-05-08",
+    "text": "Motion to reconsider laid on the table Agreed to without objection."
+  },
+  "updateDate": "2025-05-12T12:51:21Z"
+}

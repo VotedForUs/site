@@ -1,0 +1,107 @@
+{
+  "id": "119-hconres-11",
+  "congress": 119,
+  "type": "hconres",
+  "number": 11,
+  "title": "Providing for a joint session of Congress to receive a message from the President.",
+  "titles": [
+    {
+      "title": "Providing for a joint session of Congress to receive a message from the President.",
+      "titleType": "Display Title"
+    },
+    {
+      "title": "Providing for a joint session of Congress to receive a message from the President.",
+      "titleType": "Official Title from EH (Engrossed in House) bill text",
+      "chamberName": "House",
+      "billTextVersionCode": "EH"
+    },
+    {
+      "title": "Providing for a joint session of Congress to receive a message from the President.",
+      "titleType": "Official Title as Introduced"
+    }
+  ],
+  "crsSummaries": [
+    {
+      "actionDate": "2025-02-11",
+      "actionDesc": "Introduced in House",
+      "text": "<p>This concurrent resolution provides for a joint session of Congress on Tuesday, March 4, 2025, to receive a message from the President.</p>",
+      "updateDate": "2025-03-03T16:59:34Z",
+      "versionCode": "00"
+    }
+  ],
+  "relatedBills": [],
+  "laws": [],
+  "status": "inProgress",
+  "timeline": [
+    {
+      "actionDate": "2025-02-11",
+      "actor": null,
+      "text": "Submitted in House",
+      "voteIds": []
+    },
+    {
+      "actionDate": "2025-02-11",
+      "actor": "Senate",
+      "text": "Received in the Senate.",
+      "voteIds": []
+    },
+    {
+      "actionDate": "2025-02-11",
+      "actor": "House",
+      "text": "Considered as privileged matter. (consideration: CR H630-631)",
+      "voteIds": [],
+      "actionTime": "14:01:08"
+    },
+    {
+      "actionDate": "2025-02-11",
+      "actor": "House",
+      "text": "On agreeing to the resolution Agreed to without objection. (text: CR H631)",
+      "voteIds": [
+        "119-h-20250211-hconres11-uc"
+      ],
+      "actionTime": "14:01:55"
+    },
+    {
+      "actionDate": "2025-02-11",
+      "actor": "House",
+      "text": "Motion to reconsider laid on the table Agreed to without objection.",
+      "voteIds": [],
+      "actionTime": "14:02:00"
+    },
+    {
+      "actionDate": "2025-02-19",
+      "actor": "Senate",
+      "text": "Resolution agreed to in Senate without amendment by Unanimous Consent. (consideration: CR S1038)",
+      "voteIds": [
+        "119-s-20250219-hconres11-uc"
+      ]
+    },
+    {
+      "actionDate": "2025-02-20",
+      "actor": "Senate",
+      "text": "Message on Senate action sent to the House.",
+      "voteIds": []
+    }
+  ],
+  "finalVotes": {},
+  "voteIds": [
+    "119-h-20250211-hconres11-uc",
+    "119-s-20250219-hconres11-uc"
+  ],
+  "sources": [
+    {
+      "url": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/hconres/BILLSTATUS-119hconres11.xml",
+      "retrieved": "2026-12-14T02:24:40.818Z",
+      "sha256": "308b3ee9997d7a5e5b512a1639ba26d41c3e9bb87b6feee0f1214894a4ac4e3c"
+    }
+  ],
+  "introducedDate": "2025-02-11",
+  "originChamber": "house",
+  "sponsor": "S001212",
+  "policyArea": "Congress",
+  "latestAction": {
+    "actionDate": "2025-02-20",
+    "text": "Message on Senate action sent to the House."
+  },
+  "updateDate": "2026-09-29T11:52:21Z"
+}

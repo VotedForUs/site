@@ -1,0 +1,121 @@
+{
+  "id": "119-s-4822",
+  "congress": 119,
+  "type": "s",
+  "number": 4822,
+  "title": "Saving the OOI Act of 2026",
+  "titles": [
+    {
+      "title": "Saving the OOI Act of 2026",
+      "titleType": "Display Title"
+    },
+    {
+      "title": "Saving the OOI Act of 2026",
+      "titleType": "Short Title(s) as Passed Senate",
+      "chamberName": "Senate",
+      "billTextVersionCode": "ES"
+    },
+    {
+      "title": "A bill to prohibit the National Science Foundation from using Federal funds to descope or decommission the Ocean Observatories Initiative instruments.",
+      "titleType": "Official Title as Introduced"
+    }
+  ],
+  "crsSummaries": [
+    {
+      "actionDate": "2026-06-17",
+      "actionDesc": "Passed Senate",
+      "text": "<p><strong>Saving the OOI Act of 2026</strong></p><p>This bill prohibits the National Science Foundation (NSF) from using federal funds to decommission or descope Ocean Observatories Initiative (OOI) instruments until a thorough review of OOI is completed.</p><p>OOI measures and observes ocean conditions using a series of in-water instruments that gather physical, chemical, geological, and biological data. On May 21, 2026, NSF announced that it would remove all in-water infrastructure from four of the five active OOI arrays.</p><p>Under the bill, NSF must conduct a thorough review of OOI with engagement from the scientific and coastal communities before decommissioning or descoping specified OOI instruments. This includes OOI instruments anchored off of Oregon, Washington, Alaska, and North Carolina, as well as instruments anchored in the Irminger Sea. NSF is required to maintain full and consistent OOI operations, including monitoring in states where instruments have already been decommissioned, until the review is complete.</p>",
+      "updateDate": "2026-07-14T18:00:55Z",
+      "versionCode": "55"
+    }
+  ],
+  "relatedBills": [
+    {
+      "id": "119-hr-9647",
+      "relationships": [
+        {
+          "identifiedBy": "CRS",
+          "type": "Related bill"
+        }
+      ]
+    }
+  ],
+  "laws": [],
+  "status": "inProgress",
+  "timeline": [
+    {
+      "actionDate": "2026-06-17",
+      "actor": null,
+      "text": "Introduced in Senate",
+      "voteIds": []
+    },
+    {
+      "actionDate": "2026-06-17",
+      "actor": "Senate",
+      "text": "Introduced in the Senate, read twice, considered, read the third time, and passed without amendment by Voice Vote. (consideration: CR S2885-2886; text: CR S2885-2886)",
+      "voteIds": [
+        "119-s-20260617-s4822-vv"
+      ]
+    },
+    {
+      "actionDate": "2026-06-18",
+      "actor": "Senate",
+      "text": "Message on Senate action sent to the House.",
+      "voteIds": []
+    },
+    {
+      "actionDate": "2026-06-18",
+      "actor": "House",
+      "text": "Received in the House.",
+      "voteIds": [],
+      "actionTime": "10:02:09"
+    },
+    {
+      "actionDate": "2026-06-18",
+      "actor": "House",
+      "text": "Held at the desk.",
+      "voteIds": [],
+      "actionTime": "10:12:37"
+    }
+  ],
+  "finalVotes": {},
+  "voteIds": [
+    "119-s-20260617-s4822-vv"
+  ],
+  "sources": [
+    {
+      "url": "https://api.congress.gov/v3/bill/119/s/4822?format=json",
+      "retrieved": "2026-12-14T03:00:01.792Z",
+      "sha256": "cbc3007df5824dfa6e8977891e6229bdb152da1f581a9f371fd39d47fe0d642e"
+    },
+    {
+      "url": "https://api.congress.gov/v3/bill/119/s/4822/actions?format=json&limit=250&offset=0",
+      "retrieved": "2026-12-14T03:00:01.033Z",
+      "sha256": "8d160dc6b22888a20ab9fb2fb702cda4d375cb966d0e691ee48e1fe95595c2b2"
+    },
+    {
+      "url": "https://api.congress.gov/v3/bill/119/s/4822/titles?format=json&limit=250",
+      "retrieved": "2026-12-14T03:00:03.189Z",
+      "sha256": "30e18e1e66fcbf0cdc5d71d7d2f9eb570abde32e4af15628c4f85579ed8f1c7b"
+    },
+    {
+      "url": "https://api.congress.gov/v3/bill/119/s/4822/summaries?format=json&limit=250&offset=0",
+      "retrieved": "2026-12-14T03:00:03.852Z",
+      "sha256": "ef1acbe4f2c5e4980a12293f9aa30ffd5562e8e9c8d0f9d66133ed74885ca40c"
+    },
+    {
+      "url": "https://api.congress.gov/v3/bill/119/s/4822/relatedbills?format=json&limit=250&offset=0",
+      "retrieved": "2026-12-14T03:00:04.654Z",
+      "sha256": "35248cbffc70fa72e36c598d1b134a3876534b8962f2720ea0643e1c38711771"
+    }
+  ],
+  "introducedDate": "2026-06-17",
+  "originChamber": "senate",
+  "sponsor": "M001153",
+  "policyArea": "Science, Technology, Communications",
+  "latestAction": {
+    "actionDate": "2026-06-18",
+    "text": "Held at the desk."
+  },
+  "updateDate": "2026-07-17T20:09:31Z"
+}

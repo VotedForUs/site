@@ -1,0 +1,123 @@
+{
+  "id": "119-sjres-124",
+  "congress": 119,
+  "type": "sjres",
+  "number": 124,
+  "title": "A joint resolution to direct the removal of United States Armed Forces from hostilities within or against the Republic of Cuba that have not been authorized by Congress.",
+  "titles": [
+    {
+      "title": "A joint resolution to direct the removal of United States Armed Forces from hostilities within or against the Republic of Cuba that have not been authorized by Congress.",
+      "titleType": "Official Title as Introduced",
+      "billTextVersionCode": "IS"
+    },
+    {
+      "title": "A joint resolution to direct the removal of United States Armed Forces from hostilities within or against the Republic of Cuba that have not been authorized by Congress.",
+      "titleType": "Display Title"
+    }
+  ],
+  "crsSummaries": [
+    {
+      "actionDate": "2026-03-12",
+      "actionDesc": "Introduced in Senate",
+      "text": "<p>This joint resolution directs the President to remove U.S. Armed Forces from hostilities within or against Cuba&nbsp;unless a declaration of war or authorization to use military force for such purpose has been enacted.</p><p>The resolution specifies that it shall not be construed to prevent the United States from defending itself from an armed attack, the threat of an imminent armed attack, or the lawful execution of&nbsp;counternarcotics operations.</p>",
+      "updateDate": "2026-07-17T19:47:48Z",
+      "versionCode": "00"
+    }
+  ],
+  "relatedBills": [
+    {
+      "id": "119-hjres-153",
+      "relationships": [
+        {
+          "identifiedBy": "CRS",
+          "type": "Identical bill"
+        }
+      ]
+    },
+    {
+      "id": "119-sjres-193",
+      "relationships": [
+        {
+          "identifiedBy": "CRS",
+          "type": "Related bill"
+        }
+      ]
+    }
+  ],
+  "laws": [],
+  "status": "inProgress",
+  "timeline": [
+    {
+      "actionDate": "2026-03-12",
+      "actor": null,
+      "text": "Introduced in Senate",
+      "voteIds": []
+    },
+    {
+      "actionDate": "2026-03-12",
+      "actor": "Senate",
+      "text": "Read twice and referred to the Committee on Foreign Relations.",
+      "voteIds": []
+    },
+    {
+      "actionDate": "2026-04-28",
+      "actor": "Senate",
+      "text": "Motion to discharge Senate Committee on Foreign Relations made. (Pursuant to 50 U.S.C. 1546a, Department of State Authorization Act). (consideration: CR S2070-2071)",
+      "voteIds": []
+    },
+    {
+      "actionDate": "2026-04-28",
+      "actor": "Senate",
+      "text": "Point of order that the measure is not entitled to expedited procedures under 50 U.S.C. 1546a raised against the measure agreed to in Senate by Yea-Nay Vote. 51 - 47. Record Vote Number: 108.",
+      "voteIds": [
+        "119-s-2-108"
+      ]
+    },
+    {
+      "actionDate": "2026-04-28",
+      "actor": "Senate",
+      "text": "The motion to discharge fell when the point of order was well taken.",
+      "voteIds": []
+    }
+  ],
+  "finalVotes": {},
+  "voteIds": [
+    "119-s-2-108"
+  ],
+  "sources": [
+    {
+      "url": "https://api.congress.gov/v3/bill/119/sjres/124?format=json",
+      "retrieved": "2026-12-14T03:06:57.472Z",
+      "sha256": "2f34c23f9b408425991026acf052e569e635817f63dc041d7d49267848eadd73"
+    },
+    {
+      "url": "https://api.congress.gov/v3/bill/119/sjres/124/actions?format=json&limit=250&offset=0",
+      "retrieved": "2026-12-14T03:06:56.719Z",
+      "sha256": "8e56a366a153c927e45b1a363aa4c30df046ae231ffdb3c9d08e90a5387a8b4d"
+    },
+    {
+      "url": "https://api.congress.gov/v3/bill/119/sjres/124/titles?format=json&limit=250",
+      "retrieved": "2026-12-14T03:06:58.435Z",
+      "sha256": "aa6309cf3bf28cca31363f496975810d48a5c83d6ad9942ce0d731a064f42425"
+    },
+    {
+      "url": "https://api.congress.gov/v3/bill/119/sjres/124/summaries?format=json&limit=250&offset=0",
+      "retrieved": "2026-12-14T03:06:59.148Z",
+      "sha256": "1002c2b12ce3ce877ed52dbcaef5edd08abeb54156e11d74935e33ca9bd52c7b"
+    },
+    {
+      "url": "https://api.congress.gov/v3/bill/119/sjres/124/relatedbills?format=json&limit=250&offset=0",
+      "retrieved": "2026-12-14T03:06:59.905Z",
+      "sha256": "5992fd80c33016266843f1a0819fe02787f1acb98d2b589b68b312dfb4f3cd74"
+    }
+  ],
+  "introducedDate": "2026-03-12",
+  "originChamber": "senate",
+  "sponsor": "K000384",
+  "policyArea": "International Affairs",
+  "latestAction": {
+    "actionDate": "2026-04-28",
+    "text": "The motion to discharge fell when the point of order was well taken."
+  },
+  "updateDate": "2026-07-17T19:47:53Z"
+}

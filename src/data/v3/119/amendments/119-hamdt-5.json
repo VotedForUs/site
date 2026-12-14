@@ -1,0 +1,78 @@
+{
+  "id": "119-hamdt-5",
+  "congress": 119,
+  "type": "hamdt",
+  "number": 5,
+  "timeline": [
+    {
+      "actionDate": "2025-02-06",
+      "actor": null,
+      "text": "House Amendment Offered",
+      "voteIds": [],
+      "actionTime": "13:32:59"
+    },
+    {
+      "actionDate": "2025-02-06",
+      "actor": null,
+      "text": "Amendment (A002) offered by Mrs. Trahan. (consideration: CR H532-534; text: CR H532)",
+      "voteIds": [],
+      "actionTime": "13:32:59"
+    },
+    {
+      "actionDate": "2025-02-06",
+      "actor": null,
+      "text": "The previous question was ordered on the amendment and the bill pursuant to the rule.",
+      "voteIds": [],
+      "actionTime": "13:42:00"
+    },
+    {
+      "actionDate": "2025-02-06",
+      "actor": null,
+      "text": "House amendment not agreed to: On agreeing to the Trahan amendment (A002) Failed by the Yeas and Nays: 182 - 226 (Roll no. 32).",
+      "voteIds": [
+        "119-h-1-32"
+      ],
+      "actionTime": "16:35:35"
+    },
+    {
+      "actionDate": "2025-02-06",
+      "actor": null,
+      "text": "Roll call votes on amendments in House",
+      "voteIds": [
+        "119-h-1-32"
+      ],
+      "actionTime": "16:35:35"
+    },
+    {
+      "actionDate": "2025-02-06",
+      "actor": null,
+      "text": "On agreeing to the Trahan amendment (A002) Failed by the Yeas and Nays: 182 - 226 (Roll no. 32).",
+      "voteIds": [
+        "119-h-1-32"
+      ],
+      "actionTime": "16:35:35"
+    }
+  ],
+  "voteIds": [
+    "119-h-1-32"
+  ],
+  "updateDate": "2025-02-07T17:45:22Z",
+  "sources": [
+    {
+      "url": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/hr/BILLSTATUS-119hr27.xml",
+      "retrieved": "2026-12-14T02:24:09.184Z",
+      "sha256": "56a219408479f5df88530528deab36cd3eb25dc5f75ac1bf166afd07bda13a6d"
+    }
+  ],
+  "chamber": "house",
+  "description": "An amendment numbered 2 printed in Part B of House Report 119-2 to delay the enactment of this bill until the Secretary of Health and Human Services and the Attorney General each certify that the bill will lead to a reduction in overdose deaths.",
+  "sponsor": "T000482",
+  "amends": {
+    "type": "bill",
+    "id": "119-hr-27"
+  },
+  "latestAction": {
+    "actionDate": "2025-02-06",
+    "text": "On agreeing to the Trahan amendment (A002) Failed by the Yeas and Nays: 182 - 226 (Roll no. 32)."
+  }
+}

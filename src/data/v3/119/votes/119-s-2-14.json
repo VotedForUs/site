@@ -1,0 +1,173 @@
+{
+  "id": "119-s-2-14",
+  "congress": 119,
+  "chamber": "senate",
+  "kind": "roll-call",
+  "session": 2,
+  "rollNumber": 14,
+  "date": "2026-01-30T16:01:00-05:00",
+  "question": "On the Amendment",
+  "result": "Amendment Rejected",
+  "outcome": "rejected",
+  "subjects": [
+    {
+      "type": "amendment",
+      "id": "119-samdt-4272"
+    },
+    {
+      "type": "bill",
+      "id": "119-hr-7148"
+    }
+  ],
+  "officialCounts": {
+    "affirmative": 32,
+    "negative": 67,
+    "present": 0,
+    "notVoting": 1
+  },
+  "officialCountsSource": "senate-count",
+  "partyCounts": {
+    "source": "derived-from-positions",
+    "parties": {
+      "D": {
+        "affirmative": 0,
+        "negative": 45,
+        "present": 0,
+        "notVoting": 0
+      },
+      "R": {
+        "affirmative": 32,
+        "negative": 20,
+        "present": 0,
+        "notVoting": 1
+      },
+      "I": {
+        "affirmative": 0,
+        "negative": 2,
+        "present": 0,
+        "notVoting": 0
+      }
+    }
+  },
+  "positions": {
+    "Nay": [
+      "A000382",
+      "B001230",
+      "B001236",
+      "B001267",
+      "B001277",
+      "B001288",
+      "B001303",
+      "C000127",
+      "C001035",
+      "C001047",
+      "C001088",
+      "C001113",
+      "D000563",
+      "D000622",
+      "E000295",
+      "F000463",
+      "F000479",
+      "G000359",
+      "G000386",
+      "G000555",
+      "G000574",
+      "H000273",
+      "H001042",
+      "H001046",
+      "H001076",
+      "H001079",
+      "K000367",
+      "K000377",
+      "K000383",
+      "K000384",
+      "K000394",
+      "L000570",
+      "L000575",
+      "M000133",
+      "M000355",
+      "M000934",
+      "M001111",
+      "M001153",
+      "M001169",
+      "M001176",
+      "M001190",
+      "O000174",
+      "P000145",
+      "P000595",
+      "R000122",
+      "R000605",
+      "R000608",
+      "R000618",
+      "S000033",
+      "S000148",
+      "S001150",
+      "S001181",
+      "S001194",
+      "S001198",
+      "S001203",
+      "S001208",
+      "T000250",
+      "T000476",
+      "V000128",
+      "W000437",
+      "W000779",
+      "W000790",
+      "W000800",
+      "W000802",
+      "W000805",
+      "W000817",
+      "Y000064"
+    ],
+    "Yea": [
+      "B001243",
+      "B001261",
+      "B001299",
+      "B001305",
+      "B001319",
+      "C000880",
+      "C001056",
+      "C001095",
+      "C001096",
+      "C001098",
+      "C001114",
+      "D000618",
+      "H000601",
+      "H001061",
+      "H001089",
+      "H001104",
+      "J000293",
+      "J000312",
+      "K000393",
+      "L000571",
+      "L000577",
+      "M001198",
+      "M001242",
+      "M001243",
+      "M001244",
+      "P000603",
+      "R000584",
+      "S001184",
+      "S001217",
+      "S001227",
+      "S001232",
+      "T000278"
+    ],
+    "Not Voting": [
+      "C001075"
+    ]
+  },
+  "tieBreaker": null,
+  "sources": [
+    {
+      "url": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1192/vote_119_2_00014.xml",
+      "retrieved": "2026-12-12T02:11:12.161Z",
+      "sha256": "7d0be9001f5401bd65c28a2be42861019db2df0bb3c74dc7a08bd48bb85d8966"
+    }
+  ],
+  "revision": 1,
+  "questionText": "On the Amendment S.Amdt. 4272 to H.R. 7148 (No short title on file)",
+  "resultText": "Amendment Rejected (32-67)",
+  "majorityRequired": "1/2",
+  "sourceUpdated": "2026-01-30T16:57:00-05:00"
+}

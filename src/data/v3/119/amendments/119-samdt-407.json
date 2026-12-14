@@ -1,0 +1,77 @@
+{
+  "id": "119-samdt-407",
+  "congress": 119,
+  "type": "samdt",
+  "number": 407,
+  "timeline": [
+    {
+      "actionDate": "2025-02-20",
+      "actor": null,
+      "text": "Roll call votes on amendments in Senate: Amendment SA 407 not agreed to in Senate by Yea-Nay Vote. 49 - 51. Record Vote Number: 72.",
+      "voteIds": [
+        "119-s-1-72"
+      ]
+    },
+    {
+      "actionDate": "2025-02-20",
+      "actor": null,
+      "text": "Senate amendment not agreed to: Amendment SA 407 not agreed to in Senate by Yea-Nay Vote. 49 - 51. Record Vote Number: 72.",
+      "voteIds": [
+        "119-s-1-72"
+      ]
+    },
+    {
+      "actionDate": "2025-02-20",
+      "actor": null,
+      "text": "Senate amendment submitted",
+      "voteIds": []
+    },
+    {
+      "actionDate": "2025-02-20",
+      "actor": null,
+      "text": "Senate amendment proposed (on the floor): Amendment SA 407 proposed by Senator Ossoff.",
+      "voteIds": []
+    },
+    {
+      "actionDate": "2025-02-20",
+      "actor": "Senate",
+      "text": "Amendment SA 407 proposed by Senator Ossoff. (consideration: CR S1106) To establish a deficit-neutral reserve fund relating to protecting access to maternal and pediatric health care through Medicaid.",
+      "voteIds": []
+    },
+    {
+      "actionDate": "2025-02-20",
+      "actor": "Senate",
+      "text": "Amendment SA 407 not agreed to in Senate by Yea-Nay Vote. 49 - 51. Record Vote Number: 72.",
+      "voteIds": [
+        "119-s-1-72"
+      ]
+    }
+  ],
+  "voteIds": [
+    "119-s-1-72"
+  ],
+  "updateDate": "2026-03-12T15:02:43Z",
+  "sources": [
+    {
+      "url": "https://api.congress.gov/v3/amendment/119/samdt/407?format=json",
+      "retrieved": "2026-12-14T03:06:12.072Z",
+      "sha256": "a91be4b110d874a2938c1edc90a093862dd86d45052f1fd5e280839ab084fdcd"
+    },
+    {
+      "url": "https://api.congress.gov/v3/amendment/119/samdt/407/actions?format=json&limit=250&offset=0",
+      "retrieved": "2026-12-14T03:06:11.222Z",
+      "sha256": "bc294e790792833dd9fe222efd20efd13588c528ec71dc270f49603c58b3bc3e"
+    }
+  ],
+  "chamber": "senate",
+  "purpose": "To establish a deficit-neutral reserve fund relating to protecting access to maternal and pediatric health care through Medicaid.",
+  "sponsor": "O000174",
+  "amends": {
+    "type": "bill",
+    "id": "119-sconres-7"
+  },
+  "latestAction": {
+    "actionDate": "2025-02-20",
+    "text": "Amendment SA 407 not agreed to in Senate by Yea-Nay Vote. 49 - 51. Record Vote Number: 72."
+  }
+}

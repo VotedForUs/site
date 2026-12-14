@@ -1,0 +1,77 @@
+{
+  "id": "119-hamdt-243",
+  "congress": 119,
+  "type": "hamdt",
+  "number": 243,
+  "timeline": [
+    {
+      "actionDate": "2026-07-21",
+      "actor": null,
+      "text": "House Amendment Offered",
+      "voteIds": [],
+      "actionTime": "17:29:05"
+    },
+    {
+      "actionDate": "2026-07-21",
+      "actor": null,
+      "text": "Amendment (A002) offered by Ms. Boebert. (consideration: CR H4968-4969, H5009; text: CR H4968)",
+      "voteIds": [],
+      "actionTime": "17:29:05"
+    },
+    {
+      "actionDate": "2026-07-21",
+      "actor": null,
+      "text": "Roll call votes on amendments in House",
+      "voteIds": [
+        "119-h-2-256"
+      ],
+      "actionTime": "21:06:58"
+    },
+    {
+      "actionDate": "2026-07-21",
+      "actor": null,
+      "text": "House amendment not agreed to: On agreeing to the Boebert amendment (A002) Failed by recorded vote: 61 - 360 (Roll no. 256).",
+      "voteIds": [
+        "119-h-2-256"
+      ],
+      "actionTime": "21:06:58"
+    },
+    {
+      "actionDate": "2026-07-21",
+      "actor": null,
+      "text": "On agreeing to the Boebert amendment (A002) Failed by recorded vote: 61 - 360 (Roll no. 256).",
+      "voteIds": [
+        "119-h-2-256"
+      ],
+      "actionTime": "21:06:58"
+    }
+  ],
+  "voteIds": [
+    "119-h-2-256"
+  ],
+  "updateDate": "2026-07-23T16:26:06Z",
+  "sources": [
+    {
+      "url": "https://api.congress.gov/v3/amendment/119/hamdt/243?format=json",
+      "retrieved": "2026-12-14T02:25:20.061Z",
+      "sha256": "1fda1f007c44aacfa3fb3012639f4c205da6db0ce0a49c1913d7563034451b67"
+    },
+    {
+      "url": "https://api.congress.gov/v3/amendment/119/hamdt/243/actions?format=json&limit=250&offset=0",
+      "retrieved": "2026-12-14T02:25:19.317Z",
+      "sha256": "35d58bd45692a43fdfc6c021783222e123c648d76e6425eadeef3e8d219be43a"
+    }
+  ],
+  "chamber": "house",
+  "purpose": "Amendment sought to strike section 521 and replace it with a prohibition on foreign nationals attending the United States Military Academies.",
+  "description": "An amendment numbered 2 printed in Part A of House Report 119-755 to strike section 521 and replaces it with a prohibition on foreign nationals attending the United States Military Academies.",
+  "sponsor": "B000825",
+  "amends": {
+    "type": "bill",
+    "id": "119-hr-8800"
+  },
+  "latestAction": {
+    "actionDate": "2026-07-21",
+    "text": "On agreeing to the Boebert amendment (A002) Failed by recorded vote: 61 - 360 (Roll no. 256)."
+  }
+}

@@ -1,0 +1,77 @@
+{
+  "id": "119-samdt-1466",
+  "congress": 119,
+  "type": "samdt",
+  "number": 1466,
+  "timeline": [
+    {
+      "actionDate": "2025-04-03",
+      "actor": null,
+      "text": "Senate amendment submitted",
+      "voteIds": []
+    },
+    {
+      "actionDate": "2025-04-04",
+      "actor": null,
+      "text": "Roll call votes on amendments in Senate: Amendment SA 1466 not agreed to in Senate by Yea-Nay Vote. 48 - 51. Record Vote Number: 175.",
+      "voteIds": [
+        "119-s-1-175"
+      ]
+    },
+    {
+      "actionDate": "2025-04-04",
+      "actor": null,
+      "text": "Senate amendment not agreed to: Amendment SA 1466 not agreed to in Senate by Yea-Nay Vote. 48 - 51. Record Vote Number: 175.",
+      "voteIds": [
+        "119-s-1-175"
+      ]
+    },
+    {
+      "actionDate": "2025-04-04",
+      "actor": null,
+      "text": "Senate amendment proposed (on the floor): Amendment SA 1466 proposed by Senator Alsobrooks to Amendment SA 1717.",
+      "voteIds": []
+    },
+    {
+      "actionDate": "2025-04-04",
+      "actor": "Senate",
+      "text": "Amendment SA 1466 proposed by Senator Alsobrooks to Amendment SA 1717. (consideration: CR S2346-2347) To establish a deficit-neutral reserve fund relating to prohibiting attacks on Federal employees by protecting legally binding collective bargaining agreements and the right to organize.",
+      "voteIds": []
+    },
+    {
+      "actionDate": "2025-04-04",
+      "actor": "Senate",
+      "text": "Amendment SA 1466 not agreed to in Senate by Yea-Nay Vote. 48 - 51. Record Vote Number: 175.",
+      "voteIds": [
+        "119-s-1-175"
+      ]
+    }
+  ],
+  "voteIds": [
+    "119-s-1-175"
+  ],
+  "updateDate": "2026-03-12T15:04:54Z",
+  "sources": [
+    {
+      "url": "https://api.congress.gov/v3/amendment/119/samdt/1466?format=json",
+      "retrieved": "2026-12-14T03:04:24.132Z",
+      "sha256": "4f37bc7d4315a0d6baee6638ff63805eebe66a6b9e760c4f5cedf2d4e14ed6ea"
+    },
+    {
+      "url": "https://api.congress.gov/v3/amendment/119/samdt/1466/actions?format=json&limit=250&offset=0",
+      "retrieved": "2026-12-14T03:04:23.664Z",
+      "sha256": "f5eb9413df4045cc437af0d8caf6e076fb2e303c6c9362440964f9185bb188b9"
+    }
+  ],
+  "chamber": "senate",
+  "purpose": "To establish a deficit-neutral reserve fund relating to prohibiting attacks on Federal employees by protecting legally binding collective bargaining agreements and the right to organize.",
+  "sponsor": "A000382",
+  "amends": {
+    "type": "amendment",
+    "id": "119-samdt-1717"
+  },
+  "latestAction": {
+    "actionDate": "2025-04-04",
+    "text": "Amendment SA 1466 not agreed to in Senate by Yea-Nay Vote. 48 - 51. Record Vote Number: 175."
+  }
+}

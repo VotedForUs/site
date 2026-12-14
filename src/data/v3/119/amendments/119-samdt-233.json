@@ -1,0 +1,81 @@
+{
+  "id": "119-samdt-233",
+  "congress": 119,
+  "type": "samdt",
+  "number": 233,
+  "timeline": [
+    {
+      "actionDate": "2025-02-20",
+      "actor": null,
+      "text": "Senate amendment submitted",
+      "voteIds": []
+    },
+    {
+      "actionDate": "2025-02-21",
+      "actor": null,
+      "text": "Roll call votes on amendments in Senate: Motion to waive all applicable budgetary discipline with respect to amendment SA 233 rejected in Senate by Yea-Nay Vote. 49 - 51. Record Vote Number: 79.",
+      "voteIds": [
+        "119-s-1-79"
+      ]
+    },
+    {
+      "actionDate": "2025-02-21",
+      "actor": null,
+      "text": "Senate amendment proposed (on the floor): Amendment SA 233 proposed by Senator Van Hollen.",
+      "voteIds": []
+    },
+    {
+      "actionDate": "2025-02-21",
+      "actor": "Senate",
+      "text": "Amendment SA 233 proposed by Senator Van Hollen. (consideration: CR S1110-1111) To create a point of order against legislation that would cut funding from the school lunch or school breakfast programs.",
+      "voteIds": []
+    },
+    {
+      "actionDate": "2025-02-21",
+      "actor": "Senate",
+      "text": "Point of order that the amendment violates section 305(b)(2) of the CBA raised in Senate with respect to amendment SA 233.",
+      "voteIds": []
+    },
+    {
+      "actionDate": "2025-02-21",
+      "actor": "Senate",
+      "text": "Motion to waive all applicable budgetary discipline with respect to amendment SA 233 rejected in Senate by Yea-Nay Vote. 49 - 51. Record Vote Number: 79.",
+      "voteIds": [
+        "119-s-1-79"
+      ]
+    },
+    {
+      "actionDate": "2025-02-21",
+      "actor": "Senate",
+      "text": "Amendment SA 233 ruled out of order by the chair.",
+      "voteIds": []
+    }
+  ],
+  "voteIds": [
+    "119-s-1-79"
+  ],
+  "updateDate": "2025-02-21T06:57:03Z",
+  "sources": [
+    {
+      "url": "https://api.congress.gov/v3/amendment/119/samdt/233?format=json",
+      "retrieved": "2026-12-14T03:04:59.235Z",
+      "sha256": "a13a8002c702a4da10e8e6eb703d02f9eb9cef5cb995de073b0dbfd1c57b9741"
+    },
+    {
+      "url": "https://api.congress.gov/v3/amendment/119/samdt/233/actions?format=json&limit=250&offset=0",
+      "retrieved": "2026-12-14T03:04:58.370Z",
+      "sha256": "d506f50ef863e598aaf91d79756e676d648ceb630a1b0d95b7eeb2085e63fa1f"
+    }
+  ],
+  "chamber": "senate",
+  "purpose": "To create a point of order against legislation that would cut funding from the school lunch or school breakfast programs.",
+  "sponsor": "V000128",
+  "amends": {
+    "type": "bill",
+    "id": "119-sconres-7"
+  },
+  "latestAction": {
+    "actionDate": "2025-02-21",
+    "text": "Amendment SA 233 ruled out of order by the chair."
+  }
+}

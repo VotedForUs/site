@@ -1,0 +1,77 @@
+{
+  "id": "119-samdt-2035",
+  "congress": 119,
+  "type": "samdt",
+  "number": 2035,
+  "timeline": [
+    {
+      "actionDate": "2025-04-04",
+      "actor": null,
+      "text": "Senate amendment agreed to: Amendment SA 2035 agreed to in Senate by Yea-Nay Vote. 51 - 48. Record Vote Number: 170.",
+      "voteIds": [
+        "119-s-1-170"
+      ]
+    },
+    {
+      "actionDate": "2025-04-04",
+      "actor": null,
+      "text": "Senate amendment submitted",
+      "voteIds": []
+    },
+    {
+      "actionDate": "2025-04-04",
+      "actor": null,
+      "text": "Roll call votes on amendments in Senate: Amendment SA 2035 agreed to in Senate by Yea-Nay Vote. 51 - 48. Record Vote Number: 170.",
+      "voteIds": [
+        "119-s-1-170"
+      ]
+    },
+    {
+      "actionDate": "2025-04-04",
+      "actor": null,
+      "text": "Senate amendment proposed (on the floor): Amendment SA 2035 proposed by Senator Sullivan to Amendment SA 1717.",
+      "voteIds": []
+    },
+    {
+      "actionDate": "2025-04-04",
+      "actor": "Senate",
+      "text": "Amendment SA 2035 proposed by Senator Sullivan to Amendment SA 1717. (consideration: CR S2343) To establish a deficit-neutral reserve fund relating to protecting Medicare and Medicaid.",
+      "voteIds": []
+    },
+    {
+      "actionDate": "2025-04-04",
+      "actor": "Senate",
+      "text": "Amendment SA 2035 agreed to in Senate by Yea-Nay Vote. 51 - 48. Record Vote Number: 170.",
+      "voteIds": [
+        "119-s-1-170"
+      ]
+    }
+  ],
+  "voteIds": [
+    "119-s-1-170"
+  ],
+  "updateDate": "2026-03-12T15:05:24Z",
+  "sources": [
+    {
+      "url": "https://api.congress.gov/v3/amendment/119/samdt/2035?format=json",
+      "retrieved": "2026-12-14T03:04:48.964Z",
+      "sha256": "5b59df585ac28728ffd551264dea7bec73010dc281ab41a6f729bb84f5a70d1a"
+    },
+    {
+      "url": "https://api.congress.gov/v3/amendment/119/samdt/2035/actions?format=json&limit=250&offset=0",
+      "retrieved": "2026-12-14T03:04:47.838Z",
+      "sha256": "b7fb086e7e4cb66b983c2843a345bf391a9f060bfa90564ce697a461d8efa0af"
+    }
+  ],
+  "chamber": "senate",
+  "purpose": "To establish a deficit-neutral reserve fund relating to protecting Medicare and Medicaid.",
+  "sponsor": "S001198",
+  "amends": {
+    "type": "amendment",
+    "id": "119-samdt-1717"
+  },
+  "latestAction": {
+    "actionDate": "2025-04-04",
+    "text": "Amendment SA 2035 agreed to in Senate by Yea-Nay Vote. 51 - 48. Record Vote Number: 170."
+  }
+}

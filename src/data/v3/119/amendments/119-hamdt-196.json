@@ -1,0 +1,72 @@
+{
+  "id": "119-hamdt-196",
+  "congress": 119,
+  "type": "hamdt",
+  "number": 196,
+  "timeline": [
+    {
+      "actionDate": "2026-04-30",
+      "actor": null,
+      "text": "House Amendment Offered",
+      "voteIds": [],
+      "actionTime": "01:19:17"
+    },
+    {
+      "actionDate": "2026-04-30",
+      "actor": null,
+      "text": "Amendment (A018) offered by Mrs. Luna. (consideration: CR H3280-3282; text: CR H3280)",
+      "voteIds": [],
+      "actionTime": "01:19:17"
+    },
+    {
+      "actionDate": "2026-04-30",
+      "actor": null,
+      "text": "House amendment agreed to: On agreeing to the Luna amendment (A018) Agreed to by recorded vote: 280 - 142 (Roll no. 148).",
+      "voteIds": [
+        "119-h-2-148"
+      ],
+      "actionTime": "10:45:42"
+    },
+    {
+      "actionDate": "2026-04-30",
+      "actor": null,
+      "text": "Roll call votes on amendments in House",
+      "voteIds": [
+        "119-h-2-148"
+      ],
+      "actionTime": "10:45:42"
+    },
+    {
+      "actionDate": "2026-04-30",
+      "actor": null,
+      "text": "On agreeing to the Luna amendment (A018) Agreed to by recorded vote: 280 - 142 (Roll no. 148). (consideration: CR H3306-3307)",
+      "voteIds": [
+        "119-h-2-148"
+      ],
+      "actionTime": "10:45:42"
+    }
+  ],
+  "voteIds": [
+    "119-h-2-148"
+  ],
+  "updateDate": "2026-07-03T08:09:20Z",
+  "sources": [
+    {
+      "url": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/hr/BILLSTATUS-119hr7567.xml",
+      "retrieved": "2026-12-14T02:24:09.184Z",
+      "sha256": "2f8fca8d51a0cce544b6853e057ba7358a65e776d0bd44674ede74f1a7bb3895"
+    }
+  ],
+  "chamber": "house",
+  "purpose": "Amendment strikes several sections relating to pesticide labeling requirements.",
+  "description": "An amendment numbered 28 printed in Part B of House Report 119-628 to strike section 10205 (relating to uniformity of pesticide labeling), section 10206 (relating to authority of States), and section 10207 (relating to lawful use of authorized pesticides).",
+  "sponsor": "L000596",
+  "amends": {
+    "type": "bill",
+    "id": "119-hr-7567"
+  },
+  "latestAction": {
+    "actionDate": "2026-04-30",
+    "text": "On agreeing to the Luna amendment (A018) Agreed to by recorded vote: 280 - 142 (Roll no. 148). (consideration: CR H3306-3307)"
+  }
+}

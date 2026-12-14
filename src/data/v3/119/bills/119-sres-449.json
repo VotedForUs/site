@@ -1,0 +1,108 @@
+{
+  "id": "119-sres-449",
+  "congress": 119,
+  "type": "sres",
+  "number": 449,
+  "title": "A resolution designating the week beginning on October 12, 2025, as \"National Wildlife Refuge Week\".",
+  "titles": [
+    {
+      "title": "A resolution designating the week beginning on October 12, 2025, as \"National Wildlife Refuge Week\".",
+      "titleType": "Official Title as Introduced",
+      "billTextVersionCode": "IS"
+    },
+    {
+      "title": "A resolution designating the week beginning on October 12, 2025, as \"National Wildlife Refuge Week\".",
+      "titleType": "Display Title"
+    }
+  ],
+  "crsSummaries": [
+    {
+      "actionDate": "2025-10-09",
+      "actionDesc": "Introduced in Senate",
+      "text": "<p>This resolution designates the week beginning on October 12, 2025, as National Wildlife Refuge Week.</p><p>The resolution acknowledges the importance of national wildlife refuges for their recreational opportunities and contribution to local economies.</p><p>Finally, the resolution reaffirms the support of the Senate for wildlife conservation and the National Wildlife Refuge System.</p>",
+      "updateDate": "2026-04-08T20:23:53Z",
+      "versionCode": "00"
+    }
+  ],
+  "relatedBills": [
+    {
+      "id": "119-hres-820",
+      "relationships": [
+        {
+          "identifiedBy": "CRS",
+          "type": "Related bill"
+        }
+      ]
+    }
+  ],
+  "laws": [],
+  "status": "inProgress",
+  "timeline": [
+    {
+      "actionDate": "2025-10-09",
+      "actor": null,
+      "text": "Introduced in Senate",
+      "voteIds": []
+    },
+    {
+      "actionDate": "2025-10-09",
+      "actor": "Senate",
+      "text": "Referred to the Committee on the Judiciary. (text: CR S7098-7099)",
+      "voteIds": []
+    },
+    {
+      "actionDate": "2025-10-15",
+      "actor": "Senate",
+      "text": "Senate Committee on the Judiciary discharged by Unanimous Consent.",
+      "voteIds": []
+    },
+    {
+      "actionDate": "2025-10-15",
+      "actor": "Senate",
+      "text": "Resolution agreed to in Senate without amendment and with a preamble by Unanimous Consent. (consideration: CR S7141)",
+      "voteIds": [
+        "119-s-20251015-sres449-uc"
+      ]
+    }
+  ],
+  "finalVotes": {},
+  "voteIds": [
+    "119-s-20251015-sres449-uc"
+  ],
+  "sources": [
+    {
+      "url": "https://api.congress.gov/v3/bill/119/sres/449?format=json",
+      "retrieved": "2026-12-14T03:07:48.030Z",
+      "sha256": "9b51811bf849c258937c94a5ed758af45a15fca571efc923b2d8195efdfe0602"
+    },
+    {
+      "url": "https://api.congress.gov/v3/bill/119/sres/449/actions?format=json&limit=250&offset=0",
+      "retrieved": "2026-12-14T03:07:47.330Z",
+      "sha256": "95b609a384e8b3193f1ee88e3c2b955e27d78f8eb078c2894bc9da732199e547"
+    },
+    {
+      "url": "https://api.congress.gov/v3/bill/119/sres/449/titles?format=json&limit=250",
+      "retrieved": "2026-12-14T03:07:48.691Z",
+      "sha256": "ee9f1721162e0ea026b21315538470406c44ec66567bb7bdbef277c30376c56c"
+    },
+    {
+      "url": "https://api.congress.gov/v3/bill/119/sres/449/summaries?format=json&limit=250&offset=0",
+      "retrieved": "2026-12-14T03:07:49.441Z",
+      "sha256": "556aa028be9a05b9b9dcbcb6d37c6674da8c6d17485f9a48b0858b2b6315a0e0"
+    },
+    {
+      "url": "https://api.congress.gov/v3/bill/119/sres/449/relatedbills?format=json&limit=250&offset=0",
+      "retrieved": "2026-12-14T03:07:50.185Z",
+      "sha256": "6da5ae4881d1b858c6798b18fd15f31dd47940842bd09d031c051b2cd543252d"
+    }
+  ],
+  "introducedDate": "2025-10-09",
+  "originChamber": "senate",
+  "sponsor": "C001088",
+  "policyArea": "Public Lands and Natural Resources",
+  "latestAction": {
+    "actionDate": "2025-10-15",
+    "text": "Resolution agreed to in Senate without amendment and with a preamble by Unanimous Consent. (consideration: CR S7141)"
+  },
+  "updateDate": "2026-08-10T11:51:27Z"
+}

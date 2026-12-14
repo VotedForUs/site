@@ -1,0 +1,83 @@
+{
+  "id": "119-samdt-2853",
+  "congress": 119,
+  "type": "samdt",
+  "number": 2853,
+  "timeline": [
+    {
+      "actionDate": "2025-07-15",
+      "actor": null,
+      "text": "Senate amendment submitted",
+      "voteIds": []
+    },
+    {
+      "actionDate": "2025-07-15",
+      "actor": null,
+      "text": "Senate amendment proposed (on the floor): Amendment SA 2853 proposed by Senator Thune for Senator Schmitt.",
+      "voteIds": []
+    },
+    {
+      "actionDate": "2025-07-15",
+      "actor": "Senate",
+      "text": "Amendment SA 2853 proposed by Senator Thune for Senator Schmitt. (consideration: CR S4364) In the nature of a substitute.",
+      "voteIds": []
+    },
+    {
+      "actionDate": "2025-07-16",
+      "actor": "Senate",
+      "text": "Considered by Senate. (consideration: CR S4381, S4413)",
+      "voteIds": []
+    },
+    {
+      "actionDate": "2025-07-17",
+      "actor": null,
+      "text": "Roll call votes on amendments in Senate: Amendment SA 2853 agreed to in Senate by Yea-Nay Vote. 52 - 47. Record Vote Number: 410.",
+      "voteIds": [
+        "119-s-1-410"
+      ]
+    },
+    {
+      "actionDate": "2025-07-17",
+      "actor": null,
+      "text": "Senate amendment agreed to: Amendment SA 2853 agreed to in Senate by Yea-Nay Vote. 52 - 47. Record Vote Number: 410.",
+      "voteIds": [
+        "119-s-1-410"
+      ]
+    },
+    {
+      "actionDate": "2025-07-17",
+      "actor": "Senate",
+      "text": "Amendment SA 2853 agreed to in Senate by Yea-Nay Vote. 52 - 47. Record Vote Number: 410.",
+      "voteIds": [
+        "119-s-1-410"
+      ]
+    }
+  ],
+  "voteIds": [
+    "119-s-1-410"
+  ],
+  "updateDate": "2025-07-17T06:17:34Z",
+  "sources": [
+    {
+      "url": "https://api.congress.gov/v3/amendment/119/samdt/2853?format=json",
+      "retrieved": "2026-12-14T03:05:39.138Z",
+      "sha256": "c6aa00c642153022045e565618461095f4fd33789ba4387034c7961a23ad5405"
+    },
+    {
+      "url": "https://api.congress.gov/v3/amendment/119/samdt/2853/actions?format=json&limit=250&offset=0",
+      "retrieved": "2026-12-14T03:05:37.659Z",
+      "sha256": "f0ec21456638e1f5f1071aa1bb9e88579e611885d1cc161ead2228cb0f75ed1a"
+    }
+  ],
+  "chamber": "senate",
+  "purpose": "In the nature of a substitute.",
+  "sponsor": "S001227",
+  "amends": {
+    "type": "bill",
+    "id": "119-hr-4"
+  },
+  "latestAction": {
+    "actionDate": "2025-07-17",
+    "text": "Amendment SA 2853 agreed to in Senate by Yea-Nay Vote. 52 - 47. Record Vote Number: 410."
+  }
+}

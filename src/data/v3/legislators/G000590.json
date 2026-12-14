@@ -1,0 +1,55 @@
+{
+  "bioguide": "G000590",
+  "displayName": "Mark E. Green",
+  "lastName": "Green",
+  "sortName": "green mark e",
+  "knownAs": [],
+  "chamber": "house",
+  "state": "TN",
+  "party": "R",
+  "partyHistory": [
+    {
+      "party": "R",
+      "start": "2019-01-03",
+      "end": "2025-07-21"
+    }
+  ],
+  "current": false,
+  "portrait": {
+    "file": "portraits/G000590.jpg",
+    "sourceUrl": "https://www.congress.gov/img/member/g000590_200.jpg",
+    "attribution": "Image courtesy of the Member"
+  },
+  "sources": [
+    {
+      "url": "https://raw.githubusercontent.com/unitedstates/congress-legislators/main/legislators-historical.yaml",
+      "retrieved": "2026-12-14T02:22:17.006Z",
+      "sha256": "1f0363d15fe61482002cc34bfeec629d5bfda6e1cf51ed911b0dfeeb2e6e7170"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/unitedstates/congress-legislators/main/legislators-current.yaml",
+      "retrieved": "2026-12-14T02:22:16.533Z",
+      "sha256": "1758d2f9070b812a31430b92f5bf7f1f4ee67781a9200a65332af40cfebfc06e"
+    },
+    {
+      "url": "https://api.congress.gov/v3/member/G000590?format=json",
+      "retrieved": "2026-12-13T15:31:36.558Z",
+      "sha256": "ea9666f5137b8166cfee698a76f045491f8a6c2e5c7c8fc336ff01a1ee36e34b"
+    }
+  ],
+  "firstName": "Mark",
+  "district": 7,
+  "officialWebsiteUrl": "https://markgreen.house.gov",
+  "ids": {
+    "fec": "H8TN07076",
+    "govtrack": 412819,
+    "wikipedia": "Mark Green (Tennessee politician)",
+    "wikidata": "Q16224587",
+    "opensecrets": "N00041873",
+    "google_entity_id": "kg:/m/09rx6jq",
+    "votesmart": 139030,
+    "icpsr": 21926,
+    "ballotpedia": "Mark Green (Tennessee)",
+    "pictorial": 13255
+  }
+}

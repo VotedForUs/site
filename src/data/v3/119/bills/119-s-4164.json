@@ -1,0 +1,107 @@
+{
+  "id": "119-s-4164",
+  "congress": 119,
+  "type": "s",
+  "number": 4164,
+  "title": "A bill to make technical corrections to the National Defense Authorization Act for Fiscal Year 2026.",
+  "titles": [
+    {
+      "title": "A bill to make technical corrections to the National Defense Authorization Act for Fiscal Year 2026.",
+      "titleType": "Display Title"
+    },
+    {
+      "title": "A bill to make technical corrections to the National Defense Authorization Act for Fiscal Year 2026.",
+      "titleType": "Official Title as Introduced"
+    }
+  ],
+  "crsSummaries": [],
+  "relatedBills": [
+    {
+      "id": "119-s-4784",
+      "relationships": [
+        {
+          "identifiedBy": "CRS",
+          "type": "Related bill"
+        }
+      ]
+    }
+  ],
+  "laws": [],
+  "status": "inProgress",
+  "timeline": [
+    {
+      "actionDate": "2026-03-23",
+      "actor": null,
+      "text": "Introduced in Senate",
+      "voteIds": []
+    },
+    {
+      "actionDate": "2026-03-23",
+      "actor": "Senate",
+      "text": "Introduced in the Senate, read twice, considered, read the third time, and passed without amendment by Unanimous Consent. (consideration: CR S1560; text: CR S1560)",
+      "voteIds": [
+        "119-s-20260323-s4164-uc"
+      ]
+    },
+    {
+      "actionDate": "2026-03-24",
+      "actor": "Senate",
+      "text": "Message on Senate action sent to the House.",
+      "voteIds": []
+    },
+    {
+      "actionDate": "2026-03-24",
+      "actor": "House",
+      "text": "Received in the House.",
+      "voteIds": [],
+      "actionTime": "14:02:36"
+    },
+    {
+      "actionDate": "2026-03-24",
+      "actor": "House",
+      "text": "Held at the desk.",
+      "voteIds": [],
+      "actionTime": "14:11:58"
+    }
+  ],
+  "finalVotes": {},
+  "voteIds": [
+    "119-s-20260323-s4164-uc"
+  ],
+  "sources": [
+    {
+      "url": "https://api.congress.gov/v3/bill/119/s/4164?format=json",
+      "retrieved": "2026-12-14T02:59:13.993Z",
+      "sha256": "ed2e64d6242bec98816d9c4632cc5f55de518e94e817da9f76cb6735b2780567"
+    },
+    {
+      "url": "https://api.congress.gov/v3/bill/119/s/4164/actions?format=json&limit=250&offset=0",
+      "retrieved": "2026-12-14T02:59:12.988Z",
+      "sha256": "66a1efc189e5031a4438409e6dd66aaf5373eceb6c4b20af8e4b18203f6ba9c4"
+    },
+    {
+      "url": "https://api.congress.gov/v3/bill/119/s/4164/titles?format=json&limit=250",
+      "retrieved": "2026-12-14T02:59:14.642Z",
+      "sha256": "77054490cea4a87984378d404eb716d3ce70ec2b117efaf5823a85c2e2401bc3"
+    },
+    {
+      "url": "https://api.congress.gov/v3/bill/119/s/4164/summaries?format=json&limit=250&offset=0",
+      "retrieved": "2026-12-14T02:59:15.416Z",
+      "sha256": "977bb5559bb04de604e521084fcd4bc1987e7a00abdf2a79f819fa751c6c5b61"
+    },
+    {
+      "url": "https://api.congress.gov/v3/bill/119/s/4164/relatedbills?format=json&limit=250&offset=0",
+      "retrieved": "2026-12-14T02:59:15.988Z",
+      "sha256": "36992a9bad412525f92009107cc55e2add442eee90e4c4f814493e03b6814d40"
+    }
+  ],
+  "introducedDate": "2026-03-23",
+  "originChamber": "senate",
+  "sponsor": "W000437",
+  "policyArea": "Congress",
+  "latestAction": {
+    "actionDate": "2026-03-24",
+    "text": "Held at the desk."
+  },
+  "updateDate": "2026-06-22T21:06:39Z"
+}

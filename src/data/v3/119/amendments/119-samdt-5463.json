@@ -1,0 +1,72 @@
+{
+  "id": "119-samdt-5463",
+  "congress": 119,
+  "type": "samdt",
+  "number": 5463,
+  "timeline": [
+    {
+      "actionDate": "2026-06-03",
+      "actor": null,
+      "text": "Senate amendment submitted",
+      "voteIds": []
+    },
+    {
+      "actionDate": "2026-06-05",
+      "actor": null,
+      "text": "Roll call votes on amendments in Senate: Amendment SA 5463 not agreed to in Senate by Yea-Nay Vote. 45 - 53. Record Vote Number: 160.",
+      "voteIds": [
+        "119-s-2-160"
+      ]
+    },
+    {
+      "actionDate": "2026-06-05",
+      "actor": null,
+      "text": "Senate amendment not agreed to: Amendment SA 5463 not agreed to in Senate by Yea-Nay Vote. 45 - 53. Record Vote Number: 160.",
+      "voteIds": [
+        "119-s-2-160"
+      ]
+    },
+    {
+      "actionDate": "2026-06-05",
+      "actor": null,
+      "text": "Senate amendment proposed (on the floor): Amendment SA 5463 proposed by Senator Cortez Masto to Amendment SA 5453.",
+      "voteIds": []
+    },
+    {
+      "actionDate": "2026-06-05",
+      "actor": "Senate",
+      "text": "Amendment SA 5463 proposed by Senator Cortez Masto to Amendment SA 5453. To appropriate amounts for local law enforcement hiring programs.",
+      "voteIds": []
+    },
+    {
+      "actionDate": "2026-06-05",
+      "actor": "Senate",
+      "text": "Amendment SA 5463 not agreed to in Senate by Yea-Nay Vote. 45 - 53. Record Vote Number: 160.",
+      "voteIds": [
+        "119-s-2-160"
+      ]
+    }
+  ],
+  "voteIds": [
+    "119-s-2-160"
+  ],
+  "updateDate": "2026-08-22T11:08:48Z",
+  "sources": [
+    {
+      "url": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/s/BILLSTATUS-119s2.xml",
+      "retrieved": "2026-12-14T02:24:35.422Z",
+      "sha256": "320224873910017695464be7c47fdc7313467e35b9ccc41d587cdf7222a72750"
+    }
+  ],
+  "chamber": "senate",
+  "purpose": "To appropriate amounts for local law enforcement hiring programs.",
+  "sponsor": "C001113",
+  "amends": {
+    "type": "amendment",
+    "id": "119-samdt-5453"
+  },
+  "latestAction": {
+    "actionDate": "2026-06-05",
+    "text": "Amendment SA 5463 not agreed to in Senate by Yea-Nay Vote. 45 - 53. Record Vote Number: 160."
+  }
+}

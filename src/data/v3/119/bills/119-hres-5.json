@@ -197,29 +197,9 @@
   ],
   "sources": [
     {
-      "url": "https://api.congress.gov/v3/bill/119/hres/5?format=json",
-      "retrieved": "2026-12-12T02:08:42.115Z",
-      "sha256": "f3be71d1a8a495992a3816318984fc3cefefc30d317db5b8d49e365e3c9c6a96"
-    },
-    {
-      "url": "https://api.congress.gov/v3/bill/119/hres/5/actions?format=json&limit=250&offset=0",
-      "retrieved": "2026-12-12T02:08:41.884Z",
-      "sha256": "5e600cc31beb1a0b6e27ff7ec8c8f0e1e3a8412380561c1eecce974980eec7a9"
-    },
-    {
-      "url": "https://api.congress.gov/v3/bill/119/hres/5/titles?format=json&limit=250",
-      "retrieved": "2026-12-12T02:08:43.453Z",
-      "sha256": "2303ec673c3c983f3450196c89e44cc99fec4b853415952f3f3e11f5ff8e5abb"
-    },
-    {
-      "url": "https://api.congress.gov/v3/bill/119/hres/5/summaries?format=json&limit=250&offset=0",
-      "retrieved": "2026-12-12T02:08:44.473Z",
-      "sha256": "68fd2ea79c2e8e33c2091f3034ee4044bda13076924e451aa4d9ee3055c2c7b1"
-    },
-    {
-      "url": "https://api.congress.gov/v3/bill/119/hres/5/relatedbills?format=json&limit=250&offset=0",
-      "retrieved": "2026-12-12T02:08:45.224Z",
-      "sha256": "2117ea673f8710bd1f507f24d0b909557240818ae67694c3fe7aff128998a1c0"
+      "url": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/hres/BILLSTATUS-119hres5.xml",
+      "retrieved": "2026-12-14T02:24:47.586Z",
+      "sha256": "0724b43edff930ec6a5ee9baadd2a2542ad60ad754f20f6c240b8f59e30ce3b1"
     }
   ],
   "introducedDate": "2025-01-03",

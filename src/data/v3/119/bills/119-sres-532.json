@@ -1,0 +1,147 @@
+{
+  "id": "119-sres-532",
+  "congress": 119,
+  "type": "sres",
+  "number": 532,
+  "title": "An executive resolution authorizing the en bloc consideration in Executive Session of certain nominations on the Executive Calendar.",
+  "titles": [
+    {
+      "title": "An executive resolution authorizing the en bloc consideration in Executive Session of certain nominations on the Executive Calendar.",
+      "titleType": "Display Title"
+    },
+    {
+      "title": "An executive resolution authorizing the en bloc consideration in Executive Session of certain nominations on the Executive Calendar.",
+      "titleType": "Official Title as Introduced"
+    }
+  ],
+  "crsSummaries": [],
+  "relatedBills": [
+    {
+      "id": "119-sres-520",
+      "relationships": [
+        {
+          "identifiedBy": "CRS",
+          "type": "Related bill"
+        }
+      ]
+    }
+  ],
+  "laws": [],
+  "status": "inProgress",
+  "timeline": [
+    {
+      "actionDate": "2025-12-04",
+      "actor": null,
+      "text": "Introduced in Senate",
+      "voteIds": []
+    },
+    {
+      "actionDate": "2025-12-04",
+      "actor": "Senate",
+      "text": "Submitted in the Senate Placed on Senate Executive Calendar under Over, Under the Rule.",
+      "voteIds": []
+    },
+    {
+      "actionDate": "2025-12-04",
+      "actor": "Senate",
+      "text": "Placed on Senate Executive Calendar under Over, Under the Rule. Calendar No. 4.",
+      "voteIds": []
+    },
+    {
+      "actionDate": "2025-12-08",
+      "actor": "Senate",
+      "text": "Motion to proceed to consideration of measure agreed to in Senate by Voice Vote.",
+      "voteIds": [
+        "119-s-20251208-sres532-vv"
+      ]
+    },
+    {
+      "actionDate": "2025-12-08",
+      "actor": "Senate",
+      "text": "Measure laid before Senate by motion. (CR S8522)",
+      "voteIds": []
+    },
+    {
+      "actionDate": "2025-12-08",
+      "actor": "Senate",
+      "text": "Cloture motion on the measure presented in Senate. (CR S8522)",
+      "voteIds": []
+    },
+    {
+      "actionDate": "2025-12-10",
+      "actor": "Senate",
+      "text": "By unanimous consent agreement, mandatory quorum required under Rule XXII waived.",
+      "voteIds": []
+    },
+    {
+      "actionDate": "2025-12-10",
+      "actor": "Senate",
+      "text": "Cloture on the measure invoked in Senate by Yea-Nay Vote. 51 - 47. Record Vote Number: 642. (CR S8593-8594)",
+      "voteIds": [
+        "119-s-1-642"
+      ]
+    },
+    {
+      "actionDate": "2025-12-10",
+      "actor": "Senate",
+      "text": "Considered by Senate. (consideration: CR S8593-8594)",
+      "voteIds": []
+    },
+    {
+      "actionDate": "2025-12-11",
+      "actor": "Senate",
+      "text": "Considered by Senate. (consideration: CR S8655)",
+      "voteIds": []
+    },
+    {
+      "actionDate": "2025-12-11",
+      "actor": "Senate",
+      "text": "Resolution agreed to in Senate without amendment by Yea-Nay Vote. 52 - 47. Record Vote Number: 645.",
+      "voteIds": [
+        "119-s-1-645"
+      ]
+    }
+  ],
+  "finalVotes": {},
+  "voteIds": [
+    "119-s-20251208-sres532-vv",
+    "119-s-1-642",
+    "119-s-1-645"
+  ],
+  "sources": [
+    {
+      "url": "https://api.congress.gov/v3/bill/119/sres/532?format=json",
+      "retrieved": "2026-12-14T03:07:58.273Z",
+      "sha256": "7f13934bedfe835a896650a89cba2848b3fa6def0d19a33ebea93fd5386d2c15"
+    },
+    {
+      "url": "https://api.congress.gov/v3/bill/119/sres/532/actions?format=json&limit=250&offset=0",
+      "retrieved": "2026-12-14T03:07:57.522Z",
+      "sha256": "757d85531f21b9ea07cb2c43ee97d93f01e2dc13e5eb32a3062673463df67064"
+    },
+    {
+      "url": "https://api.congress.gov/v3/bill/119/sres/532/titles?format=json&limit=250",
+      "retrieved": "2026-12-14T03:07:59.021Z",
+      "sha256": "b7df358b614aafc603ee782f5305ad9e2c1a1cd9ebc7b988df57f981c00a7fb4"
+    },
+    {
+      "url": "https://api.congress.gov/v3/bill/119/sres/532/summaries?format=json&limit=250&offset=0",
+      "retrieved": "2026-12-14T03:07:59.939Z",
+      "sha256": "c0c9bcfa9dc9e52cfe41cd01a9f3f188aa5003c772af3a9ee835a9b104768ba4"
+    },
+    {
+      "url": "https://api.congress.gov/v3/bill/119/sres/532/relatedbills?format=json&limit=250&offset=0",
+      "retrieved": "2026-12-14T03:08:00.657Z",
+      "sha256": "ea5b7d40d5484e6931dbc2ce052741e609b12a7ac01a4ccd97ad7980241f3753"
+    }
+  ],
+  "introducedDate": "2025-12-04",
+  "originChamber": "senate",
+  "sponsor": "T000250",
+  "policyArea": "Congress",
+  "latestAction": {
+    "actionDate": "2025-12-11",
+    "text": "Resolution agreed to in Senate without amendment by Yea-Nay Vote. 52 - 47. Record Vote Number: 645."
+  },
+  "updateDate": "2025-12-12T23:05:19Z"
+}

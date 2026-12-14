@@ -1,0 +1,72 @@
+{
+  "id": "119-samdt-5506",
+  "congress": 119,
+  "type": "samdt",
+  "number": 5506,
+  "timeline": [
+    {
+      "actionDate": "2026-06-03",
+      "actor": null,
+      "text": "Senate amendment submitted",
+      "voteIds": []
+    },
+    {
+      "actionDate": "2026-06-05",
+      "actor": null,
+      "text": "Roll call votes on amendments in Senate: Amendment SA 5506 not agreed to in Senate by Yea-Nay Vote. 46 - 53. Record Vote Number: 154.",
+      "voteIds": [
+        "119-s-2-154"
+      ]
+    },
+    {
+      "actionDate": "2026-06-05",
+      "actor": null,
+      "text": "Senate amendment not agreed to: Amendment SA 5506 not agreed to in Senate by Yea-Nay Vote. 46 - 53. Record Vote Number: 154.",
+      "voteIds": [
+        "119-s-2-154"
+      ]
+    },
+    {
+      "actionDate": "2026-06-05",
+      "actor": null,
+      "text": "Senate amendment proposed (on the floor): Amendment SA 5506 proposed by Senator Hirono to Amendment SA 5453.",
+      "voteIds": []
+    },
+    {
+      "actionDate": "2026-06-05",
+      "actor": "Senate",
+      "text": "Amendment SA 5506 proposed by Senator Hirono to Amendment SA 5453. To transfer amounts for youth mentoring programs of the Department of Justice.",
+      "voteIds": []
+    },
+    {
+      "actionDate": "2026-06-05",
+      "actor": "Senate",
+      "text": "Amendment SA 5506 not agreed to in Senate by Yea-Nay Vote. 46 - 53. Record Vote Number: 154.",
+      "voteIds": [
+        "119-s-2-154"
+      ]
+    }
+  ],
+  "voteIds": [
+    "119-s-2-154"
+  ],
+  "updateDate": "2026-08-22T11:08:48Z",
+  "sources": [
+    {
+      "url": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/s/BILLSTATUS-119s2.xml",
+      "retrieved": "2026-12-14T02:24:35.422Z",
+      "sha256": "320224873910017695464be7c47fdc7313467e35b9ccc41d587cdf7222a72750"
+    }
+  ],
+  "chamber": "senate",
+  "purpose": "To transfer amounts for youth mentoring programs of the Department of Justice.",
+  "sponsor": "H001042",
+  "amends": {
+    "type": "amendment",
+    "id": "119-samdt-5453"
+  },
+  "latestAction": {
+    "actionDate": "2026-06-05",
+    "text": "Amendment SA 5506 not agreed to in Senate by Yea-Nay Vote. 46 - 53. Record Vote Number: 154."
+  }
+}

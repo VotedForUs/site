@@ -1,0 +1,63 @@
+{
+  "bioguide": "S001193",
+  "displayName": "Eric Swalwell",
+  "lastName": "Swalwell",
+  "sortName": "swalwell eric",
+  "knownAs": [],
+  "chamber": "house",
+  "state": "CA",
+  "party": "D",
+  "partyHistory": [
+    {
+      "party": "D",
+      "start": "2013-01-03",
+      "end": "2015-01-03"
+    },
+    {
+      "party": "D",
+      "start": "2015-01-06",
+      "end": "2026-04-14"
+    }
+  ],
+  "current": false,
+  "portrait": {
+    "file": "portraits/S001193.jpg",
+    "sourceUrl": "https://www.congress.gov/img/member/s001193_200.jpg",
+    "attribution": "Image courtesy of the Member"
+  },
+  "sources": [
+    {
+      "url": "https://raw.githubusercontent.com/unitedstates/congress-legislators/main/legislators-historical.yaml",
+      "retrieved": "2026-12-14T02:22:17.006Z",
+      "sha256": "1f0363d15fe61482002cc34bfeec629d5bfda6e1cf51ed911b0dfeeb2e6e7170"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/unitedstates/congress-legislators/main/legislators-current.yaml",
+      "retrieved": "2026-12-14T02:22:16.533Z",
+      "sha256": "1758d2f9070b812a31430b92f5bf7f1f4ee67781a9200a65332af40cfebfc06e"
+    },
+    {
+      "url": "https://api.congress.gov/v3/member/S001193?format=json",
+      "retrieved": "2026-12-13T15:35:00.283Z",
+      "sha256": "faed30d0a35b4883e3e5fe2deca2e5430c53398e1273e8ff9e1a67c06938938a"
+    }
+  ],
+  "firstName": "Eric",
+  "district": 14,
+  "officialWebsiteUrl": "https://swalwell.house.gov",
+  "ids": {
+    "govtrack": 412514,
+    "thomas": "02104",
+    "cspan": 79729,
+    "opensecrets": "N00033508",
+    "votesmart": 129529,
+    "wikipedia": "Eric Swalwell",
+    "fec": "H2CA15094",
+    "ballotpedia": "Eric Swalwell",
+    "maplight": 1738,
+    "icpsr": 21306,
+    "wikidata": "Q3466996",
+    "google_entity_id": "kg:/m/0ncq55g",
+    "pictorial": 12928
+  }
+}

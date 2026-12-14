@@ -1,0 +1,63 @@
+{
+  "bioguide": "S001217",
+  "displayName": "Rick Scott",
+  "lastName": "Scott",
+  "sortName": "scott rick",
+  "knownAs": [],
+  "chamber": "senate",
+  "state": "FL",
+  "party": "R",
+  "partyHistory": [
+    {
+      "party": "R",
+      "start": "2019-01-08"
+    }
+  ],
+  "current": true,
+  "portrait": {
+    "file": "portraits/S001217.jpg",
+    "sourceUrl": "https://www.congress.gov/img/member/s001217_200.jpg"
+  },
+  "sources": [
+    {
+      "url": "https://raw.githubusercontent.com/unitedstates/congress-legislators/main/legislators-historical.yaml",
+      "retrieved": "2026-12-14T02:22:17.006Z",
+      "sha256": "1f0363d15fe61482002cc34bfeec629d5bfda6e1cf51ed911b0dfeeb2e6e7170"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/unitedstates/congress-legislators/main/legislators-current.yaml",
+      "retrieved": "2026-12-14T02:22:16.533Z",
+      "sha256": "1758d2f9070b812a31430b92f5bf7f1f4ee67781a9200a65332af40cfebfc06e"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/unitedstates/congress-legislators/main/legislators-social-media.yaml",
+      "retrieved": "2026-12-14T02:22:16.496Z",
+      "sha256": "b469a0f3641099f473f08c2c505aa2dc7307fa16064924893c56cc10c4829bb6"
+    },
+    {
+      "url": "https://api.congress.gov/v3/member/S001217?format=json",
+      "retrieved": "2026-12-13T15:35:13.782Z",
+      "sha256": "e1492ba8ee3fc907fdf6c606b72d5a10ed527b9ea05fa1983047293efa144189"
+    }
+  ],
+  "firstName": "Rick",
+  "lis": "S404",
+  "officialWebsiteUrl": "https://www.rickscott.senate.gov/",
+  "ids": {
+    "fec": "S8FL00273",
+    "govtrack": 412838,
+    "opensecrets": "N00043290",
+    "wikipedia": "Rick Scott",
+    "wikidata": "Q439729",
+    "ballotpedia": "Rick Scott",
+    "google_entity_id": "kg:/m/0btx2g",
+    "votesmart": 124204,
+    "icpsr": 41903,
+    "pictorial": 13391
+  },
+  "social": {
+    "twitter": "SenRickScott",
+    "facebook": "RickScottSenOffice",
+    "instagram": "flsenrickscott"
+  }
+}

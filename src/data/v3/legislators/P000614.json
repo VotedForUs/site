@@ -1,0 +1,62 @@
+{
+  "bioguide": "P000614",
+  "displayName": "Chris Pappas",
+  "lastName": "Pappas",
+  "sortName": "pappas chris",
+  "knownAs": [],
+  "chamber": "house",
+  "state": "NH",
+  "party": "D",
+  "partyHistory": [
+    {
+      "party": "D",
+      "start": "2019-01-03"
+    }
+  ],
+  "current": true,
+  "portrait": {
+    "file": "portraits/P000614.jpg",
+    "sourceUrl": "https://www.congress.gov/img/member/p000614_200.jpg",
+    "attribution": "Image courtesy of the Member"
+  },
+  "sources": [
+    {
+      "url": "https://raw.githubusercontent.com/unitedstates/congress-legislators/main/legislators-historical.yaml",
+      "retrieved": "2026-12-14T02:22:17.006Z",
+      "sha256": "1f0363d15fe61482002cc34bfeec629d5bfda6e1cf51ed911b0dfeeb2e6e7170"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/unitedstates/congress-legislators/main/legislators-current.yaml",
+      "retrieved": "2026-12-14T02:22:16.533Z",
+      "sha256": "1758d2f9070b812a31430b92f5bf7f1f4ee67781a9200a65332af40cfebfc06e"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/unitedstates/congress-legislators/main/legislators-social-media.yaml",
+      "retrieved": "2026-12-14T02:22:16.496Z",
+      "sha256": "b469a0f3641099f473f08c2c505aa2dc7307fa16064924893c56cc10c4829bb6"
+    },
+    {
+      "url": "https://api.congress.gov/v3/member/P000614?format=json",
+      "retrieved": "2026-12-13T15:34:20.495Z",
+      "sha256": "37984e98a3244e435ffd250ee7034959ba16fb05756be7d93811a4bb9bd086f2"
+    }
+  ],
+  "firstName": "Chris",
+  "district": 1,
+  "officialWebsiteUrl": "https://pappas.house.gov",
+  "ids": {
+    "fec": "H8NH01210,S6NH00141",
+    "govtrack": 412795,
+    "wikipedia": "Chris Pappas (American politician)",
+    "wikidata": "Q5107684",
+    "opensecrets": "N00042161",
+    "google_entity_id": "kg:/m/0nd3t8z",
+    "icpsr": 21951,
+    "votesmart": 42635,
+    "ballotpedia": "Chris Pappas",
+    "pictorial": 13148
+  },
+  "social": {
+    "twitter": "RepChrisPappas"
+  }
+}

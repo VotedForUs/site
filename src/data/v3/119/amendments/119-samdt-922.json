@@ -1,0 +1,77 @@
+{
+  "id": "119-samdt-922",
+  "congress": 119,
+  "type": "samdt",
+  "number": 922,
+  "timeline": [
+    {
+      "actionDate": "2025-02-20",
+      "actor": null,
+      "text": "Senate amendment submitted",
+      "voteIds": []
+    },
+    {
+      "actionDate": "2025-02-21",
+      "actor": null,
+      "text": "Roll call votes on amendments in Senate: Amendment SA 922 agreed to in Senate by Yea-Nay Vote. 53 - 47. Record Vote Number: 85.",
+      "voteIds": [
+        "119-s-1-85"
+      ]
+    },
+    {
+      "actionDate": "2025-02-21",
+      "actor": null,
+      "text": "Senate amendment agreed to: Amendment SA 922 agreed to in Senate by Yea-Nay Vote. 53 - 47. Record Vote Number: 85.",
+      "voteIds": [
+        "119-s-1-85"
+      ]
+    },
+    {
+      "actionDate": "2025-02-21",
+      "actor": null,
+      "text": "Senate amendment proposed (on the floor): Amendment SA 922 proposed by Senator Lee.",
+      "voteIds": []
+    },
+    {
+      "actionDate": "2025-02-21",
+      "actor": "Senate",
+      "text": "Amendment SA 922 proposed by Senator Lee. (consideration: CR S1117) To establish a deficit-neutral reserve fund relating to Congress continuing its work to rein in the administrative state by supporting legislation that prevents Federal agencies from finalizing major rules without congressional approval, strengthens the Article 1 law-making powers of Congress, cuts spending resulting from costly regulations, reduces inflation, and unleashes economic growth.",
+      "voteIds": []
+    },
+    {
+      "actionDate": "2025-02-21",
+      "actor": "Senate",
+      "text": "Amendment SA 922 agreed to in Senate by Yea-Nay Vote. 53 - 47. Record Vote Number: 85.",
+      "voteIds": [
+        "119-s-1-85"
+      ]
+    }
+  ],
+  "voteIds": [
+    "119-s-1-85"
+  ],
+  "updateDate": "2025-02-21T09:21:23Z",
+  "sources": [
+    {
+      "url": "https://api.congress.gov/v3/amendment/119/samdt/922?format=json",
+      "retrieved": "2026-12-14T03:06:30.010Z",
+      "sha256": "74f18280723212a19bda0306198c3cdfc859bafbe605ee26caf0e91b471b0b62"
+    },
+    {
+      "url": "https://api.congress.gov/v3/amendment/119/samdt/922/actions?format=json&limit=250&offset=0",
+      "retrieved": "2026-12-14T03:06:29.264Z",
+      "sha256": "17ad8e9cdbf34ecdc8c516a3d3beda20b0e135e4e9f9ad9fdbd385ff265c08f2"
+    }
+  ],
+  "chamber": "senate",
+  "purpose": "To establish a deficit-neutral reserve fund relating to Congress continuing its work to rein in the administrative state by supporting legislation that prevents Federal agencies from finalizing major rules without congressional approval, strengthens the Article 1 law-making powers of Congress, cuts spending resulting from costly regulations, reduces inflation, and unleashes economic growth.",
+  "sponsor": "L000577",
+  "amends": {
+    "type": "bill",
+    "id": "119-sconres-7"
+  },
+  "latestAction": {
+    "actionDate": "2025-02-21",
+    "text": "Amendment SA 922 agreed to in Senate by Yea-Nay Vote. 53 - 47. Record Vote Number: 85."
+  }
+}

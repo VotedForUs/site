@@ -1,0 +1,26 @@
+{
+  "id": "119-h-20250103-sconres1-uc",
+  "congress": 119,
+  "chamber": "house",
+  "kind": "unanimous-consent",
+  "date": "2025-01-03",
+  "actionText": "On agreeing to the resolution Agreed to without objection.",
+  "outcome": "passed",
+  "memberStatus": "noRecordedObjection",
+  "subjects": [
+    {
+      "type": "bill",
+      "id": "119-sconres-1"
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://api.congress.gov/v3/bill/119/sconres/1/actions?format=json&limit=250&offset=0",
+      "retrieved": "2026-12-14T03:06:36.855Z",
+      "sha256": "ad9508654f8d22ae64fd879479ed2ad30a0ba6bb10e9cf55427509ff08a2f028"
+    }
+  ],
+  "revision": 1,
+  "time": "18:21:21",
+  "actionCode": "H37100"
+}

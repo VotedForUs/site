@@ -1,0 +1,77 @@
+{
+  "id": "119-samdt-2126",
+  "congress": 119,
+  "type": "samdt",
+  "number": 2126,
+  "timeline": [
+    {
+      "actionDate": "2025-04-04",
+      "actor": null,
+      "text": "Senate amendment submitted",
+      "voteIds": []
+    },
+    {
+      "actionDate": "2025-04-05",
+      "actor": null,
+      "text": "Roll call votes on amendments in Senate: Amendment SA 2126 not agreed to in Senate by Yea-Nay Vote. 47 - 52. Record Vote Number: 184.",
+      "voteIds": [
+        "119-s-1-184"
+      ]
+    },
+    {
+      "actionDate": "2025-04-05",
+      "actor": null,
+      "text": "Senate amendment not agreed to: Amendment SA 2126 not agreed to in Senate by Yea-Nay Vote. 47 - 52. Record Vote Number: 184.",
+      "voteIds": [
+        "119-s-1-184"
+      ]
+    },
+    {
+      "actionDate": "2025-04-05",
+      "actor": null,
+      "text": "Senate amendment proposed (on the floor): Amendment SA 2126 proposed by Senator Sanders to Amendment SA 1717.",
+      "voteIds": []
+    },
+    {
+      "actionDate": "2025-04-05",
+      "actor": "Senate",
+      "text": "Amendment SA 2126 proposed by Senator Sanders to Amendment SA 1717. (consideration: CR S2354-2355) To make sure the Senate can increase the Federal minimum wage to $17 an hour by a simple majority vote.",
+      "voteIds": []
+    },
+    {
+      "actionDate": "2025-04-05",
+      "actor": "Senate",
+      "text": "Amendment SA 2126 not agreed to in Senate by Yea-Nay Vote. 47 - 52. Record Vote Number: 184.",
+      "voteIds": [
+        "119-s-1-184"
+      ]
+    }
+  ],
+  "voteIds": [
+    "119-s-1-184"
+  ],
+  "updateDate": "2025-04-05T05:01:15Z",
+  "sources": [
+    {
+      "url": "https://api.congress.gov/v3/amendment/119/samdt/2126?format=json",
+      "retrieved": "2026-12-14T03:04:51.609Z",
+      "sha256": "3796930e1c9a4fb89d462ae8333a54cdd5dbd5b0b549b43857905bf52e5cec5a"
+    },
+    {
+      "url": "https://api.congress.gov/v3/amendment/119/samdt/2126/actions?format=json&limit=250&offset=0",
+      "retrieved": "2026-12-14T03:04:50.875Z",
+      "sha256": "f57e08c9ff69dcb7d2aaa0a04dd73370d1a615bbbe44d94dddfa752527c75ed5"
+    }
+  ],
+  "chamber": "senate",
+  "purpose": "To make sure the Senate can increase the Federal minimum wage to $17 an hour by a simple majority vote.",
+  "sponsor": "S000033",
+  "amends": {
+    "type": "amendment",
+    "id": "119-samdt-1717"
+  },
+  "latestAction": {
+    "actionDate": "2025-04-05",
+    "text": "Amendment SA 2126 not agreed to in Senate by Yea-Nay Vote. 47 - 52. Record Vote Number: 184."
+  }
+}

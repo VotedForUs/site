@@ -1,0 +1,147 @@
+{
+  "id": "119-sjres-88",
+  "congress": 119,
+  "type": "sjres",
+  "number": 88,
+  "title": "A joint resolution terminating the national emergency declared to impose global tariffs.",
+  "titles": [
+    {
+      "title": "A joint resolution terminating the national emergency declared to impose global tariffs.",
+      "titleType": "Official Title as Introduced",
+      "billTextVersionCode": "IS"
+    },
+    {
+      "title": "A joint resolution terminating the national emergency declared to impose global tariffs.",
+      "titleType": "Display Title"
+    }
+  ],
+  "crsSummaries": [
+    {
+      "actionDate": "2025-10-30",
+      "actionDesc": "Passed Senate",
+      "text": "<p>This joint resolution terminates the national emergency declared by President Donald J. Trump on April 2, 2025, which imposed a 10% tariff on most imports to the United States and additional duties on specified trading partners.</p>",
+      "updateDate": "2025-11-18T15:13:37Z",
+      "versionCode": "55"
+    }
+  ],
+  "relatedBills": [
+    {
+      "id": "119-hjres-150",
+      "relationships": [
+        {
+          "identifiedBy": "CRS",
+          "type": "Identical bill"
+        }
+      ]
+    },
+    {
+      "id": "119-sjres-49",
+      "relationships": [
+        {
+          "identifiedBy": "House",
+          "type": "Related bill"
+        },
+        {
+          "identifiedBy": "CRS",
+          "type": "Identical bill"
+        }
+      ]
+    }
+  ],
+  "laws": [],
+  "status": "inProgress",
+  "timeline": [
+    {
+      "actionDate": "2025-10-07",
+      "actor": null,
+      "text": "Introduced in Senate",
+      "voteIds": []
+    },
+    {
+      "actionDate": "2025-10-07",
+      "actor": "Senate",
+      "text": "Read twice and referred to the Committee on Finance.",
+      "voteIds": []
+    },
+    {
+      "actionDate": "2025-10-30",
+      "actor": "Senate",
+      "text": "Senate Committee on Finance discharged by Unanimous Consent.",
+      "voteIds": []
+    },
+    {
+      "actionDate": "2025-10-30",
+      "actor": "Senate",
+      "text": "Measure laid before Senate by unanimous consent. (consideration: CR S7842-7843)",
+      "voteIds": []
+    },
+    {
+      "actionDate": "2025-10-30",
+      "actor": "Senate",
+      "text": "Passed Senate without amendment by Yea-Nay Vote. 51 - 47. Record Vote Number: 600. (text: CR S7843)",
+      "voteIds": [
+        "119-s-1-600"
+      ]
+    },
+    {
+      "actionDate": "2025-10-30",
+      "actor": "Senate",
+      "text": "Message on Senate action sent to the House.",
+      "voteIds": []
+    },
+    {
+      "actionDate": "2025-10-31",
+      "actor": "House",
+      "text": "Received in the House.",
+      "voteIds": [],
+      "actionTime": "13:04:28"
+    },
+    {
+      "actionDate": "2025-10-31",
+      "actor": "House",
+      "text": "Held at the desk.",
+      "voteIds": [],
+      "actionTime": "13:15:26"
+    }
+  ],
+  "finalVotes": {},
+  "voteIds": [
+    "119-s-1-600"
+  ],
+  "sources": [
+    {
+      "url": "https://api.congress.gov/v3/bill/119/sjres/88?format=json",
+      "retrieved": "2026-12-14T03:07:29.279Z",
+      "sha256": "a13297527ac39fa31ee6b83dd2bde231dddc5169ecb502eea165c532d8f59392"
+    },
+    {
+      "url": "https://api.congress.gov/v3/bill/119/sjres/88/actions?format=json&limit=250&offset=0",
+      "retrieved": "2026-12-14T03:07:28.674Z",
+      "sha256": "59f8804e3d41a0072540b19e2e437a9b103478908668c7d96a83c78c6db6138c"
+    },
+    {
+      "url": "https://api.congress.gov/v3/bill/119/sjres/88/titles?format=json&limit=250",
+      "retrieved": "2026-12-14T03:07:30.416Z",
+      "sha256": "172ba8f1c9fdc8bbf731a8513f2e008cdfac147d86a8b3cae159b1b63a94e30f"
+    },
+    {
+      "url": "https://api.congress.gov/v3/bill/119/sjres/88/summaries?format=json&limit=250&offset=0",
+      "retrieved": "2026-12-14T03:07:30.627Z",
+      "sha256": "f29f7657df2168350798f183a523ea7fe86698ef254e4f0b9df4285fc8ebb6c0"
+    },
+    {
+      "url": "https://api.congress.gov/v3/bill/119/sjres/88/relatedbills?format=json&limit=250&offset=0",
+      "retrieved": "2026-12-14T03:07:31.411Z",
+      "sha256": "ffbb6f19ac46b33857eb4d4bccaf43b512fb4c85a2ce16c45b1e085427e9e43a"
+    }
+  ],
+  "introducedDate": "2025-10-07",
+  "originChamber": "senate",
+  "sponsor": "W000779",
+  "policyArea": "Foreign Trade and International Finance",
+  "latestAction": {
+    "actionDate": "2025-10-31",
+    "text": "Held at the desk."
+  },
+  "updateDate": "2026-02-27T09:06:47Z"
+}

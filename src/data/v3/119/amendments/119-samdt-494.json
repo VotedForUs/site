@@ -1,0 +1,81 @@
+{
+  "id": "119-samdt-494",
+  "congress": 119,
+  "type": "samdt",
+  "number": 494,
+  "timeline": [
+    {
+      "actionDate": "2025-02-20",
+      "actor": null,
+      "text": "Roll call votes on amendments in Senate: Motion to waive all applicable budgetary discipline with respect to amendment SA 494 rejected in Senate by Yea-Nay Vote. 48 - 52. Record Vote Number: 63.",
+      "voteIds": [
+        "119-s-1-63"
+      ]
+    },
+    {
+      "actionDate": "2025-02-20",
+      "actor": null,
+      "text": "Senate amendment submitted",
+      "voteIds": []
+    },
+    {
+      "actionDate": "2025-02-20",
+      "actor": null,
+      "text": "Senate amendment proposed (on the floor): Amendment SA 494 proposed by Senator Klobuchar.",
+      "voteIds": []
+    },
+    {
+      "actionDate": "2025-02-20",
+      "actor": "Senate",
+      "text": "Amendment SA 494 proposed by Senator Klobuchar. (consideration: CR S1100) To stop tax cuts for the ultra-rich while families struggle to put food on the table.",
+      "voteIds": []
+    },
+    {
+      "actionDate": "2025-02-20",
+      "actor": "Senate",
+      "text": "Point of order that the amendment violates section 305(b)(2) of the CBA raised in Senate with respect to amendment SA 494.",
+      "voteIds": []
+    },
+    {
+      "actionDate": "2025-02-20",
+      "actor": "Senate",
+      "text": "Motion to waive all applicable budgetary discipline with respect to amendment SA 494 rejected in Senate by Yea-Nay Vote. 48 - 52. Record Vote Number: 63.",
+      "voteIds": [
+        "119-s-1-63"
+      ]
+    },
+    {
+      "actionDate": "2025-02-20",
+      "actor": "Senate",
+      "text": "Amendment SA 494 ruled out of order by the chair.",
+      "voteIds": []
+    }
+  ],
+  "voteIds": [
+    "119-s-1-63"
+  ],
+  "updateDate": "2026-03-12T15:02:50Z",
+  "sources": [
+    {
+      "url": "https://api.congress.gov/v3/amendment/119/samdt/494?format=json",
+      "retrieved": "2026-12-14T03:06:18.000Z",
+      "sha256": "b0fabec036cf036a6ef6743bd533f829b2e8e1276c7397ba2ac0f2befea71a72"
+    },
+    {
+      "url": "https://api.congress.gov/v3/amendment/119/samdt/494/actions?format=json&limit=250&offset=0",
+      "retrieved": "2026-12-14T03:06:17.216Z",
+      "sha256": "ae764e37ecae5ccccc45f59a3cf2e80cb054859a4ed6c7131706fbb97e1947de"
+    }
+  ],
+  "chamber": "senate",
+  "purpose": "To stop tax cuts for the ultra-rich while families struggle to put food on the table.",
+  "sponsor": "K000367",
+  "amends": {
+    "type": "bill",
+    "id": "119-sconres-7"
+  },
+  "latestAction": {
+    "actionDate": "2025-02-20",
+    "text": "Amendment SA 494 ruled out of order by the chair."
+  }
+}

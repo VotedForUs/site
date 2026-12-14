@@ -1,0 +1,50 @@
+{
+  "bioguide": "A000383",
+  "displayName": "Alan Armstrong",
+  "lastName": "Armstrong",
+  "sortName": "armstrong alan",
+  "knownAs": [],
+  "chamber": "senate",
+  "state": "OK",
+  "party": "R",
+  "partyHistory": [
+    {
+      "party": "R",
+      "start": "2026-03-24",
+      "end": "2026-11-30"
+    }
+  ],
+  "current": false,
+  "portrait": {
+    "file": "portraits/A000383.jpg",
+    "sourceUrl": "https://www.congress.gov/img/member/6b0efb2d534cdaf097b19d1c_200.jpg",
+    "attribution": "Official U.S. Senate Photo"
+  },
+  "sources": [
+    {
+      "url": "https://raw.githubusercontent.com/unitedstates/congress-legislators/main/legislators-historical.yaml",
+      "retrieved": "2026-12-14T02:22:17.006Z",
+      "sha256": "1f0363d15fe61482002cc34bfeec629d5bfda6e1cf51ed911b0dfeeb2e6e7170"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/unitedstates/congress-legislators/main/legislators-current.yaml",
+      "retrieved": "2026-12-14T02:22:16.533Z",
+      "sha256": "1758d2f9070b812a31430b92f5bf7f1f4ee67781a9200a65332af40cfebfc06e"
+    },
+    {
+      "url": "https://api.congress.gov/v3/member/A000383?format=json",
+      "retrieved": "2026-12-13T15:29:03.871Z",
+      "sha256": "1dae4079e884dfb0c595f663f0d8faed35e7271cfafe1f3396ddd08565758b2d"
+    }
+  ],
+  "firstName": "Alan",
+  "lis": "S440",
+  "officialWebsiteUrl": "https://www.armstrong.senate.gov",
+  "ids": {
+    "govtrack": 457040,
+    "wikipedia": "Alan S. Armstrong",
+    "wikidata": "Q138781196",
+    "ballotpedia": "Alan Armstrong",
+    "votesmart": 237497
+  }
+}
