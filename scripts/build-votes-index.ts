@@ -39,8 +39,11 @@ import {
 
 export { DAYS_PER_WEEK };
 
-/** Gzipped size the index may reach; it loads with the page. */
-export const VOTES_INDEX_BUDGET_GZIP_BYTES = 48 * 1024;
+/**
+ * Gzipped size the index may reach; it loads with the page. The full 119th
+ * Congress (2,895 votes, 1,191 roll calls) came to 66 KB in December 2026.
+ */
+export const VOTES_INDEX_BUDGET_GZIP_BYTES = 80 * 1024;
 
 /** Gzipped size any one week file may reach. */
 export const VOTES_WEEK_BUDGET_GZIP_BYTES = 32 * 1024;

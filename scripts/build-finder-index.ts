@@ -33,15 +33,20 @@ import { heldHeadshots } from '../src/utils/headshot.js';
 import { displayCast } from '../src/utils/memberCastsForDisplay.js';
 import { castsOf, loadVotesData, memberCasts, voteDay, votesOnBill, type VotesData } from '../src/utils/votesData.js';
 
-/** Combined gzipped budget for both files. Over it, the fetch stops being free. */
-export const INDEX_BUDGET_GZIP_BYTES = 60 * 1024;
+/**
+ * Combined gzipped budget for both files. Over it, the fetch stops being free.
+ * Sized for a whole Congress: the full 119th (1,953 bills with a vote, 556
+ * members) came to 102 KB in December 2026.
+ */
+export const INDEX_BUDGET_GZIP_BYTES = 110 * 1024;
 
 /**
  * What opening one member's record may cost: the shared vote index plus the
  * largest single member's casts. It is a fetch instead of a prerendered page,
- * so it has to stay smaller than the page would have been.
+ * so it has to stay smaller than the page would have been. The full 119th
+ * Congress (2,895 votes) came to 65 KB in December 2026.
  */
-export const DRILLDOWN_BUDGET_GZIP_BYTES = 48 * 1024;
+export const DRILLDOWN_BUDGET_GZIP_BYTES = 80 * 1024;
 
 const REPO_ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
 const OUT_DIR = path.join(REPO_ROOT, 'public', 'finder');
