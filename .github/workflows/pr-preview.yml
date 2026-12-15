@@ -100,7 +100,9 @@ jobs:
           npx puppeteer browsers install chrome
           sudo apt-get install -y --no-install-recommends fonts-noto-color-emoji
 
+      # ~2,400 casts draw in a few minutes; a run past this is stalled, and its log says where
       - name: Draw the sample share cards
+        timeout-minutes: 20
         run: npm run social-cards
 
       - name: Build the site
