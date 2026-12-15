@@ -20,7 +20,6 @@
  */
 import * as fs from 'node:fs';
 import * as path from 'node:path';
-import { fileURLToPath } from 'node:url';
 import { RosterIndex } from '@votedforus/votes';
 import type {
   AmendmentFile,
@@ -38,12 +37,18 @@ import {
   voteFileSchema,
 } from '../votes.zod';
 
-const REPO_ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..', '..');
-
-/** Where `vfu votes-sync` writes. `VOTES_DATA_DIR` overrides it (tests, scratch runs). */
+/**
+ * Where `vfu votes-sync` writes: `src/data` under the directory the build,
+ * the scripts and the tests run from (the repo root). `VOTES_DATA_DIR`
+ * overrides it (tests, scratch runs).
+ *
+ * Not worked out from this module's own URL: `astro build` bundles it into a
+ * chunk under `dist/`, where two directories up holds no data, and every
+ * page that reads it was silently left out of the build.
+ */
 export const VOTES_DATA_DIR = process.env.VOTES_DATA_DIR
   ? path.resolve(process.env.VOTES_DATA_DIR)
-  : path.join(REPO_ROOT, 'src', 'data');
+  : path.join(process.cwd(), 'src', 'data');
 
 /** What a voice or unanimous-consent vote records for each voting member seated that day. */
 export const NO_RECORDED_OBJECTION = 'noRecordedObjection';
@@ -109,8 +114,11 @@ function byTime(a: VoteFile, b: VoteFile): number {
  *
  * @param dir - Defaults to {@link VOTES_DATA_DIR}
  * @returns Everything the site shows, with the lookups pages need
+ * @throws When `dir` does not exist
  */
 export function readVotesData(dir = VOTES_DATA_DIR): VotesData {
+  // No data directory is a mistake, never an empty site: a build would leave out every page that reads it
+  if (!fs.existsSync(dir)) throw new Error(`No vote data at ${dir}: run from the repo root, or set VOTES_DATA_DIR`);
   const allVotes = new Map<string, VoteFile>();
   const bills = new Map<string, BillFile>();
   const amendments = new Map<string, AmendmentFile>();

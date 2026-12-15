@@ -16,6 +16,7 @@ import {
   isFinalChamberVote,
   memberCasts,
   readVotesData,
+  VOTES_DATA_DIR,
   votesOnBill,
 } from './votesData.js';
 
@@ -23,6 +24,15 @@ const FIXTURES = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..'
 const data = readVotesData(FIXTURES);
 
 describe('readVotesData', () => {
+  it('throws for a data directory that does not exist, rather than reading an empty site', () => {
+    const missing = path.join(os.tmpdir(), `vfu-no-data-${process.pid}`);
+    assert.throws(() => readVotesData(missing), /No vote data at .*vfu-no-data-/);
+  });
+
+  it('reads src/data under the working directory by default, wherever this module is bundled', () => {
+    assert.equal(VOTES_DATA_DIR, process.env.VOTES_DATA_DIR ? path.resolve(process.env.VOTES_DATA_DIR) : path.join(process.cwd(), 'src', 'data'));
+  });
+
   it('reads and checks every file', () => {
     assert.deepEqual(data.votes.map(v => v.id), ['119-s-20251008-s254-uc', '119-h-2-123', '119-s-2-251'], 'oldest first');
     assert.deepEqual([...data.bills.keys()].sort(), ['119-hres-1175', '119-s-254', '119-sjres-197']);
