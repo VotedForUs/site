@@ -21,9 +21,10 @@ import { loadVotesData, votesOnBill } from '../../utils/votesData.js';
 
 export function getStaticPaths() {
   const data = loadVotesData();
-  return [...builtBillIds(data)]
-    .filter((id) => votesOnBill(data, id).length > 0)
-    .map((billId) => ({ params: { billId } }));
+  const ids = [...builtBillIds(data)].filter((id) => votesOnBill(data, id).length > 0);
+  // No bills means no data reached the build, never a site with no bill pages
+  if (!ids.length) throw new Error('No bill pages to build: the vote data is empty');
+  return ids.map((billId) => ({ params: { billId } }));
 }
 
 const { billId } = Astro.params;

@@ -23,7 +23,10 @@ import { toVoteRollRow } from '../../utils/voteRollRows.js';
 import { loadVotesData, rosterFor } from '../../utils/votesData.js';
 
 export function getStaticPaths() {
-  return builtVotes(loadVotesData()).map((vote) => ({ params: { voteId: vote.id } }));
+  const votes = builtVotes(loadVotesData());
+  // No votes means no data reached the build, never a site with no vote pages
+  if (!votes.length) throw new Error('No vote pages to build: the vote data is empty');
+  return votes.map((vote) => ({ params: { voteId: vote.id } }));
 }
 
 const { voteId } = Astro.params;
