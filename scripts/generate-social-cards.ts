@@ -253,17 +253,20 @@ export async function drawJobs(
     try {
       for (let job = queue.shift(); job; job = queue.shift()) {
         const jobStarted = now();
-        const before = { drawn: report.drawn, failed: report.failed.length };
+        // This job's own counts: other pages draw in between, so the running totals cannot give them
+        const mine = { drawn: 0, failed: 0 };
         const jobTimes: Partial<Record<Phase, number>> = {};
         const add = (phase: Phase, ms: number) => (jobTimes[phase] = (jobTimes[phase] ?? 0) + ms);
         state.job = job.voteId;
         state.member = undefined;
         const fail = (member: string, phase: Phase | 'check', reason: string) => {
+          mine.failed += 1;
           report.failed.push({ label: `${job!.voteId}/${member}`, reason });
           log(`${tag} ✗ ${job!.voteId}/${member} (${phase}): ${reason}`);
         };
         const failJob = (phase: Phase | 'check', reason: string) => {
           for (const member of job!.members) report.failed.push({ label: `${job!.voteId}/${member}`, reason });
+          mine.failed += job!.members.length;
           log(`${tag} ✗ ${job!.voteId}: all ${job!.members.length} casts (${phase}): ${reason}`);
         };
         log(`${tag} ${job.voteId}: ${job.members.length} casts`);
@@ -320,6 +323,7 @@ export async function drawJobs(
               });
               report.bytes += bytes;
               report.drawn += 1;
+              mine.drawn += 1;
             } catch (err) {
               fail(member, phase, reasonOf(err));
             }
@@ -330,8 +334,8 @@ export async function drawJobs(
           .map((p) => `${p} ${secs(jobTimes[p]!)}`)
           .join(', ');
         log(
-          `${tag} ${job.voteId} done in ${secs(now() - jobStarted)}: ${report.drawn - before.drawn} drawn, ` +
-            `${report.failed.length - before.failed} failed${parts ? ` (${parts})` : ''} — ${report.drawn}/${total} overall`,
+          `${tag} ${job.voteId} done in ${secs(now() - jobStarted)}: ${mine.drawn} drawn, ` +
+            `${mine.failed} failed${parts ? ` (${parts})` : ''} — ${report.drawn}/${total} overall`,
         );
         state.job = undefined;
         state.member = undefined;

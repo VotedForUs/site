@@ -366,8 +366,12 @@ describe('drawJobs: what it says while it runs', () => {
       };
     };
     const many: CardJob[] = [1, 2, 3].map((n) => ({ voteId: `119-s-1-${n}`, members: ['A000001', 'B000002'] }));
-    const report = await drawJobs(many, { workers: 3, outDir: outDir(), newSurface, heartbeatMs: 0 });
+    const lines: string[] = [];
+    const report = await drawJobs(many, { workers: 3, outDir: outDir(), newSurface, heartbeatMs: 0, log: (l) => lines.push(l) });
     assert.equal(report.drawn, 6);
+    const done = lines.filter((l) => / done in /.test(l));
+    assert.equal(done.length, 3);
+    assert.ok(done.every((l) => l.includes(': 2 drawn, 0 failed')), `each job counts its own casts, not the pages drawing beside it:\n${done.join('\n')}`);
     assert.equal(maxInFront, 1, 'one page swaps and shoots at a time');
     assert.ok(maxLoading > 1, 'pages still load in parallel');
     assert.equal(fronts.length, 6, 'front before every cast');
