@@ -24,8 +24,7 @@ import {
   waitForServer,
   workerCount,
   type CaptureSurface,
-  type CardJob,
-} from './generate-social-cards.js';
+  type CardJob, SLOW_PHASE_MS } from './generate-social-cards.js';
 import { fileURLToPath } from 'node:url';
 import { stubsFor } from './build-share-stubs.js';
 import { readVotesData } from '../src/utils/votesData.js';
@@ -291,6 +290,87 @@ describe('drawJobs', () => {
     assert.equal(report.drawn, 0);
     assert.equal(log.opened.length, 0);
     assert.equal(log.closed, log.surfaces);
+  });
+});
+
+describe('drawJobs: what it says while it runs', () => {
+  const outDir = () => fs.mkdtempSync(path.join(os.tmpdir(), 'vfu-cards-'));
+  const jobs: CardJob[] = [
+    { voteId: '119-s-1-1', members: ['A000001', 'B000002'] },
+    { voteId: '119-s-1-2', members: ['A000001'] },
+  ];
+
+  it('logs each failure as it happens, with the step and the reason, and sums up each job', async () => {
+    const lines: string[] = [];
+    const { newSurface } = fakeSurface({ missing: new Set(['B000002']) });
+    await drawJobs(jobs, { workers: 1, outDir: outDir(), newSurface, log: (l) => lines.push(l), heartbeatMs: 0 });
+    assert.ok(lines.includes('[page 1] ✗ 119-s-1-1/B000002 (show): no such cast on this vote'), lines.join('\n'));
+    assert.ok(lines.some((l) => /^\[page 1\] 119-s-1-1 done in \d+\.\ds: 1 drawn, 1 failed \(open .*shoot .*\) — 1\/3 overall$/.test(l)), lines.join('\n'));
+    assert.ok(lines.some((l) => l.startsWith('Time per step: open 2× avg')), lines.join('\n'));
+  });
+
+  it('logs a whole job failing with the step it failed at', async () => {
+    const lines: string[] = [];
+    const { newSurface } = fakeSurface({ status: (q) => (q.includes('119-s-1-2') ? 404 : 200) });
+    await drawJobs(jobs, { workers: 1, outDir: outDir(), newSurface, log: (l) => lines.push(l), heartbeatMs: 0 });
+    assert.ok(lines.includes('[page 1] ✗ 119-s-1-2: all 1 casts (open): HTTP 404'), lines.join('\n'));
+  });
+
+  it('says what every page is doing, and for how long, while one is stuck', async () => {
+    const lines: string[] = [];
+    let release!: () => void;
+    const stuck = new Promise<void>((r) => (release = r));
+    const base = fakeSurface();
+    const newSurface = async (): Promise<CaptureSurface> => {
+      const surface = await base.newSurface();
+      return { ...surface, show: async (id) => { await stuck; return surface.show(id); } };
+    };
+    const run = drawJobs(jobs.slice(0, 1), {
+      workers: 1, outDir: outDir(), newSurface, heartbeatMs: 5,
+      log: (l) => { lines.push(l); if (l.startsWith('⏱')) release(); },
+    });
+    await run;
+    const beat = lines.find((l) => l.startsWith('⏱'))!;
+    assert.match(beat, /^⏱ \d+\.\ds: 0\/2 drawn, 0 failed, 0 jobs queued · page 1 show 119-s-1-1\/A000001 for \d+\.\ds$/);
+  });
+
+  it('reports a step slower than SLOW_PHASE_MS the moment it ends', async () => {
+    const lines: string[] = [];
+    let clock = 0;
+    const base = fakeSurface();
+    const newSurface = async (): Promise<CaptureSurface> => {
+      const surface = await base.newSurface();
+      return { ...surface, shoot: async (f) => { clock += SLOW_PHASE_MS + 2_000; return surface.shoot(f); } };
+    };
+    await drawJobs(jobs.slice(1), { workers: 1, outDir: outDir(), newSurface, heartbeatMs: 0, now: () => clock, log: (l) => lines.push(l) });
+    assert.ok(lines.includes('[page 1] slow shoot on 119-s-1-2/A000001: 12.0s'), lines.join('\n'));
+  });
+
+  it('brings a page to the front before each cast, one page at a time, while pages load in parallel', async () => {
+    let inFront = 0;
+    let maxInFront = 0;
+    let loading = 0;
+    let maxLoading = 0;
+    const fronts: string[] = [];
+    const base = fakeSurface();
+    const tick = () => new Promise((r) => setTimeout(r, 2));
+    const newSurface = async (): Promise<CaptureSurface> => {
+      const surface = await base.newSurface();
+      let page = '';
+      return {
+        ...surface,
+        async open(q) { page = q; loading += 1; maxLoading = Math.max(maxLoading, loading); await tick(); loading -= 1; return surface.open(q); },
+        async front() { fronts.push(page); },
+        async show(id) { inFront += 1; maxInFront = Math.max(maxInFront, inFront); await tick(); return surface.show(id); },
+        async shoot(f) { await tick(); inFront -= 1; return surface.shoot(f); },
+      };
+    };
+    const many: CardJob[] = [1, 2, 3].map((n) => ({ voteId: `119-s-1-${n}`, members: ['A000001', 'B000002'] }));
+    const report = await drawJobs(many, { workers: 3, outDir: outDir(), newSurface, heartbeatMs: 0 });
+    assert.equal(report.drawn, 6);
+    assert.equal(maxInFront, 1, 'one page swaps and shoots at a time');
+    assert.ok(maxLoading > 1, 'pages still load in parallel');
+    assert.equal(fronts.length, 6, 'front before every cast');
   });
 });
 

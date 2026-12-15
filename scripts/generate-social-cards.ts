@@ -86,8 +86,24 @@ export interface CaptureSurface {
   show(bioguideId: string): Promise<boolean>;
   /** Save what the page shows. @returns bytes written */
   shoot(file: string): Promise<number>;
+  /**
+   * Make this the page in front. A page behind others may be given no frames,
+   * so a swap or screenshot there can wait forever.
+   */
+  front?(): Promise<void>;
   close(): Promise<void>;
 }
+
+/** Where a page spends its time; each is timed and shown in the heartbeat. */
+export type Phase = 'open' | 'fonts' | 'front' | 'show' | 'shoot';
+
+/** A phase slower than this is logged the moment it ends. */
+export const SLOW_PHASE_MS = 10_000;
+/** How often a running draw says what every page is doing. */
+export const HEARTBEAT_MS = 30_000;
+
+/** Running timings for one phase. */
+type PhaseStats = { count: number; totalMs: number; maxMs: number };
 
 /**
  * Read the command line: bill ids, `voteId/bioguideId` casts, `--default`.
@@ -176,45 +192,151 @@ export async function drawJobs(
     outDir: string;
     newSurface: () => Promise<CaptureSurface>;
     onProgress?: (drawn: number) => void;
+    /** Where the running commentary goes (default: nowhere) */
+    log?: (line: string) => void;
+    /** How often to report what every page is doing; 0 turns it off (default {@link HEARTBEAT_MS}) */
+    heartbeatMs?: number;
+    /** Clock, for tests */
+    now?: () => number;
   },
 ): Promise<DrawReport> {
-  const started = Date.now();
+  const now = options.now ?? Date.now;
+  const log = options.log ?? (() => {});
+  const started = now();
   const report: DrawReport = { drawn: 0, failed: [], bytes: 0, seconds: 0 };
   const queue = [...jobs];
   const madeDirs = new Set<string>();
+  const total = jobs.reduce((n, j) => n + j.members.length, 0);
+  const stats = new Map<Phase, PhaseStats>();
+  const secs = (ms: number) => `${(ms / 1000).toFixed(1)}s`;
 
-  const work = async () => {
+  // What each page is doing right now, for the heartbeat
+  type State = { job?: string; member?: string; phase?: Phase | 'idle' | 'waiting for front'; since: number };
+  const states: State[] = [];
+
+  // One page at a time comes to the front to swap a cast in and screenshot it;
+  // page loads still run in parallel.
+  let frontLock: Promise<void> = Promise.resolve();
+  const inFront = async <T>(fn: () => Promise<T>): Promise<T> => {
+    const before = frontLock;
+    let release!: () => void;
+    frontLock = new Promise((r) => (release = r));
+    await before;
+    try {
+      return await fn();
+    } finally {
+      release();
+    }
+  };
+
+  const work = async (w: number) => {
+    const tag = `[page ${w + 1}]`;
+    const state: State = { phase: 'idle', since: now() };
+    states[w] = state;
+    // Times one step, keeps the heartbeat's view current, and logs a slow one the moment it ends
+    const timed = async <T>(phase: Phase, label: string, fn: () => Promise<T>): Promise<T> => {
+      state.phase = phase;
+      state.since = now();
+      try {
+        return await fn();
+      } finally {
+        const ms = now() - state.since;
+        const st = stats.get(phase) ?? { count: 0, totalMs: 0, maxMs: 0 };
+        st.count += 1;
+        st.totalMs += ms;
+        st.maxMs = Math.max(st.maxMs, ms);
+        stats.set(phase, st);
+        if (ms >= SLOW_PHASE_MS) log(`${tag} slow ${phase} on ${label}: ${secs(ms)}`);
+      }
+    };
     const surface = await options.newSurface();
     try {
       for (let job = queue.shift(); job; job = queue.shift()) {
-        const failJob = (reason: string) => {
-          for (const member of job!.members) report.failed.push({ label: `${job!.voteId}/${member}`, reason });
+        const jobStarted = now();
+        const before = { drawn: report.drawn, failed: report.failed.length };
+        const jobTimes: Partial<Record<Phase, number>> = {};
+        const add = (phase: Phase, ms: number) => (jobTimes[phase] = (jobTimes[phase] ?? 0) + ms);
+        state.job = job.voteId;
+        state.member = undefined;
+        const fail = (member: string, phase: Phase | 'check', reason: string) => {
+          report.failed.push({ label: `${job!.voteId}/${member}`, reason });
+          log(`${tag} ✗ ${job!.voteId}/${member} (${phase}): ${reason}`);
         };
+        const failJob = (phase: Phase | 'check', reason: string) => {
+          for (const member of job!.members) report.failed.push({ label: `${job!.voteId}/${member}`, reason });
+          log(`${tag} ✗ ${job!.voteId}: all ${job!.members.length} casts (${phase}): ${reason}`);
+        };
+        log(`${tag} ${job.voteId}: ${job.members.length} casts`);
+        let ok = false;
+        let at: Phase = 'open';
         try {
-          const status = await surface.open(`voteId=${encodeURIComponent(job.voteId)}`);
-          if (status !== 200) { failJob(`HTTP ${status}`); continue; }
-          const fonts = await surface.fonts();
-          if (!fonts.sans) { failJob('Public Sans did not load'); continue; }
-          if (fonts.failed.length) { failJob(`fonts failed to load: ${fonts.failed.join(', ')}`); continue; }
+          let t = now();
+          const status = await timed('open', job.voteId, () => surface.open(`voteId=${encodeURIComponent(job!.voteId)}`));
+          add('open', now() - t);
+          if (status !== 200) failJob('open', `HTTP ${status}`);
+          else {
+            at = 'fonts';
+            t = now();
+            const fonts = await timed('fonts', job.voteId, () => surface.fonts());
+            add('fonts', now() - t);
+            if (!fonts.sans) failJob('fonts', 'Public Sans did not load');
+            else if (fonts.failed.length) failJob('fonts', `fonts failed to load: ${fonts.failed.join(', ')}`);
+            else ok = true;
+          }
         } catch (err) {
-          failJob(reasonOf(err));
-          continue;
+          failJob(at, reasonOf(err));
         }
-        for (const member of job.members) {
-          try {
-            if (!(await surface.show(member))) throw new Error('no such cast on this vote');
-            const file = path.join(options.outDir, cardImagePath(job.voteId, member));
-            const dir = path.dirname(file);
-            if (!madeDirs.has(dir)) {
-              fs.mkdirSync(dir, { recursive: true });
-              madeDirs.add(dir);
+        if (ok) {
+          for (const member of job.members) {
+            state.member = member;
+            const label = `${job.voteId}/${member}`;
+            let phase: Phase = 'front';
+            try {
+              state.phase = 'waiting for front';
+              state.since = now();
+              const queued = now();
+              const bytes = await inFront(async () => {
+                add('front', now() - queued);
+                if (surface.front) {
+                  const t = now();
+                  await timed('front', label, () => surface.front!());
+                  add('front', now() - t);
+                }
+                phase = 'show';
+                let t = now();
+                if (!(await timed('show', label, () => surface.show(member)))) throw new Error('no such cast on this vote');
+                add('show', now() - t);
+                const file = path.join(options.outDir, cardImagePath(job!.voteId, member));
+                const dir = path.dirname(file);
+                if (!madeDirs.has(dir)) {
+                  fs.mkdirSync(dir, { recursive: true });
+                  madeDirs.add(dir);
+                }
+                phase = 'shoot';
+                t = now();
+                const written = await timed('shoot', label, () => surface.shoot(file));
+                add('shoot', now() - t);
+                return written;
+              });
+              report.bytes += bytes;
+              report.drawn += 1;
+            } catch (err) {
+              fail(member, phase, reasonOf(err));
             }
-            report.bytes += await surface.shoot(file);
-            report.drawn += 1;
-          } catch (err) {
-            report.failed.push({ label: `${job.voteId}/${member}`, reason: reasonOf(err) });
           }
         }
+        const parts = (['open', 'fonts', 'front', 'show', 'shoot'] as const)
+          .filter((p) => jobTimes[p] !== undefined)
+          .map((p) => `${p} ${secs(jobTimes[p]!)}`)
+          .join(', ');
+        log(
+          `${tag} ${job.voteId} done in ${secs(now() - jobStarted)}: ${report.drawn - before.drawn} drawn, ` +
+            `${report.failed.length - before.failed} failed${parts ? ` (${parts})` : ''} — ${report.drawn}/${total} overall`,
+        );
+        state.job = undefined;
+        state.member = undefined;
+        state.phase = 'idle';
+        state.since = now();
         options.onProgress?.(report.drawn);
       }
     } finally {
@@ -222,8 +344,31 @@ export async function drawJobs(
     }
   };
 
-  await Promise.all(Array.from({ length: Math.max(1, Math.min(options.workers, jobs.length)) }, work));
-  report.seconds = (Date.now() - started) / 1000;
+  const heartbeatMs = options.heartbeatMs ?? HEARTBEAT_MS;
+  const heartbeat = heartbeatMs > 0
+    ? setInterval(() => {
+        const t = now();
+        const pages = states
+          .map((st, i) => (st.job ? `page ${i + 1} ${st.phase} ${st.member ? `${st.job}/${st.member}` : st.job} for ${secs(t - st.since)}` : `page ${i + 1} idle`))
+          .join(' · ');
+        log(`⏱ ${secs(t - started)}: ${report.drawn}/${total} drawn, ${report.failed.length} failed, ${queue.length} jobs queued · ${pages}`);
+      }, heartbeatMs)
+    : undefined;
+  try {
+    const count = Math.max(1, Math.min(options.workers, jobs.length));
+    await Promise.all(Array.from({ length: count }, (_, w) => work(w)));
+  } finally {
+    if (heartbeat) clearInterval(heartbeat);
+  }
+  report.seconds = (now() - started) / 1000;
+  if (stats.size) {
+    log(
+      'Time per step: ' +
+        [...stats]
+          .map(([p, st]) => `${p} ${st.count}× avg ${(st.totalMs / st.count).toFixed(0)}ms max ${secs(st.maxMs)}`)
+          .join(' · '),
+    );
+  }
   return report;
 }
 
@@ -273,11 +418,23 @@ export function formatSummary(report: DrawReport, context: { workers: number; to
 }
 
 /** A Puppeteer page, as the drawing loop sees it. */
-export async function puppeteerSurface(browser: Browser, serverUrl: string): Promise<CaptureSurface> {
+export async function puppeteerSurface(browser: Browser, serverUrl: string, log: (line: string) => void = () => {}): Promise<CaptureSurface> {
   const page: Page = await browser.newPage();
   await page.setViewport({ ...CARD, deviceScaleFactor: 1 });
   await page.emulateMediaFeatures([{ name: 'prefers-color-scheme', value: 'light' }]);
+  // What the page itself reports, each distinct message once
+  const seen = new Set<string>();
+  const once = (line: string) => {
+    if (seen.has(line) || seen.size > 50) return;
+    seen.add(line);
+    log(`  [browser] ${line}`);
+  };
+  page.on('console', (m) => { if (m.type() === 'error' || m.type() === 'warn') once(`console ${m.type()}: ${m.text()}`); });
+  page.on('pageerror', (e) => once(`page error: ${e instanceof Error ? e.message : String(e)}`));
+  page.on('requestfailed', (r) => once(`request failed: ${r.url()} — ${r.failure()?.errorText ?? 'unknown'}`));
+  page.on('response', (r) => { if (r.status() >= 400) once(`HTTP ${r.status()}: ${r.url()}`); });
   return {
+    front: async () => { await page.bringToFront(); },
     async open(query) {
       const response = await page.goto(`${serverUrl}/social-card-capture?${query}`, {
         waitUntil: 'networkidle0',
@@ -394,48 +551,64 @@ export function planCasts(
 }
 
 async function main(): Promise<void> {
+  const log = (line: string) => console.log(line);
+  const since = (t: number) => `${((Date.now() - t) / 1000).toFixed(1)}s`;
   const request = parseCardArgs(process.argv.slice(2));
   const outDir = path.join(REPO_ROOT, 'public');
+  let t = Date.now();
   const data = loadVotesData();
+  log(`Vote data loaded in ${since(t)}: ${data.votes.length.toLocaleString('en-US')} votes, ${data.bills.size.toLocaleString('en-US')} bills, ${data.legislators.size} legislators`);
   const casts = planCasts(request, data, SHARE_SAMPLE_BILLS);
   const jobs = toJobs(casts);
   const workers = workerCount(process.env.SOCIAL_CARDS_WORKERS);
+  log(`Node ${process.version}, ${os.availableParallelism()} CPUs, ${workers} pages; ${jobs.length} page loads of up to ${CASTS_PER_JOB} casts; portraits held: ${fs.existsSync(path.join(outDir, 'images', 'legislators')) ? fs.readdirSync(path.join(outDir, 'images', 'legislators')).length : 0}`);
 
   const external = process.env.SOCIAL_CARDS_SERVER?.replace(/\/$/, '');
-  if (!external) console.log('Starting the Astro dev server…');
+  if (!external) log('Starting the Astro dev server…');
+  t = Date.now();
   const server = external ? null : await startDevServer();
   const serverUrl = external ?? server!.url;
+  if (server) log(`Dev server up in ${since(t)}`);
   let report: DrawReport = { drawn: 0, failed: [], bytes: 0, seconds: 0 };
   try {
-    console.log(`Capturing from ${serverUrl}`);
+    log(`Capturing from ${serverUrl}`);
+    t = Date.now();
     if (!(await waitForServer(`${serverUrl}/social-card-capture?default`, SERVER_READY_TIMEOUT_MS))) {
       throw new Error(`${serverUrl}/social-card-capture did not answer — is it an astro dev server?`);
     }
-    const browser = await puppeteer.launch({ args: ['--no-sandbox', '--disable-setuid-sandbox'] });
+    log(`Capture page answered in ${since(t)}`);
+    const browser = await puppeteer.launch({
+      // A page behind the others must still get frames: without these Chrome throttles it
+      args: [
+        '--no-sandbox',
+        '--disable-setuid-sandbox',
+        '--disable-background-timer-throttling',
+        '--disable-backgrounding-occluded-windows',
+        '--disable-renderer-backgrounding',
+      ],
+      // A stalled call fails in a minute, with its reason, instead of three
+      protocolTimeout: 60_000,
+    });
+    log(`Browser: ${await browser.version()}`);
     try {
       if (request.includeDefault) {
-        const surface = await puppeteerSurface(browser, serverUrl);
+        t = Date.now();
+        const surface = await puppeteerSurface(browser, serverUrl, log);
         try {
           await drawDefault(surface, outDir);
-          console.log(`default image → public${DEFAULT_CARD_PATH}`);
+          log(`default image → public${DEFAULT_CARD_PATH} in ${since(t)}`);
         } finally {
           await surface.close();
         }
       }
       if (jobs.length) {
         const votes = new Set(casts.map((c) => c.voteId)).size;
-        console.log(`Drawing ${casts.length.toLocaleString('en-US')} casts on ${votes} votes, ${workers} pages at a time…`);
-        let lastLogged = 0;
+        log(`Drawing ${casts.length.toLocaleString('en-US')} casts on ${votes} votes, ${workers} pages at a time…`);
         report = await drawJobs(jobs, {
           workers,
           outDir,
-          newSurface: () => puppeteerSurface(browser, serverUrl),
-          onProgress: (drawn) => {
-            if (drawn - lastLogged >= 250) {
-              lastLogged = drawn;
-              console.log(`  ${drawn.toLocaleString('en-US')} / ${casts.length.toLocaleString('en-US')}`);
-            }
-          },
+          newSurface: () => puppeteerSurface(browser, serverUrl, log),
+          log,
         });
       }
     } finally {
