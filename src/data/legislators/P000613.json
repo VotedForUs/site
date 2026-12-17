@@ -1,163 +1,66 @@
 {
-  "addressInformation": {
-    "city": "Washington",
-    "district": "DC",
-    "officeAddress": "200 Cannon House Office Building",
-    "phoneNumber": "(202) 225-2861",
-    "zipCode": 20515
-  },
-  "bioguideId": "P000613",
-  "birthYear": "1969",
-  "cosponsoredLegislation": {
-    "count": 2974,
-    "url": "https://api.congress.gov/v3/member/P000613/cosponsored-legislation"
-  },
-  "currentMember": true,
-  "depiction": {
-    "attribution": "Congressional Pictorial Directory",
-    "imageUrl": "/images/legislators/P000613.jpg"
-  },
-  "directOrderName": "Jimmy Panetta",
-  "district": 19,
-  "firstName": "Jimmy",
-  "honorificName": "Mr.",
-  "invertedOrderName": "Panetta, Jimmy",
+  "bioguide": "P000613",
+  "displayName": "Jimmy Panetta",
   "lastName": "Panetta",
-  "officialWebsiteUrl": "https://panetta.house.gov",
+  "sortName": "panetta jimmy",
+  "knownAs": [],
+  "chamber": "house",
+  "state": "CA",
+  "party": "D",
   "partyHistory": [
     {
-      "partyAbbreviation": "D",
-      "partyName": "Democratic",
-      "startYear": 2017
+      "party": "D",
+      "start": "2017-01-03"
     }
   ],
-  "previousNames": [
-    {
-      "directOrderName": "Jimmy Panetta",
-      "endDate": "2024-06-03T03:59:59Z",
-      "firstName": "Jimmy",
-      "honorificName": "Mr.",
-      "invertedOrderName": "Panetta, Jimmy",
-      "lastName": "Panetta",
-      "startDate": "2017-01-03T05:00:00Z"
-    },
-    {
-      "directOrderName": "Jimmy Panetta",
-      "endDate": "2025-01-17T04:59:59Z",
-      "firstName": "Jimmy",
-      "honorificName": "Mr.",
-      "invertedOrderName": "Panetta, Jimmy",
-      "lastName": "Panetta",
-      "startDate": "2024-06-03T04:00:00Z"
-    },
-    {
-      "directOrderName": "Jimmy Panetta",
-      "firstName": "Jimmy",
-      "honorificName": "Mr.",
-      "invertedOrderName": "Panetta, Jimmy",
-      "lastName": "Panetta",
-      "startDate": "2025-01-17T05:00:00Z"
-    }
-  ],
-  "sponsoredLegislation": {
-    "count": 221,
-    "url": "https://api.congress.gov/v3/member/P000613/sponsored-legislation"
+  "current": true,
+  "portrait": {
+    "file": "portraits/P000613.jpg",
+    "sourceUrl": "https://www.congress.gov/img/member/116_rp_ca_20_panetta_jimmy_200.jpg",
+    "attribution": "Congressional Pictorial Directory"
   },
-  "state": "California",
-  "terms": [
+  "sources": [
     {
-      "chamber": "House of Representatives",
-      "congress": 115,
-      "district": 20,
-      "endYear": 2019,
-      "memberType": "Representative",
-      "startYear": 2017,
-      "stateCode": "CA",
-      "stateName": "California"
+      "url": "https://raw.githubusercontent.com/unitedstates/congress-legislators/main/legislators-historical.yaml",
+      "retrieved": "2026-12-14T02:22:17.006Z",
+      "sha256": "1f0363d15fe61482002cc34bfeec629d5bfda6e1cf51ed911b0dfeeb2e6e7170"
     },
     {
-      "chamber": "House of Representatives",
-      "congress": 116,
-      "district": 20,
-      "endYear": 2021,
-      "memberType": "Representative",
-      "startYear": 2019,
-      "stateCode": "CA",
-      "stateName": "California"
+      "url": "https://raw.githubusercontent.com/unitedstates/congress-legislators/main/legislators-current.yaml",
+      "retrieved": "2026-12-14T02:22:16.533Z",
+      "sha256": "1758d2f9070b812a31430b92f5bf7f1f4ee67781a9200a65332af40cfebfc06e"
     },
     {
-      "chamber": "House of Representatives",
-      "congress": 117,
-      "district": 20,
-      "endYear": 2023,
-      "memberType": "Representative",
-      "startYear": 2021,
-      "stateCode": "CA",
-      "stateName": "California"
+      "url": "https://raw.githubusercontent.com/unitedstates/congress-legislators/main/legislators-social-media.yaml",
+      "retrieved": "2026-12-14T02:22:16.496Z",
+      "sha256": "b469a0f3641099f473f08c2c505aa2dc7307fa16064924893c56cc10c4829bb6"
     },
     {
-      "chamber": "House of Representatives",
-      "congress": 118,
-      "district": 19,
-      "endYear": 2025,
-      "memberType": "Representative",
-      "startYear": 2023,
-      "stateCode": "CA",
-      "stateName": "California"
-    },
-    {
-      "chamber": "House of Representatives",
-      "congress": 119,
-      "district": 19,
-      "memberType": "Representative",
-      "startYear": 2025,
-      "stateCode": "CA",
-      "stateName": "California"
+      "url": "https://api.congress.gov/v3/member/P000613?format=json",
+      "retrieved": "2026-12-13T15:34:19.744Z",
+      "sha256": "33e8556feee710639432f8dc6da2c01b72ab2b6442a79d7ee01a2f4c8d2438be"
     }
   ],
-  "updateDate": "2025-09-24T07:40:17Z",
-  "id": {
-    "bioguide": "P000613",
+  "firstName": "Jimmy",
+  "district": 19,
+  "officialWebsiteUrl": "https://panetta.house.gov",
+  "ids": {
     "govtrack": 412685,
     "wikipedia": "Jimmy Panetta",
     "wikidata": "Q27733776",
     "votesmart": 169078,
-    "fec": [
-      "H6CA20152"
-    ],
+    "fec": "H6CA20152",
     "opensecrets": "N00038601",
     "maplight": 2197,
     "google_entity_id": "kg:/m/0pyy9y4",
     "cspan": 104727,
     "icpsr": 21740,
     "ballotpedia": "Jimmy Panetta",
-    "pictorial": 12933,
-    "facebook": "RepJimmyPanetta",
+    "pictorial": 12933
+  },
+  "social": {
     "twitter": "RepJimmyPanetta",
-    "twitter_id": 796736612554117100,
-    "instagram": "repjimmypanetta",
-    "youtube_id": "UCmw-aERG51C96edMDPN7fXQ",
-    "bluesky": "usrepjimmypanetta.bsky.social"
-  },
-  "name": {
-    "first": "Jimmy",
-    "last": "Panetta",
-    "official_full": "Jimmy Panetta"
-  },
-  "bio": {
-    "gender": "M",
-    "birthday": "1969-10-01"
-  },
-  "latest_term": {
-    "type": "rep",
-    "start": "2025-01-03",
-    "end": "2027-01-03",
-    "state": "CA",
-    "district": 19,
-    "party": "Democrat",
-    "url": "https://panetta.house.gov",
-    "address": "200 Cannon House Office Building Washington DC 20515-0519",
-    "office": "200 Cannon House Office Building",
-    "phone": "202-225-2861"
+    "facebook": "RepJimmyPanetta",
+    "instagram": "repjimmypanetta"
   }
 }

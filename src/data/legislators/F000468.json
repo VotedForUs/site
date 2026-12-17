@@ -1,125 +1,51 @@
 {
-  "addressInformation": {
-    "city": "Washington",
-    "district": "DC",
-    "officeAddress": "2004 Rayburn House Office Building",
-    "phoneNumber": "(202) 225-2571",
-    "zipCode": 20515
-  },
-  "bioguideId": "F000468",
-  "birthYear": "1975",
-  "cosponsoredLegislation": {
-    "count": 1177,
-    "url": "https://api.congress.gov/v3/member/F000468/cosponsored-legislation"
-  },
-  "currentMember": true,
-  "depiction": {
-    "attribution": "Image courtesy of the Member",
-    "imageUrl": "/images/legislators/F000468.jpg"
-  },
-  "directOrderName": "Lizzie Fletcher",
-  "district": 7,
-  "firstName": "Lizzie",
-  "honorificName": "Mrs.",
-  "invertedOrderName": "Fletcher, Lizzie",
+  "bioguide": "F000468",
+  "displayName": "Lizzie Fletcher",
   "lastName": "Fletcher",
-  "officialWebsiteUrl": "https://fletcher.house.gov",
+  "sortName": "fletcher lizzie",
+  "knownAs": [],
+  "chamber": "house",
+  "state": "TX",
+  "party": "D",
   "partyHistory": [
     {
-      "partyAbbreviation": "D",
-      "partyName": "Democratic",
-      "startYear": 2019
+      "party": "D",
+      "start": "2019-01-03"
     }
   ],
-  "previousNames": [
-    {
-      "directOrderName": "Lizzie Fletcher",
-      "endDate": "2023-06-01T03:59:59Z",
-      "firstName": "Lizzie",
-      "honorificName": "Mrs.",
-      "invertedOrderName": "Fletcher, Lizzie",
-      "lastName": "Fletcher",
-      "startDate": "2019-01-03T05:00:00Z"
-    },
-    {
-      "directOrderName": "Lizzie Fletcher",
-      "endDate": "2024-06-03T03:59:59Z",
-      "firstName": "Lizzie",
-      "honorificName": "Mrs.",
-      "invertedOrderName": "Fletcher, Lizzie",
-      "lastName": "Fletcher",
-      "startDate": "2023-06-01T04:00:00Z"
-    },
-    {
-      "directOrderName": "Lizzie Fletcher",
-      "endDate": "2025-01-17T04:59:59Z",
-      "firstName": "Lizzie",
-      "honorificName": "Mrs.",
-      "invertedOrderName": "Fletcher, Lizzie",
-      "lastName": "Fletcher",
-      "startDate": "2024-06-03T04:00:00Z"
-    },
-    {
-      "directOrderName": "Lizzie Fletcher",
-      "firstName": "Lizzie",
-      "honorificName": "Mrs.",
-      "invertedOrderName": "Fletcher, Lizzie",
-      "lastName": "Fletcher",
-      "startDate": "2025-01-17T05:00:00Z"
-    }
-  ],
-  "sponsoredLegislation": {
-    "count": 57,
-    "url": "https://api.congress.gov/v3/member/F000468/sponsored-legislation"
+  "current": true,
+  "portrait": {
+    "file": "portraits/F000468.jpg",
+    "sourceUrl": "https://www.congress.gov/img/member/67813f931f9ad6ea6fb1eb6f_200.jpg",
+    "attribution": "Image courtesy of the Member"
   },
-  "state": "Texas",
-  "terms": [
+  "sources": [
     {
-      "chamber": "House of Representatives",
-      "congress": 116,
-      "district": 7,
-      "endYear": 2021,
-      "memberType": "Representative",
-      "startYear": 2019,
-      "stateCode": "TX",
-      "stateName": "Texas"
+      "url": "https://raw.githubusercontent.com/unitedstates/congress-legislators/main/legislators-historical.yaml",
+      "retrieved": "2026-12-14T02:22:17.006Z",
+      "sha256": "1f0363d15fe61482002cc34bfeec629d5bfda6e1cf51ed911b0dfeeb2e6e7170"
     },
     {
-      "chamber": "House of Representatives",
-      "congress": 117,
-      "district": 7,
-      "endYear": 2023,
-      "memberType": "Representative",
-      "startYear": 2021,
-      "stateCode": "TX",
-      "stateName": "Texas"
+      "url": "https://raw.githubusercontent.com/unitedstates/congress-legislators/main/legislators-current.yaml",
+      "retrieved": "2026-12-14T02:22:16.533Z",
+      "sha256": "1758d2f9070b812a31430b92f5bf7f1f4ee67781a9200a65332af40cfebfc06e"
     },
     {
-      "chamber": "House of Representatives",
-      "congress": 118,
-      "district": 7,
-      "endYear": 2025,
-      "memberType": "Representative",
-      "startYear": 2023,
-      "stateCode": "TX",
-      "stateName": "Texas"
+      "url": "https://raw.githubusercontent.com/unitedstates/congress-legislators/main/legislators-social-media.yaml",
+      "retrieved": "2026-12-14T02:22:16.496Z",
+      "sha256": "b469a0f3641099f473f08c2c505aa2dc7307fa16064924893c56cc10c4829bb6"
     },
     {
-      "chamber": "House of Representatives",
-      "congress": 119,
-      "district": 7,
-      "memberType": "Representative",
-      "startYear": 2025,
-      "stateCode": "TX",
-      "stateName": "Texas"
+      "url": "https://api.congress.gov/v3/member/F000468?format=json",
+      "retrieved": "2026-12-13T15:31:05.243Z",
+      "sha256": "1f3385874962cfc8485e284a0eeda4cc3e94be79496e68a36bf0c4780f6dc286"
     }
   ],
-  "updateDate": "2025-09-24T07:40:16Z",
-  "id": {
-    "bioguide": "F000468",
-    "fec": [
-      "H8TX07140"
-    ],
+  "firstName": "Lizzie",
+  "district": 7,
+  "officialWebsiteUrl": "https://fletcher.house.gov",
+  "ids": {
+    "fec": "H8TX07140",
     "govtrack": 412824,
     "wikipedia": "Lizzie Fletcher",
     "wikidata": "Q58324313",
@@ -128,34 +54,11 @@
     "ballotpedia": "Lizzie Pannill Fletcher",
     "icpsr": 21919,
     "google_entity_id": "kg:/g/11gzqssv7p",
-    "pictorial": 13264,
+    "pictorial": 13264
+  },
+  "social": {
     "twitter": "RepFletcher",
-    "twitter_id": 1075904377221722100,
     "facebook": "RepFletcher",
-    "instagram": "repfletcher",
-    "youtube_id": "UCIWDLoDPvawP118TNWi-9rg",
-    "bluesky": "repfletcher.bsky.social",
-    "threads": "repfletcher"
-  },
-  "name": {
-    "first": "Lizzie",
-    "last": "Fletcher",
-    "official_full": "Lizzie Fletcher"
-  },
-  "bio": {
-    "gender": "F",
-    "birthday": "1975-02-13"
-  },
-  "latest_term": {
-    "type": "rep",
-    "start": "2025-01-03",
-    "end": "2027-01-03",
-    "state": "TX",
-    "district": 7,
-    "party": "Democrat",
-    "url": "https://fletcher.house.gov",
-    "address": "2004 Rayburn House Office Building Washington DC 20515-4307",
-    "office": "2004 Rayburn House Office Building",
-    "phone": "202-225-2571"
+    "instagram": "repfletcher"
   }
 }

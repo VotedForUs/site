@@ -1,118 +1,62 @@
 {
-  "addressInformation": {
-    "city": "Washington",
-    "district": "DC",
-    "officeAddress": "428 Cannon House Office Building",
-    "phoneNumber": "(202) 225-5516",
-    "zipCode": 20515
-  },
-  "bioguideId": "G000602",
-  "birthYear": "1969",
-  "cosponsoredLegislation": {
-    "count": 254,
-    "url": "https://api.congress.gov/v3/member/G000602/cosponsored-legislation"
-  },
-  "currentMember": true,
-  "depiction": {
-    "attribution": "Image courtesy of the Member",
-    "imageUrl": "/images/legislators/G000602.jpg"
-  },
-  "directOrderName": "Laura Gillen",
-  "district": 4,
-  "firstName": "Laura",
-  "honorificName": "Ms.",
-  "invertedOrderName": "Gillen, Laura",
+  "bioguide": "G000602",
+  "displayName": "Laura Gillen",
   "lastName": "Gillen",
-  "officialWebsiteUrl": "https://gillen.house.gov/",
+  "sortName": "gillen laura anne",
+  "knownAs": [],
+  "chamber": "house",
+  "state": "NY",
+  "party": "D",
   "partyHistory": [
     {
-      "partyAbbreviation": "D",
-      "partyName": "Democratic",
-      "startYear": 2025
+      "party": "D",
+      "start": "2025-01-03"
     }
   ],
-  "previousNames": [
-    {
-      "directOrderName": "Laura Gillen",
-      "endDate": "2025-01-10T17:36:18Z",
-      "firstName": "Laura",
-      "honorificName": "Ms.",
-      "invertedOrderName": "Gillen, Laura",
-      "lastName": "Gillen",
-      "startDate": "2025-01-03T17:00:00Z"
-    },
-    {
-      "directOrderName": "Laura Gillen",
-      "endDate": "2025-01-17T04:59:59Z",
-      "firstName": "Laura",
-      "honorificName": "Ms.",
-      "invertedOrderName": "Gillen, Laura",
-      "lastName": "Gillen",
-      "startDate": "2025-01-10T17:36:19Z"
-    },
-    {
-      "directOrderName": "Laura Gillen",
-      "firstName": "Laura",
-      "honorificName": "Ms.",
-      "invertedOrderName": "Gillen, Laura",
-      "lastName": "Gillen",
-      "startDate": "2025-01-17T05:00:00Z"
-    }
-  ],
-  "sponsoredLegislation": {
-    "count": 12,
-    "url": "https://api.congress.gov/v3/member/G000602/sponsored-legislation"
+  "current": true,
+  "portrait": {
+    "file": "portraits/G000602.jpg",
+    "sourceUrl": "https://www.congress.gov/img/member/677427de0b34857ecc9090ad_200.jpg",
+    "attribution": "Image courtesy of the Member"
   },
-  "state": "New York",
-  "terms": [
+  "sources": [
     {
-      "chamber": "House of Representatives",
-      "congress": 119,
-      "district": 4,
-      "memberType": "Representative",
-      "startYear": 2025,
-      "stateCode": "NY",
-      "stateName": "New York"
+      "url": "https://raw.githubusercontent.com/unitedstates/congress-legislators/main/legislators-historical.yaml",
+      "retrieved": "2026-12-14T02:22:17.006Z",
+      "sha256": "1f0363d15fe61482002cc34bfeec629d5bfda6e1cf51ed911b0dfeeb2e6e7170"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/unitedstates/congress-legislators/main/legislators-current.yaml",
+      "retrieved": "2026-12-14T02:22:16.533Z",
+      "sha256": "1758d2f9070b812a31430b92f5bf7f1f4ee67781a9200a65332af40cfebfc06e"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/unitedstates/congress-legislators/main/legislators-social-media.yaml",
+      "retrieved": "2026-12-14T02:22:16.496Z",
+      "sha256": "b469a0f3641099f473f08c2c505aa2dc7307fa16064924893c56cc10c4829bb6"
+    },
+    {
+      "url": "https://api.congress.gov/v3/member/G000602?format=json",
+      "retrieved": "2026-12-13T15:31:44.814Z",
+      "sha256": "17efdb2812c7e01d87cdfe0057a9dc5f24566fdc85aefc4ff0005ee690c4775e"
     }
   ],
-  "updateDate": "2025-09-24T07:40:20Z",
-  "id": {
-    "bioguide": "G000602",
-    "fec": [
-      "H4NY04158",
-      "H2NY04244"
-    ],
+  "firstName": "Laura",
+  "district": 4,
+  "officialWebsiteUrl": "https://gillen.house.gov/",
+  "ids": {
+    "fec": "H4NY04158,H2NY04244",
     "govtrack": 457010,
     "opensecrets": "N00050425",
     "wikipedia": "Laura Gillen",
     "wikidata": "Q131105202",
     "google_entity_id": "kg:/g/11sqq7tb5k",
     "votesmart": 208621,
-    "ballotpedia": "Laura Gillen",
+    "ballotpedia": "Laura Gillen"
+  },
+  "social": {
     "twitter": "RepLauraGillen",
     "facebook": "replauragillen",
     "instagram": "replauragillen"
-  },
-  "name": {
-    "first": "Laura",
-    "middle": "Anne",
-    "last": "Gillen",
-    "official_full": "Laura Gillen"
-  },
-  "bio": {
-    "gender": "F",
-    "birthday": "1969-07-10"
-  },
-  "latest_term": {
-    "type": "rep",
-    "start": "2025-01-03",
-    "end": "2027-01-03",
-    "state": "NY",
-    "district": 4,
-    "party": "Democrat",
-    "address": "428 Cannon House Office Building Washington DC 20515-3204",
-    "office": "428 Cannon House Office Building",
-    "phone": "202-225-5516",
-    "url": "https://gillen.house.gov"
   }
 }

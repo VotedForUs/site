@@ -1,123 +1,47 @@
 {
-  "bioguideId": "G000596",
-  "birthYear": "1974",
-  "cosponsoredLegislation": {
-    "count": 433,
-    "url": "https://api.congress.gov/v3/member/G000596/cosponsored-legislation"
-  },
-  "currentMember": false,
-  "depiction": {
-    "attribution": "Image courtesy of the Member",
-    "imageUrl": "/images/legislators/G000596.jpg"
-  },
-  "directOrderName": "Marjorie Taylor Greene",
-  "district": 14,
-  "firstName": "Marjorie",
-  "honorificName": "Ms.",
-  "invertedOrderName": "Greene, Marjorie Taylor",
+  "bioguide": "G000596",
+  "displayName": "Marjorie Taylor Greene",
   "lastName": "Greene",
-  "middleName": "Taylor",
+  "sortName": "greene marjorie taylor",
+  "knownAs": [],
+  "chamber": "house",
+  "state": "GA",
+  "party": "R",
   "partyHistory": [
     {
-      "partyAbbreviation": "R",
-      "partyName": "Republican",
-      "startYear": 2021
+      "party": "R",
+      "start": "2021-01-03",
+      "end": "2026-01-05"
     }
   ],
-  "previousNames": [
-    {
-      "directOrderName": "Marjorie Taylor Greene",
-      "endDate": "2023-06-01T03:59:59Z",
-      "firstName": "Marjorie",
-      "honorificName": "Mrs.",
-      "invertedOrderName": "Greene, Marjorie Taylor",
-      "lastName": "Greene",
-      "middleName": "Taylor",
-      "startDate": "2021-01-03T17:00:00Z"
-    },
-    {
-      "directOrderName": "Marjorie Taylor Greene",
-      "endDate": "2024-02-27T13:20:50Z",
-      "firstName": "Marjorie",
-      "honorificName": "Mrs.",
-      "invertedOrderName": "Greene, Marjorie Taylor",
-      "lastName": "Greene",
-      "middleName": "Taylor",
-      "startDate": "2023-06-01T04:00:00Z"
-    },
-    {
-      "directOrderName": "Marjorie Taylor Greene",
-      "endDate": "2024-06-03T03:59:59Z",
-      "firstName": "Marjorie",
-      "honorificName": "Ms.",
-      "invertedOrderName": "Greene, Marjorie Taylor",
-      "lastName": "Greene",
-      "middleName": "Taylor",
-      "startDate": "2024-02-27T13:20:51Z"
-    },
-    {
-      "directOrderName": "Marjorie Taylor Greene",
-      "endDate": "2025-01-17T04:59:59Z",
-      "firstName": "Marjorie",
-      "honorificName": "Ms.",
-      "invertedOrderName": "Greene, Marjorie Taylor",
-      "lastName": "Greene",
-      "middleName": "Taylor",
-      "startDate": "2024-06-03T04:00:00Z"
-    },
-    {
-      "directOrderName": "Marjorie Taylor Greene",
-      "firstName": "Marjorie",
-      "honorificName": "Ms.",
-      "invertedOrderName": "Greene, Marjorie Taylor",
-      "lastName": "Greene",
-      "middleName": "Taylor",
-      "startDate": "2025-01-17T05:00:00Z"
-    }
-  ],
-  "sponsoredLegislation": {
-    "count": 111,
-    "url": "https://api.congress.gov/v3/member/G000596/sponsored-legislation"
+  "current": false,
+  "portrait": {
+    "file": "portraits/G000596.jpg",
+    "sourceUrl": "https://www.congress.gov/img/member/g000596_200.jpg",
+    "attribution": "Image courtesy of the Member"
   },
-  "state": "Georgia",
-  "terms": [
+  "sources": [
     {
-      "chamber": "House of Representatives",
-      "congress": 117,
-      "district": 14,
-      "endYear": 2023,
-      "memberType": "Representative",
-      "startYear": 2021,
-      "stateCode": "GA",
-      "stateName": "Georgia"
+      "url": "https://raw.githubusercontent.com/unitedstates/congress-legislators/main/legislators-historical.yaml",
+      "retrieved": "2026-12-14T02:22:17.006Z",
+      "sha256": "1f0363d15fe61482002cc34bfeec629d5bfda6e1cf51ed911b0dfeeb2e6e7170"
     },
     {
-      "chamber": "House of Representatives",
-      "congress": 118,
-      "district": 14,
-      "endYear": 2025,
-      "memberType": "Representative",
-      "startYear": 2023,
-      "stateCode": "GA",
-      "stateName": "Georgia"
+      "url": "https://raw.githubusercontent.com/unitedstates/congress-legislators/main/legislators-current.yaml",
+      "retrieved": "2026-12-14T02:22:16.533Z",
+      "sha256": "1758d2f9070b812a31430b92f5bf7f1f4ee67781a9200a65332af40cfebfc06e"
     },
     {
-      "chamber": "House of Representatives",
-      "congress": 119,
-      "district": 14,
-      "endYear": 2026,
-      "memberType": "Representative",
-      "startYear": 2025,
-      "stateCode": "GA",
-      "stateName": "Georgia"
+      "url": "https://api.congress.gov/v3/member/G000596?format=json",
+      "retrieved": "2026-12-13T15:31:40.312Z",
+      "sha256": "0fc39c6a78ac277963399d0216f08b015a61af3c8571f0e3ee3a6fb90a0f2c34"
     }
   ],
-  "updateDate": "2026-01-06T12:37:11Z",
-  "id": {
-    "bioguide": "G000596",
-    "fec": [
-      "H0GA06192"
-    ],
+  "firstName": "Marjorie",
+  "district": 14,
+  "officialWebsiteUrl": "https://greene.house.gov",
+  "ids": {
+    "fec": "H0GA06192",
     "opensecrets": "N00044701",
     "govtrack": 456814,
     "wikidata": "Q98380406",
@@ -126,27 +50,5 @@
     "ballotpedia": "Marjorie Taylor Greene",
     "votesmart": 189785,
     "pictorial": 13023
-  },
-  "name": {
-    "first": "Marjorie",
-    "middle": "Taylor",
-    "last": "Greene",
-    "official_full": "Marjorie Taylor Greene"
-  },
-  "bio": {
-    "gender": "F",
-    "birthday": "1974-05-27"
-  },
-  "latest_term": {
-    "type": "rep",
-    "start": "2025-01-03",
-    "end": "2026-01-05",
-    "state": "GA",
-    "district": 14,
-    "party": "Republican",
-    "url": "https://greene.house.gov",
-    "address": "2201 Rayburn House Office Building Washington DC 20515-1014",
-    "office": "2201 Rayburn House Office Building",
-    "phone": "202-225-5211"
   }
 }

@@ -1,116 +1,61 @@
 {
-  "addressInformation": {
-    "city": "Washington",
-    "district": "DC",
-    "officeAddress": "1424 Longworth House Office Building",
-    "phoneNumber": "(202) 225-5634",
-    "zipCode": 20515
-  },
-  "bioguideId": "M001236",
-  "birthYear": "1970",
-  "cosponsoredLegislation": {
-    "count": 222,
-    "url": "https://api.congress.gov/v3/member/M001236/cosponsored-legislation"
-  },
-  "currentMember": true,
-  "depiction": {
-    "attribution": "Image courtesy of the Member",
-    "imageUrl": "/images/legislators/M001236.jpg"
-  },
-  "directOrderName": "Tim Moore",
-  "district": 14,
-  "firstName": "Tim",
-  "honorificName": "Mr.",
-  "invertedOrderName": "Moore, Tim",
+  "bioguide": "M001236",
+  "displayName": "Tim Moore",
   "lastName": "Moore",
-  "officialWebsiteUrl": "https://timmoore.house.gov/",
+  "sortName": "moore tim keith",
+  "knownAs": [],
+  "chamber": "house",
+  "state": "NC",
+  "party": "R",
   "partyHistory": [
     {
-      "partyAbbreviation": "R",
-      "partyName": "Republican",
-      "startYear": 2025
+      "party": "R",
+      "start": "2025-01-03"
     }
   ],
-  "previousNames": [
-    {
-      "directOrderName": "Tim Moore",
-      "endDate": "2025-01-10T17:36:18Z",
-      "firstName": "Tim",
-      "honorificName": "Mr.",
-      "invertedOrderName": "Moore, Tim",
-      "lastName": "Moore",
-      "startDate": "2025-01-03T17:00:00Z"
-    },
-    {
-      "directOrderName": "Tim Moore",
-      "endDate": "2025-01-17T04:59:59Z",
-      "firstName": "Tim",
-      "honorificName": "Mr.",
-      "invertedOrderName": "Moore, Tim",
-      "lastName": "Moore",
-      "startDate": "2025-01-10T17:36:19Z"
-    },
-    {
-      "directOrderName": "Tim Moore",
-      "firstName": "Tim",
-      "honorificName": "Mr.",
-      "invertedOrderName": "Moore, Tim",
-      "lastName": "Moore",
-      "startDate": "2025-01-17T05:00:00Z"
-    }
-  ],
-  "sponsoredLegislation": {
-    "count": 23,
-    "url": "https://api.congress.gov/v3/member/M001236/sponsored-legislation"
+  "current": true,
+  "portrait": {
+    "file": "portraits/M001236.jpg",
+    "sourceUrl": "https://www.congress.gov/img/member/67744a540b34857ecc909137_200.jpg",
+    "attribution": "Image courtesy of the Member"
   },
-  "state": "North Carolina",
-  "terms": [
+  "sources": [
     {
-      "chamber": "House of Representatives",
-      "congress": 119,
-      "district": 14,
-      "memberType": "Representative",
-      "startYear": 2025,
-      "stateCode": "NC",
-      "stateName": "North Carolina"
+      "url": "https://raw.githubusercontent.com/unitedstates/congress-legislators/main/legislators-historical.yaml",
+      "retrieved": "2026-12-14T02:22:17.006Z",
+      "sha256": "1f0363d15fe61482002cc34bfeec629d5bfda6e1cf51ed911b0dfeeb2e6e7170"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/unitedstates/congress-legislators/main/legislators-current.yaml",
+      "retrieved": "2026-12-14T02:22:16.533Z",
+      "sha256": "1758d2f9070b812a31430b92f5bf7f1f4ee67781a9200a65332af40cfebfc06e"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/unitedstates/congress-legislators/main/legislators-social-media.yaml",
+      "retrieved": "2026-12-14T02:22:16.496Z",
+      "sha256": "b469a0f3641099f473f08c2c505aa2dc7307fa16064924893c56cc10c4829bb6"
+    },
+    {
+      "url": "https://api.congress.gov/v3/member/M001236?format=json",
+      "retrieved": "2026-12-13T15:33:49.720Z",
+      "sha256": "cba35cb0e5a286ce386768e6d40f3412fa94695d30e5440f73f1959fd06c7410"
     }
   ],
-  "updateDate": "2025-09-24T07:40:20Z",
-  "id": {
-    "bioguide": "M001236",
-    "fec": [
-      "H4NC14015"
-    ],
+  "firstName": "Tim",
+  "district": 14,
+  "officialWebsiteUrl": "https://timmoore.house.gov/",
+  "ids": {
+    "fec": "H4NC14015",
     "govtrack": 457005,
     "opensecrets": "N00053948",
     "wikipedia": "Tim Moore (North Carolina politician)",
     "wikidata": "Q7804002",
     "votesmart": 41316,
-    "ballotpedia": "Timothy K. Moore",
+    "ballotpedia": "Timothy K. Moore"
+  },
+  "social": {
     "twitter": "RepTimMooreNC",
     "facebook": "CongressmanTimMoore",
     "instagram": "reptimmoore"
-  },
-  "name": {
-    "first": "Tim",
-    "middle": "Keith",
-    "last": "Moore",
-    "official_full": "Tim Moore"
-  },
-  "bio": {
-    "gender": "M",
-    "birthday": "1970-10-02"
-  },
-  "latest_term": {
-    "type": "rep",
-    "start": "2025-01-03",
-    "end": "2027-01-03",
-    "state": "NC",
-    "district": 14,
-    "party": "Republican",
-    "address": "1424 Longworth House Office Building Washington DC 20515-0001",
-    "office": "1424 Longworth House Office Building",
-    "phone": "202-225-5634",
-    "url": "https://timmoore.house.gov"
   }
 }

@@ -1,147 +1,51 @@
 {
-  "addressInformation": {
-    "city": "Washington",
-    "district": "DC",
-    "officeAddress": "502 Hart Senate Office Building  Washington, DC 20510",
-    "phoneNumber": "(202) 224-5251",
-    "zipCode": 20515
-  },
-  "bioguideId": "C001114",
-  "birthYear": "1960",
-  "cosponsoredLegislation": {
-    "count": 896,
-    "url": "https://api.congress.gov/v3/member/C001114/cosponsored-legislation"
-  },
-  "currentMember": true,
-  "depiction": {
-    "attribution": "Image courtesy of the Member",
-    "imageUrl": "/images/legislators/C001114.jpg"
-  },
-  "directOrderName": "John R. Curtis",
-  "firstName": "John",
-  "honorificName": "Mr.",
-  "invertedOrderName": "Curtis, John R.",
+  "bioguide": "C001114",
+  "displayName": "John R. Curtis",
   "lastName": "Curtis",
-  "officialWebsiteUrl": "https://www.curtis.senate.gov/",
+  "sortName": "curtis john r",
+  "knownAs": [],
+  "chamber": "senate",
+  "state": "UT",
+  "party": "R",
   "partyHistory": [
     {
-      "partyAbbreviation": "R",
-      "partyName": "Republican",
-      "startYear": 2017
+      "party": "R",
+      "start": "2017-11-13"
     }
   ],
-  "previousNames": [
-    {
-      "directOrderName": "John R. Curtis",
-      "endDate": "2023-06-01T03:59:59Z",
-      "firstName": "John",
-      "honorificName": "Mr.",
-      "invertedOrderName": "Curtis, John R.",
-      "lastName": "Curtis",
-      "middleName": "R.",
-      "startDate": "2017-11-13T00:00:00Z"
-    },
-    {
-      "directOrderName": "John R. Curtis",
-      "endDate": "2024-06-03T03:59:59Z",
-      "firstName": "John",
-      "honorificName": "Mr.",
-      "invertedOrderName": "Curtis, John R.",
-      "lastName": "Curtis",
-      "middleName": "R.",
-      "startDate": "2023-06-01T04:00:00Z"
-    },
-    {
-      "directOrderName": "John R. Curtis",
-      "endDate": "2025-02-15T09:44:59Z",
-      "firstName": "John",
-      "honorificName": "Mr.",
-      "invertedOrderName": "Curtis, John R.",
-      "lastName": "Curtis",
-      "middleName": "R.",
-      "startDate": "2024-06-03T04:00:00Z"
-    },
-    {
-      "directOrderName": "John R. Curtis",
-      "endDate": "2025-04-26T08:46:59Z",
-      "firstName": "John",
-      "honorificName": "Mr.",
-      "invertedOrderName": "Curtis, John R.",
-      "lastName": "Curtis",
-      "startDate": "2025-02-15T09:45:00Z"
-    },
-    {
-      "directOrderName": "John R. Curtis",
-      "firstName": "John",
-      "honorificName": "Mr.",
-      "invertedOrderName": "Curtis, John R.",
-      "lastName": "Curtis",
-      "startDate": "2025-04-26T08:47:00Z"
-    }
-  ],
-  "sponsoredLegislation": {
-    "count": 190,
-    "url": "https://api.congress.gov/v3/member/C001114/sponsored-legislation"
+  "current": true,
+  "portrait": {
+    "file": "portraits/C001114.jpg",
+    "sourceUrl": "https://www.congress.gov/img/member/1b9d1007d6895a37da28a67cd8149803_200.jpg",
+    "attribution": "Image courtesy of the Member"
   },
-  "state": "Utah",
-  "terms": [
+  "sources": [
     {
-      "chamber": "House of Representatives",
-      "congress": 115,
-      "district": 3,
-      "endYear": 2019,
-      "memberType": "Representative",
-      "startYear": 2017,
-      "stateCode": "UT",
-      "stateName": "Utah"
+      "url": "https://raw.githubusercontent.com/unitedstates/congress-legislators/main/legislators-historical.yaml",
+      "retrieved": "2026-12-14T02:22:17.006Z",
+      "sha256": "1f0363d15fe61482002cc34bfeec629d5bfda6e1cf51ed911b0dfeeb2e6e7170"
     },
     {
-      "chamber": "House of Representatives",
-      "congress": 116,
-      "district": 3,
-      "endYear": 2021,
-      "memberType": "Representative",
-      "startYear": 2019,
-      "stateCode": "UT",
-      "stateName": "Utah"
+      "url": "https://raw.githubusercontent.com/unitedstates/congress-legislators/main/legislators-current.yaml",
+      "retrieved": "2026-12-14T02:22:16.533Z",
+      "sha256": "1758d2f9070b812a31430b92f5bf7f1f4ee67781a9200a65332af40cfebfc06e"
     },
     {
-      "chamber": "House of Representatives",
-      "congress": 117,
-      "district": 3,
-      "endYear": 2023,
-      "memberType": "Representative",
-      "startYear": 2021,
-      "stateCode": "UT",
-      "stateName": "Utah"
+      "url": "https://raw.githubusercontent.com/unitedstates/congress-legislators/main/legislators-social-media.yaml",
+      "retrieved": "2026-12-14T02:22:16.496Z",
+      "sha256": "b469a0f3641099f473f08c2c505aa2dc7307fa16064924893c56cc10c4829bb6"
     },
     {
-      "chamber": "House of Representatives",
-      "congress": 118,
-      "district": 3,
-      "endYear": 2025,
-      "memberType": "Representative",
-      "startYear": 2023,
-      "stateCode": "UT",
-      "stateName": "Utah"
-    },
-    {
-      "chamber": "Senate",
-      "congress": 119,
-      "memberType": "Senator",
-      "startYear": 2025,
-      "stateCode": "UT",
-      "stateName": "Utah"
+      "url": "https://api.congress.gov/v3/member/C001114?format=json",
+      "retrieved": "2026-12-13T15:30:05.784Z",
+      "sha256": "0cf7f12f5d37320b5273fa2f888c00eed80104fe859ee1af2fa2ac07e7651404"
     }
   ],
-  "updateDate": "2026-03-08T10:31:03Z",
-  "id": {
-    "bioguide": "C001114",
-    "lis": "S431",
-    "fec": [
-      "H8UT03238",
-      "S4UT00282"
-    ],
+  "firstName": "John",
+  "lis": "S431",
+  "officialWebsiteUrl": "https://www.curtis.senate.gov/",
+  "ids": {
+    "fec": "H8UT03238,S4UT00282",
     "govtrack": 412740,
     "opensecrets": "N00041221",
     "votesmart": 123390,
@@ -151,54 +55,11 @@
     "google_entity_id": "kg:/m/0bmdhtb",
     "maplight": 2251,
     "icpsr": 21755,
-    "pictorial": 13298,
-    "facebook": "RepJohnCurtis",
+    "pictorial": 13298
+  },
+  "social": {
     "twitter": "RepJohnCurtis",
-    "twitter_id": 931614483050414100,
-    "youtube_id": "UChAQ4MD-HigmGnImSoAKBVA",
+    "facebook": "RepJohnCurtis",
     "instagram": "repjohncurtis"
-  },
-  "name": {
-    "first": "John",
-    "middle": "R.",
-    "last": "Curtis",
-    "official_full": "John R. Curtis"
-  },
-  "bio": {
-    "birthday": "1960-05-10",
-    "gender": "M"
-  },
-  "latest_term": {
-    "type": "sen",
-    "start": "2025-01-03",
-    "end": "2031-01-03",
-    "state": "UT",
-    "class": 1,
-    "state_rank": "junior",
-    "party": "Republican",
-    "url": "https://www.curtis.senate.gov",
-    "address": "502 Hart Senate Office Building Washington DC 20510",
-    "office": "502 Hart Senate Office Building",
-    "phone": "202-224-5251",
-    "contact_form": "https://www.curtis.senate.gov/contact/"
-  },
-  "lis_member_id": "S431",
-  "committees": [
-    {
-      "name": "Committee on Environment and Public Works",
-      "code": "SSEV00"
-    },
-    {
-      "name": "Committee on Commerce, Science, and Transportation",
-      "code": "SSCM00"
-    },
-    {
-      "name": "Committee on Small Business and Entrepreneurship",
-      "code": "SSSB00"
-    },
-    {
-      "name": "Committee on Foreign Relations",
-      "code": "SSFR00"
-    }
-  ]
+  }
 }

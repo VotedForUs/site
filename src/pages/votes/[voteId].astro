@@ -1,0 +1,90 @@
+---
+/**
+ * One vote: what was decided, the official count, and every member's cast.
+ *
+ * A roll call lists each member's position as the chamber recorded it. A
+ * voice or unanimous-consent vote has no member list; every voting member
+ * seated that day is shown with no recorded objection, as a Yea by consent.
+ */
+import Layout from '../../layouts/Layout.astro';
+import EditorialVoteActionLink from '../../components/EditorialVoteActionLink.astro';
+import Sources from '../../components/Sources.astro';
+import VoteRoll from '../../components/VoteRoll.astro';
+import { builtVotes } from '../../buildConfig';
+import { getBestBillTitle } from '../../utils/billTitle.js';
+import { formatDate } from '../../utils/formatDate';
+import { localHeadshot } from '../../utils/headshot.js';
+import { actionOptionLabel } from '../../utils/legislatorVoteDisplay.js';
+import { isConsentMembershipVote, memberCastsForDisplay } from '../../utils/memberCastsForDisplay.js';
+import { billPath } from '../../utils/voteLinks.js';
+import { voteLine, voteTitle } from '../../utils/voteLine.js';
+import { proceduralVoteKindFromRecordType } from '../../utils/voteCastKind.js';
+import { toVoteRollRow } from '../../utils/voteRollRows.js';
+import { loadVotesData, rosterFor } from '../../utils/votesData.js';
+
+export function getStaticPaths() {
+  const votes = builtVotes(loadVotesData());
+  // No votes means no data reached the build, never a site with no vote pages
+  if (!votes.length) throw new Error('No vote pages to build: the vote data is empty');
+  return votes.map((vote) => ({ params: { voteId: vote.id } }));
+}
+
+const { voteId } = Astro.params;
+const data = loadVotesData();
+const vote = data.voteById.get(voteId);
+if (!vote) throw new Error(`Vote not found: ${voteId}`);
+
+const billId = data.billOfVote.get(vote.id) as string;
+const bill = data.bills.get(billId);
+const billTitle = bill ? getBestBillTitle(bill) : billId;
+const base = import.meta.env.BASE_URL;
+
+const question = vote.kind === 'roll-call' ? vote.question : vote.actionText;
+const heading = voteTitle(vote);
+const consent = isConsentMembershipVote(vote);
+const proc = proceduralVoteKindFromRecordType(vote.kind);
+const kindLabel = proc ? actionOptionLabel('Yea', proc) : null;
+
+const roster = rosterFor(data, vote);
+const rows = Object.entries(memberCastsForDisplay(data, vote)).map(([bioguideId, cast]) => ({
+  ...toVoteRollRow(bioguideId, cast, data.legislators.get(bioguideId), roster.seatOn(bioguideId, vote.date), vote.chamber),
+  imageUrl: localHeadshot(bioguideId),
+}));
+
+const rollLine = voteLine(vote, bill);
+
+const counts = vote.kind === 'roll-call' ? vote.officialCounts : null;
+const pageTitle = `${heading} - ${billTitle}`;
+---
+
+<Layout title={pageTitle}>
+  <h1>{heading}<EditorialVoteActionLink voteId={vote.id} action={question} /></h1>
+  <p><strong>Bill:</strong> <a href={billPath(billId, base)}>{billTitle}</a></p>
+  <p><strong>Chamber:</strong> {rollLine}</p>
+  <p><strong>Date:</strong> {formatDate(vote.date)}</p>
+  {vote.kind === 'roll-call' && vote.resultText && <p><strong>Result:</strong> {vote.resultText}</p>}
+  {counts && (
+    <p>
+      <strong>Official count:</strong> {counts.affirmative} yea · {counts.negative} nay · {counts.present} present ·
+      {' '}{counts.notVoting} not voting
+    </p>
+  )}
+  {vote.kind !== 'roll-call' && vote.actionText !== heading && <p><strong>Action:</strong> {vote.actionText}</p>}
+
+  <h2>Votes ({rows.length})</h2>
+  <VoteRoll
+    rows={rows}
+    stateHeader={vote.chamber === 'senate' ? 'State' : 'District'}
+    sortGroupName={`vr-${vote.id}`}
+    voteId={vote.id}
+    billId={billId}
+    consent={consent}
+    kindLabel={kindLabel}
+    voteTitle={heading}
+    billTitle={billTitle}
+    chamber={vote.chamber === 'senate' ? 'sen' : 'rep'}
+    recordType={vote.kind}
+  />
+
+  <Sources sources={vote.sources} />
+</Layout>

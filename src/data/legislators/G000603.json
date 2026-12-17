@@ -1,116 +1,61 @@
 {
-  "addressInformation": {
-    "city": "Washington",
-    "district": "DC",
-    "officeAddress": "1305 Longworth House Office Building",
-    "phoneNumber": "(202) 225-7772",
-    "zipCode": 20515
-  },
-  "bioguideId": "G000603",
-  "birthYear": "1994",
-  "cosponsoredLegislation": {
-    "count": 283,
-    "url": "https://api.congress.gov/v3/member/G000603/cosponsored-legislation"
-  },
-  "currentMember": true,
-  "depiction": {
-    "attribution": "Image courtesy of the Member",
-    "imageUrl": "/images/legislators/G000603.jpg"
-  },
-  "directOrderName": "Brandon Gill",
-  "district": 26,
-  "firstName": "Brandon",
-  "honorificName": "Mr.",
-  "invertedOrderName": "Gill, Brandon",
+  "bioguide": "G000603",
+  "displayName": "Brandon Gill",
   "lastName": "Gill",
-  "officialWebsiteUrl": "https://gill.house.gov/",
+  "sortName": "gill brandon gene",
+  "knownAs": [],
+  "chamber": "house",
+  "state": "TX",
+  "party": "R",
   "partyHistory": [
     {
-      "partyAbbreviation": "R",
-      "partyName": "Republican",
-      "startYear": 2025
+      "party": "R",
+      "start": "2025-01-03"
     }
   ],
-  "previousNames": [
-    {
-      "directOrderName": "Brandon Gill",
-      "endDate": "2025-01-10T17:36:18Z",
-      "firstName": "Brandon",
-      "honorificName": "Mr.",
-      "invertedOrderName": "Gill, Brandon",
-      "lastName": "Gill",
-      "startDate": "2025-01-03T17:00:00Z"
-    },
-    {
-      "directOrderName": "Brandon Gill",
-      "endDate": "2025-01-17T04:59:59Z",
-      "firstName": "Brandon",
-      "honorificName": "Mr.",
-      "invertedOrderName": "Gill, Brandon",
-      "lastName": "Gill",
-      "startDate": "2025-01-10T17:36:19Z"
-    },
-    {
-      "directOrderName": "Brandon Gill",
-      "firstName": "Brandon",
-      "honorificName": "Mr.",
-      "invertedOrderName": "Gill, Brandon",
-      "lastName": "Gill",
-      "startDate": "2025-01-17T05:00:00Z"
-    }
-  ],
-  "sponsoredLegislation": {
-    "count": 20,
-    "url": "https://api.congress.gov/v3/member/G000603/sponsored-legislation"
+  "current": true,
+  "portrait": {
+    "file": "portraits/G000603.jpg",
+    "sourceUrl": "https://www.congress.gov/img/member/677428ac0b34857ecc9090b3_200.jpg",
+    "attribution": "Image courtesy of the Member"
   },
-  "state": "Texas",
-  "terms": [
+  "sources": [
     {
-      "chamber": "House of Representatives",
-      "congress": 119,
-      "district": 26,
-      "memberType": "Representative",
-      "startYear": 2025,
-      "stateCode": "TX",
-      "stateName": "Texas"
+      "url": "https://raw.githubusercontent.com/unitedstates/congress-legislators/main/legislators-historical.yaml",
+      "retrieved": "2026-12-14T02:22:17.006Z",
+      "sha256": "1f0363d15fe61482002cc34bfeec629d5bfda6e1cf51ed911b0dfeeb2e6e7170"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/unitedstates/congress-legislators/main/legislators-current.yaml",
+      "retrieved": "2026-12-14T02:22:16.533Z",
+      "sha256": "1758d2f9070b812a31430b92f5bf7f1f4ee67781a9200a65332af40cfebfc06e"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/unitedstates/congress-legislators/main/legislators-social-media.yaml",
+      "retrieved": "2026-12-14T02:22:16.496Z",
+      "sha256": "b469a0f3641099f473f08c2c505aa2dc7307fa16064924893c56cc10c4829bb6"
+    },
+    {
+      "url": "https://api.congress.gov/v3/member/G000603?format=json",
+      "retrieved": "2026-12-13T15:31:45.567Z",
+      "sha256": "92386c990525b9fcaae3f9a1410217fc23d0c6ab9da8c5ad8da8776ad134338c"
     }
   ],
-  "updateDate": "2025-09-24T07:40:20Z",
-  "id": {
-    "bioguide": "G000603",
-    "fec": [
-      "H4TX26149"
-    ],
+  "firstName": "Brandon",
+  "district": 26,
+  "officialWebsiteUrl": "https://gill.house.gov/",
+  "ids": {
+    "fec": "H4TX26149",
     "govtrack": 457023,
     "opensecrets": "N00054402",
     "wikipedia": "Brandon Gill",
     "wikidata": "Q124753679",
     "ballotpedia": "Brandon Gill",
-    "google_entity_id": "kg:/g/11l7366d8s",
+    "google_entity_id": "kg:/g/11l7366d8s"
+  },
+  "social": {
     "twitter": "repbrandongill",
     "facebook": "RepBrandonGill",
     "instagram": "repbrandongill"
-  },
-  "name": {
-    "first": "Brandon",
-    "middle": "Gene",
-    "last": "Gill",
-    "official_full": "Brandon Gill"
-  },
-  "bio": {
-    "gender": "M",
-    "birthday": "1994-02-26"
-  },
-  "latest_term": {
-    "type": "rep",
-    "start": "2025-01-03",
-    "end": "2027-01-03",
-    "state": "TX",
-    "district": 26,
-    "party": "Republican",
-    "address": "1305 Longworth House Office Building Washington DC 20515-4326",
-    "office": "1305 Longworth House Office Building",
-    "phone": "202-225-7772",
-    "url": "https://gill.house.gov"
   }
 }

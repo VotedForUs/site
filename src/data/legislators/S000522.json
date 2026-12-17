@@ -1,314 +1,96 @@
 {
-  "addressInformation": {
-    "city": "Washington",
-    "district": "DC",
-    "officeAddress": "2373 Rayburn House Office Building",
-    "phoneNumber": "(202) 225-3765",
-    "zipCode": 20515
-  },
-  "bioguideId": "S000522",
-  "birthYear": "1953",
-  "cosponsoredLegislation": {
-    "count": 7623,
-    "url": "https://api.congress.gov/v3/member/S000522/cosponsored-legislation"
-  },
-  "currentMember": true,
-  "depiction": {
-    "attribution": "Collection of the U.S. House of Representatives <a href=\"http://history.house.gov/Collection/Detail/15032401950?ret=True\">About this object</a>",
-    "imageUrl": "/images/legislators/S000522.jpg"
-  },
-  "directOrderName": "Christopher H. Smith",
-  "district": 4,
-  "firstName": "Christopher",
-  "honorificName": "Mr.",
-  "invertedOrderName": "Smith, Christopher H.",
+  "bioguide": "S000522",
+  "displayName": "Christopher H. Smith",
   "lastName": "Smith",
-  "middleName": "H.",
-  "officialWebsiteUrl": "https://chrissmith.house.gov/",
+  "sortName": "smith christopher h",
+  "knownAs": [],
+  "chamber": "house",
+  "state": "NJ",
+  "party": "R",
   "partyHistory": [
     {
-      "partyAbbreviation": "R",
-      "partyName": "Republican",
-      "startYear": 1981
-    }
-  ],
-  "previousNames": [
-    {
-      "directOrderName": "Christopher H. Smith",
-      "endDate": "2024-06-03T03:59:59Z",
-      "firstName": "Christopher",
-      "honorificName": "Mr.",
-      "invertedOrderName": "Smith, Christopher H.",
-      "lastName": "Smith",
-      "middleName": "H.",
-      "startDate": "2024-02-27T13:20:55Z"
+      "party": "R",
+      "start": "1981-01-05",
+      "end": "1987-01-03"
     },
     {
-      "directOrderName": "Christopher H. Smith",
-      "endDate": "2024-02-27T13:20:54Z",
-      "firstName": "CHRISTOPHER",
-      "invertedOrderName": "Smith, Christopher H.",
-      "lastName": "SMITH",
-      "middleName": "H.",
-      "startDate": "1981-01-03T05:00:00Z"
+      "party": "R",
+      "start": "1987-01-06",
+      "end": "1993-01-03"
     },
     {
-      "directOrderName": "Christopher H. Smith",
-      "firstName": "Christopher",
-      "honorificName": "Mr.",
-      "invertedOrderName": "Smith, Christopher H.",
-      "lastName": "Smith",
-      "middleName": "H.",
-      "startDate": "2024-06-03T04:00:00Z"
+      "party": "R",
+      "start": "1993-01-05",
+      "end": "1997-01-03"
+    },
+    {
+      "party": "R",
+      "start": "1997-01-07",
+      "end": "1999-01-03"
+    },
+    {
+      "party": "R",
+      "start": "1999-01-06",
+      "end": "2003-01-03"
+    },
+    {
+      "party": "R",
+      "start": "2003-01-07",
+      "end": "2009-01-03"
+    },
+    {
+      "party": "R",
+      "start": "2009-01-06",
+      "end": "2011-01-03"
+    },
+    {
+      "party": "R",
+      "start": "2011-01-05",
+      "end": "2015-01-03"
+    },
+    {
+      "party": "R",
+      "start": "2015-01-06"
     }
   ],
-  "sponsoredLegislation": {
-    "count": 936,
-    "url": "https://api.congress.gov/v3/member/S000522/sponsored-legislation"
+  "current": true,
+  "portrait": {
+    "file": "portraits/S000522.jpg",
+    "sourceUrl": "https://www.congress.gov/img/member/s000522_200.jpg",
+    "attribution": "Collection of the U.S. House of Representatives <a href=\"http://history.house.gov/Collection/Detail/15032401950?ret=True\">About this object</a>"
   },
-  "state": "New Jersey",
-  "terms": [
+  "sources": [
     {
-      "chamber": "House of Representatives",
-      "congress": 97,
-      "district": 4,
-      "endYear": 1983,
-      "memberType": "Representative",
-      "startYear": 1981,
-      "stateCode": "NJ",
-      "stateName": "New Jersey"
+      "url": "https://raw.githubusercontent.com/unitedstates/congress-legislators/main/legislators-historical.yaml",
+      "retrieved": "2026-12-14T02:22:17.006Z",
+      "sha256": "1f0363d15fe61482002cc34bfeec629d5bfda6e1cf51ed911b0dfeeb2e6e7170"
     },
     {
-      "chamber": "House of Representatives",
-      "congress": 98,
-      "district": 4,
-      "endYear": 1985,
-      "memberType": "Representative",
-      "startYear": 1983,
-      "stateCode": "NJ",
-      "stateName": "New Jersey"
+      "url": "https://raw.githubusercontent.com/unitedstates/congress-legislators/main/legislators-current.yaml",
+      "retrieved": "2026-12-14T02:22:16.533Z",
+      "sha256": "1758d2f9070b812a31430b92f5bf7f1f4ee67781a9200a65332af40cfebfc06e"
     },
     {
-      "chamber": "House of Representatives",
-      "congress": 99,
-      "district": 4,
-      "endYear": 1987,
-      "memberType": "Representative",
-      "startYear": 1985,
-      "stateCode": "NJ",
-      "stateName": "New Jersey"
+      "url": "https://raw.githubusercontent.com/unitedstates/congress-legislators/main/legislators-social-media.yaml",
+      "retrieved": "2026-12-14T02:22:16.496Z",
+      "sha256": "b469a0f3641099f473f08c2c505aa2dc7307fa16064924893c56cc10c4829bb6"
     },
     {
-      "chamber": "House of Representatives",
-      "congress": 100,
-      "district": 4,
-      "endYear": 1989,
-      "memberType": "Representative",
-      "startYear": 1987,
-      "stateCode": "NJ",
-      "stateName": "New Jersey"
-    },
-    {
-      "chamber": "House of Representatives",
-      "congress": 101,
-      "district": 4,
-      "endYear": 1991,
-      "memberType": "Representative",
-      "startYear": 1989,
-      "stateCode": "NJ",
-      "stateName": "New Jersey"
-    },
-    {
-      "chamber": "House of Representatives",
-      "congress": 102,
-      "district": 4,
-      "endYear": 1993,
-      "memberType": "Representative",
-      "startYear": 1991,
-      "stateCode": "NJ",
-      "stateName": "New Jersey"
-    },
-    {
-      "chamber": "House of Representatives",
-      "congress": 103,
-      "district": 4,
-      "endYear": 1995,
-      "memberType": "Representative",
-      "startYear": 1993,
-      "stateCode": "NJ",
-      "stateName": "New Jersey"
-    },
-    {
-      "chamber": "House of Representatives",
-      "congress": 104,
-      "district": 4,
-      "endYear": 1997,
-      "memberType": "Representative",
-      "startYear": 1995,
-      "stateCode": "NJ",
-      "stateName": "New Jersey"
-    },
-    {
-      "chamber": "House of Representatives",
-      "congress": 105,
-      "district": 4,
-      "endYear": 1999,
-      "memberType": "Representative",
-      "startYear": 1997,
-      "stateCode": "NJ",
-      "stateName": "New Jersey"
-    },
-    {
-      "chamber": "House of Representatives",
-      "congress": 106,
-      "district": 4,
-      "endYear": 2001,
-      "memberType": "Representative",
-      "startYear": 1999,
-      "stateCode": "NJ",
-      "stateName": "New Jersey"
-    },
-    {
-      "chamber": "House of Representatives",
-      "congress": 107,
-      "district": 4,
-      "endYear": 2003,
-      "memberType": "Representative",
-      "startYear": 2001,
-      "stateCode": "NJ",
-      "stateName": "New Jersey"
-    },
-    {
-      "chamber": "House of Representatives",
-      "congress": 108,
-      "district": 4,
-      "endYear": 2005,
-      "memberType": "Representative",
-      "startYear": 2003,
-      "stateCode": "NJ",
-      "stateName": "New Jersey"
-    },
-    {
-      "chamber": "House of Representatives",
-      "congress": 109,
-      "district": 4,
-      "endYear": 2007,
-      "memberType": "Representative",
-      "startYear": 2005,
-      "stateCode": "NJ",
-      "stateName": "New Jersey"
-    },
-    {
-      "chamber": "House of Representatives",
-      "congress": 110,
-      "district": 4,
-      "endYear": 2009,
-      "memberType": "Representative",
-      "startYear": 2007,
-      "stateCode": "NJ",
-      "stateName": "New Jersey"
-    },
-    {
-      "chamber": "House of Representatives",
-      "congress": 111,
-      "district": 4,
-      "endYear": 2011,
-      "memberType": "Representative",
-      "startYear": 2009,
-      "stateCode": "NJ",
-      "stateName": "New Jersey"
-    },
-    {
-      "chamber": "House of Representatives",
-      "congress": 112,
-      "district": 4,
-      "endYear": 2013,
-      "memberType": "Representative",
-      "startYear": 2011,
-      "stateCode": "NJ",
-      "stateName": "New Jersey"
-    },
-    {
-      "chamber": "House of Representatives",
-      "congress": 113,
-      "district": 4,
-      "endYear": 2015,
-      "memberType": "Representative",
-      "startYear": 2013,
-      "stateCode": "NJ",
-      "stateName": "New Jersey"
-    },
-    {
-      "chamber": "House of Representatives",
-      "congress": 114,
-      "district": 4,
-      "endYear": 2017,
-      "memberType": "Representative",
-      "startYear": 2015,
-      "stateCode": "NJ",
-      "stateName": "New Jersey"
-    },
-    {
-      "chamber": "House of Representatives",
-      "congress": 115,
-      "district": 4,
-      "endYear": 2019,
-      "memberType": "Representative",
-      "startYear": 2017,
-      "stateCode": "NJ",
-      "stateName": "New Jersey"
-    },
-    {
-      "chamber": "House of Representatives",
-      "congress": 116,
-      "district": 4,
-      "endYear": 2021,
-      "memberType": "Representative",
-      "startYear": 2019,
-      "stateCode": "NJ",
-      "stateName": "New Jersey"
-    },
-    {
-      "chamber": "House of Representatives",
-      "congress": 117,
-      "district": 4,
-      "endYear": 2023,
-      "memberType": "Representative",
-      "startYear": 2021,
-      "stateCode": "NJ",
-      "stateName": "New Jersey"
-    },
-    {
-      "chamber": "House of Representatives",
-      "congress": 118,
-      "district": 4,
-      "endYear": 2025,
-      "memberType": "Representative",
-      "startYear": 2023,
-      "stateCode": "NJ",
-      "stateName": "New Jersey"
-    },
-    {
-      "chamber": "House of Representatives",
-      "congress": 119,
-      "district": 4,
-      "memberType": "Representative",
-      "startYear": 2025,
-      "stateCode": "NJ",
-      "stateName": "New Jersey"
+      "url": "https://api.congress.gov/v3/member/S000522?format=json",
+      "retrieved": "2026-12-13T15:34:47.509Z",
+      "sha256": "9aff44519835ca6b815401931dae1c01c1bafb1b990c22d71bea5bb8721a62fc"
     }
   ],
-  "updateDate": "2025-09-24T07:40:12Z",
-  "id": {
-    "bioguide": "S000522",
+  "firstName": "Christopher",
+  "district": 4,
+  "officialWebsiteUrl": "https://chrissmith.house.gov/",
+  "ids": {
     "thomas": "01071",
     "govtrack": 400380,
     "opensecrets": "N00009816",
     "votesmart": 26952,
     "icpsr": 14863,
-    "fec": [
-      "H8NJ04014"
-    ],
+    "fec": "H8NJ04014",
     "cspan": 6411,
     "wikipedia": "Chris Smith (New Jersey politician)",
     "maplight": 469,
@@ -316,35 +98,11 @@
     "wikidata": "Q981167",
     "google_entity_id": "kg:/m/033f4d",
     "ballotpedia": "Chris Smith (New Jersey)",
-    "pictorial": 13153,
+    "pictorial": 13153
+  },
+  "social": {
     "facebook": "371621772908416",
     "youtube": "USRepChrisSmith",
-    "youtube_id": "UCtCNUDo3-I1gsd_03ppDfZg",
     "instagram": "repchrissmith"
-  },
-  "name": {
-    "first": "Christopher",
-    "middle": "H.",
-    "last": "Smith",
-    "nickname": "Chris",
-    "official_full": "Christopher H. Smith"
-  },
-  "bio": {
-    "birthday": "1953-03-04",
-    "gender": "M"
-  },
-  "latest_term": {
-    "type": "rep",
-    "start": "2025-01-03",
-    "end": "2027-01-03",
-    "state": "NJ",
-    "district": 4,
-    "party": "Republican",
-    "url": "https://chrissmith.house.gov",
-    "rss_url": "http://chrissmith.house.gov/news/rss.aspx",
-    "address": "2373 Rayburn House Office Building Washington DC 20515-3004",
-    "office": "2373 Rayburn House Office Building",
-    "phone": "202-225-3765",
-    "fax": "202-225-7768"
   }
 }

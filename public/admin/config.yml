@@ -41,7 +41,7 @@ collections:
     identifier_field: voteId
     summary: "{{voteId}} - {{action}}"
     fields:
-      - { label: Vote ID, name: voteId, widget: string }
+      - { label: Vote ID, name: voteId, widget: string, hint: 'The vote id from its page URL, e.g. 119-s-1-152', pattern: ['^\d+-[hs]-[a-z0-9-]+$', 'A vote id, e.g. 119-s-1-152'] }
       - { label: Action, name: action, widget: string }
 
   - name: titles
@@ -56,5 +56,9 @@ collections:
     identifier_field: billId
     summary: "{{billId}} - {{title}}"
     fields:
-      - { label: Bill ID, name: billId, widget: string }
+      - { label: Bill ID, name: billId, widget: string, hint: 'The bill id from its page URL, e.g. 119-hr-1', pattern: ['^\d+-[a-z]+-\d+$', 'A bill id, e.g. 119-hr-1'] }
       - { label: Title, name: title, widget: string, required: false }
+      # Optional, per bill, forever. Both feed the finder's alias match: the
+      # short form people actually type ("obbb"), not initials of the title.
+      - { label: Nickname, name: nickname, widget: string, required: false, hint: "What people call this bill when they search for it, e.g. obbb" }
+      - { label: Abbreviation, name: abbreviation, widget: string, required: false, hint: "A short form of the title, if it has one" }

@@ -1,127 +1,51 @@
 {
-  "addressInformation": {
-    "city": "Washington",
-    "district": "DC",
-    "officeAddress": "2400 Rayburn House Office Building",
-    "phoneNumber": "(202) 225-2161",
-    "zipCode": 20515
-  },
-  "bioguideId": "N000191",
-  "birthYear": "1984",
-  "cosponsoredLegislation": {
-    "count": 2638,
-    "url": "https://api.congress.gov/v3/member/N000191/cosponsored-legislation"
-  },
-  "currentMember": true,
-  "depiction": {
-    "attribution": "Image courtesy of the Member",
-    "imageUrl": "/images/legislators/N000191.jpg"
-  },
-  "directOrderName": "Joe Neguse",
-  "district": 2,
-  "firstName": "Joe",
-  "honorificName": "Mr.",
-  "invertedOrderName": "Neguse, Joe",
+  "bioguide": "N000191",
+  "displayName": "Joe Neguse",
   "lastName": "Neguse",
-  "leadership": [
-    {
-      "congress": 118,
-      "type": "Assistant Democratic Leader"
-    },
-    {
-      "congress": 119,
-      "current": true,
-      "type": "Assistant Leader"
-    }
-  ],
-  "officialWebsiteUrl": "https://neguse.house.gov/",
+  "sortName": "neguse joe",
+  "knownAs": [],
+  "chamber": "house",
+  "state": "CO",
+  "party": "D",
   "partyHistory": [
     {
-      "partyAbbreviation": "D",
-      "partyName": "Democratic",
-      "startYear": 2019
+      "party": "D",
+      "start": "2019-01-03"
     }
   ],
-  "previousNames": [
-    {
-      "directOrderName": "Joe Neguse",
-      "endDate": "2024-06-03T03:59:59Z",
-      "firstName": "Joe",
-      "honorificName": "Mr.",
-      "invertedOrderName": "Neguse, Joe",
-      "lastName": "Neguse",
-      "startDate": "2023-06-01T04:00:00Z"
-    },
-    {
-      "directOrderName": "Joe Neguse",
-      "endDate": "2023-06-01T03:59:59Z",
-      "firstName": "Joe",
-      "honorificName": "Mr.",
-      "invertedOrderName": "Neguse, Joe",
-      "lastName": "Neguse",
-      "startDate": "2019-01-03T05:00:00Z"
-    },
-    {
-      "directOrderName": "Joe Neguse",
-      "firstName": "Joe",
-      "honorificName": "Mr.",
-      "invertedOrderName": "Neguse, Joe",
-      "lastName": "Neguse",
-      "startDate": "2024-06-03T04:00:00Z"
-    }
-  ],
-  "sponsoredLegislation": {
-    "count": 345,
-    "url": "https://api.congress.gov/v3/member/N000191/sponsored-legislation"
+  "current": true,
+  "portrait": {
+    "file": "portraits/N000191.jpg",
+    "sourceUrl": "https://www.congress.gov/img/member/n000191_200.jpg",
+    "attribution": "Image courtesy of the Member"
   },
-  "state": "Colorado",
-  "terms": [
+  "sources": [
     {
-      "chamber": "House of Representatives",
-      "congress": 116,
-      "district": 2,
-      "endYear": 2021,
-      "memberType": "Representative",
-      "startYear": 2019,
-      "stateCode": "CO",
-      "stateName": "Colorado"
+      "url": "https://raw.githubusercontent.com/unitedstates/congress-legislators/main/legislators-historical.yaml",
+      "retrieved": "2026-12-14T02:22:17.006Z",
+      "sha256": "1f0363d15fe61482002cc34bfeec629d5bfda6e1cf51ed911b0dfeeb2e6e7170"
     },
     {
-      "chamber": "House of Representatives",
-      "congress": 117,
-      "district": 2,
-      "endYear": 2023,
-      "memberType": "Representative",
-      "startYear": 2021,
-      "stateCode": "CO",
-      "stateName": "Colorado"
+      "url": "https://raw.githubusercontent.com/unitedstates/congress-legislators/main/legislators-current.yaml",
+      "retrieved": "2026-12-14T02:22:16.533Z",
+      "sha256": "1758d2f9070b812a31430b92f5bf7f1f4ee67781a9200a65332af40cfebfc06e"
     },
     {
-      "chamber": "House of Representatives",
-      "congress": 118,
-      "district": 2,
-      "endYear": 2025,
-      "memberType": "Representative",
-      "startYear": 2023,
-      "stateCode": "CO",
-      "stateName": "Colorado"
+      "url": "https://raw.githubusercontent.com/unitedstates/congress-legislators/main/legislators-social-media.yaml",
+      "retrieved": "2026-12-14T02:22:16.496Z",
+      "sha256": "b469a0f3641099f473f08c2c505aa2dc7307fa16064924893c56cc10c4829bb6"
     },
     {
-      "chamber": "House of Representatives",
-      "congress": 119,
-      "district": 2,
-      "memberType": "Representative",
-      "startYear": 2025,
-      "stateCode": "CO",
-      "stateName": "Colorado"
+      "url": "https://api.congress.gov/v3/member/N000191?format=json",
+      "retrieved": "2026-12-13T15:34:03.228Z",
+      "sha256": "ede5b8cee946260c48c570bdcc6ecb3c8b365ed601dddf14612caf88fb0fb04b"
     }
   ],
-  "updateDate": "2025-09-24T07:40:15Z",
-  "id": {
-    "bioguide": "N000191",
-    "fec": [
-      "H8CO02160"
-    ],
+  "firstName": "Joe",
+  "district": 2,
+  "officialWebsiteUrl": "https://neguse.house.gov/",
+  "ids": {
+    "fec": "H8CO02160",
     "govtrack": 412761,
     "wikipedia": "Joe Neguse",
     "wikidata": "Q57242006",
@@ -130,32 +54,10 @@
     "icpsr": 21948,
     "ballotpedia": "Joe Neguse",
     "google_entity_id": "kg:/g/11gnsnch0m",
-    "pictorial": 12968,
+    "pictorial": 12968
+  },
+  "social": {
     "twitter": "RepJoeNeguse",
-    "twitter_id": 1078749802765140000,
-    "facebook": "RepJoeNeguse",
-    "bluesky": "neguse.house.gov",
-    "threads": "repjoeneguse"
-  },
-  "name": {
-    "first": "Joe",
-    "last": "Neguse",
-    "official_full": "Joe Neguse"
-  },
-  "bio": {
-    "gender": "M",
-    "birthday": "1984-05-13"
-  },
-  "latest_term": {
-    "type": "rep",
-    "start": "2025-01-03",
-    "end": "2027-01-03",
-    "state": "CO",
-    "district": 2,
-    "party": "Democrat",
-    "url": "https://neguse.house.gov",
-    "address": "2400 Rayburn House Office Building Washington DC 20515-0602",
-    "office": "2400 Rayburn House Office Building",
-    "phone": "202-225-2161"
+    "facebook": "RepJoeNeguse"
   }
 }

@@ -1,0 +1,77 @@
+{
+  "id": "119-hamdt-244",
+  "congress": 119,
+  "type": "hamdt",
+  "number": 244,
+  "timeline": [
+    {
+      "actionDate": "2026-07-21",
+      "actor": null,
+      "text": "House Amendment Offered",
+      "voteIds": [],
+      "actionTime": "17:38:46"
+    },
+    {
+      "actionDate": "2026-07-21",
+      "actor": null,
+      "text": "Amendment (A003) offered by Ms. Boebert. (consideration: CR H4969-4970, H5009-5010; text: CR H4969)",
+      "voteIds": [],
+      "actionTime": "17:38:46"
+    },
+    {
+      "actionDate": "2026-07-21",
+      "actor": null,
+      "text": "Roll call votes on amendments in House",
+      "voteIds": [
+        "119-h-2-257"
+      ],
+      "actionTime": "21:09:52"
+    },
+    {
+      "actionDate": "2026-07-21",
+      "actor": null,
+      "text": "House amendment not agreed to: On agreeing to the Boebert amendment (A003) Failed by recorded vote: 65 - 359 (Roll no. 257).",
+      "voteIds": [
+        "119-h-2-257"
+      ],
+      "actionTime": "21:09:52"
+    },
+    {
+      "actionDate": "2026-07-21",
+      "actor": null,
+      "text": "On agreeing to the Boebert amendment (A003) Failed by recorded vote: 65 - 359 (Roll no. 257).",
+      "voteIds": [
+        "119-h-2-257"
+      ],
+      "actionTime": "21:09:52"
+    }
+  ],
+  "voteIds": [
+    "119-h-2-257"
+  ],
+  "updateDate": "2026-07-23T16:26:58Z",
+  "sources": [
+    {
+      "url": "https://api.congress.gov/v3/amendment/119/hamdt/244?format=json",
+      "retrieved": "2026-12-14T02:25:21.676Z",
+      "sha256": "cd95449ce6e69943f639d208dd21f7dabf6665e538337990a9ee40855623c81f"
+    },
+    {
+      "url": "https://api.congress.gov/v3/amendment/119/hamdt/244/actions?format=json&limit=250&offset=0",
+      "retrieved": "2026-12-14T02:25:21.015Z",
+      "sha256": "8d95c89df07d8438b37b962d74f5dfb4d18bc332685afebe53a57ea8fb4fb99f"
+    }
+  ],
+  "chamber": "house",
+  "purpose": "Amendment sought to strike section 524, which removes the existing statutory limit on the number of cadets who may receive alternative service obligations to pursue professional athletic careers, thereby preserving the current cap.",
+  "description": "An amendment numbered 3 printed in Part A of House Report 119-755 to strike section 524, which removes the existing statutory limit on the number of cadets who may receive alternative service obligations to pursue professional athletic careers, thereby preserving the current cap.",
+  "sponsor": "B000825",
+  "amends": {
+    "type": "bill",
+    "id": "119-hr-8800"
+  },
+  "latestAction": {
+    "actionDate": "2026-07-21",
+    "text": "On agreeing to the Boebert amendment (A003) Failed by recorded vote: 65 - 359 (Roll no. 257)."
+  }
+}

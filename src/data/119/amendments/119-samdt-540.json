@@ -1,0 +1,77 @@
+{
+  "id": "119-samdt-540",
+  "congress": 119,
+  "type": "samdt",
+  "number": 540,
+  "timeline": [
+    {
+      "actionDate": "2025-02-20",
+      "actor": null,
+      "text": "Senate amendment submitted",
+      "voteIds": []
+    },
+    {
+      "actionDate": "2025-02-20",
+      "actor": null,
+      "text": "Roll call votes on amendments in Senate: Amendment SA 540 not agreed to in Senate by Yea-Nay Vote. 48 - 52. Record Vote Number: 68.",
+      "voteIds": [
+        "119-s-1-68"
+      ]
+    },
+    {
+      "actionDate": "2025-02-20",
+      "actor": null,
+      "text": "Senate amendment not agreed to: Amendment SA 540 not agreed to in Senate by Yea-Nay Vote. 48 - 52. Record Vote Number: 68.",
+      "voteIds": [
+        "119-s-1-68"
+      ]
+    },
+    {
+      "actionDate": "2025-02-20",
+      "actor": null,
+      "text": "Senate amendment proposed (on the floor): Amendment SA 540 proposed by Senator Bennet.",
+      "voteIds": []
+    },
+    {
+      "actionDate": "2025-02-20",
+      "actor": "Senate",
+      "text": "Amendment SA 540 proposed by Senator Bennet. (consideration: CR S1103-1104) To establish a deficit-neutral reserve fund relating to reinstating the fired Federal employees at the Forest Service, National Park Service, United States Fish and Wildlife Service, and Bureau of Land Management.",
+      "voteIds": []
+    },
+    {
+      "actionDate": "2025-02-20",
+      "actor": "Senate",
+      "text": "Amendment SA 540 not agreed to in Senate by Yea-Nay Vote. 48 - 52. Record Vote Number: 68.",
+      "voteIds": [
+        "119-s-1-68"
+      ]
+    }
+  ],
+  "voteIds": [
+    "119-s-1-68"
+  ],
+  "updateDate": "2026-03-12T15:02:53Z",
+  "sources": [
+    {
+      "url": "https://api.congress.gov/v3/amendment/119/samdt/540?format=json",
+      "retrieved": "2026-12-14T03:06:19.589Z",
+      "sha256": "210ffa8d85121e52f7f1d30eb6420ac8643841094186b383310f9a91e6358147"
+    },
+    {
+      "url": "https://api.congress.gov/v3/amendment/119/samdt/540/actions?format=json&limit=250&offset=0",
+      "retrieved": "2026-12-14T03:06:18.773Z",
+      "sha256": "59784f788ff4ff39a7b1ca3d55419c35323f2fb8d5498e2b0e705b6a1f8de473"
+    }
+  ],
+  "chamber": "senate",
+  "purpose": "To establish a deficit-neutral reserve fund relating to reinstating the fired Federal employees at the Forest Service, National Park Service, United States Fish and Wildlife Service, and Bureau of Land Management.",
+  "sponsor": "B001267",
+  "amends": {
+    "type": "bill",
+    "id": "119-sconres-7"
+  },
+  "latestAction": {
+    "actionDate": "2025-02-20",
+    "text": "Amendment SA 540 not agreed to in Senate by Yea-Nay Vote. 48 - 52. Record Vote Number: 68."
+  }
+}

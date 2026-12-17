@@ -1,0 +1,77 @@
+{
+  "id": "119-samdt-2745",
+  "congress": 119,
+  "type": "samdt",
+  "number": 2745,
+  "timeline": [
+    {
+      "actionDate": "2025-06-30",
+      "actor": null,
+      "text": "Senate amendment submitted",
+      "voteIds": []
+    },
+    {
+      "actionDate": "2025-07-01",
+      "actor": null,
+      "text": "Roll call votes on amendments in Senate: Amendment SA 2745 not agreed to in Senate by Yea-Nay Vote. 21 - 79. Record Vote Number: 360.",
+      "voteIds": [
+        "119-s-1-360"
+      ]
+    },
+    {
+      "actionDate": "2025-07-01",
+      "actor": null,
+      "text": "Senate amendment not agreed to: Amendment SA 2745 not agreed to in Senate by Yea-Nay Vote. 21 - 79. Record Vote Number: 360.",
+      "voteIds": [
+        "119-s-1-360"
+      ]
+    },
+    {
+      "actionDate": "2025-07-01",
+      "actor": null,
+      "text": "Senate amendment proposed (on the floor): Amendment SA 2745 proposed by Senator Lee to Amendment SA 2360.",
+      "voteIds": []
+    },
+    {
+      "actionDate": "2025-07-01",
+      "actor": "Senate",
+      "text": "Amendment SA 2745 proposed by Senator Lee to Amendment SA 2360. (consideration: CR S4064-4065) To terminate wind and solar credits.",
+      "voteIds": []
+    },
+    {
+      "actionDate": "2025-07-01",
+      "actor": "Senate",
+      "text": "Amendment SA 2745 not agreed to in Senate by Yea-Nay Vote. 21 - 79. Record Vote Number: 360.",
+      "voteIds": [
+        "119-s-1-360"
+      ]
+    }
+  ],
+  "voteIds": [
+    "119-s-1-360"
+  ],
+  "updateDate": "2026-03-12T15:06:52Z",
+  "sources": [
+    {
+      "url": "https://api.congress.gov/v3/amendment/119/samdt/2745?format=json",
+      "retrieved": "2026-12-14T03:05:18.978Z",
+      "sha256": "fcb6ff433eea53643155dbc5893f617fa26c6fd3d231f7096a25b39d27126c5b"
+    },
+    {
+      "url": "https://api.congress.gov/v3/amendment/119/samdt/2745/actions?format=json&limit=250&offset=0",
+      "retrieved": "2026-12-14T03:05:17.956Z",
+      "sha256": "5257773ade9411f4d84ed51afa36f482b681ae09a4db69f2832582b684b63950"
+    }
+  ],
+  "chamber": "senate",
+  "purpose": "To terminate wind and solar credits.",
+  "sponsor": "L000577",
+  "amends": {
+    "type": "amendment",
+    "id": "119-samdt-2360"
+  },
+  "latestAction": {
+    "actionDate": "2025-07-01",
+    "text": "Amendment SA 2745 not agreed to in Senate by Yea-Nay Vote. 21 - 79. Record Vote Number: 360."
+  }
+}

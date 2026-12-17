@@ -1,160 +1,65 @@
 {
-  "addressInformation": {
-    "city": "Washington",
-    "district": "DC",
-    "officeAddress": "2370 Rayburn House Office Building",
-    "phoneNumber": "(202) 225-5965",
-    "zipCode": 20515
-  },
-  "bioguideId": "T000468",
-  "birthYear": "1950",
-  "cosponsoredLegislation": {
-    "count": 4363,
-    "url": "https://api.congress.gov/v3/member/T000468/cosponsored-legislation"
-  },
-  "currentMember": true,
-  "depiction": {
-    "attribution": "Image courtesy of the Member",
-    "imageUrl": "/images/legislators/T000468.jpg"
-  },
-  "directOrderName": "Dina Titus",
-  "district": 1,
-  "firstName": "Dina",
-  "honorificName": "Ms.",
-  "invertedOrderName": "Titus, Dina",
+  "bioguide": "T000468",
+  "displayName": "Dina Titus",
   "lastName": "Titus",
-  "officialWebsiteUrl": "https://titus.house.gov/",
+  "sortName": "titus dina",
+  "knownAs": [],
+  "chamber": "house",
+  "state": "NV",
+  "party": "D",
   "partyHistory": [
     {
-      "partyAbbreviation": "D",
-      "partyName": "Democratic",
-      "startYear": 2009
-    }
-  ],
-  "previousNames": [
-    {
-      "directOrderName": "Dina Titus",
-      "endDate": "2024-06-03T03:59:59Z",
-      "firstName": "Dina",
-      "honorificName": "Ms.",
-      "invertedOrderName": "Titus, Dina",
-      "lastName": "Titus",
-      "startDate": "2009-01-03T05:00:00Z"
+      "party": "D",
+      "start": "2009-01-06",
+      "end": "2011-01-03"
     },
     {
-      "directOrderName": "Dina Titus",
-      "endDate": "2025-01-17T04:59:59Z",
-      "firstName": "Dina",
-      "honorificName": "Ms.",
-      "invertedOrderName": "Titus, Dina",
-      "lastName": "Titus",
-      "startDate": "2024-06-03T04:00:00Z"
+      "party": "D",
+      "start": "2013-01-03",
+      "end": "2015-01-03"
     },
     {
-      "directOrderName": "Dina Titus",
-      "firstName": "Dina",
-      "honorificName": "Ms.",
-      "invertedOrderName": "Titus, Dina",
-      "lastName": "Titus",
-      "startDate": "2025-01-17T05:00:00Z"
+      "party": "D",
+      "start": "2015-01-06"
     }
   ],
-  "sponsoredLegislation": {
-    "count": 235,
-    "url": "https://api.congress.gov/v3/member/T000468/sponsored-legislation"
+  "current": true,
+  "portrait": {
+    "file": "portraits/T000468.jpg",
+    "sourceUrl": "https://www.congress.gov/img/member/6809296b6c2e6631263de728_200.jpg",
+    "attribution": "Image courtesy of the Member"
   },
-  "state": "Nevada",
-  "terms": [
+  "sources": [
     {
-      "chamber": "House of Representatives",
-      "congress": 111,
-      "district": 3,
-      "endYear": 2011,
-      "memberType": "Representative",
-      "startYear": 2009,
-      "stateCode": "NV",
-      "stateName": "Nevada"
+      "url": "https://raw.githubusercontent.com/unitedstates/congress-legislators/main/legislators-historical.yaml",
+      "retrieved": "2026-12-14T02:22:17.006Z",
+      "sha256": "1f0363d15fe61482002cc34bfeec629d5bfda6e1cf51ed911b0dfeeb2e6e7170"
     },
     {
-      "chamber": "House of Representatives",
-      "congress": 113,
-      "district": 1,
-      "endYear": 2015,
-      "memberType": "Representative",
-      "startYear": 2013,
-      "stateCode": "NV",
-      "stateName": "Nevada"
+      "url": "https://raw.githubusercontent.com/unitedstates/congress-legislators/main/legislators-current.yaml",
+      "retrieved": "2026-12-14T02:22:16.533Z",
+      "sha256": "1758d2f9070b812a31430b92f5bf7f1f4ee67781a9200a65332af40cfebfc06e"
     },
     {
-      "chamber": "House of Representatives",
-      "congress": 114,
-      "district": 1,
-      "endYear": 2017,
-      "memberType": "Representative",
-      "startYear": 2015,
-      "stateCode": "NV",
-      "stateName": "Nevada"
+      "url": "https://raw.githubusercontent.com/unitedstates/congress-legislators/main/legislators-social-media.yaml",
+      "retrieved": "2026-12-14T02:22:16.496Z",
+      "sha256": "b469a0f3641099f473f08c2c505aa2dc7307fa16064924893c56cc10c4829bb6"
     },
     {
-      "chamber": "House of Representatives",
-      "congress": 115,
-      "district": 1,
-      "endYear": 2019,
-      "memberType": "Representative",
-      "startYear": 2017,
-      "stateCode": "NV",
-      "stateName": "Nevada"
-    },
-    {
-      "chamber": "House of Representatives",
-      "congress": 116,
-      "district": 1,
-      "endYear": 2021,
-      "memberType": "Representative",
-      "startYear": 2019,
-      "stateCode": "NV",
-      "stateName": "Nevada"
-    },
-    {
-      "chamber": "House of Representatives",
-      "congress": 117,
-      "district": 1,
-      "endYear": 2023,
-      "memberType": "Representative",
-      "startYear": 2021,
-      "stateCode": "NV",
-      "stateName": "Nevada"
-    },
-    {
-      "chamber": "House of Representatives",
-      "congress": 118,
-      "district": 1,
-      "endYear": 2025,
-      "memberType": "Representative",
-      "startYear": 2023,
-      "stateCode": "NV",
-      "stateName": "Nevada"
-    },
-    {
-      "chamber": "House of Representatives",
-      "congress": 119,
-      "district": 1,
-      "memberType": "Representative",
-      "startYear": 2025,
-      "stateCode": "NV",
-      "stateName": "Nevada"
+      "url": "https://api.congress.gov/v3/member/T000468?format=json",
+      "retrieved": "2026-12-13T15:35:29.551Z",
+      "sha256": "397bdfc94fd7c9a3704a9e3c094c8d48623102c8d78f290a1ac32cb43ab3d38e"
     }
   ],
-  "updateDate": "2025-09-24T07:40:13Z",
-  "id": {
-    "bioguide": "T000468",
+  "firstName": "Dina",
+  "district": 1,
+  "officialWebsiteUrl": "https://titus.house.gov/",
+  "ids": {
     "thomas": "01940",
     "govtrack": 412318,
     "opensecrets": "N00030191",
     "votesmart": 2629,
-    "fec": [
-      "H8NV03036"
-    ],
+    "fec": "H8NV03036",
     "cspan": 1021622,
     "wikipedia": "Dina Titus",
     "ballotpedia": "Dina Titus",
@@ -163,36 +68,12 @@
     "house_history": 23215,
     "wikidata": "Q524440",
     "google_entity_id": "kg:/m/07hwl2",
-    "pictorial": 13165,
+    "pictorial": 13165
+  },
+  "social": {
     "twitter": "RepDinaTitus",
     "facebook": "CongresswomanTitus",
     "youtube": "CongresswomanTitus",
-    "youtube_id": "UC_US4jNqECuMSNrB7yVCbbw",
-    "instagram": "dinatitusnv",
-    "instagram_id": 1110185253,
-    "twitter_id": 122174004,
-    "bluesky": "titus.house.gov"
-  },
-  "name": {
-    "first": "Dina",
-    "last": "Titus",
-    "official_full": "Dina Titus"
-  },
-  "bio": {
-    "gender": "F",
-    "birthday": "1950-05-23"
-  },
-  "latest_term": {
-    "type": "rep",
-    "start": "2025-01-03",
-    "end": "2027-01-03",
-    "state": "NV",
-    "district": 1,
-    "party": "Democrat",
-    "url": "https://titus.house.gov",
-    "rss_url": "http://titus.house.gov/rss.xml",
-    "address": "2370 Rayburn House Office Building Washington DC 20515-2801",
-    "office": "2370 Rayburn House Office Building",
-    "phone": "202-225-5965"
+    "instagram": "dinatitusnv"
   }
 }

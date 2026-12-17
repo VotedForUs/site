@@ -1,0 +1,100 @@
+{
+  "id": "119-sres-706",
+  "congress": 119,
+  "type": "sres",
+  "number": 706,
+  "title": "A resolution expressing support for the designation of April 2026 as \"National Child Abuse Prevention Month\", and the goals and ideals of National Child Abuse Prevention Month.",
+  "titles": [
+    {
+      "title": "A resolution expressing support for the designation of April 2026 as \"National Child Abuse Prevention Month\", and the goals and ideals of National Child Abuse Prevention Month.",
+      "titleType": "Official Title as Introduced",
+      "billTextVersionCode": "IS"
+    },
+    {
+      "title": "A resolution expressing support for the designation of April 2026 as \"National Child Abuse Prevention Month\", and the goals and ideals of National Child Abuse Prevention Month.",
+      "titleType": "Display Title"
+    }
+  ],
+  "crsSummaries": [],
+  "relatedBills": [
+    {
+      "id": "119-sres-184",
+      "relationships": [
+        {
+          "identifiedBy": "CRS",
+          "type": "Related bill"
+        }
+      ]
+    }
+  ],
+  "laws": [],
+  "status": "inProgress",
+  "timeline": [
+    {
+      "actionDate": "2026-04-29",
+      "actor": null,
+      "text": "Submitted in Senate",
+      "voteIds": []
+    },
+    {
+      "actionDate": "2026-04-29",
+      "actor": "Senate",
+      "text": "Referred to the Committee on Health, Education, Labor, and Pensions. (text: CR S2136-2137)",
+      "voteIds": []
+    },
+    {
+      "actionDate": "2026-05-14",
+      "actor": "Senate",
+      "text": "Senate Committee on Health, Education, Labor, and Pensions discharged by Unanimous Consent.",
+      "voteIds": []
+    },
+    {
+      "actionDate": "2026-05-14",
+      "actor": "Senate",
+      "text": "Resolution agreed to in Senate without amendment and with a preamble by Unanimous Consent. (consideration: CR S2313)",
+      "voteIds": [
+        "119-s-20260514-sres706-uc"
+      ]
+    }
+  ],
+  "finalVotes": {},
+  "voteIds": [
+    "119-s-20260514-sres706-uc"
+  ],
+  "sources": [
+    {
+      "url": "https://api.congress.gov/v3/bill/119/sres/706?format=json",
+      "retrieved": "2026-12-14T03:08:13.514Z",
+      "sha256": "9bd3d6f6f3e27f77fbfb9f07a9be699fc17ecc1bd3cc189331139b306befe1fc"
+    },
+    {
+      "url": "https://api.congress.gov/v3/bill/119/sres/706/actions?format=json&limit=250&offset=0",
+      "retrieved": "2026-12-14T03:08:12.822Z",
+      "sha256": "2af8c6846a744bb670b01dd1d201d10d7b3632541b719df46cb182a0ee729462"
+    },
+    {
+      "url": "https://api.congress.gov/v3/bill/119/sres/706/titles?format=json&limit=250",
+      "retrieved": "2026-12-14T03:08:14.204Z",
+      "sha256": "b15ed9b502a8ba0b3c9f34f4aa0f05d94e7ef69c528b6ea6de66e02e299f8e97"
+    },
+    {
+      "url": "https://api.congress.gov/v3/bill/119/sres/706/summaries?format=json&limit=250&offset=0",
+      "retrieved": "2026-12-14T03:08:14.928Z",
+      "sha256": "faac1db278ad8eaa70e286af3f8656a749e4f1bbf824a7c08ffa3206869a6016"
+    },
+    {
+      "url": "https://api.congress.gov/v3/bill/119/sres/706/relatedbills?format=json&limit=250&offset=0",
+      "retrieved": "2026-12-14T03:08:15.710Z",
+      "sha256": "82c0e5c96b50ef86732ba332941841089a51898627c0702437f55a1123af48a4"
+    }
+  ],
+  "introducedDate": "2026-04-29",
+  "originChamber": "senate",
+  "sponsor": "C001056",
+  "policyArea": "Health",
+  "latestAction": {
+    "actionDate": "2026-05-14",
+    "text": "Resolution agreed to in Senate without amendment and with a preamble by Unanimous Consent. (consideration: CR S2313)"
+  },
+  "updateDate": "2026-05-18T20:51:37Z"
+}

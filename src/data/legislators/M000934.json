@@ -1,205 +1,75 @@
 {
-  "addressInformation": {
-    "city": "Washington",
-    "district": "DC",
-    "officeAddress": "521 Dirksen Senate Office Building  Washington, DC 20510",
-    "phoneNumber": "(202) 224-6521",
-    "zipCode": 20515
-  },
-  "bioguideId": "M000934",
-  "birthYear": "1954",
-  "cosponsoredLegislation": {
-    "count": 3811,
-    "url": "https://api.congress.gov/v3/member/M000934/cosponsored-legislation"
-  },
-  "currentMember": true,
-  "depiction": {
-    "attribution": "<a href=\"http://www.senate.gov/artandhistory/history/common/generic/Photo_Collection_of_the_Senate_Historical_Office.htm\">Courtesy U.S. Senate Historical Office</a>",
-    "imageUrl": "/images/legislators/M000934.jpg"
-  },
-  "directOrderName": "Jerry Moran",
-  "firstName": "Jerry",
-  "honorificName": "Mr.",
-  "invertedOrderName": "Moran, Jerry",
+  "bioguide": "M000934",
+  "displayName": "Jerry Moran",
   "lastName": "Moran",
-  "officialWebsiteUrl": "https://www.moran.senate.gov",
+  "sortName": "moran jerry",
+  "knownAs": [],
+  "chamber": "senate",
+  "state": "KS",
+  "party": "R",
   "partyHistory": [
     {
-      "partyAbbreviation": "R",
-      "partyName": "Republican",
-      "startYear": 1997
-    }
-  ],
-  "previousNames": [
+      "party": "R",
+      "start": "1997-01-07",
+      "end": "1999-01-03"
+    },
     {
-      "directOrderName": "Jerry Moran",
-      "firstName": "Jerry",
-      "honorificName": "Mr.",
-      "invertedOrderName": "Moran, Jerry",
-      "lastName": "Moran",
-      "startDate": "1997-01-03T05:00:00Z"
+      "party": "R",
+      "start": "1999-01-06",
+      "end": "2003-01-03"
+    },
+    {
+      "party": "R",
+      "start": "2003-01-07",
+      "end": "2009-01-03"
+    },
+    {
+      "party": "R",
+      "start": "2009-01-06",
+      "end": "2011-01-03"
+    },
+    {
+      "party": "R",
+      "start": "2011-01-05"
     }
   ],
-  "sponsoredLegislation": {
-    "count": 764,
-    "url": "https://api.congress.gov/v3/member/M000934/sponsored-legislation"
+  "current": true,
+  "portrait": {
+    "file": "portraits/M000934.jpg",
+    "sourceUrl": "https://www.congress.gov/img/member/m000934_200.jpg",
+    "attribution": "<a href=\"http://www.senate.gov/artandhistory/history/common/generic/Photo_Collection_of_the_Senate_Historical_Office.htm\">Courtesy U.S. Senate Historical Office</a>"
   },
-  "state": "Kansas",
-  "terms": [
+  "sources": [
     {
-      "chamber": "House of Representatives",
-      "congress": 105,
-      "district": 1,
-      "endYear": 1999,
-      "memberType": "Representative",
-      "startYear": 1997,
-      "stateCode": "KS",
-      "stateName": "Kansas"
+      "url": "https://raw.githubusercontent.com/unitedstates/congress-legislators/main/legislators-historical.yaml",
+      "retrieved": "2026-12-14T02:22:17.006Z",
+      "sha256": "1f0363d15fe61482002cc34bfeec629d5bfda6e1cf51ed911b0dfeeb2e6e7170"
     },
     {
-      "chamber": "House of Representatives",
-      "congress": 106,
-      "district": 1,
-      "endYear": 2001,
-      "memberType": "Representative",
-      "startYear": 1999,
-      "stateCode": "KS",
-      "stateName": "Kansas"
+      "url": "https://raw.githubusercontent.com/unitedstates/congress-legislators/main/legislators-current.yaml",
+      "retrieved": "2026-12-14T02:22:16.533Z",
+      "sha256": "1758d2f9070b812a31430b92f5bf7f1f4ee67781a9200a65332af40cfebfc06e"
     },
     {
-      "chamber": "House of Representatives",
-      "congress": 107,
-      "district": 1,
-      "endYear": 2003,
-      "memberType": "Representative",
-      "startYear": 2001,
-      "stateCode": "KS",
-      "stateName": "Kansas"
+      "url": "https://raw.githubusercontent.com/unitedstates/congress-legislators/main/legislators-social-media.yaml",
+      "retrieved": "2026-12-14T02:22:16.496Z",
+      "sha256": "b469a0f3641099f473f08c2c505aa2dc7307fa16064924893c56cc10c4829bb6"
     },
     {
-      "chamber": "House of Representatives",
-      "congress": 108,
-      "district": 1,
-      "endYear": 2005,
-      "memberType": "Representative",
-      "startYear": 2003,
-      "stateCode": "KS",
-      "stateName": "Kansas"
-    },
-    {
-      "chamber": "House of Representatives",
-      "congress": 109,
-      "district": 1,
-      "endYear": 2007,
-      "memberType": "Representative",
-      "startYear": 2005,
-      "stateCode": "KS",
-      "stateName": "Kansas"
-    },
-    {
-      "chamber": "House of Representatives",
-      "congress": 110,
-      "district": 1,
-      "endYear": 2009,
-      "memberType": "Representative",
-      "startYear": 2007,
-      "stateCode": "KS",
-      "stateName": "Kansas"
-    },
-    {
-      "chamber": "House of Representatives",
-      "congress": 111,
-      "district": 1,
-      "endYear": 2011,
-      "memberType": "Representative",
-      "startYear": 2009,
-      "stateCode": "KS",
-      "stateName": "Kansas"
-    },
-    {
-      "chamber": "Senate",
-      "congress": 112,
-      "endYear": 2013,
-      "memberType": "Senator",
-      "startYear": 2011,
-      "stateCode": "KS",
-      "stateName": "Kansas"
-    },
-    {
-      "chamber": "Senate",
-      "congress": 113,
-      "endYear": 2015,
-      "memberType": "Senator",
-      "startYear": 2013,
-      "stateCode": "KS",
-      "stateName": "Kansas"
-    },
-    {
-      "chamber": "Senate",
-      "congress": 114,
-      "endYear": 2017,
-      "memberType": "Senator",
-      "startYear": 2015,
-      "stateCode": "KS",
-      "stateName": "Kansas"
-    },
-    {
-      "chamber": "Senate",
-      "congress": 115,
-      "endYear": 2019,
-      "memberType": "Senator",
-      "startYear": 2017,
-      "stateCode": "KS",
-      "stateName": "Kansas"
-    },
-    {
-      "chamber": "Senate",
-      "congress": 116,
-      "endYear": 2021,
-      "memberType": "Senator",
-      "startYear": 2019,
-      "stateCode": "KS",
-      "stateName": "Kansas"
-    },
-    {
-      "chamber": "Senate",
-      "congress": 117,
-      "endYear": 2023,
-      "memberType": "Senator",
-      "startYear": 2021,
-      "stateCode": "KS",
-      "stateName": "Kansas"
-    },
-    {
-      "chamber": "Senate",
-      "congress": 118,
-      "endYear": 2025,
-      "memberType": "Senator",
-      "startYear": 2023,
-      "stateCode": "KS",
-      "stateName": "Kansas"
-    },
-    {
-      "chamber": "Senate",
-      "congress": 119,
-      "memberType": "Senator",
-      "startYear": 2025,
-      "stateCode": "KS",
-      "stateName": "Kansas"
+      "url": "https://api.congress.gov/v3/member/M000934?format=json",
+      "retrieved": "2026-12-13T15:33:13.690Z",
+      "sha256": "15f0c664969a441b2f478218bbe54e4d45b177137d34358039324401316aabe7"
     }
   ],
-  "updateDate": "2026-03-08T10:32:04Z",
-  "id": {
-    "bioguide": "M000934",
+  "firstName": "Jerry",
+  "lis": "S347",
+  "officialWebsiteUrl": "https://www.moran.senate.gov",
+  "ids": {
     "thomas": "01507",
-    "lis": "S347",
     "govtrack": 400284,
     "opensecrets": "N00005282",
     "votesmart": 542,
-    "fec": [
-      "H6KS01096",
-      "S0KS00091"
-    ],
+    "fec": "H6KS01096,S0KS00091",
     "cspan": 45469,
     "wikipedia": "Jerry Moran",
     "house_history": 18505,
@@ -208,64 +78,12 @@
     "icpsr": 29722,
     "wikidata": "Q1365787",
     "google_entity_id": "kg:/m/024s8t",
-    "pictorial": 13347,
+    "pictorial": 13347
+  },
+  "social": {
     "twitter": "JerryMoran",
     "facebook": "jerrymoran",
     "youtube": "senatorjerrymoran",
-    "youtube_id": "UC1oRxeUPam6-53wPBZ3N02A",
-    "instagram": "senjerrymoran",
-    "instagram_id": 298271065,
-    "twitter_id": 18632666
-  },
-  "name": {
-    "first": "Jerry",
-    "last": "Moran",
-    "official_full": "Jerry Moran"
-  },
-  "bio": {
-    "birthday": "1954-05-29",
-    "gender": "M"
-  },
-  "latest_term": {
-    "type": "sen",
-    "start": "2023-01-03",
-    "end": "2029-01-03",
-    "state": "KS",
-    "class": 3,
-    "state_rank": "senior",
-    "party": "Republican",
-    "url": "https://www.moran.senate.gov",
-    "rss_url": "http://www.moran.senate.gov/public/index.cfm/rss/feed/",
-    "contact_form": "https://www.moran.senate.gov/public/index.cfm/e-mail-jerry",
-    "address": "521 Dirksen Senate Office Building Washington DC 20510",
-    "office": "521 Dirksen Senate Office Building",
-    "phone": "202-224-6521"
-  },
-  "lis_member_id": "S347",
-  "committees": [
-    {
-      "name": "Committee on Appropriations",
-      "code": "SSAP00"
-    },
-    {
-      "name": "Select Committee on Intelligence",
-      "code": "SLIN00"
-    },
-    {
-      "name": "Committee on Commerce, Science, and Transportation",
-      "code": "SSCM00"
-    },
-    {
-      "name": "Committee on Agriculture, Nutrition, and Forestry",
-      "code": "SSAF00"
-    },
-    {
-      "name": "Committee on Veterans' Affairs",
-      "code": "SSVA00"
-    },
-    {
-      "name": "Committee on Indian Affairs",
-      "code": "SLIA00"
-    }
-  ]
+    "instagram": "senjerrymoran"
+  }
 }

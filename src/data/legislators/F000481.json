@@ -1,117 +1,61 @@
 {
-  "addressInformation": {
-    "city": "Washington",
-    "district": "DC",
-    "officeAddress": "225 Cannon House Office Building",
-    "phoneNumber": "(202) 225-4931",
-    "zipCode": 20515
-  },
-  "bioguideId": "F000481",
-  "birthYear": "1985",
-  "cosponsoredLegislation": {
-    "count": 242,
-    "url": "https://api.congress.gov/v3/member/F000481/cosponsored-legislation"
-  },
-  "currentMember": true,
-  "depiction": {
-    "attribution": "Image courtesy of the Member",
-    "imageUrl": "/images/legislators/F000481.jpg"
-  },
-  "directOrderName": "Shomari Figures",
-  "district": 2,
-  "firstName": "Shomari",
-  "honorificName": "Mr.",
-  "invertedOrderName": "Figures, Shomari",
+  "bioguide": "F000481",
+  "displayName": "Shomari Figures",
   "lastName": "Figures",
-  "officialWebsiteUrl": "https://figures.house.gov/",
+  "sortName": "figures shomari coleman",
+  "knownAs": [],
+  "chamber": "house",
+  "state": "AL",
+  "party": "D",
   "partyHistory": [
     {
-      "partyAbbreviation": "D",
-      "partyName": "Democratic",
-      "startYear": 2025
+      "party": "D",
+      "start": "2025-01-03"
     }
   ],
-  "previousNames": [
-    {
-      "directOrderName": "Shomari Figures",
-      "endDate": "2025-01-17T04:59:59Z",
-      "firstName": "Shomari",
-      "honorificName": "Mr.",
-      "invertedOrderName": "Figures, Shomari",
-      "lastName": "Figures",
-      "startDate": "2025-01-10T17:36:19Z"
-    },
-    {
-      "directOrderName": "Shomari Figures",
-      "firstName": "Shomari",
-      "honorificName": "Mr.",
-      "invertedOrderName": "Figures, Shomari",
-      "lastName": "Figures",
-      "startDate": "2025-01-17T05:00:00Z"
-    },
-    {
-      "directOrderName": "Shomari Figures",
-      "endDate": "2025-01-10T17:36:18Z",
-      "firstName": "Shomari",
-      "honorificName": "Mr.",
-      "invertedOrderName": "Figures, Shomari",
-      "lastName": "Figures",
-      "startDate": "2025-01-03T17:00:00Z"
-    }
-  ],
-  "sponsoredLegislation": {
-    "count": 15,
-    "url": "https://api.congress.gov/v3/member/F000481/sponsored-legislation"
+  "current": true,
+  "portrait": {
+    "file": "portraits/F000481.jpg",
+    "sourceUrl": "https://www.congress.gov/img/member/68013eaa4e51529406f18e42_200.jpg",
+    "attribution": "Image courtesy of the Member"
   },
-  "state": "Alabama",
-  "terms": [
+  "sources": [
     {
-      "chamber": "House of Representatives",
-      "congress": 119,
-      "district": 2,
-      "memberType": "Representative",
-      "startYear": 2025,
-      "stateCode": "AL",
-      "stateName": "Alabama"
+      "url": "https://raw.githubusercontent.com/unitedstates/congress-legislators/main/legislators-historical.yaml",
+      "retrieved": "2026-12-14T02:22:17.006Z",
+      "sha256": "1f0363d15fe61482002cc34bfeec629d5bfda6e1cf51ed911b0dfeeb2e6e7170"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/unitedstates/congress-legislators/main/legislators-current.yaml",
+      "retrieved": "2026-12-14T02:22:16.533Z",
+      "sha256": "1758d2f9070b812a31430b92f5bf7f1f4ee67781a9200a65332af40cfebfc06e"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/unitedstates/congress-legislators/main/legislators-social-media.yaml",
+      "retrieved": "2026-12-14T02:22:16.496Z",
+      "sha256": "b469a0f3641099f473f08c2c505aa2dc7307fa16064924893c56cc10c4829bb6"
+    },
+    {
+      "url": "https://api.congress.gov/v3/member/F000481?format=json",
+      "retrieved": "2026-12-13T15:31:14.248Z",
+      "sha256": "532d34936789f530ad3656d5af32bb75e8c62bdeda0c32164a0dd156a8f400db"
     }
   ],
-  "updateDate": "2025-09-24T07:40:19Z",
-  "id": {
-    "bioguide": "F000481",
-    "fec": [
-      "H4AL02170"
-    ],
+  "firstName": "Shomari",
+  "district": 2,
+  "officialWebsiteUrl": "https://figures.house.gov/",
+  "ids": {
+    "fec": "H4AL02170",
     "govtrack": 456971,
     "opensecrets": "N00053909",
     "wikipedia": "Shomari Figures",
     "wikidata": "Q129431158",
     "votesmart": 212889,
-    "ballotpedia": "Shomari Figures",
+    "ballotpedia": "Shomari Figures"
+  },
+  "social": {
     "twitter": "repscfigures",
     "facebook": "61571773900898",
-    "instagram": "repscfigures",
-    "bluesky": "repscfigures.bsky.social"
-  },
-  "name": {
-    "first": "Shomari",
-    "middle": "Coleman",
-    "last": "Figures",
-    "official_full": "Shomari Figures"
-  },
-  "bio": {
-    "gender": "M",
-    "birthday": "1985-09-03"
-  },
-  "latest_term": {
-    "type": "rep",
-    "start": "2025-01-03",
-    "end": "2027-01-03",
-    "state": "AL",
-    "district": 2,
-    "party": "Democrat",
-    "address": "225 Cannon House Office Building Washington DC 20515-0102",
-    "office": "225 Cannon House Office Building",
-    "phone": "202-225-4931",
-    "url": "https://figures.house.gov"
+    "instagram": "repscfigures"
   }
 }

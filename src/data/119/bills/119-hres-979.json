@@ -1,0 +1,98 @@
+{
+  "id": "119-hres-979",
+  "congress": 119,
+  "type": "hres",
+  "number": 979,
+  "title": "Electing a Member to a certain standing committee of the House of Representatives.",
+  "titles": [
+    {
+      "title": "Electing a Member to a certain standing committee of the House of Representatives.",
+      "titleType": "Display Title"
+    },
+    {
+      "title": "Electing a Member to a certain standing committee of the House of Representatives.",
+      "titleType": "Official Title from EH (Engrossed in House) bill text",
+      "chamberName": "House",
+      "billTextVersionCode": "EH"
+    },
+    {
+      "title": "Electing a Member to a certain standing committee of the House of Representatives.",
+      "titleType": "Official Title as Introduced"
+    }
+  ],
+  "crsSummaries": [],
+  "relatedBills": [],
+  "laws": [],
+  "status": "inProgress",
+  "timeline": [
+    {
+      "actionDate": "2026-01-07",
+      "actor": null,
+      "text": "Introduced in House",
+      "voteIds": []
+    },
+    {
+      "actionDate": "2026-01-07",
+      "actor": "House",
+      "text": "Considered as privileged matter. (consideration: CR H112)",
+      "voteIds": [],
+      "actionTime": "12:10:22"
+    },
+    {
+      "actionDate": "2026-01-07",
+      "actor": "House",
+      "text": "On agreeing to the resolution Agreed to without objection. (text: CR H112)",
+      "voteIds": [
+        "119-h-20260107-hres979-uc"
+      ],
+      "actionTime": "12:10:31"
+    },
+    {
+      "actionDate": "2026-01-07",
+      "actor": "House",
+      "text": "Motion to reconsider laid on the table Agreed to without objection.",
+      "voteIds": [],
+      "actionTime": "12:10:35"
+    }
+  ],
+  "finalVotes": {},
+  "voteIds": [
+    "119-h-20260107-hres979-uc"
+  ],
+  "sources": [
+    {
+      "url": "https://api.congress.gov/v3/bill/119/hres/979?format=json",
+      "retrieved": "2026-12-14T02:54:48.436Z",
+      "sha256": "7b0032cd13f6b9f6f893989ec4a6748c99f3293228e4c0dac8c30def9bb147f8"
+    },
+    {
+      "url": "https://api.congress.gov/v3/bill/119/hres/979/actions?format=json&limit=250&offset=0",
+      "retrieved": "2026-12-14T02:54:48.009Z",
+      "sha256": "58e6fba0239f7204f705ba6dcc4059e575f2cc6eb31337d22d29ce9bd0ada110"
+    },
+    {
+      "url": "https://api.congress.gov/v3/bill/119/hres/979/titles?format=json&limit=250",
+      "retrieved": "2026-12-14T02:54:49.668Z",
+      "sha256": "6465a468547f58f81f7d311a766567a342f40c77a544d3a5d6fe29fbe936a4d8"
+    },
+    {
+      "url": "https://api.congress.gov/v3/bill/119/hres/979/summaries?format=json&limit=250&offset=0",
+      "retrieved": "2026-12-14T02:54:50.866Z",
+      "sha256": "e5f9eb60e35003a0510a9257da8973aa0e428a619a29cbd8ea3af2d24d94949f"
+    },
+    {
+      "url": "https://api.congress.gov/v3/bill/119/hres/979/relatedbills?format=json&limit=250&offset=0",
+      "retrieved": "2026-12-14T02:54:51.495Z",
+      "sha256": "8b5c2c3890c311a7dd57790e965da00aadc75b096b8a72fda6946cb65f2daeec"
+    }
+  ],
+  "introducedDate": "2026-01-07",
+  "originChamber": "house",
+  "sponsor": "H001093",
+  "policyArea": "Congress",
+  "latestAction": {
+    "actionDate": "2026-01-07",
+    "text": "Motion to reconsider laid on the table Agreed to without objection."
+  },
+  "updateDate": "2026-07-11T20:09:47Z"
+}

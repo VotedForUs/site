@@ -1,114 +1,61 @@
 {
-  "addressInformation": {
-    "city": "Washington",
-    "district": "DC",
-    "officeAddress": "2265 Rayburn House Office Building",
-    "phoneNumber": "(202) 225-1492",
-    "zipCode": 20515
-  },
-  "bioguideId": "W000831",
-  "birthYear": "1982",
-  "cosponsoredLegislation": {
-    "count": 212,
-    "url": "https://api.congress.gov/v3/member/W000831/cosponsored-legislation"
-  },
-  "currentMember": true,
-  "depiction": {
-    "attribution": "Image courtesy of the Member",
-    "imageUrl": "/images/legislators/W000831.jpg"
-  },
-  "directOrderName": "James R. Walkinshaw",
-  "district": 11,
-  "firstName": "James",
-  "honorificName": "Mr.",
-  "invertedOrderName": "Walkinshaw, James R.",
+  "bioguide": "W000831",
+  "displayName": "James R. Walkinshaw",
   "lastName": "Walkinshaw",
-  "middleName": "R.",
-  "officialWebsiteUrl": "https://walkinshaw.house.gov/",
+  "sortName": "walkinshaw james r",
+  "knownAs": [],
+  "chamber": "house",
+  "state": "VA",
+  "party": "D",
   "partyHistory": [
     {
-      "partyAbbreviation": "D",
-      "partyName": "Democratic",
-      "startYear": 2025
+      "party": "D",
+      "start": "2025-09-10"
     }
   ],
-  "previousNames": [
+  "current": true,
+  "portrait": {
+    "file": "portraits/W000831.jpg",
+    "sourceUrl": "https://www.congress.gov/img/member/68c1bd4ca929c5b98220e069_200.jpg",
+    "attribution": "Image courtesy of the Member"
+  },
+  "sources": [
     {
-      "directOrderName": "James R. Walkinshaw",
-      "endDate": "2025-09-12T07:45:26Z",
-      "firstName": "James",
-      "honorificName": "Mr.",
-      "invertedOrderName": "Walkinshaw, James R.",
-      "lastName": "Walkinshaw",
-      "middleName": "R.",
-      "startDate": "2025-09-10T07:45:28Z"
+      "url": "https://raw.githubusercontent.com/unitedstates/congress-legislators/main/legislators-historical.yaml",
+      "retrieved": "2026-12-14T02:22:17.006Z",
+      "sha256": "1f0363d15fe61482002cc34bfeec629d5bfda6e1cf51ed911b0dfeeb2e6e7170"
     },
     {
-      "directOrderName": "James R. Walkinshaw",
-      "firstName": "James",
-      "honorificName": "Mr.",
-      "invertedOrderName": "Walkinshaw, James R.",
-      "lastName": "Walkinshaw",
-      "middleName": "R.",
-      "startDate": "2025-09-12T07:45:27Z"
-    }
-  ],
-  "sponsoredLegislation": {
-    "count": 10,
-    "url": "https://api.congress.gov/v3/member/W000831/sponsored-legislation"
-  },
-  "state": "Virginia",
-  "terms": [
+      "url": "https://raw.githubusercontent.com/unitedstates/congress-legislators/main/legislators-current.yaml",
+      "retrieved": "2026-12-14T02:22:16.533Z",
+      "sha256": "1758d2f9070b812a31430b92f5bf7f1f4ee67781a9200a65332af40cfebfc06e"
+    },
     {
-      "chamber": "House of Representatives",
-      "congress": 119,
-      "district": 11,
-      "memberType": "Representative",
-      "startYear": 2025,
-      "stateCode": "VA",
-      "stateName": "Virginia"
+      "url": "https://raw.githubusercontent.com/unitedstates/congress-legislators/main/legislators-social-media.yaml",
+      "retrieved": "2026-12-14T02:22:16.496Z",
+      "sha256": "b469a0f3641099f473f08c2c505aa2dc7307fa16064924893c56cc10c4829bb6"
+    },
+    {
+      "url": "https://api.congress.gov/v3/member/W000831?format=json",
+      "retrieved": "2026-12-13T15:36:09.330Z",
+      "sha256": "54c0ff7b9f15320f394d949327f72b66a819e4140aea360db63153b7821b5619"
     }
   ],
-  "updateDate": "2025-09-24T07:40:15Z",
-  "id": {
-    "bioguide": "W000831",
-    "fec": [
-      "H6VA11066"
-    ],
+  "firstName": "James",
+  "district": 11,
+  "officialWebsiteUrl": "https://walkinshaw.house.gov/",
+  "ids": {
+    "fec": "H6VA11066",
     "govtrack": 457036,
     "wikipedia": "James Walkinshaw",
     "wikidata": "Q135132001",
     "ballotpedia": "James Walkinshaw",
-    "votesmart": 196546,
+    "votesmart": 196546
+  },
+  "social": {
     "twitter": "Rep_Walkinshaw",
     "facebook": "RepJamesWalkinshaw",
-    "instagram": "rep_walkinshaw",
     "youtube": "repwalkinshaw",
-    "youtube_id": "UCvpzwNyuu1xsJNpbrfB9Zrw",
-    "bluesky": "repwalkinshaw.bsky.social",
-    "threads": "rep_walkinshaw",
-    "linkedin": "repwalkinshaw"
-  },
-  "name": {
-    "first": "James",
-    "middle": "R.",
-    "last": "Walkinshaw",
-    "official_full": "James R. Walkinshaw"
-  },
-  "bio": {
-    "gender": "M",
-    "birthday": "1982-10-22"
-  },
-  "latest_term": {
-    "type": "rep",
-    "start": "2025-09-10",
-    "end": "2027-01-03",
-    "state": "VA",
-    "district": 11,
-    "party": "Democrat",
-    "url": "https://walkinshaw.house.gov",
-    "address": "2265 Rayburn House Office Building Washington DC 20515-4611",
-    "office": "2265 Rayburn House Office Building",
-    "phone": "202-225-1492"
+    "instagram": "rep_walkinshaw"
   }
 }

@@ -1,136 +1,51 @@
 {
-  "addressInformation": {
-    "city": "Washington",
-    "district": "DC",
-    "officeAddress": "352 Cannon House Office Building",
-    "phoneNumber": "(202) 225-5661",
-    "zipCode": 20515
-  },
-  "bioguideId": "B001295",
-  "birthYear": "1960",
-  "cosponsoredLegislation": {
-    "count": 1617,
-    "url": "https://api.congress.gov/v3/member/B001295/cosponsored-legislation"
-  },
-  "currentMember": true,
-  "depiction": {
-    "attribution": "Image courtesy of the Member",
-    "imageUrl": "/images/legislators/B001295.jpg"
-  },
-  "directOrderName": "Mike Bost",
-  "district": 12,
-  "firstName": "Mike",
-  "honorificName": "Mr.",
-  "invertedOrderName": "Bost, Mike",
+  "bioguide": "B001295",
+  "displayName": "Mike Bost",
   "lastName": "Bost",
-  "officialWebsiteUrl": "https://bost.house.gov/",
+  "sortName": "bost mike",
+  "knownAs": [],
+  "chamber": "house",
+  "state": "IL",
+  "party": "R",
   "partyHistory": [
     {
-      "partyAbbreviation": "R",
-      "partyName": "Republican",
-      "startYear": 2015
+      "party": "R",
+      "start": "2015-01-06"
     }
   ],
-  "previousNames": [
-    {
-      "directOrderName": "Mike Bost",
-      "endDate": "2024-06-03T03:59:59Z",
-      "firstName": "Mike",
-      "honorificName": "Mr.",
-      "invertedOrderName": "Bost, Mike",
-      "lastName": "Bost",
-      "startDate": "2023-06-01T04:00:00Z"
-    },
-    {
-      "directOrderName": "Mike Bost",
-      "endDate": "2023-06-01T03:59:59Z",
-      "firstName": "Mike",
-      "honorificName": "Mr.",
-      "invertedOrderName": "Bost, Mike",
-      "lastName": "Bost",
-      "startDate": "2015-01-06T05:00:00Z"
-    },
-    {
-      "directOrderName": "Mike Bost",
-      "firstName": "Mike",
-      "honorificName": "Mr.",
-      "invertedOrderName": "Bost, Mike",
-      "lastName": "Bost",
-      "startDate": "2024-06-03T04:00:00Z"
-    }
-  ],
-  "sponsoredLegislation": {
-    "count": 137,
-    "url": "https://api.congress.gov/v3/member/B001295/sponsored-legislation"
+  "current": true,
+  "portrait": {
+    "file": "portraits/B001295.jpg",
+    "sourceUrl": "https://www.congress.gov/img/member/b001295_200.jpg",
+    "attribution": "Image courtesy of the Member"
   },
-  "state": "Illinois",
-  "terms": [
+  "sources": [
     {
-      "chamber": "House of Representatives",
-      "congress": 114,
-      "district": 12,
-      "endYear": 2017,
-      "memberType": "Representative",
-      "startYear": 2015,
-      "stateCode": "IL",
-      "stateName": "Illinois"
+      "url": "https://raw.githubusercontent.com/unitedstates/congress-legislators/main/legislators-historical.yaml",
+      "retrieved": "2026-12-14T02:22:17.006Z",
+      "sha256": "1f0363d15fe61482002cc34bfeec629d5bfda6e1cf51ed911b0dfeeb2e6e7170"
     },
     {
-      "chamber": "House of Representatives",
-      "congress": 115,
-      "district": 12,
-      "endYear": 2019,
-      "memberType": "Representative",
-      "startYear": 2017,
-      "stateCode": "IL",
-      "stateName": "Illinois"
+      "url": "https://raw.githubusercontent.com/unitedstates/congress-legislators/main/legislators-current.yaml",
+      "retrieved": "2026-12-14T02:22:16.533Z",
+      "sha256": "1758d2f9070b812a31430b92f5bf7f1f4ee67781a9200a65332af40cfebfc06e"
     },
     {
-      "chamber": "House of Representatives",
-      "congress": 116,
-      "district": 12,
-      "endYear": 2021,
-      "memberType": "Representative",
-      "startYear": 2019,
-      "stateCode": "IL",
-      "stateName": "Illinois"
+      "url": "https://raw.githubusercontent.com/unitedstates/congress-legislators/main/legislators-social-media.yaml",
+      "retrieved": "2026-12-14T02:22:16.496Z",
+      "sha256": "b469a0f3641099f473f08c2c505aa2dc7307fa16064924893c56cc10c4829bb6"
     },
     {
-      "chamber": "House of Representatives",
-      "congress": 117,
-      "district": 12,
-      "endYear": 2023,
-      "memberType": "Representative",
-      "startYear": 2021,
-      "stateCode": "IL",
-      "stateName": "Illinois"
-    },
-    {
-      "chamber": "House of Representatives",
-      "congress": 118,
-      "district": 12,
-      "endYear": 2025,
-      "memberType": "Representative",
-      "startYear": 2023,
-      "stateCode": "IL",
-      "stateName": "Illinois"
-    },
-    {
-      "chamber": "House of Representatives",
-      "congress": 119,
-      "district": 12,
-      "memberType": "Representative",
-      "startYear": 2025,
-      "stateCode": "IL",
-      "stateName": "Illinois"
+      "url": "https://api.congress.gov/v3/member/B001295?format=json",
+      "retrieved": "2026-12-13T15:29:19.632Z",
+      "sha256": "fc877100317e0b2b4c131387bd194583c829adf7f052427052656d2a07f2681b"
     }
   ],
-  "updateDate": "2025-09-24T07:40:14Z",
-  "id": {
-    "bioguide": "B001295",
-    "fec": [
-      "H4IL12060"
-    ],
+  "firstName": "Mike",
+  "district": 12,
+  "officialWebsiteUrl": "https://bost.house.gov/",
+  "ids": {
+    "fec": "H4IL12060",
     "govtrack": 412629,
     "opensecrets": "N00035420",
     "thomas": "02243",
@@ -142,31 +57,10 @@
     "icpsr": 21519,
     "votesmart": 6302,
     "ballotpedia": "Mike Bost",
-    "pictorial": 13044,
+    "pictorial": 13044
+  },
+  "social": {
     "twitter": "RepBost",
-    "facebook": "RepBost",
-    "twitter_id": 2964877294,
-    "youtube_id": "UCxgLCZzKuY7g_8-Iu1PSlPQ"
-  },
-  "name": {
-    "first": "Mike",
-    "last": "Bost",
-    "official_full": "Mike Bost"
-  },
-  "bio": {
-    "gender": "M",
-    "birthday": "1960-12-30"
-  },
-  "latest_term": {
-    "type": "rep",
-    "start": "2025-01-03",
-    "end": "2027-01-03",
-    "state": "IL",
-    "district": 12,
-    "party": "Republican",
-    "url": "https://bost.house.gov",
-    "address": "352 Cannon House Office Building Washington DC 20515-1312",
-    "office": "352 Cannon House Office Building",
-    "phone": "202-225-5661"
+    "facebook": "RepBost"
   }
 }

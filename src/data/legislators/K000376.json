@@ -1,151 +1,60 @@
 {
-  "addressInformation": {
-    "city": "Washington",
-    "district": "DC",
-    "officeAddress": "1707 Longworth House Office Building",
-    "phoneNumber": "(202) 225-5406",
-    "zipCode": 20515
-  },
-  "bioguideId": "K000376",
-  "birthYear": "1948",
-  "cosponsoredLegislation": {
-    "count": 2322,
-    "url": "https://api.congress.gov/v3/member/K000376/cosponsored-legislation"
-  },
-  "currentMember": true,
-  "depiction": {
-    "attribution": "Image courtesy of the Member",
-    "imageUrl": "/images/legislators/K000376.jpg"
-  },
-  "directOrderName": "Mike Kelly",
-  "district": 16,
-  "firstName": "Mike",
-  "honorificName": "Mr.",
-  "invertedOrderName": "Kelly, Mike",
+  "bioguide": "K000376",
+  "displayName": "Mike Kelly",
   "lastName": "Kelly",
-  "officialWebsiteUrl": "https://kelly.house.gov",
+  "sortName": "kelly mike",
+  "knownAs": [],
+  "chamber": "house",
+  "state": "PA",
+  "party": "R",
   "partyHistory": [
     {
-      "partyAbbreviation": "R",
-      "partyName": "Republican",
-      "startYear": 2011
-    }
-  ],
-  "previousNames": [
-    {
-      "directOrderName": "Mike Kelly",
-      "endDate": "2024-06-03T03:59:59Z",
-      "firstName": "Mike",
-      "honorificName": "Mr.",
-      "invertedOrderName": "Kelly, Mike",
-      "lastName": "Kelly",
-      "startDate": "2011-01-03T05:00:00Z"
+      "party": "R",
+      "start": "2011-01-05",
+      "end": "2015-01-03"
     },
     {
-      "directOrderName": "Mike Kelly",
-      "firstName": "Mike",
-      "honorificName": "Mr.",
-      "invertedOrderName": "Kelly, Mike",
-      "lastName": "Kelly",
-      "startDate": "2024-06-03T04:00:00Z"
+      "party": "R",
+      "start": "2015-01-06"
     }
   ],
-  "sponsoredLegislation": {
-    "count": 179,
-    "url": "https://api.congress.gov/v3/member/K000376/sponsored-legislation"
+  "current": true,
+  "portrait": {
+    "file": "portraits/K000376.jpg",
+    "sourceUrl": "https://www.congress.gov/img/member/k000376_200.jpg",
+    "attribution": "Image courtesy of the Member"
   },
-  "state": "Pennsylvania",
-  "terms": [
+  "sources": [
     {
-      "chamber": "House of Representatives",
-      "congress": 112,
-      "district": 3,
-      "endYear": 2013,
-      "memberType": "Representative",
-      "startYear": 2011,
-      "stateCode": "PA",
-      "stateName": "Pennsylvania"
+      "url": "https://raw.githubusercontent.com/unitedstates/congress-legislators/main/legislators-historical.yaml",
+      "retrieved": "2026-12-14T02:22:17.006Z",
+      "sha256": "1f0363d15fe61482002cc34bfeec629d5bfda6e1cf51ed911b0dfeeb2e6e7170"
     },
     {
-      "chamber": "House of Representatives",
-      "congress": 113,
-      "district": 3,
-      "endYear": 2015,
-      "memberType": "Representative",
-      "startYear": 2013,
-      "stateCode": "PA",
-      "stateName": "Pennsylvania"
+      "url": "https://raw.githubusercontent.com/unitedstates/congress-legislators/main/legislators-current.yaml",
+      "retrieved": "2026-12-14T02:22:16.533Z",
+      "sha256": "1758d2f9070b812a31430b92f5bf7f1f4ee67781a9200a65332af40cfebfc06e"
     },
     {
-      "chamber": "House of Representatives",
-      "congress": 114,
-      "district": 3,
-      "endYear": 2017,
-      "memberType": "Representative",
-      "startYear": 2015,
-      "stateCode": "PA",
-      "stateName": "Pennsylvania"
+      "url": "https://raw.githubusercontent.com/unitedstates/congress-legislators/main/legislators-social-media.yaml",
+      "retrieved": "2026-12-14T02:22:16.496Z",
+      "sha256": "b469a0f3641099f473f08c2c505aa2dc7307fa16064924893c56cc10c4829bb6"
     },
     {
-      "chamber": "House of Representatives",
-      "congress": 115,
-      "district": 3,
-      "endYear": 2019,
-      "memberType": "Representative",
-      "startYear": 2017,
-      "stateCode": "PA",
-      "stateName": "Pennsylvania"
-    },
-    {
-      "chamber": "House of Representatives",
-      "congress": 116,
-      "district": 16,
-      "endYear": 2021,
-      "memberType": "Representative",
-      "startYear": 2019,
-      "stateCode": "PA",
-      "stateName": "Pennsylvania"
-    },
-    {
-      "chamber": "House of Representatives",
-      "congress": 117,
-      "district": 16,
-      "endYear": 2023,
-      "memberType": "Representative",
-      "startYear": 2021,
-      "stateCode": "PA",
-      "stateName": "Pennsylvania"
-    },
-    {
-      "chamber": "House of Representatives",
-      "congress": 118,
-      "district": 16,
-      "endYear": 2025,
-      "memberType": "Representative",
-      "startYear": 2023,
-      "stateCode": "PA",
-      "stateName": "Pennsylvania"
-    },
-    {
-      "chamber": "House of Representatives",
-      "congress": 119,
-      "district": 16,
-      "memberType": "Representative",
-      "startYear": 2025,
-      "stateCode": "PA",
-      "stateName": "Pennsylvania"
+      "url": "https://api.congress.gov/v3/member/K000376?format=json",
+      "retrieved": "2026-12-13T15:32:31.957Z",
+      "sha256": "e60401955574793c67225763b72d2d20cfd150437e9c5d168ccd260b3bd89f6e"
     }
   ],
-  "updateDate": "2025-09-24T07:40:16Z",
-  "id": {
-    "bioguide": "K000376",
+  "firstName": "Mike",
+  "district": 16,
+  "officialWebsiteUrl": "https://kelly.house.gov",
+  "ids": {
     "thomas": "02051",
     "govtrack": 412465,
     "opensecrets": "N00031647",
     "votesmart": 119463,
-    "fec": [
-      "H0PA03271"
-    ],
+    "fec": "H0PA03271",
     "cspan": 62696,
     "wikipedia": "Mike Kelly (Pennsylvania politician)",
     "house_history": 16572,
@@ -154,33 +63,11 @@
     "icpsr": 21167,
     "wikidata": "Q1431761",
     "google_entity_id": "kg:/m/0ds6wcw",
-    "pictorial": 13236,
+    "pictorial": 13236
+  },
+  "social": {
     "twitter": "MikeKellyPA",
     "facebook": "mikekellypa",
-    "youtube": "repmikekelly",
-    "youtube_id": "UCoz6u3ooQxoijsWvhoQ0D-A",
-    "twitter_id": 935368364
-  },
-  "name": {
-    "first": "Mike",
-    "last": "Kelly",
-    "official_full": "Mike Kelly"
-  },
-  "bio": {
-    "birthday": "1948-05-10",
-    "gender": "M"
-  },
-  "latest_term": {
-    "type": "rep",
-    "start": "2025-01-03",
-    "end": "2027-01-03",
-    "state": "PA",
-    "district": 16,
-    "party": "Republican",
-    "url": "https://kelly.house.gov",
-    "rss_url": "http://kelly.house.gov/rss.xml",
-    "address": "1707 Longworth House Office Building Washington DC 20515-3816",
-    "office": "1707 Longworth House Office Building",
-    "phone": "202-225-5406"
+    "youtube": "repmikekelly"
   }
 }

@@ -1,0 +1,72 @@
+{
+  "id": "119-hamdt-155",
+  "congress": 119,
+  "type": "hamdt",
+  "number": 155,
+  "timeline": [
+    {
+      "actionDate": "2026-01-22",
+      "actor": null,
+      "text": "House Amendment Offered",
+      "voteIds": [],
+      "actionTime": "12:58:00"
+    },
+    {
+      "actionDate": "2026-01-22",
+      "actor": null,
+      "text": "Amendment (A001) offered by Mr. Massie. (consideration: CR H1297-1298, H1331; text: CR H1297)",
+      "voteIds": [],
+      "actionTime": "12:58:00"
+    },
+    {
+      "actionDate": "2026-01-22",
+      "actor": null,
+      "text": "Roll call votes on amendments in House",
+      "voteIds": [
+        "119-h-2-43"
+      ],
+      "actionTime": "16:47:57"
+    },
+    {
+      "actionDate": "2026-01-22",
+      "actor": null,
+      "text": "House amendment not agreed to: On agreeing to the Massie amendment (A001) Failed by recorded vote: 164 - 268 (Roll no. 43).",
+      "voteIds": [
+        "119-h-2-43"
+      ],
+      "actionTime": "16:47:57"
+    },
+    {
+      "actionDate": "2026-01-22",
+      "actor": null,
+      "text": "On agreeing to the Massie amendment (A001) Failed by recorded vote: 164 - 268 (Roll no. 43).",
+      "voteIds": [
+        "119-h-2-43"
+      ],
+      "actionTime": "16:47:57"
+    }
+  ],
+  "voteIds": [
+    "119-h-2-43"
+  ],
+  "updateDate": "2026-02-03T09:09:12Z",
+  "sources": [
+    {
+      "url": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/hr/BILLSTATUS-119hr7148.xml",
+      "retrieved": "2026-12-14T02:24:09.184Z",
+      "sha256": "0f61d374526686c46b06541f1c2123acae1e38381a9819a69e31d0c933dd4eb6"
+    }
+  ],
+  "chamber": "house",
+  "purpose": "Amendment sought to prohibit the use of funds to implement section 24220 of the Infrastructure Investment and Jobs Act, including any requirements enabling or supporting vehicle \"kill switch\" technology, and to prohibit federal spending for the execution or enforcement of such authorities.",
+  "description": "An amendment numbered 1 printed in Part B of House Report 119-462 to prohibit the use of funds made available by this Act to implement section 24220 of the Infrastructure Investment and Jobs Act, including any requirements enabling or supporting vehicle \"kill switch\" technology, and to block federal spending for the execution or enforcement of such authorities.",
+  "sponsor": "M001184",
+  "amends": {
+    "type": "bill",
+    "id": "119-hr-7148"
+  },
+  "latestAction": {
+    "actionDate": "2026-01-22",
+    "text": "On agreeing to the Massie amendment (A001) Failed by recorded vote: 164 - 268 (Roll no. 43)."
+  }
+}

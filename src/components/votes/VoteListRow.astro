@@ -1,0 +1,20 @@
+---
+/**
+ * One vote in the list. The markup comes from `renderVoteRow`, which the
+ * browser also uses for every row it adds, so a built row and a fetched row
+ * are the same row.
+ */
+import './votes.css';
+import { renderVoteRow } from './render';
+import type { BillRow } from '../../utils/finderMatch/index.js';
+import type { VoteListRow as Row } from '../../utils/votesList.js';
+
+interface Props {
+  row: Row;
+  bill?: BillRow;
+}
+
+const { row, bill } = Astro.props;
+---
+
+<Fragment set:html={renderVoteRow(row, bill, import.meta.env.BASE_URL)} />

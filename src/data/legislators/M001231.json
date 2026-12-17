@@ -1,132 +1,62 @@
 {
-  "addressInformation": {
-    "city": "Washington",
-    "district": "DC",
-    "officeAddress": "1516 Longworth House Office Building",
-    "phoneNumber": "(202) 225-3701",
-    "zipCode": 20515
-  },
-  "bioguideId": "M001231",
-  "birthYear": "1968",
-  "cosponsoredLegislation": {
-    "count": 221,
-    "url": "https://api.congress.gov/v3/member/M001231/cosponsored-legislation"
-  },
-  "currentMember": true,
-  "depiction": {
-    "attribution": "Image courtesy of the Member",
-    "imageUrl": "/images/legislators/M001231.jpg"
-  },
-  "directOrderName": "John W. Mannion",
-  "district": 22,
-  "firstName": "John",
-  "honorificName": "Mr.",
-  "invertedOrderName": "Mannion, John W.",
+  "bioguide": "M001231",
+  "displayName": "John W. Mannion",
   "lastName": "Mannion",
-  "middleName": "W.",
-  "officialWebsiteUrl": "https://mannion.house.gov/",
+  "sortName": "mannion john w",
+  "knownAs": [],
+  "chamber": "house",
+  "state": "NY",
+  "party": "D",
   "partyHistory": [
     {
-      "partyAbbreviation": "D",
-      "partyName": "Democratic",
-      "startYear": 2025
+      "party": "D",
+      "start": "2025-01-03"
     }
   ],
-  "previousNames": [
-    {
-      "directOrderName": "John Mannion",
-      "endDate": "2025-01-10T17:36:18Z",
-      "firstName": "John",
-      "honorificName": "Mr.",
-      "invertedOrderName": "Mannion, John",
-      "lastName": "Mannion",
-      "middleName": "W.",
-      "startDate": "2025-01-03T17:00:00Z"
-    },
-    {
-      "directOrderName": "John Mannion",
-      "endDate": "2025-01-17T04:59:59Z",
-      "firstName": "John",
-      "honorificName": "Mr.",
-      "invertedOrderName": "Mannion, John",
-      "lastName": "Mannion",
-      "middleName": "W.",
-      "startDate": "2025-01-10T17:36:19Z"
-    },
-    {
-      "directOrderName": "John Mannion",
-      "endDate": "2025-04-28T13:04:23Z",
-      "firstName": "John",
-      "honorificName": "Mr.",
-      "invertedOrderName": "Mannion, John",
-      "lastName": "Mannion",
-      "middleName": "W.",
-      "startDate": "2025-01-17T05:00:00Z"
-    },
-    {
-      "directOrderName": "John W. Mannion",
-      "firstName": "John",
-      "honorificName": "Mr.",
-      "invertedOrderName": "Mannion, John W.",
-      "lastName": "Mannion",
-      "middleName": "W.",
-      "startDate": "2025-04-28T13:04:24Z"
-    }
-  ],
-  "sponsoredLegislation": {
-    "count": 6,
-    "url": "https://api.congress.gov/v3/member/M001231/sponsored-legislation"
+  "current": true,
+  "portrait": {
+    "file": "portraits/M001231.jpg",
+    "sourceUrl": "https://www.congress.gov/img/member/677446860b34857ecc909119_200.jpg",
+    "attribution": "Image courtesy of the Member"
   },
-  "state": "New York",
-  "terms": [
+  "sources": [
     {
-      "chamber": "House of Representatives",
-      "congress": 119,
-      "district": 22,
-      "memberType": "Representative",
-      "startYear": 2025,
-      "stateCode": "NY",
-      "stateName": "New York"
+      "url": "https://raw.githubusercontent.com/unitedstates/congress-legislators/main/legislators-historical.yaml",
+      "retrieved": "2026-12-14T02:22:17.006Z",
+      "sha256": "1f0363d15fe61482002cc34bfeec629d5bfda6e1cf51ed911b0dfeeb2e6e7170"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/unitedstates/congress-legislators/main/legislators-current.yaml",
+      "retrieved": "2026-12-14T02:22:16.533Z",
+      "sha256": "1758d2f9070b812a31430b92f5bf7f1f4ee67781a9200a65332af40cfebfc06e"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/unitedstates/congress-legislators/main/legislators-social-media.yaml",
+      "retrieved": "2026-12-14T02:22:16.496Z",
+      "sha256": "b469a0f3641099f473f08c2c505aa2dc7307fa16064924893c56cc10c4829bb6"
+    },
+    {
+      "url": "https://api.congress.gov/v3/member/M001231?format=json",
+      "retrieved": "2026-12-13T15:33:45.965Z",
+      "sha256": "7aac57d1a75cd3c5fddb918fbead7757288827f7bc78d03acde26d2e6fe33952"
     }
   ],
-  "updateDate": "2025-09-24T07:40:20Z",
-  "id": {
-    "bioguide": "M001231",
-    "fec": [
-      "H4NY22085"
-    ],
+  "firstName": "John",
+  "district": 22,
+  "officialWebsiteUrl": "https://mannion.house.gov/",
+  "ids": {
+    "fec": "H4NY22085",
     "govtrack": 457013,
     "opensecrets": "N00053112",
     "wikipedia": "John Mannion (American politician)",
     "wikidata": "Q106089566",
     "google_entity_id": "kg:/g/11j384z6dz",
     "votesmart": 185053,
-    "ballotpedia": "John Mannion",
+    "ballotpedia": "John Mannion"
+  },
+  "social": {
     "twitter": "JohnMannionNY22",
     "facebook": "CongressmanJohnMannion",
-    "instagram": "congressmannion",
-    "bluesky": "congressmannion.bsky.social"
-  },
-  "name": {
-    "first": "John",
-    "middle": "W.",
-    "last": "Mannion",
-    "official_full": "John W. Mannion"
-  },
-  "bio": {
-    "gender": "M",
-    "birthday": "1968-07-08"
-  },
-  "latest_term": {
-    "type": "rep",
-    "start": "2025-01-03",
-    "end": "2027-01-03",
-    "state": "NY",
-    "district": 22,
-    "party": "Democrat",
-    "address": "1516 Longworth House Office Building Washington DC 20515-3222",
-    "office": "1516 Longworth House Office Building",
-    "phone": "202-225-3701",
-    "url": "https://mannion.house.gov"
+    "instagram": "congressmannion"
   }
 }

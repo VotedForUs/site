@@ -1,150 +1,57 @@
 {
-  "addressInformation": {
-    "city": "Washington",
-    "district": "DC",
-    "officeAddress": "330 Hart Senate Office Building  Washington, DC 20510",
-    "phoneNumber": "(202) 224-4721",
-    "zipCode": 20515
-  },
-  "bioguideId": "M001190",
-  "birthYear": "1977",
-  "cosponsoredLegislation": {
-    "count": 1597,
-    "url": "https://api.congress.gov/v3/member/M001190/cosponsored-legislation"
-  },
-  "currentMember": true,
-  "depiction": {
-    "attribution": "<p>Official U.S. Senate Photo</p>",
-    "imageUrl": "/images/legislators/M001190.jpg"
-  },
-  "directOrderName": "Markwayne Mullin",
-  "firstName": "Markwayne",
-  "honorificName": "Mr.",
-  "invertedOrderName": "Mullin, Markwayne",
+  "bioguide": "M001190",
+  "displayName": "Markwayne Mullin",
   "lastName": "Mullin",
-  "officialWebsiteUrl": "https://www.mullin.senate.gov/",
+  "sortName": "mullin markwayne",
+  "knownAs": [],
+  "chamber": "senate",
+  "state": "OK",
+  "party": "R",
   "partyHistory": [
     {
-      "partyAbbreviation": "R",
-      "partyName": "Republican",
-      "startYear": 2013
-    }
-  ],
-  "previousNames": [
-    {
-      "directOrderName": "Markwayne Mullin",
-      "firstName": "Markwayne",
-      "honorificName": "Mr.",
-      "invertedOrderName": "Mullin, Markwayne",
-      "lastName": "Mullin",
-      "startDate": "2023-04-01T06:35:00Z"
+      "party": "R",
+      "start": "2013-01-03",
+      "end": "2015-01-03"
     },
     {
-      "directOrderName": "Markwayne Mullin",
-      "endDate": "2023-01-04T07:34:59Z",
-      "firstName": "Markwayne",
-      "honorificName": "Mr.",
-      "invertedOrderName": "Mullin, Markwayne",
-      "lastName": "Mullin",
-      "startDate": "2013-01-03T05:00:00Z"
-    },
-    {
-      "directOrderName": "Markwayne Mullin",
-      "endDate": "2023-04-01T06:34:59Z",
-      "firstName": "Markwayne",
-      "honorificName": "Mr.",
-      "invertedOrderName": "Mullin, Markwayne",
-      "lastName": "Mullin",
-      "startDate": "2023-01-04T07:35:00Z"
+      "party": "R",
+      "start": "2015-01-06",
+      "end": "2026-03-23"
     }
   ],
-  "sponsoredLegislation": {
-    "count": 162,
-    "url": "https://api.congress.gov/v3/member/M001190/sponsored-legislation"
+  "current": false,
+  "portrait": {
+    "file": "portraits/M001190.jpg",
+    "sourceUrl": "https://www.congress.gov/img/member/m001190_200.jpg",
+    "attribution": "<p>Official U.S. Senate Photo</p>"
   },
-  "state": "Oklahoma",
-  "terms": [
+  "sources": [
     {
-      "chamber": "House of Representatives",
-      "congress": 113,
-      "district": 2,
-      "endYear": 2015,
-      "memberType": "Representative",
-      "startYear": 2013,
-      "stateCode": "OK",
-      "stateName": "Oklahoma"
+      "url": "https://raw.githubusercontent.com/unitedstates/congress-legislators/main/legislators-historical.yaml",
+      "retrieved": "2026-12-14T02:22:17.006Z",
+      "sha256": "1f0363d15fe61482002cc34bfeec629d5bfda6e1cf51ed911b0dfeeb2e6e7170"
     },
     {
-      "chamber": "House of Representatives",
-      "congress": 114,
-      "district": 2,
-      "endYear": 2017,
-      "memberType": "Representative",
-      "startYear": 2015,
-      "stateCode": "OK",
-      "stateName": "Oklahoma"
+      "url": "https://raw.githubusercontent.com/unitedstates/congress-legislators/main/legislators-current.yaml",
+      "retrieved": "2026-12-14T02:22:16.533Z",
+      "sha256": "1758d2f9070b812a31430b92f5bf7f1f4ee67781a9200a65332af40cfebfc06e"
     },
     {
-      "chamber": "House of Representatives",
-      "congress": 115,
-      "district": 2,
-      "endYear": 2019,
-      "memberType": "Representative",
-      "startYear": 2017,
-      "stateCode": "OK",
-      "stateName": "Oklahoma"
-    },
-    {
-      "chamber": "House of Representatives",
-      "congress": 116,
-      "district": 2,
-      "endYear": 2021,
-      "memberType": "Representative",
-      "startYear": 2019,
-      "stateCode": "OK",
-      "stateName": "Oklahoma"
-    },
-    {
-      "chamber": "House of Representatives",
-      "congress": 117,
-      "district": 2,
-      "endYear": 2023,
-      "memberType": "Representative",
-      "startYear": 2021,
-      "stateCode": "OK",
-      "stateName": "Oklahoma"
-    },
-    {
-      "chamber": "Senate",
-      "congress": 118,
-      "endYear": 2025,
-      "memberType": "Senator",
-      "startYear": 2023,
-      "stateCode": "OK",
-      "stateName": "Oklahoma"
-    },
-    {
-      "chamber": "Senate",
-      "congress": 119,
-      "memberType": "Senator",
-      "startYear": 2025,
-      "stateCode": "OK",
-      "stateName": "Oklahoma"
+      "url": "https://api.congress.gov/v3/member/M001190?format=json",
+      "retrieved": "2026-12-13T15:33:24.198Z",
+      "sha256": "aa01a145c077aadbb4c1696f30c44877ea8f2d50a4cd9f48e33f5d00ba5dd22b"
     }
   ],
-  "updateDate": "2026-03-08T10:32:07Z",
-  "id": {
+  "firstName": "Markwayne",
+  "lis": "S419",
+  "officialWebsiteUrl": "https://www.mullin.senate.gov",
+  "ids": {
     "govtrack": 412568,
-    "bioguide": "M001190",
     "thomas": "02156",
-    "lis": "S419",
     "cspan": 1034045,
     "votesmart": 135898,
     "wikipedia": "Markwayne Mullin",
-    "fec": [
-      "H2OK02083",
-      "S2OK00186"
-    ],
+    "fec": "H2OK02083,S2OK00186",
     "opensecrets": "N00033410",
     "ballotpedia": "Markwayne Mullin",
     "maplight": 1792,
@@ -152,29 +59,5 @@
     "wikidata": "Q3448772",
     "google_entity_id": "kg:/m/0lq78pn",
     "pictorial": 13425
-  },
-  "name": {
-    "first": "Markwayne",
-    "last": "Mullin",
-    "official_full": "Markwayne Mullin"
-  },
-  "bio": {
-    "gender": "M",
-    "birthday": "1977-07-26"
-  },
-  "latest_term": {
-    "type": "sen",
-    "start": "2023-01-03",
-    "end": "2026-03-23",
-    "state": "OK",
-    "class": 2,
-    "state_rank": "junior",
-    "party": "Republican",
-    "url": "https://www.mullin.senate.gov",
-    "contact_form": "https://www.mullin.senate.gov/contact/",
-    "address": "330 Hart Senate Office Building Washington DC 20510",
-    "office": "330 Hart Senate Office Building",
-    "phone": "202-224-4721"
-  },
-  "lis_member_id": "S419"
+  }
 }

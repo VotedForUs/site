@@ -1,116 +1,51 @@
 {
-  "addressInformation": {
-    "city": "Washington",
-    "district": "DC",
-    "officeAddress": "1323 Longworth House Office Building",
-    "phoneNumber": "(202) 225-7882",
-    "zipCode": 20515
-  },
-  "bioguideId": "C001121",
-  "birthYear": "1979",
-  "cosponsoredLegislation": {
-    "count": 1573,
-    "url": "https://api.congress.gov/v3/member/C001121/cosponsored-legislation"
-  },
-  "currentMember": true,
-  "depiction": {
-    "attribution": "Image courtesy of the Member",
-    "imageUrl": "/images/legislators/C001121.jpg"
-  },
-  "directOrderName": "Jason Crow",
-  "district": 6,
-  "firstName": "Jason",
-  "honorificName": "Mr.",
-  "invertedOrderName": "Crow, Jason",
+  "bioguide": "C001121",
+  "displayName": "Jason Crow",
   "lastName": "Crow",
-  "officialWebsiteUrl": "https://crow.house.gov/",
+  "sortName": "crow jason",
+  "knownAs": [],
+  "chamber": "house",
+  "state": "CO",
+  "party": "D",
   "partyHistory": [
     {
-      "partyAbbreviation": "D",
-      "partyName": "Democratic",
-      "startYear": 2019
+      "party": "D",
+      "start": "2019-01-03"
     }
   ],
-  "previousNames": [
-    {
-      "directOrderName": "Jason Crow",
-      "endDate": "2024-06-03T03:59:59Z",
-      "firstName": "Jason",
-      "honorificName": "Mr.",
-      "invertedOrderName": "Crow, Jason",
-      "lastName": "Crow",
-      "startDate": "2023-06-01T04:00:00Z"
-    },
-    {
-      "directOrderName": "Jason Crow",
-      "endDate": "2023-06-01T03:59:59Z",
-      "firstName": "Jason",
-      "honorificName": "Mr.",
-      "invertedOrderName": "Crow, Jason",
-      "lastName": "Crow",
-      "startDate": "2019-01-03T05:00:00Z"
-    },
-    {
-      "directOrderName": "Jason Crow",
-      "firstName": "Jason",
-      "honorificName": "Mr.",
-      "invertedOrderName": "Crow, Jason",
-      "lastName": "Crow",
-      "startDate": "2024-06-03T04:00:00Z"
-    }
-  ],
-  "sponsoredLegislation": {
-    "count": 155,
-    "url": "https://api.congress.gov/v3/member/C001121/sponsored-legislation"
+  "current": true,
+  "portrait": {
+    "file": "portraits/C001121.jpg",
+    "sourceUrl": "https://www.congress.gov/img/member/69d7f4167304cef7a0c9779f_200.jpg",
+    "attribution": "Image courtesy of the Member"
   },
-  "state": "Colorado",
-  "terms": [
+  "sources": [
     {
-      "chamber": "House of Representatives",
-      "congress": 116,
-      "district": 6,
-      "endYear": 2021,
-      "memberType": "Representative",
-      "startYear": 2019,
-      "stateCode": "CO",
-      "stateName": "Colorado"
+      "url": "https://raw.githubusercontent.com/unitedstates/congress-legislators/main/legislators-historical.yaml",
+      "retrieved": "2026-12-14T02:22:17.006Z",
+      "sha256": "1f0363d15fe61482002cc34bfeec629d5bfda6e1cf51ed911b0dfeeb2e6e7170"
     },
     {
-      "chamber": "House of Representatives",
-      "congress": 117,
-      "district": 6,
-      "endYear": 2023,
-      "memberType": "Representative",
-      "startYear": 2021,
-      "stateCode": "CO",
-      "stateName": "Colorado"
+      "url": "https://raw.githubusercontent.com/unitedstates/congress-legislators/main/legislators-current.yaml",
+      "retrieved": "2026-12-14T02:22:16.533Z",
+      "sha256": "1758d2f9070b812a31430b92f5bf7f1f4ee67781a9200a65332af40cfebfc06e"
     },
     {
-      "chamber": "House of Representatives",
-      "congress": 118,
-      "district": 6,
-      "endYear": 2025,
-      "memberType": "Representative",
-      "startYear": 2023,
-      "stateCode": "CO",
-      "stateName": "Colorado"
+      "url": "https://raw.githubusercontent.com/unitedstates/congress-legislators/main/legislators-social-media.yaml",
+      "retrieved": "2026-12-14T02:22:16.496Z",
+      "sha256": "b469a0f3641099f473f08c2c505aa2dc7307fa16064924893c56cc10c4829bb6"
     },
     {
-      "chamber": "House of Representatives",
-      "congress": 119,
-      "district": 6,
-      "memberType": "Representative",
-      "startYear": 2025,
-      "stateCode": "CO",
-      "stateName": "Colorado"
+      "url": "https://api.congress.gov/v3/member/C001121?format=json",
+      "retrieved": "2026-12-13T15:30:11.865Z",
+      "sha256": "956e173ea4f2f6127def34aeff02df25ed5a0ae143250a0e0a2a559dd0d1807b"
     }
   ],
-  "updateDate": "2025-09-24T07:40:15Z",
-  "id": {
-    "bioguide": "C001121",
-    "fec": [
-      "H8CO06229"
-    ],
+  "firstName": "Jason",
+  "district": 6,
+  "officialWebsiteUrl": "https://crow.house.gov/",
+  "ids": {
+    "fec": "H8CO06229",
     "govtrack": 412762,
     "wikipedia": "Jason Crow",
     "opensecrets": "N00040876",
@@ -119,31 +54,10 @@
     "icpsr": 21912,
     "ballotpedia": "Jason Crow",
     "google_entity_id": "kg:/g/11gzqdw_wg",
-    "pictorial": 12972,
+    "pictorial": 12972
+  },
+  "social": {
     "twitter": "RepJasonCrow",
-    "twitter_id": 1080191866509901800,
-    "facebook": "RepJasonCrow",
-    "bluesky": "crow.house.gov"
-  },
-  "name": {
-    "first": "Jason",
-    "last": "Crow",
-    "official_full": "Jason Crow"
-  },
-  "bio": {
-    "gender": "M",
-    "birthday": "1979-03-15"
-  },
-  "latest_term": {
-    "type": "rep",
-    "start": "2025-01-03",
-    "end": "2027-01-03",
-    "state": "CO",
-    "district": 6,
-    "party": "Democrat",
-    "url": "https://crow.house.gov",
-    "address": "1323 Longworth House Office Building Washington DC 20515-0606",
-    "office": "1323 Longworth House Office Building",
-    "phone": "202-225-7882"
+    "facebook": "RepJasonCrow"
   }
 }

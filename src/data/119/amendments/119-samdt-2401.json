@@ -1,0 +1,80 @@
+{
+  "id": "119-samdt-2401",
+  "congress": 119,
+  "type": "samdt",
+  "number": 2401,
+  "timeline": [
+    {
+      "actionDate": "2025-06-29",
+      "actor": null,
+      "text": "Senate amendment submitted",
+      "voteIds": []
+    },
+    {
+      "actionDate": "2025-06-30",
+      "actor": null,
+      "text": "Roll call votes on amendments in Senate: Motion to waive section 313(b)(1)(d) of the Congressional Budget Act with respect to amendment SA 2401, not having achieved 60 votes in the affirmative, rejected in Senate by Yea-Nay Vote. 53 - 47. Record Vote Number: 345.",
+      "voteIds": [
+        "119-s-1-345"
+      ]
+    },
+    {
+      "actionDate": "2025-06-30",
+      "actor": null,
+      "text": "Senate amendment proposed (on the floor): Amendment SA 2401 proposed by Senator Blackburn to Amendment SA 2360.",
+      "voteIds": []
+    },
+    {
+      "actionDate": "2025-06-30",
+      "actor": "Senate",
+      "text": "Amendment SA 2401 proposed by Senator Blackburn to Amendment SA 2360. (consideration: CR S4051-4052)",
+      "voteIds": []
+    },
+    {
+      "actionDate": "2025-06-30",
+      "actor": "Senate",
+      "text": "Point of order that the amendment violates section 313(b)(1)(d) of the Congressional Budget Act raised in Senate with respect to amendment SA 2401.",
+      "voteIds": []
+    },
+    {
+      "actionDate": "2025-06-30",
+      "actor": "Senate",
+      "text": "Motion to waive section 313(b)(1)(d) of the Congressional Budget Act with respect to amendment SA 2401, not having achieved 60 votes in the affirmative, rejected in Senate by Yea-Nay Vote. 53 - 47. Record Vote Number: 345.",
+      "voteIds": [
+        "119-s-1-345"
+      ]
+    },
+    {
+      "actionDate": "2025-06-30",
+      "actor": "Senate",
+      "text": "Amendment SA 2401 ruled out of order by the chair.",
+      "voteIds": []
+    }
+  ],
+  "voteIds": [
+    "119-s-1-345"
+  ],
+  "updateDate": "2025-06-29T17:23:48Z",
+  "sources": [
+    {
+      "url": "https://api.congress.gov/v3/amendment/119/samdt/2401?format=json",
+      "retrieved": "2026-12-14T03:05:03.771Z",
+      "sha256": "b3ac9a4f4c241dfade18c34e9a79014048b4eaf57fb400dab5ac696b50ddd8b0"
+    },
+    {
+      "url": "https://api.congress.gov/v3/amendment/119/samdt/2401/actions?format=json&limit=250&offset=0",
+      "retrieved": "2026-12-14T03:05:02.854Z",
+      "sha256": "4a37d0f2fb7570c419cf692f7213d95e91b70f95f207797d5f9f5092e6aee780"
+    }
+  ],
+  "chamber": "senate",
+  "sponsor": "B001243",
+  "amends": {
+    "type": "amendment",
+    "id": "119-samdt-2360"
+  },
+  "latestAction": {
+    "actionDate": "2025-06-30",
+    "text": "Amendment SA 2401 ruled out of order by the chair."
+  }
+}

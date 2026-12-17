@@ -1,0 +1,190 @@
+{
+  "id": "119-s-567",
+  "congress": 119,
+  "type": "s",
+  "number": 567,
+  "title": "First Rhode Island Regiment Congressional Gold Medal Act",
+  "titles": [
+    {
+      "title": "First Rhode Island Regiment Congressional Gold Medal Act",
+      "titleType": "Display Title"
+    },
+    {
+      "title": "First Rhode Island Regiment Congressional Gold Medal Act",
+      "titleType": "Short Title(s) as Passed Senate",
+      "chamberName": "Senate",
+      "billTextVersionCode": "ES"
+    },
+    {
+      "title": "First Rhode Island Regiment Congressional Gold Medal Act",
+      "titleType": "Short Title(s) as Introduced",
+      "billTextVersionCode": "IS"
+    },
+    {
+      "title": "A bill to award a Congressional Gold Medal, collectively, to the First Rhode Island Regiment, in recognition of their dedicated service during the Revolutionary War.",
+      "titleType": "Official Title as Introduced",
+      "billTextVersionCode": "IS"
+    }
+  ],
+  "crsSummaries": [
+    {
+      "actionDate": "2025-02-13",
+      "actionDesc": "Introduced in Senate",
+      "text": "<p><strong>First Rhode Island Regiment Congressional Gold Medal Act</strong></p> <p>This bill provides for the award of a single Congressional Gold Medal to the First Rhode Island Regiment, collectively, in recognition of their dedicated service during the Revolutionary War.</p>",
+      "updateDate": "2025-05-08T19:06:02Z",
+      "versionCode": "00"
+    }
+  ],
+  "relatedBills": [
+    {
+      "id": "117-hr-6660",
+      "relationships": [
+        {
+          "identifiedBy": "CRS",
+          "type": "Cross-Congress related bill"
+        }
+      ]
+    },
+    {
+      "id": "117-s-3607",
+      "relationships": [
+        {
+          "identifiedBy": "CRS",
+          "type": "Cross-Congress related bill"
+        }
+      ]
+    },
+    {
+      "id": "118-hr-2752",
+      "relationships": [
+        {
+          "identifiedBy": "CRS",
+          "type": "Cross-Congress related bill"
+        }
+      ]
+    },
+    {
+      "id": "118-hr-8568",
+      "relationships": [
+        {
+          "identifiedBy": "CRS",
+          "type": "Cross-Congress related bill"
+        }
+      ]
+    },
+    {
+      "id": "118-s-547",
+      "relationships": [
+        {
+          "identifiedBy": "CRS",
+          "type": "Cross-Congress related bill"
+        }
+      ]
+    },
+    {
+      "id": "119-hr-1277",
+      "relationships": [
+        {
+          "identifiedBy": "CRS",
+          "type": "Related bill"
+        }
+      ]
+    }
+  ],
+  "laws": [],
+  "status": "inProgress",
+  "timeline": [
+    {
+      "actionDate": "2025-02-13",
+      "actor": null,
+      "text": "Introduced in Senate",
+      "voteIds": []
+    },
+    {
+      "actionDate": "2025-02-13",
+      "actor": "Senate",
+      "text": "Read twice and referred to the Committee on Banking, Housing, and Urban Affairs.",
+      "voteIds": []
+    },
+    {
+      "actionDate": "2026-06-11",
+      "actor": "Senate",
+      "text": "Senate Committee on Banking, Housing, and Urban Affairs discharged by Unanimous Consent.",
+      "voteIds": []
+    },
+    {
+      "actionDate": "2026-06-11",
+      "actor": "Senate",
+      "text": "Measure laid before Senate by unanimous consent. (consideration: CR S2770)",
+      "voteIds": []
+    },
+    {
+      "actionDate": "2026-06-11",
+      "actor": "Senate",
+      "text": "Passed Senate with an amendment by Unanimous Consent. (text of amendment in the nature of a substitute: CR S2770)",
+      "voteIds": [
+        "119-s-20260611-s567-uc"
+      ]
+    },
+    {
+      "actionDate": "2026-06-12",
+      "actor": "Senate",
+      "text": "Message on Senate action sent to the House.",
+      "voteIds": []
+    },
+    {
+      "actionDate": "2026-06-15",
+      "actor": "House",
+      "text": "Received in the House.",
+      "voteIds": [],
+      "actionTime": "10:32:45"
+    },
+    {
+      "actionDate": "2026-06-15",
+      "actor": "House",
+      "text": "Held at the desk.",
+      "voteIds": [],
+      "actionTime": "10:49:02"
+    }
+  ],
+  "finalVotes": {},
+  "voteIds": [
+    "119-s-20260611-s567-uc"
+  ],
+  "sources": [
+    {
+      "url": "https://api.congress.gov/v3/bill/119/s/567?format=json",
+      "retrieved": "2026-12-14T03:01:40.922Z",
+      "sha256": "0f229be441576fa156788d7d8bbe1b33d863af9505a2686aa5c22ba0ae6a2a9c"
+    },
+    {
+      "url": "https://api.congress.gov/v3/bill/119/s/567/actions?format=json&limit=250&offset=0",
+      "retrieved": "2026-12-14T03:01:40.171Z",
+      "sha256": "80e84555565ab9291da3084257b3aeba9927a71ba3c54d4e146a665eb12690c4"
+    },
+    {
+      "url": "https://api.congress.gov/v3/bill/119/s/567/titles?format=json&limit=250",
+      "retrieved": "2026-12-14T03:01:45.020Z",
+      "sha256": "af592ebd8bf6e021ab88471246fdcac241b549fd521df503899c864614a156c1"
+    },
+    {
+      "url": "https://api.congress.gov/v3/bill/119/s/567/summaries?format=json&limit=250&offset=0",
+      "retrieved": "2026-12-14T03:01:51.302Z",
+      "sha256": "2b3a5e3f6b7a793e2709be8a21b8af906db653a1c9641283da75e7c1f77ae554"
+    },
+    {
+      "url": "https://api.congress.gov/v3/bill/119/s/567/relatedbills?format=json&limit=250&offset=0",
+      "retrieved": "2026-12-14T03:01:53.542Z",
+      "sha256": "db37fd1cbae3fc0127cdd2107d1056adb2d047b14faa0d15120531e71cacefb6"
+    }
+  ],
+  "introducedDate": "2025-02-13",
+  "originChamber": "senate",
+  "sponsor": "W000802",
+  "policyArea": "Armed Forces and National Security",
+  "latestAction": {
+    "actionDate": "2026-06-15",
+    "text": "Held at the desk."
+  },
+  "updateDate": "2026-06-16T14:55:28Z"
+}

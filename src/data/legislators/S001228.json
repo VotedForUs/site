@@ -1,116 +1,61 @@
 {
-  "addressInformation": {
-    "city": "Washington",
-    "district": "DC",
-    "officeAddress": "1223 Longworth House Office Building",
-    "phoneNumber": "(202) 225-6601",
-    "zipCode": 20515
-  },
-  "bioguideId": "S001228",
-  "birthYear": "1968",
-  "cosponsoredLegislation": {
-    "count": 254,
-    "url": "https://api.congress.gov/v3/member/S001228/cosponsored-legislation"
-  },
-  "currentMember": true,
-  "depiction": {
-    "attribution": "Image courtesy of the Member",
-    "imageUrl": "/images/legislators/S001228.jpg"
-  },
-  "directOrderName": "Derek Schmidt",
-  "district": 2,
-  "firstName": "Derek",
-  "honorificName": "Mr.",
-  "invertedOrderName": "Schmidt, Derek",
+  "bioguide": "S001228",
+  "displayName": "Derek Schmidt",
   "lastName": "Schmidt",
-  "officialWebsiteUrl": "https://schmidt.house.gov/",
+  "sortName": "schmidt derek larkin",
+  "knownAs": [],
+  "chamber": "house",
+  "state": "KS",
+  "party": "R",
   "partyHistory": [
     {
-      "partyAbbreviation": "R",
-      "partyName": "Republican",
-      "startYear": 2025
+      "party": "R",
+      "start": "2025-01-03"
     }
   ],
-  "previousNames": [
-    {
-      "directOrderName": "Derek Schmidt",
-      "endDate": "2025-01-10T17:36:18Z",
-      "firstName": "Derek",
-      "honorificName": "Mr.",
-      "invertedOrderName": "Schmidt, Derek",
-      "lastName": "Schmidt",
-      "startDate": "2025-01-03T17:00:00Z"
-    },
-    {
-      "directOrderName": "Derek Schmidt",
-      "endDate": "2025-01-17T04:59:59Z",
-      "firstName": "Derek",
-      "honorificName": "Mr.",
-      "invertedOrderName": "Schmidt, Derek",
-      "lastName": "Schmidt",
-      "startDate": "2025-01-10T17:36:19Z"
-    },
-    {
-      "directOrderName": "Derek Schmidt",
-      "firstName": "Derek",
-      "honorificName": "Mr.",
-      "invertedOrderName": "Schmidt, Derek",
-      "lastName": "Schmidt",
-      "startDate": "2025-01-17T05:00:00Z"
-    }
-  ],
-  "sponsoredLegislation": {
-    "count": 11,
-    "url": "https://api.congress.gov/v3/member/S001228/sponsored-legislation"
+  "current": true,
+  "portrait": {
+    "file": "portraits/S001228.jpg",
+    "sourceUrl": "https://www.congress.gov/img/member/67745ec50b34857ecc909185_200.jpg",
+    "attribution": "Image courtesy of the Member"
   },
-  "state": "Kansas",
-  "terms": [
+  "sources": [
     {
-      "chamber": "House of Representatives",
-      "congress": 119,
-      "district": 2,
-      "memberType": "Representative",
-      "startYear": 2025,
-      "stateCode": "KS",
-      "stateName": "Kansas"
+      "url": "https://raw.githubusercontent.com/unitedstates/congress-legislators/main/legislators-historical.yaml",
+      "retrieved": "2026-12-14T02:22:17.006Z",
+      "sha256": "1f0363d15fe61482002cc34bfeec629d5bfda6e1cf51ed911b0dfeeb2e6e7170"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/unitedstates/congress-legislators/main/legislators-current.yaml",
+      "retrieved": "2026-12-14T02:22:16.533Z",
+      "sha256": "1758d2f9070b812a31430b92f5bf7f1f4ee67781a9200a65332af40cfebfc06e"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/unitedstates/congress-legislators/main/legislators-social-media.yaml",
+      "retrieved": "2026-12-14T02:22:16.496Z",
+      "sha256": "b469a0f3641099f473f08c2c505aa2dc7307fa16064924893c56cc10c4829bb6"
+    },
+    {
+      "url": "https://api.congress.gov/v3/member/S001228?format=json",
+      "retrieved": "2026-12-13T15:35:20.538Z",
+      "sha256": "369d2283488b2eceba6244fbbc02df39711cedb58eac7cd8dcf6e1c0b3ce2a7c"
     }
   ],
-  "updateDate": "2025-09-24T07:40:20Z",
-  "id": {
-    "bioguide": "S001228",
-    "fec": [
-      "H4KS02164"
-    ],
+  "firstName": "Derek",
+  "district": 2,
+  "officialWebsiteUrl": "https://schmidt.house.gov/",
+  "ids": {
+    "fec": "H4KS02164",
     "govtrack": 456990,
     "opensecrets": "N00055179",
     "wikipedia": "Derek Schmidt",
     "wikidata": "Q5262335",
     "votesmart": 34451,
-    "ballotpedia": "Derek Schmidt",
+    "ballotpedia": "Derek Schmidt"
+  },
+  "social": {
     "twitter": "repderekschmidt",
     "facebook": "repderekschmidt",
     "instagram": "repderekschmidt"
-  },
-  "name": {
-    "first": "Derek",
-    "middle": "Larkin",
-    "last": "Schmidt",
-    "official_full": "Derek Schmidt"
-  },
-  "bio": {
-    "gender": "M",
-    "birthday": "1968-01-23"
-  },
-  "latest_term": {
-    "type": "rep",
-    "start": "2025-01-03",
-    "end": "2027-01-03",
-    "state": "KS",
-    "district": 2,
-    "party": "Republican",
-    "address": "1223 Longworth House Office Building Washington DC 20515-1602",
-    "office": "1223 Longworth House Office Building",
-    "phone": "202-225-6601",
-    "url": "https://schmidt.house.gov"
   }
 }

@@ -1,110 +1,51 @@
 {
-  "addressInformation": {
-    "city": "Washington",
-    "district": "DC",
-    "officeAddress": "445 Cannon House Office Building",
-    "phoneNumber": "(202) 225-9893",
-    "zipCode": 20515
-  },
-  "bioguideId": "C001116",
-  "birthYear": "1963",
-  "cosponsoredLegislation": {
-    "count": 523,
-    "url": "https://api.congress.gov/v3/member/C001116/cosponsored-legislation"
-  },
-  "currentMember": true,
-  "depiction": {
-    "attribution": "Image courtesy of the Member",
-    "imageUrl": "/images/legislators/C001116.jpg"
-  },
-  "directOrderName": "Andrew S. Clyde",
-  "district": 9,
-  "firstName": "Andrew",
-  "honorificName": "Mr.",
-  "invertedOrderName": "Clyde, Andrew S.",
+  "bioguide": "C001116",
+  "displayName": "Andrew S. Clyde",
   "lastName": "Clyde",
-  "middleName": "S.",
-  "officialWebsiteUrl": "https://clyde.house.gov",
+  "sortName": "clyde andrew s",
+  "knownAs": [],
+  "chamber": "house",
+  "state": "GA",
+  "party": "R",
   "partyHistory": [
     {
-      "partyAbbreviation": "R",
-      "partyName": "Republican",
-      "startYear": 2021
+      "party": "R",
+      "start": "2021-01-03"
     }
   ],
-  "previousNames": [
-    {
-      "directOrderName": "Andrew S. Clyde",
-      "endDate": "2024-06-03T03:59:59Z",
-      "firstName": "Andrew",
-      "honorificName": "Mr.",
-      "invertedOrderName": "Clyde, Andrew S.",
-      "lastName": "Clyde",
-      "middleName": "S.",
-      "startDate": "2023-06-01T04:00:00Z"
-    },
-    {
-      "directOrderName": "Andrew S. Clyde",
-      "endDate": "2023-06-01T03:59:59Z",
-      "firstName": "Andrew",
-      "honorificName": "Mr.",
-      "invertedOrderName": "Clyde, Andrew S.",
-      "lastName": "Clyde",
-      "middleName": "S.",
-      "startDate": "2021-01-03T17:00:00Z"
-    },
-    {
-      "directOrderName": "Andrew S. Clyde",
-      "firstName": "Andrew",
-      "honorificName": "Mr.",
-      "invertedOrderName": "Clyde, Andrew S.",
-      "lastName": "Clyde",
-      "middleName": "S.",
-      "startDate": "2024-06-03T04:00:00Z"
-    }
-  ],
-  "sponsoredLegislation": {
-    "count": 75,
-    "url": "https://api.congress.gov/v3/member/C001116/sponsored-legislation"
+  "current": true,
+  "portrait": {
+    "file": "portraits/C001116.jpg",
+    "sourceUrl": "https://www.congress.gov/img/member/c001116_200.jpg",
+    "attribution": "Image courtesy of the Member"
   },
-  "state": "Georgia",
-  "terms": [
+  "sources": [
     {
-      "chamber": "House of Representatives",
-      "congress": 117,
-      "district": 9,
-      "endYear": 2023,
-      "memberType": "Representative",
-      "startYear": 2021,
-      "stateCode": "GA",
-      "stateName": "Georgia"
+      "url": "https://raw.githubusercontent.com/unitedstates/congress-legislators/main/legislators-historical.yaml",
+      "retrieved": "2026-12-14T02:22:17.006Z",
+      "sha256": "1f0363d15fe61482002cc34bfeec629d5bfda6e1cf51ed911b0dfeeb2e6e7170"
     },
     {
-      "chamber": "House of Representatives",
-      "congress": 118,
-      "district": 9,
-      "endYear": 2025,
-      "memberType": "Representative",
-      "startYear": 2023,
-      "stateCode": "GA",
-      "stateName": "Georgia"
+      "url": "https://raw.githubusercontent.com/unitedstates/congress-legislators/main/legislators-current.yaml",
+      "retrieved": "2026-12-14T02:22:16.533Z",
+      "sha256": "1758d2f9070b812a31430b92f5bf7f1f4ee67781a9200a65332af40cfebfc06e"
     },
     {
-      "chamber": "House of Representatives",
-      "congress": 119,
-      "district": 9,
-      "memberType": "Representative",
-      "startYear": 2025,
-      "stateCode": "GA",
-      "stateName": "Georgia"
+      "url": "https://raw.githubusercontent.com/unitedstates/congress-legislators/main/legislators-social-media.yaml",
+      "retrieved": "2026-12-14T02:22:16.496Z",
+      "sha256": "b469a0f3641099f473f08c2c505aa2dc7307fa16064924893c56cc10c4829bb6"
+    },
+    {
+      "url": "https://api.congress.gov/v3/member/C001116?format=json",
+      "retrieved": "2026-12-13T15:30:08.166Z",
+      "sha256": "f083e8cb97991eba66ea7445e5e1d39728aacb3ce806ef08a50c52d2eb066b7a"
     }
   ],
-  "updateDate": "2025-09-24T07:40:16Z",
-  "id": {
-    "bioguide": "C001116",
-    "fec": [
-      "H0GA09246"
-    ],
+  "firstName": "Andrew",
+  "district": 9,
+  "officialWebsiteUrl": "https://clyde.house.gov",
+  "ids": {
+    "fec": "H0GA09246",
     "opensecrets": "N00046654",
     "govtrack": 456813,
     "wikidata": "Q102277679",
@@ -112,33 +53,11 @@
     "google_entity_id": "kg:/g/11j32tm4v4",
     "pictorial": 13018,
     "votesmart": 189770,
-    "ballotpedia": "Andrew Clyde",
+    "ballotpedia": "Andrew Clyde"
+  },
+  "social": {
     "twitter": "Rep_Clyde",
-    "twitter_id": 1357017361568694300,
     "facebook": "RepresentativeClyde",
-    "instagram": "repclyde",
-    "youtube_id": "UC-o-UOnLuu8pZxZpShG4s7A"
-  },
-  "name": {
-    "first": "Andrew",
-    "middle": "S.",
-    "last": "Clyde",
-    "official_full": "Andrew S. Clyde"
-  },
-  "bio": {
-    "gender": "M",
-    "birthday": "1963-11-22"
-  },
-  "latest_term": {
-    "type": "rep",
-    "start": "2025-01-03",
-    "end": "2027-01-03",
-    "state": "GA",
-    "district": 9,
-    "party": "Republican",
-    "url": "https://clyde.house.gov",
-    "address": "445 Cannon House Office Building Washington DC 20515-1009",
-    "office": "445 Cannon House Office Building",
-    "phone": "202-225-9893"
+    "instagram": "repclyde"
   }
 }

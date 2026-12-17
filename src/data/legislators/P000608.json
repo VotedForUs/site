@@ -1,191 +1,73 @@
 {
-  "addressInformation": {
-    "city": "Washington",
-    "district": "DC",
-    "officeAddress": "2369 Rayburn House Office Building",
-    "phoneNumber": "(202) 225-0508",
-    "zipCode": 20515
-  },
-  "bioguideId": "P000608",
-  "birthYear": "1958",
-  "cosponsoredLegislation": {
-    "count": 3411,
-    "url": "https://api.congress.gov/v3/member/P000608/cosponsored-legislation"
-  },
-  "currentMember": true,
-  "depiction": {
-    "attribution": "Image courtesy of the Member",
-    "imageUrl": "/images/legislators/P000608.jpg"
-  },
-  "directOrderName": "Scott H. Peters",
-  "district": 50,
-  "firstName": "Scott",
-  "honorificName": "Mr.",
-  "invertedOrderName": "Peters, Scott H.",
+  "bioguide": "P000608",
+  "displayName": "Scott H. Peters",
   "lastName": "Peters",
-  "middleName": "H.",
-  "officialWebsiteUrl": "https://scottpeters.house.gov",
+  "sortName": "peters scott h",
+  "knownAs": [],
+  "chamber": "house",
+  "state": "CA",
+  "party": "D",
   "partyHistory": [
     {
-      "partyAbbreviation": "D",
-      "partyName": "Democratic",
-      "startYear": 2013
-    }
-  ],
-  "previousNames": [
-    {
-      "directOrderName": "Scott H. Peters",
-      "endDate": "2024-06-03T03:59:59Z",
-      "firstName": "Scott",
-      "honorificName": "Mr.",
-      "invertedOrderName": "Peters, Scott H.",
-      "lastName": "Peters",
-      "middleName": "H.",
-      "startDate": "2013-01-03T05:00:00Z"
+      "party": "D",
+      "start": "2013-01-03",
+      "end": "2015-01-03"
     },
     {
-      "directOrderName": "Scott H. Peters",
-      "endDate": "2025-01-17T04:59:59Z",
-      "firstName": "Scott",
-      "honorificName": "Mr.",
-      "invertedOrderName": "Peters, Scott H.",
-      "lastName": "Peters",
-      "middleName": "H.",
-      "startDate": "2024-06-03T04:00:00Z"
-    },
-    {
-      "directOrderName": "Scott H. Peters",
-      "firstName": "Scott",
-      "honorificName": "Mr.",
-      "invertedOrderName": "Peters, Scott H.",
-      "lastName": "Peters",
-      "middleName": "H.",
-      "startDate": "2025-01-17T05:00:00Z"
+      "party": "D",
+      "start": "2015-01-06"
     }
   ],
-  "sponsoredLegislation": {
-    "count": 234,
-    "url": "https://api.congress.gov/v3/member/P000608/sponsored-legislation"
+  "current": true,
+  "portrait": {
+    "file": "portraits/P000608.jpg",
+    "sourceUrl": "https://www.congress.gov/img/member/p000608_200.jpg",
+    "attribution": "Image courtesy of the Member"
   },
-  "state": "California",
-  "terms": [
+  "sources": [
     {
-      "chamber": "House of Representatives",
-      "congress": 113,
-      "district": 52,
-      "endYear": 2015,
-      "memberType": "Representative",
-      "startYear": 2013,
-      "stateCode": "CA",
-      "stateName": "California"
+      "url": "https://raw.githubusercontent.com/unitedstates/congress-legislators/main/legislators-historical.yaml",
+      "retrieved": "2026-12-14T02:22:17.006Z",
+      "sha256": "1f0363d15fe61482002cc34bfeec629d5bfda6e1cf51ed911b0dfeeb2e6e7170"
     },
     {
-      "chamber": "House of Representatives",
-      "congress": 114,
-      "district": 52,
-      "endYear": 2017,
-      "memberType": "Representative",
-      "startYear": 2015,
-      "stateCode": "CA",
-      "stateName": "California"
+      "url": "https://raw.githubusercontent.com/unitedstates/congress-legislators/main/legislators-current.yaml",
+      "retrieved": "2026-12-14T02:22:16.533Z",
+      "sha256": "1758d2f9070b812a31430b92f5bf7f1f4ee67781a9200a65332af40cfebfc06e"
     },
     {
-      "chamber": "House of Representatives",
-      "congress": 115,
-      "district": 52,
-      "endYear": 2019,
-      "memberType": "Representative",
-      "startYear": 2017,
-      "stateCode": "CA",
-      "stateName": "California"
+      "url": "https://raw.githubusercontent.com/unitedstates/congress-legislators/main/legislators-social-media.yaml",
+      "retrieved": "2026-12-14T02:22:16.496Z",
+      "sha256": "b469a0f3641099f473f08c2c505aa2dc7307fa16064924893c56cc10c4829bb6"
     },
     {
-      "chamber": "House of Representatives",
-      "congress": 116,
-      "district": 52,
-      "endYear": 2021,
-      "memberType": "Representative",
-      "startYear": 2019,
-      "stateCode": "CA",
-      "stateName": "California"
-    },
-    {
-      "chamber": "House of Representatives",
-      "congress": 117,
-      "district": 52,
-      "endYear": 2023,
-      "memberType": "Representative",
-      "startYear": 2021,
-      "stateCode": "CA",
-      "stateName": "California"
-    },
-    {
-      "chamber": "House of Representatives",
-      "congress": 118,
-      "district": 50,
-      "endYear": 2025,
-      "memberType": "Representative",
-      "startYear": 2023,
-      "stateCode": "CA",
-      "stateName": "California"
-    },
-    {
-      "chamber": "House of Representatives",
-      "congress": 119,
-      "district": 50,
-      "memberType": "Representative",
-      "startYear": 2025,
-      "stateCode": "CA",
-      "stateName": "California"
+      "url": "https://api.congress.gov/v3/member/P000608?format=json",
+      "retrieved": "2026-12-13T15:34:17.492Z",
+      "sha256": "82c5a528c446dbcf2d8c21786d10389b9bc5574644218b77db0154854fc25e59"
     }
   ],
-  "updateDate": "2025-09-24T07:40:17Z",
-  "id": {
+  "firstName": "Scott",
+  "district": 50,
+  "officialWebsiteUrl": "https://scottpeters.house.gov",
+  "ids": {
     "govtrack": 412523,
-    "bioguide": "P000608",
     "thomas": "02113",
     "cspan": 79661,
     "votesmart": 70351,
     "wikipedia": "Scott Peters (politician)",
-    "fec": [
-      "H2CA52089"
-    ],
+    "fec": "H2CA52089",
     "opensecrets": "N00033591",
     "ballotpedia": "Scott Peters",
     "maplight": 1747,
     "icpsr": 21315,
     "wikidata": "Q3791514",
     "google_entity_id": "kg:/m/02rymxd",
-    "pictorial": 12964,
+    "pictorial": 12964
+  },
+  "social": {
     "twitter": "RepScottPeters",
     "facebook": "RepScottPeters",
-    "youtube_id": "UCQK77QJxW7Xr-S3zqeMd-0g",
-    "twitter_id": 1135486501,
-    "instagram": "repscottpeters",
     "youtube": "repscottpeters",
-    "bluesky": "repscottpeters.bsky.social"
-  },
-  "name": {
-    "first": "Scott",
-    "last": "Peters",
-    "middle": "H.",
-    "official_full": "Scott H. Peters"
-  },
-  "bio": {
-    "gender": "M",
-    "birthday": "1958-06-17"
-  },
-  "latest_term": {
-    "type": "rep",
-    "start": "2025-01-03",
-    "end": "2027-01-03",
-    "state": "CA",
-    "district": 50,
-    "party": "Democrat",
-    "url": "https://scottpeters.house.gov",
-    "rss_url": "http://scottpeters.house.gov/rss.xml",
-    "address": "2369 Rayburn House Office Building Washington DC 20515-0550",
-    "office": "2369 Rayburn House Office Building",
-    "phone": "202-225-0508"
+    "instagram": "repscottpeters"
   }
 }

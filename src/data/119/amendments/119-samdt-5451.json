@@ -1,0 +1,76 @@
+{
+  "id": "119-samdt-5451",
+  "congress": 119,
+  "type": "samdt",
+  "number": 5451,
+  "timeline": [
+    {
+      "actionDate": "2026-06-02",
+      "actor": null,
+      "text": "Senate amendment submitted",
+      "voteIds": []
+    },
+    {
+      "actionDate": "2026-06-04",
+      "actor": null,
+      "text": "Roll call votes on amendments in Senate: Motion to waive all budgetary discipline with respect to amendment SA 5451, not having achieved 60 votes in the affirmative, rejected in Senate by Yea-Nay Vote. 45 - 53. Record Vote Number: 148.",
+      "voteIds": [
+        "119-s-2-148"
+      ]
+    },
+    {
+      "actionDate": "2026-06-04",
+      "actor": null,
+      "text": "Senate amendment proposed (on the floor): Amendment SA 5451 proposed by Senator Sanders to Amendment SA 5453.",
+      "voteIds": []
+    },
+    {
+      "actionDate": "2026-06-04",
+      "actor": "Senate",
+      "text": "Amendment SA 5451 proposed by Senator Sanders to Amendment SA 5453. To place reasonable limits on contributions to Super PACs which make independent expenditures.",
+      "voteIds": []
+    },
+    {
+      "actionDate": "2026-06-04",
+      "actor": "Senate",
+      "text": "Point of order that the amendment violates section 313(b)(1)(c) of the CBA raised in Senate with respect to amendment SA 5451.",
+      "voteIds": []
+    },
+    {
+      "actionDate": "2026-06-04",
+      "actor": "Senate",
+      "text": "Motion to waive all budgetary discipline with respect to amendment SA 5451, not having achieved 60 votes in the affirmative, rejected in Senate by Yea-Nay Vote. 45 - 53. Record Vote Number: 148.",
+      "voteIds": [
+        "119-s-2-148"
+      ]
+    },
+    {
+      "actionDate": "2026-06-04",
+      "actor": "Senate",
+      "text": "Amendment SA 5451 ruled out of order by the chair.",
+      "voteIds": []
+    }
+  ],
+  "voteIds": [
+    "119-s-2-148"
+  ],
+  "updateDate": "2026-08-22T11:08:47Z",
+  "sources": [
+    {
+      "url": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/s/BILLSTATUS-119s2.xml",
+      "retrieved": "2026-12-14T02:24:35.422Z",
+      "sha256": "320224873910017695464be7c47fdc7313467e35b9ccc41d587cdf7222a72750"
+    }
+  ],
+  "chamber": "senate",
+  "purpose": "To place reasonable limits on contributions to Super PACs which make independent expenditures.",
+  "sponsor": "S000033",
+  "amends": {
+    "type": "amendment",
+    "id": "119-samdt-5453"
+  },
+  "latestAction": {
+    "actionDate": "2026-06-04",
+    "text": "Amendment SA 5451 ruled out of order by the chair."
+  }
+}

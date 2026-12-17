@@ -1,152 +1,66 @@
 {
-  "addressInformation": {
-    "city": "Washington",
-    "district": "DC",
-    "officeAddress": "572 Cannon House Office Building",
-    "phoneNumber": "(202) 225-2031",
-    "zipCode": 20515
-  },
-  "bioguideId": "H001077",
-  "birthYear": "1961",
-  "cosponsoredLegislation": {
-    "count": 1066,
-    "url": "https://api.congress.gov/v3/member/H001077/cosponsored-legislation"
-  },
-  "currentMember": true,
-  "depiction": {
-    "attribution": "Image courtesy of the Member",
-    "imageUrl": "/images/legislators/H001077.jpg"
-  },
-  "directOrderName": "Clay Higgins",
-  "district": 3,
-  "firstName": "Clay",
-  "honorificName": "Mr.",
-  "invertedOrderName": "Higgins, Clay",
+  "bioguide": "H001077",
+  "displayName": "Clay Higgins",
   "lastName": "Higgins",
-  "officialWebsiteUrl": "https://clayhiggins.house.gov",
+  "sortName": "higgins clay",
+  "knownAs": [],
+  "chamber": "house",
+  "state": "LA",
+  "party": "R",
   "partyHistory": [
     {
-      "partyAbbreviation": "R",
-      "partyName": "Republican",
-      "startYear": 2017
+      "party": "R",
+      "start": "2017-01-03"
     }
   ],
-  "previousNames": [
-    {
-      "directOrderName": "Clay Higgins",
-      "endDate": "2024-06-03T03:59:59Z",
-      "firstName": "Clay",
-      "honorificName": "Mr.",
-      "invertedOrderName": "Higgins, Clay",
-      "lastName": "Higgins",
-      "startDate": "2017-01-03T05:00:00Z"
-    },
-    {
-      "directOrderName": "Clay Higgins",
-      "firstName": "Clay",
-      "honorificName": "Mr.",
-      "invertedOrderName": "Higgins, Clay",
-      "lastName": "Higgins",
-      "startDate": "2024-06-03T04:00:00Z"
-    }
-  ],
-  "sponsoredLegislation": {
-    "count": 155,
-    "url": "https://api.congress.gov/v3/member/H001077/sponsored-legislation"
+  "current": true,
+  "portrait": {
+    "file": "portraits/H001077.jpg",
+    "sourceUrl": "https://www.congress.gov/img/member/h001077_200.jpg",
+    "attribution": "Image courtesy of the Member"
   },
-  "state": "Louisiana",
-  "terms": [
+  "sources": [
     {
-      "chamber": "House of Representatives",
-      "congress": 115,
-      "district": 3,
-      "endYear": 2019,
-      "memberType": "Representative",
-      "startYear": 2017,
-      "stateCode": "LA",
-      "stateName": "Louisiana"
+      "url": "https://raw.githubusercontent.com/unitedstates/congress-legislators/main/legislators-historical.yaml",
+      "retrieved": "2026-12-14T02:22:17.006Z",
+      "sha256": "1f0363d15fe61482002cc34bfeec629d5bfda6e1cf51ed911b0dfeeb2e6e7170"
     },
     {
-      "chamber": "House of Representatives",
-      "congress": 116,
-      "district": 3,
-      "endYear": 2021,
-      "memberType": "Representative",
-      "startYear": 2019,
-      "stateCode": "LA",
-      "stateName": "Louisiana"
+      "url": "https://raw.githubusercontent.com/unitedstates/congress-legislators/main/legislators-current.yaml",
+      "retrieved": "2026-12-14T02:22:16.533Z",
+      "sha256": "1758d2f9070b812a31430b92f5bf7f1f4ee67781a9200a65332af40cfebfc06e"
     },
     {
-      "chamber": "House of Representatives",
-      "congress": 117,
-      "district": 3,
-      "endYear": 2023,
-      "memberType": "Representative",
-      "startYear": 2021,
-      "stateCode": "LA",
-      "stateName": "Louisiana"
+      "url": "https://raw.githubusercontent.com/unitedstates/congress-legislators/main/legislators-social-media.yaml",
+      "retrieved": "2026-12-14T02:22:16.496Z",
+      "sha256": "b469a0f3641099f473f08c2c505aa2dc7307fa16064924893c56cc10c4829bb6"
     },
     {
-      "chamber": "House of Representatives",
-      "congress": 118,
-      "district": 3,
-      "endYear": 2025,
-      "memberType": "Representative",
-      "startYear": 2023,
-      "stateCode": "LA",
-      "stateName": "Louisiana"
-    },
-    {
-      "chamber": "House of Representatives",
-      "congress": 119,
-      "district": 3,
-      "memberType": "Representative",
-      "startYear": 2025,
-      "stateCode": "LA",
-      "stateName": "Louisiana"
+      "url": "https://api.congress.gov/v3/member/H001077?format=json",
+      "retrieved": "2026-12-13T15:32:00.708Z",
+      "sha256": "7727a4092d56eb714b2ff881a37050488e1050be02081d1b9c67b31d4aa45cab"
     }
   ],
-  "updateDate": "2025-09-24T07:40:15Z",
-  "id": {
-    "bioguide": "H001077",
+  "firstName": "Clay",
+  "district": 3,
+  "officialWebsiteUrl": "https://clayhiggins.house.gov",
+  "ids": {
     "govtrack": 412705,
     "wikipedia": "Clay Higgins",
     "wikidata": "Q25849505",
     "votesmart": 174484,
-    "fec": [
-      "H6LA03148"
-    ],
+    "fec": "H6LA03148",
     "opensecrets": "N00039953",
     "maplight": 2217,
     "google_entity_id": "kg:/g/11c1s3lp76",
     "cspan": 106094,
     "icpsr": 21724,
     "ballotpedia": "Clay Higgins",
-    "pictorial": 13071,
+    "pictorial": 13071
+  },
+  "social": {
     "twitter": "RepClayHiggins",
     "facebook": "CongressmanClayHiggins",
-    "twitter_id": 843636970538618900,
     "instagram": "RepClayHiggins"
-  },
-  "name": {
-    "first": "Clay",
-    "last": "Higgins",
-    "official_full": "Clay Higgins"
-  },
-  "bio": {
-    "gender": "M",
-    "birthday": "1961-08-24"
-  },
-  "latest_term": {
-    "type": "rep",
-    "start": "2025-01-03",
-    "end": "2027-01-03",
-    "state": "LA",
-    "district": 3,
-    "party": "Republican",
-    "url": "https://clayhiggins.house.gov",
-    "address": "572 Cannon House Office Building Washington DC 20515-1803",
-    "office": "572 Cannon House Office Building",
-    "phone": "202-225-2031"
   }
 }

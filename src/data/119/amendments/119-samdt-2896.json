@@ -1,0 +1,77 @@
+{
+  "id": "119-samdt-2896",
+  "congress": 119,
+  "type": "samdt",
+  "number": 2896,
+  "timeline": [
+    {
+      "actionDate": "2025-07-16",
+      "actor": null,
+      "text": "Senate amendment submitted",
+      "voteIds": []
+    },
+    {
+      "actionDate": "2025-07-17",
+      "actor": null,
+      "text": "Roll call votes on amendments in Senate: Amendment SA 2896 not agreed to in Senate by Yea-Nay Vote. 48 - 51. Record Vote Number: 408.",
+      "voteIds": [
+        "119-s-1-408"
+      ]
+    },
+    {
+      "actionDate": "2025-07-17",
+      "actor": null,
+      "text": "Senate amendment not agreed to: Amendment SA 2896 not agreed to in Senate by Yea-Nay Vote. 48 - 51. Record Vote Number: 408.",
+      "voteIds": [
+        "119-s-1-408"
+      ]
+    },
+    {
+      "actionDate": "2025-07-17",
+      "actor": null,
+      "text": "Senate amendment proposed (on the floor): Amendment SA 2896 proposed by Senator Ossoff to Amendment SA 2853.",
+      "voteIds": []
+    },
+    {
+      "actionDate": "2025-07-17",
+      "actor": "Senate",
+      "text": "Amendment SA 2896 proposed by Senator Ossoff to Amendment SA 2853. (consideration: CR S4411) To reduce the amount rescinded from International Organizations and Programs and to ensure that UNICEF receives all of the funding previously appropriated to it by Congress.",
+      "voteIds": []
+    },
+    {
+      "actionDate": "2025-07-17",
+      "actor": "Senate",
+      "text": "Amendment SA 2896 not agreed to in Senate by Yea-Nay Vote. 48 - 51. Record Vote Number: 408.",
+      "voteIds": [
+        "119-s-1-408"
+      ]
+    }
+  ],
+  "voteIds": [
+    "119-s-1-408"
+  ],
+  "updateDate": "2025-07-17T05:48:52Z",
+  "sources": [
+    {
+      "url": "https://api.congress.gov/v3/amendment/119/samdt/2896?format=json",
+      "retrieved": "2026-12-14T03:05:52.462Z",
+      "sha256": "6980986965c5c737da261e4c2795486edb383af449f44270b82cfa0a8da51389"
+    },
+    {
+      "url": "https://api.congress.gov/v3/amendment/119/samdt/2896/actions?format=json&limit=250&offset=0",
+      "retrieved": "2026-12-14T03:05:51.697Z",
+      "sha256": "38d7c31c42833b616881b6d9af7a89f6a06fc085ddad155604fb86045b0ff0dc"
+    }
+  ],
+  "chamber": "senate",
+  "purpose": "To reduce the amount rescinded from International Organizations and Programs and to ensure that UNICEF receives all of the funding previously appropriated to it by Congress.",
+  "sponsor": "O000174",
+  "amends": {
+    "type": "amendment",
+    "id": "119-samdt-2853"
+  },
+  "latestAction": {
+    "actionDate": "2025-07-17",
+    "text": "Amendment SA 2896 not agreed to in Senate by Yea-Nay Vote. 48 - 51. Record Vote Number: 408."
+  }
+}

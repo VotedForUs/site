@@ -1,193 +1,70 @@
 {
-  "addressInformation": {
-    "city": "Washington",
-    "district": "DC",
-    "officeAddress": "517 Hart Senate Office Building  Washington, DC 20510",
-    "phoneNumber": "(202) 224-2934",
-    "zipCode": 20510
-  },
-  "bioguideId": "C001056",
-  "birthYear": "1952",
-  "cosponsoredLegislation": {
-    "count": 4016,
-    "url": "https://api.congress.gov/v3/member/C001056/cosponsored-legislation"
-  },
-  "currentMember": true,
-  "depiction": {
-    "attribution": "<a href=\"http://www.senate.gov/artandhistory/history/common/generic/Photo_Collection_of_the_Senate_Historical_Office.htm\">Courtesy U.S. Senate Historical Office</a>",
-    "imageUrl": "/images/legislators/C001056.jpg"
-  },
-  "directOrderName": "John Cornyn",
-  "firstName": "John",
-  "honorificName": "Mr.",
-  "invertedOrderName": "Cornyn, John",
+  "bioguide": "C001056",
+  "displayName": "John Cornyn",
   "lastName": "Cornyn",
-  "leadership": [
-    {
-      "congress": 113,
-      "type": "Assistant Democratic Leader"
-    },
-    {
-      "congress": 114,
-      "type": "Assistant Majority Leader"
-    },
-    {
-      "congress": 115,
-      "type": "Majority Whip"
-    }
-  ],
-  "officialWebsiteUrl": "https://www.cornyn.senate.gov/",
+  "sortName": "cornyn john",
+  "knownAs": [],
+  "chamber": "senate",
+  "state": "TX",
+  "party": "R",
   "partyHistory": [
     {
-      "partyAbbreviation": "R",
-      "partyName": "Republican",
-      "startYear": 2002
-    }
-  ],
-  "previousNames": [
+      "party": "R",
+      "start": "2002-11-30",
+      "end": "2003-01-03"
+    },
     {
-      "directOrderName": "John Cornyn",
-      "firstName": "John",
-      "honorificName": "Mr.",
-      "invertedOrderName": "Cornyn, John",
-      "lastName": "Cornyn",
-      "startDate": "2002-12-01T05:00:00Z"
+      "party": "R",
+      "start": "2003-01-07",
+      "end": "2009-01-03"
+    },
+    {
+      "party": "R",
+      "start": "2009-01-06",
+      "end": "2015-01-03"
+    },
+    {
+      "party": "R",
+      "start": "2015-01-06"
     }
   ],
-  "sponsoredLegislation": {
-    "count": 1588,
-    "url": "https://api.congress.gov/v3/member/C001056/sponsored-legislation"
+  "current": true,
+  "portrait": {
+    "file": "portraits/C001056.jpg",
+    "sourceUrl": "https://www.congress.gov/img/member/c001056_200.jpg",
+    "attribution": "<a href=\"http://www.senate.gov/artandhistory/history/common/generic/Photo_Collection_of_the_Senate_Historical_Office.htm\">Courtesy U.S. Senate Historical Office</a>"
   },
-  "state": "Texas",
-  "terms": [
+  "sources": [
     {
-      "chamber": "Senate",
-      "congress": 107,
-      "endYear": 2003,
-      "memberType": "Senator",
-      "startYear": 2002,
-      "stateCode": "TX",
-      "stateName": "Texas"
+      "url": "https://raw.githubusercontent.com/unitedstates/congress-legislators/main/legislators-historical.yaml",
+      "retrieved": "2026-12-14T02:22:17.006Z",
+      "sha256": "1f0363d15fe61482002cc34bfeec629d5bfda6e1cf51ed911b0dfeeb2e6e7170"
     },
     {
-      "chamber": "Senate",
-      "congress": 108,
-      "endYear": 2005,
-      "memberType": "Senator",
-      "startYear": 2003,
-      "stateCode": "TX",
-      "stateName": "Texas"
+      "url": "https://raw.githubusercontent.com/unitedstates/congress-legislators/main/legislators-current.yaml",
+      "retrieved": "2026-12-14T02:22:16.533Z",
+      "sha256": "1758d2f9070b812a31430b92f5bf7f1f4ee67781a9200a65332af40cfebfc06e"
     },
     {
-      "chamber": "Senate",
-      "congress": 109,
-      "endYear": 2007,
-      "memberType": "Senator",
-      "startYear": 2005,
-      "stateCode": "TX",
-      "stateName": "Texas"
+      "url": "https://raw.githubusercontent.com/unitedstates/congress-legislators/main/legislators-social-media.yaml",
+      "retrieved": "2026-12-14T02:22:16.496Z",
+      "sha256": "b469a0f3641099f473f08c2c505aa2dc7307fa16064924893c56cc10c4829bb6"
     },
     {
-      "chamber": "Senate",
-      "congress": 110,
-      "endYear": 2009,
-      "memberType": "Senator",
-      "startYear": 2007,
-      "stateCode": "TX",
-      "stateName": "Texas"
-    },
-    {
-      "chamber": "Senate",
-      "congress": 111,
-      "endYear": 2011,
-      "memberType": "Senator",
-      "startYear": 2009,
-      "stateCode": "TX",
-      "stateName": "Texas"
-    },
-    {
-      "chamber": "Senate",
-      "congress": 112,
-      "endYear": 2013,
-      "memberType": "Senator",
-      "startYear": 2011,
-      "stateCode": "TX",
-      "stateName": "Texas"
-    },
-    {
-      "chamber": "Senate",
-      "congress": 113,
-      "endYear": 2015,
-      "memberType": "Senator",
-      "startYear": 2013,
-      "stateCode": "TX",
-      "stateName": "Texas"
-    },
-    {
-      "chamber": "Senate",
-      "congress": 114,
-      "endYear": 2017,
-      "memberType": "Senator",
-      "startYear": 2015,
-      "stateCode": "TX",
-      "stateName": "Texas"
-    },
-    {
-      "chamber": "Senate",
-      "congress": 115,
-      "endYear": 2019,
-      "memberType": "Senator",
-      "startYear": 2017,
-      "stateCode": "TX",
-      "stateName": "Texas"
-    },
-    {
-      "chamber": "Senate",
-      "congress": 116,
-      "endYear": 2021,
-      "memberType": "Senator",
-      "startYear": 2019,
-      "stateCode": "TX",
-      "stateName": "Texas"
-    },
-    {
-      "chamber": "Senate",
-      "congress": 117,
-      "endYear": 2023,
-      "memberType": "Senator",
-      "startYear": 2021,
-      "stateCode": "TX",
-      "stateName": "Texas"
-    },
-    {
-      "chamber": "Senate",
-      "congress": 118,
-      "endYear": 2025,
-      "memberType": "Senator",
-      "startYear": 2023,
-      "stateCode": "TX",
-      "stateName": "Texas"
-    },
-    {
-      "chamber": "Senate",
-      "congress": 119,
-      "memberType": "Senator",
-      "startYear": 2025,
-      "stateCode": "TX",
-      "stateName": "Texas"
+      "url": "https://api.congress.gov/v3/member/C001056?format=json",
+      "retrieved": "2026-12-13T15:29:47.403Z",
+      "sha256": "db3062053d265a51ba4448d53c219bb7624e2d39cf6182cb4093c257bfe99302"
     }
   ],
-  "updateDate": "2026-03-08T10:30:53Z",
-  "id": {
-    "bioguide": "C001056",
+  "firstName": "John",
+  "lis": "S287",
+  "officialWebsiteUrl": "https://www.cornyn.senate.gov/",
+  "ids": {
     "thomas": "01692",
-    "lis": "S287",
     "govtrack": 300027,
     "opensecrets": "N00024852",
     "votesmart": 15375,
-    "fec": [
-      "S2TX00106"
-    ],
+    "fec": "S2TX00106",
     "cspan": 93131,
     "wikipedia": "John Cornyn",
     "ballotpedia": "John Cornyn",
@@ -195,67 +72,11 @@
     "icpsr": 40305,
     "wikidata": "Q719568",
     "google_entity_id": "kg:/m/01xcqs",
-    "pictorial": 13403,
+    "pictorial": 13403
+  },
+  "social": {
     "twitter": "JohnCornyn",
     "facebook": "sen.johncornyn",
-    "youtube": "senjohncornyn",
-    "youtube_id": "UCyQwLQavlOaJ64YuY_VMtiQ",
-    "twitter_id": 13218102,
-    "flickr": "senjohncornyn"
-  },
-  "name": {
-    "first": "John",
-    "last": "Cornyn",
-    "official_full": "John Cornyn"
-  },
-  "bio": {
-    "birthday": "1952-02-02",
-    "gender": "M"
-  },
-  "latest_term": {
-    "type": "sen",
-    "start": "2021-01-03",
-    "end": "2027-01-03",
-    "state": "TX",
-    "class": 2,
-    "state_rank": "senior",
-    "party": "Republican",
-    "url": "https://www.cornyn.senate.gov",
-    "rss_url": "http://www.cornyn.senate.gov/public/?a=rss.feed",
-    "contact_form": "https://www.cornyn.senate.gov/contact",
-    "address": "517 Hart Senate Office Building Washington DC 20510",
-    "office": "517 Hart Senate Office Building",
-    "phone": "202-224-2934"
-  },
-  "lis_member_id": "S287",
-  "committees": [
-    {
-      "name": "Select Committee on Intelligence",
-      "code": "SLIN00"
-    },
-    {
-      "name": "United States Senate Caucus on International Narcotics Control",
-      "code": "SCNC00"
-    },
-    {
-      "name": "Committee on Finance",
-      "code": "SSFI00"
-    },
-    {
-      "name": "Committee on the Budget",
-      "code": "SSBU00"
-    },
-    {
-      "name": "Committee on the Judiciary",
-      "code": "SSJU00"
-    },
-    {
-      "name": "Committee on Foreign Relations",
-      "code": "SSFR00"
-    },
-    {
-      "name": "Joint Committee on Taxation",
-      "code": "JSTX00"
-    }
-  ]
+    "youtube": "senjohncornyn"
+  }
 }

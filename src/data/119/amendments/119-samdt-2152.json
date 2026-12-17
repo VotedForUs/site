@@ -1,0 +1,77 @@
+{
+  "id": "119-samdt-2152",
+  "congress": 119,
+  "type": "samdt",
+  "number": 2152,
+  "timeline": [
+    {
+      "actionDate": "2025-04-04",
+      "actor": null,
+      "text": "Senate amendment submitted",
+      "voteIds": []
+    },
+    {
+      "actionDate": "2025-04-05",
+      "actor": null,
+      "text": "Roll call votes on amendments in Senate: Amendment SA 2152 not agreed to in Senate by Yea-Nay Vote. 47 - 52. Record Vote Number: 190.",
+      "voteIds": [
+        "119-s-1-190"
+      ]
+    },
+    {
+      "actionDate": "2025-04-05",
+      "actor": null,
+      "text": "Senate amendment not agreed to: Amendment SA 2152 not agreed to in Senate by Yea-Nay Vote. 47 - 52. Record Vote Number: 190.",
+      "voteIds": [
+        "119-s-1-190"
+      ]
+    },
+    {
+      "actionDate": "2025-04-05",
+      "actor": null,
+      "text": "Senate amendment proposed (on the floor): Amendment SA 2152 proposed by Senator Rosen to Amendment SA 1717.",
+      "voteIds": []
+    },
+    {
+      "actionDate": "2025-04-05",
+      "actor": "Senate",
+      "text": "Amendment SA 2152 proposed by Senator Rosen to Amendment SA 1717. (consideration: CR S2359-2360) To provide tax relief for the middle class.",
+      "voteIds": []
+    },
+    {
+      "actionDate": "2025-04-05",
+      "actor": "Senate",
+      "text": "Amendment SA 2152 not agreed to in Senate by Yea-Nay Vote. 47 - 52. Record Vote Number: 190.",
+      "voteIds": [
+        "119-s-1-190"
+      ]
+    }
+  ],
+  "voteIds": [
+    "119-s-1-190"
+  ],
+  "updateDate": "2025-04-05T06:29:03Z",
+  "sources": [
+    {
+      "url": "https://api.congress.gov/v3/amendment/119/samdt/2152?format=json",
+      "retrieved": "2026-12-14T03:04:53.156Z",
+      "sha256": "746af4d62f0b3ad068c9a20b6731e38c1dea75c4cd57d63729a7c3023d29742f"
+    },
+    {
+      "url": "https://api.congress.gov/v3/amendment/119/samdt/2152/actions?format=json&limit=250&offset=0",
+      "retrieved": "2026-12-14T03:04:52.453Z",
+      "sha256": "3e6214d8b9235b15f374b5368a1b20fc59251f50e059f38a5d0948bf2ea97d7f"
+    }
+  ],
+  "chamber": "senate",
+  "purpose": "To provide tax relief for the middle class.",
+  "sponsor": "R000608",
+  "amends": {
+    "type": "amendment",
+    "id": "119-samdt-1717"
+  },
+  "latestAction": {
+    "actionDate": "2025-04-05",
+    "text": "Amendment SA 2152 not agreed to in Senate by Yea-Nay Vote. 47 - 52. Record Vote Number: 190."
+  }
+}

@@ -1,244 +1,90 @@
 {
-  "addressInformation": {
-    "city": "Washington",
-    "district": "DC",
-    "officeAddress": "2136 Rayburn House Office Building",
-    "phoneNumber": "(202) 225-8050",
-    "zipCode": 20510
-  },
-  "bioguideId": "N000147",
-  "birthYear": "1937",
-  "cosponsoredLegislation": {
-    "count": 17036,
-    "url": "https://api.congress.gov/v3/member/N000147/cosponsored-legislation"
-  },
-  "currentMember": true,
-  "depiction": {
-    "attribution": "Congressional Pictorial Directory",
-    "imageUrl": "/images/legislators/N000147.jpg"
-  },
-  "directOrderName": "Eleanor Holmes Norton",
-  "firstName": "Eleanor",
-  "honorificName": "Ms.",
-  "invertedOrderName": "Norton, Eleanor Holmes",
+  "bioguide": "N000147",
+  "displayName": "Eleanor Holmes Norton",
   "lastName": "Norton",
-  "middleName": "Holmes",
-  "officialWebsiteUrl": "https://norton.house.gov/",
+  "sortName": "norton eleanor holmes",
+  "knownAs": [],
+  "chamber": "house",
+  "state": "DC",
+  "party": "D",
   "partyHistory": [
     {
-      "partyAbbreviation": "D",
-      "partyName": "Democratic",
-      "startYear": 1991
-    }
-  ],
-  "previousNames": [
-    {
-      "directOrderName": "Eleanor Holmes Norton",
-      "endDate": "2024-02-27T13:20:48Z",
-      "firstName": "ELEANOR",
-      "invertedOrderName": "Norton, Eleanor Holmes",
-      "lastName": "NORTON",
-      "middleName": "HOLMES",
-      "startDate": "1991-01-03T05:00:00Z"
+      "party": "D",
+      "start": "1991-01-03",
+      "end": "1993-01-03"
     },
     {
-      "directOrderName": "Eleanor Holmes Norton",
-      "endDate": "2024-06-03T03:59:59Z",
-      "firstName": "Eleanor",
-      "honorificName": "Ms.",
-      "invertedOrderName": "Norton, Eleanor Holmes",
-      "lastName": "Norton",
-      "middleName": "Holmes",
-      "startDate": "2024-02-27T13:20:49Z"
+      "party": "D",
+      "start": "1993-01-05",
+      "end": "1997-01-03"
     },
     {
-      "directOrderName": "Eleanor Holmes Norton",
-      "firstName": "Eleanor",
-      "honorificName": "Ms.",
-      "invertedOrderName": "Norton, Eleanor Holmes",
-      "lastName": "Norton",
-      "middleName": "Holmes",
-      "startDate": "2024-06-03T04:00:00Z"
+      "party": "D",
+      "start": "1997-01-07",
+      "end": "1999-01-03"
+    },
+    {
+      "party": "D",
+      "start": "1999-01-06",
+      "end": "2003-01-03"
+    },
+    {
+      "party": "D",
+      "start": "2003-01-07",
+      "end": "2009-01-03"
+    },
+    {
+      "party": "D",
+      "start": "2009-01-06",
+      "end": "2011-01-03"
+    },
+    {
+      "party": "D",
+      "start": "2011-01-05",
+      "end": "2015-01-03"
+    },
+    {
+      "party": "D",
+      "start": "2015-01-06"
     }
   ],
-  "sponsoredLegislation": {
-    "count": 1117,
-    "url": "https://api.congress.gov/v3/member/N000147/sponsored-legislation"
+  "current": true,
+  "portrait": {
+    "file": "portraits/N000147.jpg",
+    "sourceUrl": "https://www.congress.gov/img/member/116_dg_dc_norton_eleanor_200.jpg",
+    "attribution": "Congressional Pictorial Directory"
   },
-  "state": "District of Columbia",
-  "terms": [
+  "sources": [
     {
-      "chamber": "House of Representatives",
-      "congress": 102,
-      "endYear": 1993,
-      "memberType": "Delegate",
-      "startYear": 1991,
-      "stateCode": "DC",
-      "stateName": "District of Columbia"
+      "url": "https://raw.githubusercontent.com/unitedstates/congress-legislators/main/legislators-historical.yaml",
+      "retrieved": "2026-12-14T02:22:17.006Z",
+      "sha256": "1f0363d15fe61482002cc34bfeec629d5bfda6e1cf51ed911b0dfeeb2e6e7170"
     },
     {
-      "chamber": "House of Representatives",
-      "congress": 103,
-      "endYear": 1995,
-      "memberType": "Delegate",
-      "startYear": 1993,
-      "stateCode": "DC",
-      "stateName": "District of Columbia"
+      "url": "https://raw.githubusercontent.com/unitedstates/congress-legislators/main/legislators-current.yaml",
+      "retrieved": "2026-12-14T02:22:16.533Z",
+      "sha256": "1758d2f9070b812a31430b92f5bf7f1f4ee67781a9200a65332af40cfebfc06e"
     },
     {
-      "chamber": "House of Representatives",
-      "congress": 104,
-      "endYear": 1997,
-      "memberType": "Delegate",
-      "startYear": 1995,
-      "stateCode": "DC",
-      "stateName": "District of Columbia"
+      "url": "https://raw.githubusercontent.com/unitedstates/congress-legislators/main/legislators-social-media.yaml",
+      "retrieved": "2026-12-14T02:22:16.496Z",
+      "sha256": "b469a0f3641099f473f08c2c505aa2dc7307fa16064924893c56cc10c4829bb6"
     },
     {
-      "chamber": "House of Representatives",
-      "congress": 105,
-      "endYear": 1999,
-      "memberType": "Delegate",
-      "startYear": 1997,
-      "stateCode": "DC",
-      "stateName": "District of Columbia"
-    },
-    {
-      "chamber": "House of Representatives",
-      "congress": 106,
-      "endYear": 2001,
-      "memberType": "Delegate",
-      "startYear": 1999,
-      "stateCode": "DC",
-      "stateName": "District of Columbia"
-    },
-    {
-      "chamber": "House of Representatives",
-      "congress": 107,
-      "endYear": 2003,
-      "memberType": "Delegate",
-      "startYear": 2001,
-      "stateCode": "DC",
-      "stateName": "District of Columbia"
-    },
-    {
-      "chamber": "House of Representatives",
-      "congress": 108,
-      "endYear": 2005,
-      "memberType": "Delegate",
-      "startYear": 2003,
-      "stateCode": "DC",
-      "stateName": "District of Columbia"
-    },
-    {
-      "chamber": "House of Representatives",
-      "congress": 109,
-      "endYear": 2007,
-      "memberType": "Delegate",
-      "startYear": 2005,
-      "stateCode": "DC",
-      "stateName": "District of Columbia"
-    },
-    {
-      "chamber": "House of Representatives",
-      "congress": 110,
-      "endYear": 2009,
-      "memberType": "Delegate",
-      "startYear": 2007,
-      "stateCode": "DC",
-      "stateName": "District of Columbia"
-    },
-    {
-      "chamber": "House of Representatives",
-      "congress": 111,
-      "endYear": 2011,
-      "memberType": "Delegate",
-      "startYear": 2009,
-      "stateCode": "DC",
-      "stateName": "District of Columbia"
-    },
-    {
-      "chamber": "House of Representatives",
-      "congress": 112,
-      "endYear": 2013,
-      "memberType": "Delegate",
-      "startYear": 2011,
-      "stateCode": "DC",
-      "stateName": "District of Columbia"
-    },
-    {
-      "chamber": "House of Representatives",
-      "congress": 113,
-      "endYear": 2015,
-      "memberType": "Delegate",
-      "startYear": 2013,
-      "stateCode": "DC",
-      "stateName": "District of Columbia"
-    },
-    {
-      "chamber": "House of Representatives",
-      "congress": 114,
-      "endYear": 2017,
-      "memberType": "Delegate",
-      "startYear": 2015,
-      "stateCode": "DC",
-      "stateName": "District of Columbia"
-    },
-    {
-      "chamber": "House of Representatives",
-      "congress": 115,
-      "endYear": 2019,
-      "memberType": "Delegate",
-      "startYear": 2017,
-      "stateCode": "DC",
-      "stateName": "District of Columbia"
-    },
-    {
-      "chamber": "House of Representatives",
-      "congress": 116,
-      "endYear": 2021,
-      "memberType": "Delegate",
-      "startYear": 2019,
-      "stateCode": "DC",
-      "stateName": "District of Columbia"
-    },
-    {
-      "chamber": "House of Representatives",
-      "congress": 117,
-      "endYear": 2023,
-      "memberType": "Delegate",
-      "startYear": 2021,
-      "stateCode": "DC",
-      "stateName": "District of Columbia"
-    },
-    {
-      "chamber": "House of Representatives",
-      "congress": 118,
-      "endYear": 2025,
-      "memberType": "Delegate",
-      "startYear": 2023,
-      "stateCode": "DC",
-      "stateName": "District of Columbia"
-    },
-    {
-      "chamber": "House of Representatives",
-      "congress": 119,
-      "memberType": "Delegate",
-      "startYear": 2025,
-      "stateCode": "DC",
-      "stateName": "District of Columbia"
+      "url": "https://api.congress.gov/v3/member/N000147?format=json",
+      "retrieved": "2026-12-13T15:34:00.227Z",
+      "sha256": "9763910523af84cda67550e0063db39ac97bc7b5708945da9d51cf857c02825d"
     }
   ],
-  "updateDate": "2025-12-06T08:30:20Z",
-  "id": {
-    "bioguide": "N000147",
+  "firstName": "Eleanor",
+  "district": 0,
+  "officialWebsiteUrl": "https://norton.house.gov/",
+  "ids": {
     "thomas": "00868",
     "govtrack": 400295,
     "opensecrets": "N00001692",
     "votesmart": 775,
-    "fec": [
-      "H0DC00058"
-    ],
+    "fec": "H0DC00058",
     "cspan": 882,
     "wikipedia": "Eleanor Holmes Norton",
     "house_history": 19016,
@@ -246,36 +92,12 @@
     "wikidata": "Q461649",
     "google_entity_id": "kg:/m/01s_vp",
     "pictorial": 12980,
-    "ballotpedia": "Eleanor Holmes Norton",
+    "ballotpedia": "Eleanor Holmes Norton"
+  },
+  "social": {
     "twitter": "EleanorNorton",
     "facebook": "CongresswomanNorton",
     "youtube": "EleanorHNorton",
-    "youtube_id": "UChRrAXUGylfxJjbquC6aUjQ",
-    "twitter_id": 23600262,
-    "mastodon": "@CongresswomanNorton@Mastodon.social",
     "instagram": "congresswomannorton"
-  },
-  "name": {
-    "first": "Eleanor",
-    "middle": "Holmes",
-    "last": "Norton",
-    "official_full": "Eleanor Holmes Norton"
-  },
-  "bio": {
-    "birthday": "1937-06-13",
-    "gender": "F"
-  },
-  "latest_term": {
-    "type": "rep",
-    "start": "2025-01-03",
-    "end": "2027-01-03",
-    "state": "DC",
-    "district": 0,
-    "party": "Democrat",
-    "url": "https://norton.house.gov",
-    "rss_url": "http://norton.house.gov/index.php?format=feed&amp;type=rss",
-    "address": "2136 Rayburn House Office Building Washington DC 20515-5101",
-    "office": "2136 Rayburn House Office Building",
-    "phone": "202-225-8050"
   }
 }

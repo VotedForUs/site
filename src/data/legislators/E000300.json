@@ -1,116 +1,62 @@
 {
-  "addressInformation": {
-    "city": "Washington",
-    "district": "DC",
-    "officeAddress": "1229 Longworth House Office Building",
-    "phoneNumber": "(202) 225-5625",
-    "zipCode": 20515
-  },
-  "bioguideId": "E000300",
-  "birthYear": "1986",
-  "cosponsoredLegislation": {
-    "count": 182,
-    "url": "https://api.congress.gov/v3/member/E000300/cosponsored-legislation"
-  },
-  "currentMember": true,
-  "depiction": {
-    "attribution": "Image courtesy of the Member",
-    "imageUrl": "/images/legislators/E000300.jpg"
-  },
-  "directOrderName": "Gabe Evans",
-  "district": 8,
-  "firstName": "Gabe",
-  "honorificName": "Mr.",
-  "invertedOrderName": "Evans, Gabe",
+  "bioguide": "E000300",
+  "displayName": "Gabe Evans",
   "lastName": "Evans",
-  "officialWebsiteUrl": "https://gabeevans.house.gov/",
+  "sortName": "evans gabe",
+  "knownAs": [],
+  "chamber": "house",
+  "state": "CO",
+  "party": "R",
   "partyHistory": [
     {
-      "partyAbbreviation": "R",
-      "partyName": "Republican",
-      "startYear": 2025
+      "party": "R",
+      "start": "2025-01-03"
     }
   ],
-  "previousNames": [
-    {
-      "directOrderName": "Gabe Evans",
-      "endDate": "2025-01-17T04:59:59Z",
-      "firstName": "Gabe",
-      "honorificName": "Mr.",
-      "invertedOrderName": "Evans, Gabe",
-      "lastName": "Evans",
-      "startDate": "2025-01-10T17:36:19Z"
-    },
-    {
-      "directOrderName": "Gabe Evans",
-      "firstName": "Gabe",
-      "honorificName": "Mr.",
-      "invertedOrderName": "Evans, Gabe",
-      "lastName": "Evans",
-      "startDate": "2025-01-17T05:00:00Z"
-    },
-    {
-      "directOrderName": "Gabe Evans",
-      "endDate": "2025-01-10T17:36:18Z",
-      "firstName": "Gabe",
-      "honorificName": "Mr.",
-      "invertedOrderName": "Evans, Gabe",
-      "lastName": "Evans",
-      "startDate": "2025-01-03T17:00:00Z"
-    }
-  ],
-  "sponsoredLegislation": {
-    "count": 20,
-    "url": "https://api.congress.gov/v3/member/E000300/sponsored-legislation"
+  "current": true,
+  "portrait": {
+    "file": "portraits/E000300.jpg",
+    "sourceUrl": "https://www.congress.gov/img/member/677425730b34857ecc909083_200.jpg",
+    "attribution": "Image courtesy of the Member"
   },
-  "state": "Colorado",
-  "terms": [
+  "sources": [
     {
-      "chamber": "House of Representatives",
-      "congress": 119,
-      "district": 8,
-      "memberType": "Representative",
-      "startYear": 2025,
-      "stateCode": "CO",
-      "stateName": "Colorado"
+      "url": "https://raw.githubusercontent.com/unitedstates/congress-legislators/main/legislators-historical.yaml",
+      "retrieved": "2026-12-14T02:22:17.006Z",
+      "sha256": "1f0363d15fe61482002cc34bfeec629d5bfda6e1cf51ed911b0dfeeb2e6e7170"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/unitedstates/congress-legislators/main/legislators-current.yaml",
+      "retrieved": "2026-12-14T02:22:16.533Z",
+      "sha256": "1758d2f9070b812a31430b92f5bf7f1f4ee67781a9200a65332af40cfebfc06e"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/unitedstates/congress-legislators/main/legislators-social-media.yaml",
+      "retrieved": "2026-12-14T02:22:16.496Z",
+      "sha256": "b469a0f3641099f473f08c2c505aa2dc7307fa16064924893c56cc10c4829bb6"
+    },
+    {
+      "url": "https://api.congress.gov/v3/member/E000300?format=json",
+      "retrieved": "2026-12-13T15:30:47.344Z",
+      "sha256": "5a63c42616a2bd45a8db5db2b360a6920fade9ce95aaefc84668d6cdd483bc70"
     }
   ],
-  "updateDate": "2025-09-24T07:40:19Z",
-  "id": {
-    "bioguide": "E000300",
-    "fec": [
-      "H4CO08034"
-    ],
+  "firstName": "Gabe",
+  "district": 8,
+  "officialWebsiteUrl": "https://gabeevans.house.gov/",
+  "ids": {
+    "fec": "H4CO08034",
     "govtrack": 456984,
     "opensecrets": "N00053312",
     "wikipedia": "Gabe Evans",
     "wikidata": "Q115458993",
     "google_entity_id": "kg:/g/11rzqxsg01",
     "votesmart": 206217,
-    "ballotpedia": "Gabe Evans",
+    "ballotpedia": "Gabe Evans"
+  },
+  "social": {
     "twitter": "repgabeevans",
     "facebook": "RepGabeEvans",
     "instagram": "RepGabeEvans"
-  },
-  "name": {
-    "first": "Gabe",
-    "last": "Evans",
-    "official_full": "Gabe Evans"
-  },
-  "bio": {
-    "gender": "M",
-    "birthday": "1986-07-28"
-  },
-  "latest_term": {
-    "type": "rep",
-    "start": "2025-01-03",
-    "end": "2027-01-03",
-    "state": "CO",
-    "district": 8,
-    "party": "Republican",
-    "address": "1229 Longworth House Office Building Washington DC 20515-0001",
-    "office": "1229 Longworth House Office Building",
-    "phone": "202-225-5625",
-    "url": "https://gabeevans.house.gov"
   }
 }

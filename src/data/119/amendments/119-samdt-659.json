@@ -1,0 +1,77 @@
+{
+  "id": "119-samdt-659",
+  "congress": 119,
+  "type": "samdt",
+  "number": 659,
+  "timeline": [
+    {
+      "actionDate": "2025-02-20",
+      "actor": null,
+      "text": "Senate amendment submitted",
+      "voteIds": []
+    },
+    {
+      "actionDate": "2025-02-21",
+      "actor": null,
+      "text": "Roll call votes on amendments in Senate: Amendment SA 659 not agreed to in Senate by Yea-Nay Vote. 47 - 52. Record Vote Number: 83.",
+      "voteIds": [
+        "119-s-1-83"
+      ]
+    },
+    {
+      "actionDate": "2025-02-21",
+      "actor": null,
+      "text": "Senate amendment not agreed to: Amendment SA 659 not agreed to in Senate by Yea-Nay Vote. 47 - 52. Record Vote Number: 83.",
+      "voteIds": [
+        "119-s-1-83"
+      ]
+    },
+    {
+      "actionDate": "2025-02-21",
+      "actor": null,
+      "text": "Senate amendment proposed (on the floor): Amendment SA 659 proposed by Senator Blumenthal.",
+      "voteIds": []
+    },
+    {
+      "actionDate": "2025-02-21",
+      "actor": "Senate",
+      "text": "Amendment SA 659 proposed by Senator Blumenthal. (consideration: CR S1113-1114) To ensure full and uninterrupted funding for Department of Veterans Affairs health care and benefits provided by the Sergeant First Class Heath Robinson Honoring our Promise to Address Comprehensive Toxics Act of 2022 (Public Law 117-168), also known as the \"PACT Act\", preventing any cuts or delays.",
+      "voteIds": []
+    },
+    {
+      "actionDate": "2025-02-21",
+      "actor": "Senate",
+      "text": "Amendment SA 659 not agreed to in Senate by Yea-Nay Vote. 47 - 52. Record Vote Number: 83.",
+      "voteIds": [
+        "119-s-1-83"
+      ]
+    }
+  ],
+  "voteIds": [
+    "119-s-1-83"
+  ],
+  "updateDate": "2025-02-21T08:30:07Z",
+  "sources": [
+    {
+      "url": "https://api.congress.gov/v3/amendment/119/samdt/659?format=json",
+      "retrieved": "2026-12-14T03:06:21.053Z",
+      "sha256": "19e6a0fd0606c0b71abe5ddd419594622d8bad83a3938049a4ade8e055262a29"
+    },
+    {
+      "url": "https://api.congress.gov/v3/amendment/119/samdt/659/actions?format=json&limit=250&offset=0",
+      "retrieved": "2026-12-14T03:06:20.669Z",
+      "sha256": "cf12251fd3d81ea1164747216887357aafb4fe9df9d8604f1e425fac56f29eca"
+    }
+  ],
+  "chamber": "senate",
+  "purpose": "To ensure full and uninterrupted funding for Department of Veterans Affairs health care and benefits provided by the Sergeant First Class Heath Robinson Honoring our Promise to Address Comprehensive Toxics Act of 2022 (Public Law 117-168), also known as the \"PACT Act\", preventing any cuts or delays.",
+  "sponsor": "B001277",
+  "amends": {
+    "type": "bill",
+    "id": "119-sconres-7"
+  },
+  "latestAction": {
+    "actionDate": "2025-02-21",
+    "text": "Amendment SA 659 not agreed to in Senate by Yea-Nay Vote. 47 - 52. Record Vote Number: 83."
+  }
+}

@@ -1,124 +1,62 @@
 {
-  "addressInformation": {
-    "city": "Washington",
-    "district": "DC",
-    "officeAddress": "426 Cannon House Office Building",
-    "phoneNumber": "(202) 225-3436",
-    "zipCode": 20515
-  },
-  "bioguideId": "M001229",
-  "birthYear": "1986",
-  "cosponsoredLegislation": {
-    "count": 532,
-    "url": "https://api.congress.gov/v3/member/M001229/cosponsored-legislation"
-  },
-  "currentMember": true,
-  "depiction": {
-    "attribution": "Image courtesy of the Member",
-    "imageUrl": "/images/legislators/M001229.jpg"
-  },
-  "directOrderName": "LaMonica McIver",
-  "district": 10,
-  "firstName": "LaMonica",
-  "honorificName": "Mrs.",
-  "invertedOrderName": "McIver, LaMonica",
+  "bioguide": "M001229",
+  "displayName": "LaMonica McIver",
   "lastName": "McIver",
-  "officialWebsiteUrl": "https://mciver.house.gov/",
+  "sortName": "mciver lamonica",
+  "knownAs": [],
+  "chamber": "house",
+  "state": "NJ",
+  "party": "D",
   "partyHistory": [
     {
-      "partyAbbreviation": "D",
-      "partyName": "Democratic",
-      "startYear": 2024
+      "party": "D",
+      "start": "2024-09-18"
     }
   ],
-  "previousNames": [
-    {
-      "directOrderName": "LaMonica McIver",
-      "endDate": "2025-01-17T04:59:59Z",
-      "firstName": "LaMonica",
-      "invertedOrderName": "McIver, LaMonica",
-      "lastName": "McIver",
-      "startDate": "2024-09-23T22:59:00Z"
-    },
-    {
-      "directOrderName": "LaMonica McIver",
-      "endDate": "2025-04-28T13:04:22Z",
-      "firstName": "LaMonica",
-      "invertedOrderName": "McIver, LaMonica",
-      "lastName": "McIver",
-      "startDate": "2025-01-17T05:00:00Z"
-    },
-    {
-      "directOrderName": "LaMonica McIver",
-      "firstName": "LaMonica",
-      "honorificName": "Mrs.",
-      "invertedOrderName": "McIver, LaMonica",
-      "lastName": "McIver",
-      "startDate": "2025-04-28T13:04:23Z"
-    }
-  ],
-  "sponsoredLegislation": {
-    "count": 11,
-    "url": "https://api.congress.gov/v3/member/M001229/sponsored-legislation"
+  "current": true,
+  "portrait": {
+    "file": "portraits/M001229.jpg",
+    "sourceUrl": "https://www.congress.gov/img/member/681dfed94fc893ce843e24b8_200.jpg",
+    "attribution": "Image courtesy of the Member"
   },
-  "state": "New Jersey",
-  "terms": [
+  "sources": [
     {
-      "chamber": "House of Representatives",
-      "congress": 118,
-      "district": 10,
-      "endYear": 2025,
-      "memberType": "Representative",
-      "startYear": 2024,
-      "stateCode": "NJ",
-      "stateName": "New Jersey"
+      "url": "https://raw.githubusercontent.com/unitedstates/congress-legislators/main/legislators-historical.yaml",
+      "retrieved": "2026-12-14T02:22:17.006Z",
+      "sha256": "1f0363d15fe61482002cc34bfeec629d5bfda6e1cf51ed911b0dfeeb2e6e7170"
     },
     {
-      "chamber": "House of Representatives",
-      "congress": 119,
-      "district": 10,
-      "memberType": "Representative",
-      "startYear": 2025,
-      "stateCode": "NJ",
-      "stateName": "New Jersey"
+      "url": "https://raw.githubusercontent.com/unitedstates/congress-legislators/main/legislators-current.yaml",
+      "retrieved": "2026-12-14T02:22:16.533Z",
+      "sha256": "1758d2f9070b812a31430b92f5bf7f1f4ee67781a9200a65332af40cfebfc06e"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/unitedstates/congress-legislators/main/legislators-social-media.yaml",
+      "retrieved": "2026-12-14T02:22:16.496Z",
+      "sha256": "b469a0f3641099f473f08c2c505aa2dc7307fa16064924893c56cc10c4829bb6"
+    },
+    {
+      "url": "https://api.congress.gov/v3/member/M001229?format=json",
+      "retrieved": "2026-12-13T15:33:44.467Z",
+      "sha256": "1e6023c68bbeb7aca9f4f6b24662a78fad3bac1e0489eae59199d19840bc9b9a"
     }
   ],
-  "updateDate": "2025-09-24T07:40:19Z",
-  "id": {
-    "bioguide": "M001229",
-    "fec": [
-      "H4NJ10176"
-    ],
+  "firstName": "LaMonica",
+  "district": 10,
+  "officialWebsiteUrl": "https://mciver.house.gov/",
+  "ids": {
+    "fec": "H4NJ10176",
     "govtrack": 456962,
     "opensecrets": "N00055172",
     "wikipedia": "LaMonica McIver",
     "wikidata": "Q130323710",
     "votesmart": 186801,
     "ballotpedia": "LaMonica McIver",
-    "google_entity_id": "kg:/g/11y4ln1tqy",
+    "google_entity_id": "kg:/g/11y4ln1tqy"
+  },
+  "social": {
     "twitter": "RepLaMonica",
     "facebook": "RepLaMonica",
     "instagram": "replamonica"
-  },
-  "name": {
-    "first": "LaMonica",
-    "last": "McIver",
-    "official_full": "LaMonica McIver"
-  },
-  "bio": {
-    "gender": "F",
-    "birthday": "1986-06-20"
-  },
-  "latest_term": {
-    "type": "rep",
-    "start": "2025-01-03",
-    "end": "2027-01-03",
-    "state": "NJ",
-    "district": 10,
-    "party": "Democrat",
-    "url": "https://mciver.house.gov",
-    "address": "426 Cannon House Office Building Washington DC 20515-3010",
-    "office": "426 Cannon House Office Building",
-    "phone": "202-225-3436"
   }
 }

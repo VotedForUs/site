@@ -1,0 +1,77 @@
+{
+  "id": "119-hamdt-15",
+  "congress": 119,
+  "type": "hamdt",
+  "number": 15,
+  "timeline": [
+    {
+      "actionDate": "2025-03-25",
+      "actor": null,
+      "text": "House Amendment Offered",
+      "voteIds": [],
+      "actionTime": "15:48:40"
+    },
+    {
+      "actionDate": "2025-03-25",
+      "actor": null,
+      "text": "Amendment (A006) offered by Ms. Tlaib. (consideration: CR H1259-1260; text: CR H1259)",
+      "voteIds": [],
+      "actionTime": "15:48:40"
+    },
+    {
+      "actionDate": "2025-03-27",
+      "actor": null,
+      "text": "Roll call votes on amendments in House",
+      "voteIds": [
+        "119-h-1-82"
+      ],
+      "actionTime": "10:46:27"
+    },
+    {
+      "actionDate": "2025-03-27",
+      "actor": null,
+      "text": "House amendment not agreed to: On agreeing to the Tlaib amendment (A006) Failed by recorded vote: 4 - 404, 1 Present (Roll no. 82).",
+      "voteIds": [
+        "119-h-1-82"
+      ],
+      "actionTime": "10:46:27"
+    },
+    {
+      "actionDate": "2025-03-27",
+      "actor": null,
+      "text": "On agreeing to the Tlaib amendment (A006) Failed by recorded vote: 4 - 404, 1 Present (Roll no. 82).",
+      "voteIds": [
+        "119-h-1-82"
+      ],
+      "actionTime": "10:46:27"
+    }
+  ],
+  "voteIds": [
+    "119-h-1-82"
+  ],
+  "updateDate": "2025-03-28T08:09:16Z",
+  "sources": [
+    {
+      "url": "https://api.congress.gov/v3/amendment/119/hamdt/15?format=json",
+      "retrieved": "2026-12-14T02:25:02.378Z",
+      "sha256": "719588685239dbe7365f52d74eb2b79512af2fdc5c20913566358a15813cc720"
+    },
+    {
+      "url": "https://api.congress.gov/v3/amendment/119/hamdt/15/actions?format=json&limit=250&offset=0",
+      "retrieved": "2026-12-14T02:25:01.670Z",
+      "sha256": "04043ccb6ed4dee963c3a1bf872d13d4b692328c60a14d84e0bda5653cd5b2a5"
+    }
+  ],
+  "chamber": "house",
+  "purpose": "Amendment sought to amend the definition of \"Investment of Concern\" to include any entity that the Secretary of State determines consistently, knowingly, and directly facilitates and enables state violence and repression, war and occupation, or severe violations of international law and human rights.",
+  "description": "An amendment numbered 6 printed in House Report 119-38 to amend the definition of \"Investment of Concern\" to include any entity that the Secretary of State determines consistently, knowingly, and directly facilitates and enables state violence and repression, war and occupation, or severe violations of international law and human rights.",
+  "sponsor": "T000481",
+  "amends": {
+    "type": "bill",
+    "id": "119-hr-1048"
+  },
+  "latestAction": {
+    "actionDate": "2025-03-27",
+    "text": "On agreeing to the Tlaib amendment (A006) Failed by recorded vote: 4 - 404, 1 Present (Roll no. 82)."
+  }
+}

@@ -1,136 +1,51 @@
 {
-  "addressInformation": {
-    "city": "Washington",
-    "district": "DC",
-    "officeAddress": "102 Cannon House Office Building",
-    "phoneNumber": "(202) 225-4071",
-    "zipCode": 20515
-  },
-  "bioguideId": "D000624",
-  "birthYear": "1953",
-  "cosponsoredLegislation": {
-    "count": 2992,
-    "url": "https://api.congress.gov/v3/member/D000624/cosponsored-legislation"
-  },
-  "currentMember": true,
-  "depiction": {
-    "attribution": "Image courtesy of the Member",
-    "imageUrl": "/images/legislators/D000624.jpg"
-  },
-  "directOrderName": "Debbie Dingell",
-  "district": 6,
-  "firstName": "Debbie",
-  "honorificName": "Mrs.",
-  "invertedOrderName": "Dingell, Debbie",
+  "bioguide": "D000624",
+  "displayName": "Debbie Dingell",
   "lastName": "Dingell",
-  "officialWebsiteUrl": "https://debbiedingell.house.gov/",
+  "sortName": "dingell debbie",
+  "knownAs": [],
+  "chamber": "house",
+  "state": "MI",
+  "party": "D",
   "partyHistory": [
     {
-      "partyAbbreviation": "D",
-      "partyName": "Democratic",
-      "startYear": 2015
+      "party": "D",
+      "start": "2015-01-06"
     }
   ],
-  "previousNames": [
-    {
-      "directOrderName": "Debbie Dingell",
-      "endDate": "2023-06-01T03:59:59Z",
-      "firstName": "Debbie",
-      "honorificName": "Mrs.",
-      "invertedOrderName": "Dingell, Debbie",
-      "lastName": "Dingell",
-      "startDate": "2015-01-06T05:00:00Z"
-    },
-    {
-      "directOrderName": "Debbie Dingell",
-      "endDate": "2024-06-03T03:59:59Z",
-      "firstName": "Debbie",
-      "honorificName": "Mrs.",
-      "invertedOrderName": "Dingell, Debbie",
-      "lastName": "Dingell",
-      "startDate": "2023-06-01T04:00:00Z"
-    },
-    {
-      "directOrderName": "Debbie Dingell",
-      "firstName": "Debbie",
-      "honorificName": "Mrs.",
-      "invertedOrderName": "Dingell, Debbie",
-      "lastName": "Dingell",
-      "startDate": "2024-06-03T04:00:00Z"
-    }
-  ],
-  "sponsoredLegislation": {
-    "count": 252,
-    "url": "https://api.congress.gov/v3/member/D000624/sponsored-legislation"
+  "current": true,
+  "portrait": {
+    "file": "portraits/D000624.jpg",
+    "sourceUrl": "https://www.congress.gov/img/member/d000624_200.jpg",
+    "attribution": "Image courtesy of the Member"
   },
-  "state": "Michigan",
-  "terms": [
+  "sources": [
     {
-      "chamber": "House of Representatives",
-      "congress": 114,
-      "district": 12,
-      "endYear": 2017,
-      "memberType": "Representative",
-      "startYear": 2015,
-      "stateCode": "MI",
-      "stateName": "Michigan"
+      "url": "https://raw.githubusercontent.com/unitedstates/congress-legislators/main/legislators-historical.yaml",
+      "retrieved": "2026-12-14T02:22:17.006Z",
+      "sha256": "1f0363d15fe61482002cc34bfeec629d5bfda6e1cf51ed911b0dfeeb2e6e7170"
     },
     {
-      "chamber": "House of Representatives",
-      "congress": 115,
-      "district": 12,
-      "endYear": 2019,
-      "memberType": "Representative",
-      "startYear": 2017,
-      "stateCode": "MI",
-      "stateName": "Michigan"
+      "url": "https://raw.githubusercontent.com/unitedstates/congress-legislators/main/legislators-current.yaml",
+      "retrieved": "2026-12-14T02:22:16.533Z",
+      "sha256": "1758d2f9070b812a31430b92f5bf7f1f4ee67781a9200a65332af40cfebfc06e"
     },
     {
-      "chamber": "House of Representatives",
-      "congress": 116,
-      "district": 12,
-      "endYear": 2021,
-      "memberType": "Representative",
-      "startYear": 2019,
-      "stateCode": "MI",
-      "stateName": "Michigan"
+      "url": "https://raw.githubusercontent.com/unitedstates/congress-legislators/main/legislators-social-media.yaml",
+      "retrieved": "2026-12-14T02:22:16.496Z",
+      "sha256": "b469a0f3641099f473f08c2c505aa2dc7307fa16064924893c56cc10c4829bb6"
     },
     {
-      "chamber": "House of Representatives",
-      "congress": 117,
-      "district": 12,
-      "endYear": 2023,
-      "memberType": "Representative",
-      "startYear": 2021,
-      "stateCode": "MI",
-      "stateName": "Michigan"
-    },
-    {
-      "chamber": "House of Representatives",
-      "congress": 118,
-      "district": 6,
-      "endYear": 2025,
-      "memberType": "Representative",
-      "startYear": 2023,
-      "stateCode": "MI",
-      "stateName": "Michigan"
-    },
-    {
-      "chamber": "House of Representatives",
-      "congress": 119,
-      "district": 6,
-      "memberType": "Representative",
-      "startYear": 2025,
-      "stateCode": "MI",
-      "stateName": "Michigan"
+      "url": "https://api.congress.gov/v3/member/D000624?format=json",
+      "retrieved": "2026-12-13T15:30:35.351Z",
+      "sha256": "de97936c19a91d9e45bc82be06cd73e1fb061ad9e86a2e7670b0dc7d2d4d6893"
     }
   ],
-  "updateDate": "2025-09-24T07:40:18Z",
-  "id": {
-    "bioguide": "D000624",
-    "fec": [
-      "H4MI12079"
-    ],
+  "firstName": "Debbie",
+  "district": 6,
+  "officialWebsiteUrl": "https://debbiedingell.house.gov/",
+  "ids": {
+    "fec": "H4MI12079",
     "govtrack": 412637,
     "opensecrets": "N00036149",
     "thomas": "02251",
@@ -143,33 +58,11 @@
     "cspan": 20818,
     "icpsr": 21529,
     "ballotpedia": "Debbie Dingell",
-    "pictorial": 13099,
+    "pictorial": 13099
+  },
+  "social": {
     "twitter": "RepDebDingell",
     "facebook": "RepDebbieDingell",
-    "twitter_id": 2970279814,
-    "instagram": "repdingell",
-    "youtube_id": "UCnoP3KLT-HOvzDfC1-I-9lQ",
-    "bluesky": "debbiedingell.house.gov"
-  },
-  "name": {
-    "first": "Debbie",
-    "last": "Dingell",
-    "official_full": "Debbie Dingell"
-  },
-  "bio": {
-    "gender": "F",
-    "birthday": "1953-11-23"
-  },
-  "latest_term": {
-    "type": "rep",
-    "start": "2025-01-03",
-    "end": "2027-01-03",
-    "state": "MI",
-    "district": 6,
-    "party": "Democrat",
-    "url": "https://debbiedingell.house.gov",
-    "address": "102 Cannon House Office Building Washington DC 20515-2206",
-    "office": "102 Cannon House Office Building",
-    "phone": "202-225-4071"
+    "instagram": "repdingell"
   }
 }

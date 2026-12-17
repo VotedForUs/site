@@ -1,85 +1,51 @@
 {
-  "addressInformation": {
-    "city": "Washington",
-    "district": "DC",
-    "officeAddress": "139 Russell Senate Office Building  Washington, DC 20510",
-    "phoneNumber": "(202) 224-4224",
-    "zipCode": 20510
-  },
-  "bioguideId": "R000618",
-  "birthYear": "1964",
-  "cosponsoredLegislation": {
-    "count": 678,
-    "url": "https://api.congress.gov/v3/member/R000618/cosponsored-legislation"
-  },
-  "currentMember": true,
-  "depiction": {
-    "attribution": "Official U.S. Senate Photo",
-    "imageUrl": "/images/legislators/R000618.jpg"
-  },
-  "directOrderName": "Pete Ricketts",
-  "firstName": "Pete",
-  "honorificName": "Mr.",
-  "invertedOrderName": "Ricketts, Pete",
+  "bioguide": "R000618",
+  "displayName": "Pete Ricketts",
   "lastName": "Ricketts",
-  "officialWebsiteUrl": "https://www.ricketts.senate.gov",
+  "sortName": "ricketts pete",
+  "knownAs": [],
+  "chamber": "senate",
+  "state": "NE",
+  "party": "R",
   "partyHistory": [
     {
-      "partyAbbreviation": "R",
-      "partyName": "Republican",
-      "startYear": 2023
+      "party": "R",
+      "start": "2023-01-23"
     }
   ],
-  "previousNames": [
-    {
-      "directOrderName": "Pete Ricketts",
-      "firstName": "Pete",
-      "honorificName": "Mr.",
-      "invertedOrderName": "Ricketts, Pete",
-      "lastName": "Ricketts",
-      "startDate": "2023-04-01T06:35:00Z"
-    },
-    {
-      "directOrderName": "Pete Ricketts",
-      "endDate": "2023-04-01T06:34:59Z",
-      "firstName": "Pete",
-      "honorificName": "Mr.",
-      "invertedOrderName": "Ricketts, Pete",
-      "lastName": "Ricketts",
-      "startDate": "2023-01-23T17:00:00Z"
-    }
-  ],
-  "sponsoredLegislation": {
-    "count": 110,
-    "url": "https://api.congress.gov/v3/member/R000618/sponsored-legislation"
+  "current": true,
+  "portrait": {
+    "file": "portraits/R000618.jpg",
+    "sourceUrl": "https://www.congress.gov/img/member/r000618_200.jpg",
+    "attribution": "Official U.S. Senate Photo"
   },
-  "state": "Nebraska",
-  "terms": [
+  "sources": [
     {
-      "chamber": "Senate",
-      "congress": 118,
-      "endYear": 2025,
-      "memberType": "Senator",
-      "startYear": 2023,
-      "stateCode": "NE",
-      "stateName": "Nebraska"
+      "url": "https://raw.githubusercontent.com/unitedstates/congress-legislators/main/legislators-historical.yaml",
+      "retrieved": "2026-12-14T02:22:17.006Z",
+      "sha256": "1f0363d15fe61482002cc34bfeec629d5bfda6e1cf51ed911b0dfeeb2e6e7170"
     },
     {
-      "chamber": "Senate",
-      "congress": 119,
-      "memberType": "Senator",
-      "startYear": 2025,
-      "stateCode": "NE",
-      "stateName": "Nebraska"
+      "url": "https://raw.githubusercontent.com/unitedstates/congress-legislators/main/legislators-current.yaml",
+      "retrieved": "2026-12-14T02:22:16.533Z",
+      "sha256": "1758d2f9070b812a31430b92f5bf7f1f4ee67781a9200a65332af40cfebfc06e"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/unitedstates/congress-legislators/main/legislators-social-media.yaml",
+      "retrieved": "2026-12-14T02:22:16.496Z",
+      "sha256": "b469a0f3641099f473f08c2c505aa2dc7307fa16064924893c56cc10c4829bb6"
+    },
+    {
+      "url": "https://api.congress.gov/v3/member/R000618?format=json",
+      "retrieved": "2026-12-13T15:34:38.513Z",
+      "sha256": "eea44dadd5c882046625c1d6c7ca3e1b6d01200d6ed6528de6fe2e0ab1f518eb"
     }
   ],
-  "updateDate": "2026-03-08T10:32:24Z",
-  "id": {
-    "bioguide": "R000618",
-    "lis": "S423",
-    "fec": [
-      "S6NE00129"
-    ],
+  "firstName": "Pete",
+  "lis": "S423",
+  "officialWebsiteUrl": "https://www.ricketts.senate.gov",
+  "ids": {
+    "fec": "S6NE00129",
     "govtrack": 456952,
     "opensecrets": "N00027695",
     "wikidata": "Q6106781",
@@ -87,53 +53,12 @@
     "votesmart": 57777,
     "cspan": 61233,
     "ballotpedia": "Pete Ricketts",
-    "pictorial": 13381,
+    "pictorial": 13381
+  },
+  "social": {
     "twitter": "SenatorRicketts",
     "facebook": "SenatorRicketts",
-    "instagram": "SenatorRicketts",
-    "youtube": "SenatorRicketts"
-  },
-  "name": {
-    "first": "Pete",
-    "last": "Ricketts",
-    "official_full": "Pete Ricketts"
-  },
-  "bio": {
-    "gender": "M",
-    "birthday": "1964-08-19"
-  },
-  "latest_term": {
-    "type": "sen",
-    "start": "2024-11-05",
-    "end": "2027-01-03",
-    "how": "special-election",
-    "state": "NE",
-    "class": 2,
-    "state_rank": "junior",
-    "party": "Republican",
-    "url": "https://www.ricketts.senate.gov",
-    "address": "139 Russell Senate Office Building Washington DC 20510",
-    "office": "139 Russell Senate Office Building",
-    "phone": "202-224-4224",
-    "contact_form": "https://www.ricketts.senate.gov/contact/"
-  },
-  "lis_member_id": "S423",
-  "committees": [
-    {
-      "name": "Committee on Environment and Public Works",
-      "code": "SSEV00"
-    },
-    {
-      "name": "Committee on the Budget",
-      "code": "SSBU00"
-    },
-    {
-      "name": "Committee on Foreign Relations",
-      "code": "SSFR00"
-    },
-    {
-      "name": "Committee on Banking, Housing, and Urban Affairs",
-      "code": "SSBK00"
-    }
-  ]
+    "youtube": "SenatorRicketts",
+    "instagram": "SenatorRicketts"
+  }
 }

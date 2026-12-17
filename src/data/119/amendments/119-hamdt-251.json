@@ -1,0 +1,77 @@
+{
+  "id": "119-hamdt-251",
+  "congress": 119,
+  "type": "hamdt",
+  "number": 251,
+  "timeline": [
+    {
+      "actionDate": "2026-07-21",
+      "actor": null,
+      "text": "House Amendment Offered",
+      "voteIds": [],
+      "actionTime": "18:43:46"
+    },
+    {
+      "actionDate": "2026-07-21",
+      "actor": null,
+      "text": "Amendment (A010) offered by Mr. Crane. (consideration: CR H4996-4997, H5013-5014; text: CR H4996)",
+      "voteIds": [],
+      "actionTime": "18:43:46"
+    },
+    {
+      "actionDate": "2026-07-21",
+      "actor": null,
+      "text": "Roll call votes on amendments in House",
+      "voteIds": [
+        "119-h-2-263"
+      ],
+      "actionTime": "21:35:21"
+    },
+    {
+      "actionDate": "2026-07-21",
+      "actor": null,
+      "text": "House amendment not agreed to: On agreeing to the Crane amendment (A010) Failed by recorded vote: 61 - 365 (Roll no. 263).",
+      "voteIds": [
+        "119-h-2-263"
+      ],
+      "actionTime": "21:35:21"
+    },
+    {
+      "actionDate": "2026-07-21",
+      "actor": null,
+      "text": "On agreeing to the Crane amendment (A010) Failed by recorded vote: 61 - 365 (Roll no. 263).",
+      "voteIds": [
+        "119-h-2-263"
+      ],
+      "actionTime": "21:35:21"
+    }
+  ],
+  "voteIds": [
+    "119-h-2-263"
+  ],
+  "updateDate": "2026-07-23T16:39:11Z",
+  "sources": [
+    {
+      "url": "https://api.congress.gov/v3/amendment/119/hamdt/251?format=json",
+      "retrieved": "2026-12-14T02:25:33.353Z",
+      "sha256": "ac880db9fc689e021fa6b5dba7ca231afaa5b9936179e518894c229c755c7d9e"
+    },
+    {
+      "url": "https://api.congress.gov/v3/amendment/119/hamdt/251/actions?format=json&limit=250&offset=0",
+      "retrieved": "2026-12-14T02:25:32.637Z",
+      "sha256": "fb1761f50dad228ad20b593c5b59a332af00e89cf8cb9421188a3d23e1eec946"
+    }
+  ],
+  "chamber": "house",
+  "purpose": "Amendment sought to prohibit the Department of Defense from using taxpayer funds to cover the costs of foreign military personnel participating in bilateral or multilateral military exercises conducted with the United States unless the Secretary of Defense waives the prohibition when necessary to support a U.S. national security interest.",
+  "description": "An amendment numbered 14 printed in Part A of House Report 119-755 to prohibit the Department of Defense from using taxpayer funds to cover the costs of foreign military personnel participating in bilateral or multilateral military exercises conducted with the United States. The amendment allows the Secretary of Defense to waive the prohibition when necessary to support a U.S. national security interest, provided the Secretary submits a detailed justification and notification to the House and Senate Armed Services Committees at least 30 days in advance.",
+  "sponsor": "C001132",
+  "amends": {
+    "type": "bill",
+    "id": "119-hr-8800"
+  },
+  "latestAction": {
+    "actionDate": "2026-07-21",
+    "text": "On agreeing to the Crane amendment (A010) Failed by recorded vote: 61 - 365 (Roll no. 263)."
+  }
+}

@@ -1,143 +1,60 @@
 {
-  "addressInformation": {
-    "city": "Washington",
-    "district": "DC",
-    "officeAddress": "506 Hart Senate Office Building  Washington, DC 20510",
-    "phoneNumber": "(202) 224-2841",
-    "zipCode": 20510
-  },
-  "bioguideId": "S001181",
-  "birthYear": "1947",
-  "cosponsoredLegislation": {
-    "count": 4213,
-    "url": "https://api.congress.gov/v3/member/S001181/cosponsored-legislation"
-  },
-  "currentMember": true,
-  "depiction": {
-    "attribution": "<a href=\"http://www.senate.gov/artandhistory/history/common/generic/Photo_Collection_of_the_Senate_Historical_Office.htm\">Courtesy U.S. Senate Historical Office</a>",
-    "imageUrl": "/images/legislators/S001181.jpg"
-  },
-  "directOrderName": "Jeanne Shaheen",
-  "firstName": "Jeanne",
-  "honorificName": "Mrs.",
-  "invertedOrderName": "Shaheen, Jeanne",
+  "bioguide": "S001181",
+  "displayName": "Jeanne Shaheen",
   "lastName": "Shaheen",
-  "officialWebsiteUrl": "https://www.shaheen.senate.gov",
+  "sortName": "shaheen jeanne",
+  "knownAs": [],
+  "chamber": "senate",
+  "state": "NH",
+  "party": "D",
   "partyHistory": [
     {
-      "partyAbbreviation": "D",
-      "partyName": "Democratic",
-      "startYear": 2009
-    }
-  ],
-  "previousNames": [
+      "party": "D",
+      "start": "2009-01-06",
+      "end": "2015-01-03"
+    },
     {
-      "directOrderName": "Jeanne Shaheen",
-      "firstName": "Jeanne",
-      "honorificName": "Mrs.",
-      "invertedOrderName": "Shaheen, Jeanne",
-      "lastName": "Shaheen",
-      "startDate": "2009-01-06T05:00:00Z"
+      "party": "D",
+      "start": "2015-01-06"
     }
   ],
-  "sponsoredLegislation": {
-    "count": 1162,
-    "url": "https://api.congress.gov/v3/member/S001181/sponsored-legislation"
+  "current": true,
+  "portrait": {
+    "file": "portraits/S001181.jpg",
+    "sourceUrl": "https://www.congress.gov/img/member/s001181_200.jpg",
+    "attribution": "<a href=\"http://www.senate.gov/artandhistory/history/common/generic/Photo_Collection_of_the_Senate_Historical_Office.htm\">Courtesy U.S. Senate Historical Office</a>"
   },
-  "state": "New Hampshire",
-  "terms": [
+  "sources": [
     {
-      "chamber": "Senate",
-      "congress": 111,
-      "endYear": 2011,
-      "memberType": "Senator",
-      "startYear": 2009,
-      "stateCode": "NH",
-      "stateName": "New Hampshire"
+      "url": "https://raw.githubusercontent.com/unitedstates/congress-legislators/main/legislators-historical.yaml",
+      "retrieved": "2026-12-14T02:22:17.006Z",
+      "sha256": "1f0363d15fe61482002cc34bfeec629d5bfda6e1cf51ed911b0dfeeb2e6e7170"
     },
     {
-      "chamber": "Senate",
-      "congress": 112,
-      "endYear": 2013,
-      "memberType": "Senator",
-      "startYear": 2011,
-      "stateCode": "NH",
-      "stateName": "New Hampshire"
+      "url": "https://raw.githubusercontent.com/unitedstates/congress-legislators/main/legislators-current.yaml",
+      "retrieved": "2026-12-14T02:22:16.533Z",
+      "sha256": "1758d2f9070b812a31430b92f5bf7f1f4ee67781a9200a65332af40cfebfc06e"
     },
     {
-      "chamber": "Senate",
-      "congress": 113,
-      "endYear": 2015,
-      "memberType": "Senator",
-      "startYear": 2013,
-      "stateCode": "NH",
-      "stateName": "New Hampshire"
+      "url": "https://raw.githubusercontent.com/unitedstates/congress-legislators/main/legislators-social-media.yaml",
+      "retrieved": "2026-12-14T02:22:16.496Z",
+      "sha256": "b469a0f3641099f473f08c2c505aa2dc7307fa16064924893c56cc10c4829bb6"
     },
     {
-      "chamber": "Senate",
-      "congress": 114,
-      "endYear": 2017,
-      "memberType": "Senator",
-      "startYear": 2015,
-      "stateCode": "NH",
-      "stateName": "New Hampshire"
-    },
-    {
-      "chamber": "Senate",
-      "congress": 115,
-      "endYear": 2019,
-      "memberType": "Senator",
-      "startYear": 2017,
-      "stateCode": "NH",
-      "stateName": "New Hampshire"
-    },
-    {
-      "chamber": "Senate",
-      "congress": 116,
-      "endYear": 2021,
-      "memberType": "Senator",
-      "startYear": 2019,
-      "stateCode": "NH",
-      "stateName": "New Hampshire"
-    },
-    {
-      "chamber": "Senate",
-      "congress": 117,
-      "endYear": 2023,
-      "memberType": "Senator",
-      "startYear": 2021,
-      "stateCode": "NH",
-      "stateName": "New Hampshire"
-    },
-    {
-      "chamber": "Senate",
-      "congress": 118,
-      "endYear": 2025,
-      "memberType": "Senator",
-      "startYear": 2023,
-      "stateCode": "NH",
-      "stateName": "New Hampshire"
-    },
-    {
-      "chamber": "Senate",
-      "congress": 119,
-      "memberType": "Senator",
-      "startYear": 2025,
-      "stateCode": "NH",
-      "stateName": "New Hampshire"
+      "url": "https://api.congress.gov/v3/member/S001181?format=json",
+      "retrieved": "2026-12-13T15:34:55.016Z",
+      "sha256": "c29e7cd894d2fdb35565dfc55088fc74e6adb315acf4a12bad7c16fc042df675"
     }
   ],
-  "updateDate": "2026-03-08T10:32:41Z",
-  "id": {
-    "bioguide": "S001181",
+  "firstName": "Jeanne",
+  "lis": "S324",
+  "officialWebsiteUrl": "https://www.shaheen.senate.gov",
+  "ids": {
     "thomas": "01901",
-    "lis": "S324",
     "govtrack": 412323,
     "opensecrets": "N00024790",
     "votesmart": 1663,
-    "fec": [
-      "S0NH00219"
-    ],
+    "fec": "S0NH00219",
     "cspan": 22850,
     "wikipedia": "Jeanne Shaheen",
     "ballotpedia": "Jeanne Shaheen",
@@ -146,64 +63,12 @@
     "house_history": 22618,
     "wikidata": "Q270316",
     "google_entity_id": "kg:/m/01rrm2",
-    "pictorial": 13394,
+    "pictorial": 13394
+  },
+  "social": {
     "twitter": "SenatorShaheen",
     "facebook": "SenatorShaheen",
     "youtube": "senatorshaheen",
-    "youtube_id": "UCjLZAZMbDrybHyttdEC9LFA",
-    "twitter_id": 109287731,
-    "instagram": "senatorshaheen",
-    "bluesky": "shaheen.senate.gov"
-  },
-  "name": {
-    "first": "Jeanne",
-    "last": "Shaheen",
-    "official_full": "Jeanne Shaheen"
-  },
-  "bio": {
-    "gender": "F",
-    "birthday": "1947-01-28"
-  },
-  "latest_term": {
-    "type": "sen",
-    "start": "2021-01-03",
-    "end": "2027-01-03",
-    "state": "NH",
-    "class": 2,
-    "state_rank": "senior",
-    "party": "Democrat",
-    "url": "https://www.shaheen.senate.gov",
-    "rss_url": "http://www.shaheen.senate.gov/rss/",
-    "contact_form": "https://www.shaheen.senate.gov/contact/contact-jeanne",
-    "address": "506 Hart Senate Office Building Washington DC 20510",
-    "office": "506 Hart Senate Office Building",
-    "phone": "202-224-2841"
-  },
-  "lis_member_id": "S324",
-  "committees": [
-    {
-      "name": "Committee on Appropriations",
-      "code": "SSAP00"
-    },
-    {
-      "name": "Commission on Security and Cooperation in Europe",
-      "code": "JCSE00"
-    },
-    {
-      "name": "Select Committee on Ethics",
-      "code": "SLET00"
-    },
-    {
-      "name": "Committee on Armed Services",
-      "code": "SSAS00"
-    },
-    {
-      "name": "Committee on Small Business and Entrepreneurship",
-      "code": "SSSB00"
-    },
-    {
-      "name": "Committee on Foreign Relations",
-      "code": "SSFR00"
-    }
-  ]
+    "instagram": "senatorshaheen"
+  }
 }

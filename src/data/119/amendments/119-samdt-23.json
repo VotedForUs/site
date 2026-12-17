@@ -1,0 +1,72 @@
+{
+  "id": "119-samdt-23",
+  "congress": 119,
+  "type": "samdt",
+  "number": 23,
+  "timeline": [
+    {
+      "actionDate": "2025-01-14",
+      "actor": null,
+      "text": "Senate amendment submitted",
+      "voteIds": []
+    },
+    {
+      "actionDate": "2025-01-15",
+      "actor": null,
+      "text": "Roll call votes on amendments in Senate: Amendment SA 23 not agreed to in Senate by Yea-Nay Vote. 46 - 49. Record Vote Number: 4.",
+      "voteIds": [
+        "119-s-1-4"
+      ]
+    },
+    {
+      "actionDate": "2025-01-15",
+      "actor": null,
+      "text": "Senate amendment not agreed to: Amendment SA 23 not agreed to in Senate by Yea-Nay Vote. 46 - 49. Record Vote Number: 4.",
+      "voteIds": [
+        "119-s-1-4"
+      ]
+    },
+    {
+      "actionDate": "2025-01-15",
+      "actor": null,
+      "text": "Senate amendment proposed (on the floor): Amendment SA 23 proposed by Senator Coons.",
+      "voteIds": []
+    },
+    {
+      "actionDate": "2025-01-15",
+      "actor": "Senate",
+      "text": "Amendment SA 23 proposed by Senator Coons. (consideration: CR S181-182) To strike the section that authorizes State attorneys general to sue Federal immigration authorities for alleged violations relating to the detention of aliens.",
+      "voteIds": []
+    },
+    {
+      "actionDate": "2025-01-15",
+      "actor": "Senate",
+      "text": "Amendment SA 23 not agreed to in Senate by Yea-Nay Vote. 46 - 49. Record Vote Number: 4.",
+      "voteIds": [
+        "119-s-1-4"
+      ]
+    }
+  ],
+  "voteIds": [
+    "119-s-1-4"
+  ],
+  "updateDate": "2026-03-12T15:01:59Z",
+  "sources": [
+    {
+      "url": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/s/BILLSTATUS-119s5.xml",
+      "retrieved": "2026-12-14T02:24:35.422Z",
+      "sha256": "3ce74523eb3494f0279b55b8f1ee64e04a777b71ffa5dfd39fcd98f721654551"
+    }
+  ],
+  "chamber": "senate",
+  "purpose": "To strike the section that authorizes State attorneys general to sue Federal immigration authorities for alleged violations relating to the detention of aliens.",
+  "sponsor": "C001088",
+  "amends": {
+    "type": "bill",
+    "id": "119-s-5"
+  },
+  "latestAction": {
+    "actionDate": "2025-01-15",
+    "text": "Amendment SA 23 not agreed to in Senate by Yea-Nay Vote. 46 - 49. Record Vote Number: 4."
+  }
+}

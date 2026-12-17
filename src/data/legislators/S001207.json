@@ -1,109 +1,47 @@
 {
-  "bioguideId": "S001207",
-  "birthYear": "1972",
-  "cosponsoredLegislation": {
-    "count": 1412,
-    "url": "https://api.congress.gov/v3/member/S001207/cosponsored-legislation"
-  },
-  "currentMember": false,
-  "depiction": {
-    "attribution": "Image courtesy of the Member",
-    "imageUrl": "/images/legislators/S001207.jpg"
-  },
-  "directOrderName": "Mikie Sherrill",
-  "district": 11,
-  "firstName": "Mikie",
-  "honorificName": "Ms.",
-  "invertedOrderName": "Sherrill, Mikie",
+  "bioguide": "S001207",
+  "displayName": "Mikie Sherrill",
   "lastName": "Sherrill",
+  "sortName": "sherrill mikie",
+  "knownAs": [],
+  "chamber": "house",
+  "state": "NJ",
+  "party": "D",
   "partyHistory": [
     {
-      "partyAbbreviation": "D",
-      "partyName": "Democratic",
-      "startYear": 2019
+      "party": "D",
+      "start": "2019-01-03",
+      "end": "2025-11-20"
     }
   ],
-  "previousNames": [
-    {
-      "directOrderName": "Mikie Sherrill",
-      "endDate": "2023-06-01T03:59:59Z",
-      "firstName": "Mikie",
-      "honorificName": "Ms.",
-      "invertedOrderName": "Sherrill, Mikie",
-      "lastName": "Sherrill",
-      "startDate": "2019-01-03T05:00:00Z"
-    },
-    {
-      "directOrderName": "Mikie Sherrill",
-      "endDate": "2024-06-03T03:59:59Z",
-      "firstName": "Mikie",
-      "honorificName": "Ms.",
-      "invertedOrderName": "Sherrill, Mikie",
-      "lastName": "Sherrill",
-      "startDate": "2023-06-01T04:00:00Z"
-    },
-    {
-      "directOrderName": "Mikie Sherrill",
-      "firstName": "Mikie",
-      "honorificName": "Ms.",
-      "invertedOrderName": "Sherrill, Mikie",
-      "lastName": "Sherrill",
-      "startDate": "2024-06-03T04:00:00Z"
-    }
-  ],
-  "sponsoredLegislation": {
-    "count": 119,
-    "url": "https://api.congress.gov/v3/member/S001207/sponsored-legislation"
+  "current": false,
+  "portrait": {
+    "file": "portraits/S001207.jpg",
+    "sourceUrl": "https://www.congress.gov/img/member/s001207_200.jpg",
+    "attribution": "Image courtesy of the Member"
   },
-  "state": "New Jersey",
-  "terms": [
+  "sources": [
     {
-      "chamber": "House of Representatives",
-      "congress": 116,
-      "district": 11,
-      "endYear": 2021,
-      "memberType": "Representative",
-      "startYear": 2019,
-      "stateCode": "NJ",
-      "stateName": "New Jersey"
+      "url": "https://raw.githubusercontent.com/unitedstates/congress-legislators/main/legislators-historical.yaml",
+      "retrieved": "2026-12-14T02:22:17.006Z",
+      "sha256": "1f0363d15fe61482002cc34bfeec629d5bfda6e1cf51ed911b0dfeeb2e6e7170"
     },
     {
-      "chamber": "House of Representatives",
-      "congress": 117,
-      "district": 11,
-      "endYear": 2023,
-      "memberType": "Representative",
-      "startYear": 2021,
-      "stateCode": "NJ",
-      "stateName": "New Jersey"
+      "url": "https://raw.githubusercontent.com/unitedstates/congress-legislators/main/legislators-current.yaml",
+      "retrieved": "2026-12-14T02:22:16.533Z",
+      "sha256": "1758d2f9070b812a31430b92f5bf7f1f4ee67781a9200a65332af40cfebfc06e"
     },
     {
-      "chamber": "House of Representatives",
-      "congress": 118,
-      "district": 11,
-      "endYear": 2025,
-      "memberType": "Representative",
-      "startYear": 2023,
-      "stateCode": "NJ",
-      "stateName": "New Jersey"
-    },
-    {
-      "chamber": "House of Representatives",
-      "congress": 119,
-      "district": 11,
-      "endYear": 2025,
-      "memberType": "Representative",
-      "startYear": 2025,
-      "stateCode": "NJ",
-      "stateName": "New Jersey"
+      "url": "https://api.congress.gov/v3/member/S001207?format=json",
+      "retrieved": "2026-12-13T15:35:07.783Z",
+      "sha256": "8e9f111a71b60f0af02c642786543f274aa8e48d1334d7e154b8623239a391ac"
     }
   ],
-  "updateDate": "2025-11-24T18:44:44Z",
-  "id": {
-    "bioguide": "S001207",
-    "fec": [
-      "H8NJ11142"
-    ],
+  "firstName": "Mikie",
+  "district": 11,
+  "officialWebsiteUrl": "https://sherrill.house.gov",
+  "ids": {
+    "fec": "H8NJ11142",
     "govtrack": 412799,
     "wikipedia": "Mikie Sherrill",
     "wikidata": "Q47087146",
@@ -113,26 +51,5 @@
     "icpsr": 21964,
     "google_entity_id": "kg:/g/11f3r4x6x5",
     "pictorial": 13160
-  },
-  "name": {
-    "first": "Mikie",
-    "last": "Sherrill",
-    "official_full": "Mikie Sherrill"
-  },
-  "bio": {
-    "gender": "F",
-    "birthday": "1972-01-19"
-  },
-  "latest_term": {
-    "type": "rep",
-    "start": "2025-01-03",
-    "end": "2025-11-20",
-    "state": "NJ",
-    "district": 11,
-    "party": "Democrat",
-    "url": "https://sherrill.house.gov",
-    "address": "1427 Longworth House Office Building Washington DC 20515-3011",
-    "office": "1427 Longworth House Office Building",
-    "phone": "202-225-5034"
   }
 }

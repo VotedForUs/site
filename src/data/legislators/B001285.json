@@ -1,142 +1,61 @@
 {
-  "addressInformation": {
-    "city": "Washington",
-    "district": "DC",
-    "officeAddress": "2262 Rayburn House Office Building",
-    "phoneNumber": "(202) 225-5811",
-    "zipCode": 20515
-  },
-  "bioguideId": "B001285",
-  "birthYear": "1952",
-  "cosponsoredLegislation": {
-    "count": 3981,
-    "url": "https://api.congress.gov/v3/member/B001285/cosponsored-legislation"
-  },
-  "currentMember": true,
-  "depiction": {
-    "attribution": "Image courtesy of the Member",
-    "imageUrl": "/images/legislators/B001285.jpg"
-  },
-  "directOrderName": "Julia Brownley",
-  "district": 26,
-  "firstName": "Julia",
-  "honorificName": "Ms.",
-  "invertedOrderName": "Brownley, Julia",
+  "bioguide": "B001285",
+  "displayName": "Julia Brownley",
   "lastName": "Brownley",
-  "officialWebsiteUrl": "https://juliabrownley.house.gov",
+  "sortName": "brownley julia",
+  "knownAs": [],
+  "chamber": "house",
+  "state": "CA",
+  "party": "D",
   "partyHistory": [
     {
-      "partyAbbreviation": "D",
-      "partyName": "Democratic",
-      "startYear": 2013
-    }
-  ],
-  "previousNames": [
-    {
-      "directOrderName": "Julia Brownley",
-      "endDate": "2024-06-03T03:59:59Z",
-      "firstName": "Julia",
-      "honorificName": "Ms.",
-      "invertedOrderName": "Brownley, Julia",
-      "lastName": "Brownley",
-      "startDate": "2013-01-03T05:00:00Z"
+      "party": "D",
+      "start": "2013-01-03",
+      "end": "2015-01-03"
     },
     {
-      "directOrderName": "Julia Brownley",
-      "firstName": "Julia",
-      "honorificName": "Ms.",
-      "invertedOrderName": "Brownley, Julia",
-      "lastName": "Brownley",
-      "startDate": "2024-06-03T04:00:00Z"
+      "party": "D",
+      "start": "2015-01-06"
     }
   ],
-  "sponsoredLegislation": {
-    "count": 306,
-    "url": "https://api.congress.gov/v3/member/B001285/sponsored-legislation"
+  "current": true,
+  "portrait": {
+    "file": "portraits/B001285.jpg",
+    "sourceUrl": "https://www.congress.gov/img/member/68000188f22eaf56065817e8_200.jpg",
+    "attribution": "Image courtesy of the Member"
   },
-  "state": "California",
-  "terms": [
+  "sources": [
     {
-      "chamber": "House of Representatives",
-      "congress": 113,
-      "district": 26,
-      "endYear": 2015,
-      "memberType": "Representative",
-      "startYear": 2013,
-      "stateCode": "CA",
-      "stateName": "California"
+      "url": "https://raw.githubusercontent.com/unitedstates/congress-legislators/main/legislators-historical.yaml",
+      "retrieved": "2026-12-14T02:22:17.006Z",
+      "sha256": "1f0363d15fe61482002cc34bfeec629d5bfda6e1cf51ed911b0dfeeb2e6e7170"
     },
     {
-      "chamber": "House of Representatives",
-      "congress": 114,
-      "district": 26,
-      "endYear": 2017,
-      "memberType": "Representative",
-      "startYear": 2015,
-      "stateCode": "CA",
-      "stateName": "California"
+      "url": "https://raw.githubusercontent.com/unitedstates/congress-legislators/main/legislators-current.yaml",
+      "retrieved": "2026-12-14T02:22:16.533Z",
+      "sha256": "1758d2f9070b812a31430b92f5bf7f1f4ee67781a9200a65332af40cfebfc06e"
     },
     {
-      "chamber": "House of Representatives",
-      "congress": 115,
-      "district": 26,
-      "endYear": 2019,
-      "memberType": "Representative",
-      "startYear": 2017,
-      "stateCode": "CA",
-      "stateName": "California"
+      "url": "https://raw.githubusercontent.com/unitedstates/congress-legislators/main/legislators-social-media.yaml",
+      "retrieved": "2026-12-14T02:22:16.496Z",
+      "sha256": "b469a0f3641099f473f08c2c505aa2dc7307fa16064924893c56cc10c4829bb6"
     },
     {
-      "chamber": "House of Representatives",
-      "congress": 116,
-      "district": 26,
-      "endYear": 2021,
-      "memberType": "Representative",
-      "startYear": 2019,
-      "stateCode": "CA",
-      "stateName": "California"
-    },
-    {
-      "chamber": "House of Representatives",
-      "congress": 117,
-      "district": 26,
-      "endYear": 2023,
-      "memberType": "Representative",
-      "startYear": 2021,
-      "stateCode": "CA",
-      "stateName": "California"
-    },
-    {
-      "chamber": "House of Representatives",
-      "congress": 118,
-      "district": 26,
-      "endYear": 2025,
-      "memberType": "Representative",
-      "startYear": 2023,
-      "stateCode": "CA",
-      "stateName": "California"
-    },
-    {
-      "chamber": "House of Representatives",
-      "congress": 119,
-      "district": 26,
-      "memberType": "Representative",
-      "startYear": 2025,
-      "stateCode": "CA",
-      "stateName": "California"
+      "url": "https://api.congress.gov/v3/member/B001285?format=json",
+      "retrieved": "2026-12-13T15:29:15.877Z",
+      "sha256": "cabda5587f3f35bbede49179bc7e8e281127d2ff1b7fc2f853b2c92cf06d9556"
     }
   ],
-  "updateDate": "2025-09-24T07:40:13Z",
-  "id": {
+  "firstName": "Julia",
+  "district": 26,
+  "officialWebsiteUrl": "https://juliabrownley.house.gov",
+  "ids": {
     "govtrack": 412516,
-    "bioguide": "B001285",
     "thomas": "02106",
     "cspan": 67561,
     "votesmart": 59904,
     "wikipedia": "Julia Brownley",
-    "fec": [
-      "H2CA00120"
-    ],
+    "fec": "H2CA00120",
     "opensecrets": "N00034254",
     "ballotpedia": "Julia Brownley",
     "maplight": 1740,
@@ -144,35 +63,12 @@
     "house_history": 15032386871,
     "wikidata": "Q3577073",
     "google_entity_id": "kg:/m/027z42z",
-    "pictorial": 12940,
+    "pictorial": 12940
+  },
+  "social": {
     "twitter": "RepBrownley",
-    "youtube": "RepBrownley",
-    "youtube_id": "UCFrC4Ouk5R6xQztS9PZin_A",
     "facebook": "repbrownley",
-    "twitter_id": 1243902714,
-    "instagram": "RepBrownley",
-    "bluesky": "juliabrownley.house.gov"
-  },
-  "name": {
-    "first": "Julia",
-    "last": "Brownley",
-    "official_full": "Julia Brownley"
-  },
-  "bio": {
-    "gender": "F",
-    "birthday": "1952-08-28"
-  },
-  "latest_term": {
-    "type": "rep",
-    "start": "2025-01-03",
-    "end": "2027-01-03",
-    "state": "CA",
-    "district": 26,
-    "party": "Democrat",
-    "url": "https://juliabrownley.house.gov",
-    "rss_url": "http://juliabrownley.house.gov/rss.xml",
-    "address": "2262 Rayburn House Office Building Washington DC 20515-0526",
-    "office": "2262 Rayburn House Office Building",
-    "phone": "202-225-5811"
+    "youtube": "RepBrownley",
+    "instagram": "RepBrownley"
   }
 }

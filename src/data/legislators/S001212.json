@@ -1,116 +1,51 @@
 {
-  "addressInformation": {
-    "city": "Washington",
-    "district": "DC",
-    "officeAddress": "145 Cannon House Office Building",
-    "phoneNumber": "(202) 225-6211",
-    "zipCode": 20515
-  },
-  "bioguideId": "S001212",
-  "birthYear": "1966",
-  "cosponsoredLegislation": {
-    "count": 1236,
-    "url": "https://api.congress.gov/v3/member/S001212/cosponsored-legislation"
-  },
-  "currentMember": true,
-  "depiction": {
-    "attribution": "Image courtesy of the Member",
-    "imageUrl": "/images/legislators/S001212.jpg"
-  },
-  "directOrderName": "Pete Stauber",
-  "district": 8,
-  "firstName": "Pete",
-  "honorificName": "Mr.",
-  "invertedOrderName": "Stauber, Pete",
+  "bioguide": "S001212",
+  "displayName": "Pete Stauber",
   "lastName": "Stauber",
-  "officialWebsiteUrl": "https://stauber.house.gov",
+  "sortName": "stauber pete",
+  "knownAs": [],
+  "chamber": "house",
+  "state": "MN",
+  "party": "R",
   "partyHistory": [
     {
-      "partyAbbreviation": "R",
-      "partyName": "Republican",
-      "startYear": 2019
+      "party": "R",
+      "start": "2019-01-03"
     }
   ],
-  "previousNames": [
-    {
-      "directOrderName": "Pete Stauber",
-      "endDate": "2023-06-01T03:59:59Z",
-      "firstName": "Pete",
-      "honorificName": "Mr.",
-      "invertedOrderName": "Stauber, Pete",
-      "lastName": "Stauber",
-      "startDate": "2019-01-03T05:00:00Z"
-    },
-    {
-      "directOrderName": "Pete Stauber",
-      "endDate": "2024-06-03T03:59:59Z",
-      "firstName": "Pete",
-      "honorificName": "Mr.",
-      "invertedOrderName": "Stauber, Pete",
-      "lastName": "Stauber",
-      "startDate": "2023-06-01T04:00:00Z"
-    },
-    {
-      "directOrderName": "Pete Stauber",
-      "firstName": "Pete",
-      "honorificName": "Mr.",
-      "invertedOrderName": "Stauber, Pete",
-      "lastName": "Stauber",
-      "startDate": "2024-06-03T04:00:00Z"
-    }
-  ],
-  "sponsoredLegislation": {
-    "count": 97,
-    "url": "https://api.congress.gov/v3/member/S001212/sponsored-legislation"
+  "current": true,
+  "portrait": {
+    "file": "portraits/S001212.jpg",
+    "sourceUrl": "https://www.congress.gov/img/member/s001212_200.jpg",
+    "attribution": "Image courtesy of the Member"
   },
-  "state": "Minnesota",
-  "terms": [
+  "sources": [
     {
-      "chamber": "House of Representatives",
-      "congress": 116,
-      "district": 8,
-      "endYear": 2021,
-      "memberType": "Representative",
-      "startYear": 2019,
-      "stateCode": "MN",
-      "stateName": "Minnesota"
+      "url": "https://raw.githubusercontent.com/unitedstates/congress-legislators/main/legislators-historical.yaml",
+      "retrieved": "2026-12-14T02:22:17.006Z",
+      "sha256": "1f0363d15fe61482002cc34bfeec629d5bfda6e1cf51ed911b0dfeeb2e6e7170"
     },
     {
-      "chamber": "House of Representatives",
-      "congress": 117,
-      "district": 8,
-      "endYear": 2023,
-      "memberType": "Representative",
-      "startYear": 2021,
-      "stateCode": "MN",
-      "stateName": "Minnesota"
+      "url": "https://raw.githubusercontent.com/unitedstates/congress-legislators/main/legislators-current.yaml",
+      "retrieved": "2026-12-14T02:22:16.533Z",
+      "sha256": "1758d2f9070b812a31430b92f5bf7f1f4ee67781a9200a65332af40cfebfc06e"
     },
     {
-      "chamber": "House of Representatives",
-      "congress": 118,
-      "district": 8,
-      "endYear": 2025,
-      "memberType": "Representative",
-      "startYear": 2023,
-      "stateCode": "MN",
-      "stateName": "Minnesota"
+      "url": "https://raw.githubusercontent.com/unitedstates/congress-legislators/main/legislators-social-media.yaml",
+      "retrieved": "2026-12-14T02:22:16.496Z",
+      "sha256": "b469a0f3641099f473f08c2c505aa2dc7307fa16064924893c56cc10c4829bb6"
     },
     {
-      "chamber": "House of Representatives",
-      "congress": 119,
-      "district": 8,
-      "memberType": "Representative",
-      "startYear": 2025,
-      "stateCode": "MN",
-      "stateName": "Minnesota"
+      "url": "https://api.congress.gov/v3/member/S001212?format=json",
+      "retrieved": "2026-12-13T15:35:10.029Z",
+      "sha256": "91deba52d0fa74cf1011d3ab25ccdecc7c2285888c6c423fc5758419d1c6e438"
     }
   ],
-  "updateDate": "2025-09-24T07:40:15Z",
-  "id": {
-    "bioguide": "S001212",
-    "fec": [
-      "H8MN08043"
-    ],
+  "firstName": "Pete",
+  "district": 8,
+  "officialWebsiteUrl": "https://stauber.house.gov",
+  "ids": {
+    "fec": "H8MN08043",
     "govtrack": 412792,
     "wikipedia": "Pete Stauber",
     "wikidata": "Q55955746",
@@ -119,30 +54,10 @@
     "icpsr": 21969,
     "ballotpedia": "Pete Stauber",
     "google_entity_id": "kg:/g/11gjy6v3nv",
-    "pictorial": 13114,
+    "pictorial": 13114
+  },
+  "social": {
     "twitter": "RepPeteStauber",
-    "twitter_id": 1075830599007510500,
     "facebook": "RepPeteStauber"
-  },
-  "name": {
-    "first": "Pete",
-    "last": "Stauber",
-    "official_full": "Pete Stauber"
-  },
-  "bio": {
-    "gender": "M",
-    "birthday": "1966-05-10"
-  },
-  "latest_term": {
-    "type": "rep",
-    "start": "2025-01-03",
-    "end": "2027-01-03",
-    "state": "MN",
-    "district": 8,
-    "party": "Republican",
-    "url": "https://stauber.house.gov",
-    "address": "145 Cannon House Office Building Washington DC 20515-2308",
-    "office": "145 Cannon House Office Building",
-    "phone": "202-225-6211"
   }
 }

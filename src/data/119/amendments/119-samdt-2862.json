@@ -1,0 +1,77 @@
+{
+  "id": "119-samdt-2862",
+  "congress": 119,
+  "type": "samdt",
+  "number": 2862,
+  "timeline": [
+    {
+      "actionDate": "2025-07-16",
+      "actor": null,
+      "text": "Senate amendment submitted",
+      "voteIds": []
+    },
+    {
+      "actionDate": "2025-07-16",
+      "actor": null,
+      "text": "Roll call votes on amendments in Senate: Amendment SA 2862 not agreed to in Senate by Yea-Nay Vote. 46 - 51. Record Vote Number: 400.",
+      "voteIds": [
+        "119-s-1-400"
+      ]
+    },
+    {
+      "actionDate": "2025-07-16",
+      "actor": null,
+      "text": "Senate amendment not agreed to: Amendment SA 2862 not agreed to in Senate by Yea-Nay Vote. 46 - 51. Record Vote Number: 400.",
+      "voteIds": [
+        "119-s-1-400"
+      ]
+    },
+    {
+      "actionDate": "2025-07-16",
+      "actor": null,
+      "text": "Senate amendment proposed (on the floor): Amendment SA 2862 proposed by Senator Schiff to Amendment SA 2853.",
+      "voteIds": []
+    },
+    {
+      "actionDate": "2025-07-16",
+      "actor": "Senate",
+      "text": "Amendment SA 2862 proposed by Senator Schiff to Amendment SA 2853. (consideration: CR S4405) To reduce the amount rescinded from Global Health programs to preserve funding for programs addressing diseases.",
+      "voteIds": []
+    },
+    {
+      "actionDate": "2025-07-16",
+      "actor": "Senate",
+      "text": "Amendment SA 2862 not agreed to in Senate by Yea-Nay Vote. 46 - 51. Record Vote Number: 400.",
+      "voteIds": [
+        "119-s-1-400"
+      ]
+    }
+  ],
+  "voteIds": [
+    "119-s-1-400"
+  ],
+  "updateDate": "2026-03-12T15:07:02Z",
+  "sources": [
+    {
+      "url": "https://api.congress.gov/v3/amendment/119/samdt/2862?format=json",
+      "retrieved": "2026-12-14T03:05:43.539Z",
+      "sha256": "9e9dd449646a01a738d63916f0d0ae88482f65e241e390db935048ac2ef5ffe4"
+    },
+    {
+      "url": "https://api.congress.gov/v3/amendment/119/samdt/2862/actions?format=json&limit=250&offset=0",
+      "retrieved": "2026-12-14T03:05:42.706Z",
+      "sha256": "b52334778eefdd8f1c24f0a2ec5afe4347dcab698370fdda12ff7319bb28cdb5"
+    }
+  ],
+  "chamber": "senate",
+  "purpose": "To reduce the amount rescinded from Global Health programs to preserve funding for programs addressing diseases.",
+  "sponsor": "S001150",
+  "amends": {
+    "type": "amendment",
+    "id": "119-samdt-2853"
+  },
+  "latestAction": {
+    "actionDate": "2025-07-16",
+    "text": "Amendment SA 2862 not agreed to in Senate by Yea-Nay Vote. 46 - 51. Record Vote Number: 400."
+  }
+}

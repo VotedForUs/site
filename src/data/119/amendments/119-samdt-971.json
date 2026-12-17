@@ -1,0 +1,77 @@
+{
+  "id": "119-samdt-971",
+  "congress": 119,
+  "type": "samdt",
+  "number": 971,
+  "timeline": [
+    {
+      "actionDate": "2025-02-20",
+      "actor": null,
+      "text": "Senate amendment submitted",
+      "voteIds": []
+    },
+    {
+      "actionDate": "2025-02-21",
+      "actor": null,
+      "text": "Roll call votes on amendments in Senate: Amendment SA 971 not agreed to in Senate by Yea-Nay Vote. 49 - 51. Record Vote Number: 82.",
+      "voteIds": [
+        "119-s-1-82"
+      ]
+    },
+    {
+      "actionDate": "2025-02-21",
+      "actor": null,
+      "text": "Senate amendment not agreed to: Amendment SA 971 not agreed to in Senate by Yea-Nay Vote. 49 - 51. Record Vote Number: 82.",
+      "voteIds": [
+        "119-s-1-82"
+      ]
+    },
+    {
+      "actionDate": "2025-02-21",
+      "actor": null,
+      "text": "Senate amendment proposed (on the floor): Amendment SA 971 proposed by Senator Duckworth.",
+      "voteIds": []
+    },
+    {
+      "actionDate": "2025-02-21",
+      "actor": "Senate",
+      "text": "Amendment SA 971 proposed by Senator Duckworth. (consideration: CR S1112-1113) To establish a deficit-neutral reserve fund relating to protecting access to fertility services, and eliminating barriers for families in need of high-quality, affordable fertility services by expanding nationwide coverage for in vitro fertilization.",
+      "voteIds": []
+    },
+    {
+      "actionDate": "2025-02-21",
+      "actor": "Senate",
+      "text": "Amendment SA 971 not agreed to in Senate by Yea-Nay Vote. 49 - 51. Record Vote Number: 82.",
+      "voteIds": [
+        "119-s-1-82"
+      ]
+    }
+  ],
+  "voteIds": [
+    "119-s-1-82"
+  ],
+  "updateDate": "2025-02-21T07:56:25Z",
+  "sources": [
+    {
+      "url": "https://api.congress.gov/v3/amendment/119/samdt/971?format=json",
+      "retrieved": "2026-12-14T03:06:34.543Z",
+      "sha256": "65f9d31814677c306d460aea2551fa9083009d51bf6791d1ab9c971a79edb94d"
+    },
+    {
+      "url": "https://api.congress.gov/v3/amendment/119/samdt/971/actions?format=json&limit=250&offset=0",
+      "retrieved": "2026-12-14T03:06:33.776Z",
+      "sha256": "7653214058e95021c39d036de9e9d0efd443967cdbb1f8bf213ff67071832e18"
+    }
+  ],
+  "chamber": "senate",
+  "purpose": "To establish a deficit-neutral reserve fund relating to protecting access to fertility services, and eliminating barriers for families in need of high-quality, affordable fertility services by expanding nationwide coverage for in vitro fertilization.",
+  "sponsor": "D000622",
+  "amends": {
+    "type": "bill",
+    "id": "119-sconres-7"
+  },
+  "latestAction": {
+    "actionDate": "2025-02-21",
+    "text": "Amendment SA 971 not agreed to in Senate by Yea-Nay Vote. 49 - 51. Record Vote Number: 82."
+  }
+}

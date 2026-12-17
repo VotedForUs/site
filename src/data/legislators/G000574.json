@@ -1,145 +1,51 @@
 {
-  "addressInformation": {
-    "city": "Washington",
-    "district": "DC",
-    "officeAddress": "302 Hart Senate Office Building  Washington, DC 20510",
-    "phoneNumber": "(202) 224-4521",
-    "zipCode": 20515
-  },
-  "bioguideId": "G000574",
-  "birthYear": "1979",
-  "cosponsoredLegislation": {
-    "count": 2688,
-    "url": "https://api.congress.gov/v3/member/G000574/cosponsored-legislation"
-  },
-  "currentMember": true,
-  "depiction": {
-    "attribution": "Image courtesy of the Member",
-    "imageUrl": "/images/legislators/G000574.jpg"
-  },
-  "directOrderName": "Ruben Gallego",
-  "firstName": "Ruben",
-  "honorificName": "Mr.",
-  "invertedOrderName": "Gallego, Ruben",
+  "bioguide": "G000574",
+  "displayName": "Ruben Gallego",
   "lastName": "Gallego",
-  "officialWebsiteUrl": "https://www.gallego.senate.gov/",
+  "sortName": "gallego ruben",
+  "knownAs": [],
+  "chamber": "senate",
+  "state": "AZ",
+  "party": "D",
   "partyHistory": [
     {
-      "partyAbbreviation": "D",
-      "partyName": "Democratic",
-      "startYear": 2015
+      "party": "D",
+      "start": "2015-01-06"
     }
   ],
-  "previousNames": [
-    {
-      "directOrderName": "Ruben Gallego",
-      "endDate": "2024-06-03T03:59:59Z",
-      "firstName": "Ruben",
-      "honorificName": "Mr.",
-      "invertedOrderName": "Gallego, Ruben",
-      "lastName": "Gallego",
-      "startDate": "2015-01-06T05:00:00Z"
-    },
-    {
-      "directOrderName": "Ruben Gallego",
-      "endDate": "2025-02-19T09:44:59Z",
-      "firstName": "Ruben",
-      "honorificName": "Mr.",
-      "invertedOrderName": "Gallego, Ruben",
-      "lastName": "Gallego",
-      "startDate": "2024-06-03T04:00:00Z"
-    },
-    {
-      "directOrderName": "Ruben Gallego",
-      "endDate": "2025-03-08T09:44:59Z",
-      "firstName": "Ruben",
-      "honorificName": "Mr.",
-      "invertedOrderName": "Gallego, Ruben",
-      "lastName": "Gallego",
-      "startDate": "2025-02-19T09:45:00Z"
-    },
-    {
-      "directOrderName": "Ruben Gallego",
-      "firstName": "Ruben",
-      "honorificName": "Mr.",
-      "invertedOrderName": "Gallego, Ruben",
-      "lastName": "Gallego",
-      "startDate": "2025-03-08T09:45:00Z"
-    }
-  ],
-  "sponsoredLegislation": {
-    "count": 226,
-    "url": "https://api.congress.gov/v3/member/G000574/sponsored-legislation"
+  "current": true,
+  "portrait": {
+    "file": "portraits/G000574.jpg",
+    "sourceUrl": "https://www.congress.gov/img/member/c6870f487cf4bc9a568d8afbe61d754b_200.jpg",
+    "attribution": "Image courtesy of the Member"
   },
-  "state": "Arizona",
-  "terms": [
+  "sources": [
     {
-      "chamber": "House of Representatives",
-      "congress": 114,
-      "district": 7,
-      "endYear": 2017,
-      "memberType": "Representative",
-      "startYear": 2015,
-      "stateCode": "AZ",
-      "stateName": "Arizona"
+      "url": "https://raw.githubusercontent.com/unitedstates/congress-legislators/main/legislators-historical.yaml",
+      "retrieved": "2026-12-14T02:22:17.006Z",
+      "sha256": "1f0363d15fe61482002cc34bfeec629d5bfda6e1cf51ed911b0dfeeb2e6e7170"
     },
     {
-      "chamber": "House of Representatives",
-      "congress": 115,
-      "district": 7,
-      "endYear": 2019,
-      "memberType": "Representative",
-      "startYear": 2017,
-      "stateCode": "AZ",
-      "stateName": "Arizona"
+      "url": "https://raw.githubusercontent.com/unitedstates/congress-legislators/main/legislators-current.yaml",
+      "retrieved": "2026-12-14T02:22:16.533Z",
+      "sha256": "1758d2f9070b812a31430b92f5bf7f1f4ee67781a9200a65332af40cfebfc06e"
     },
     {
-      "chamber": "House of Representatives",
-      "congress": 116,
-      "district": 7,
-      "endYear": 2021,
-      "memberType": "Representative",
-      "startYear": 2019,
-      "stateCode": "AZ",
-      "stateName": "Arizona"
+      "url": "https://raw.githubusercontent.com/unitedstates/congress-legislators/main/legislators-social-media.yaml",
+      "retrieved": "2026-12-14T02:22:16.496Z",
+      "sha256": "b469a0f3641099f473f08c2c505aa2dc7307fa16064924893c56cc10c4829bb6"
     },
     {
-      "chamber": "House of Representatives",
-      "congress": 117,
-      "district": 7,
-      "endYear": 2023,
-      "memberType": "Representative",
-      "startYear": 2021,
-      "stateCode": "AZ",
-      "stateName": "Arizona"
-    },
-    {
-      "chamber": "House of Representatives",
-      "congress": 118,
-      "district": 3,
-      "endYear": 2025,
-      "memberType": "Representative",
-      "startYear": 2023,
-      "stateCode": "AZ",
-      "stateName": "Arizona"
-    },
-    {
-      "chamber": "Senate",
-      "congress": 119,
-      "memberType": "Senator",
-      "startYear": 2025,
-      "stateCode": "AZ",
-      "stateName": "Arizona"
+      "url": "https://api.congress.gov/v3/member/G000574?format=json",
+      "retrieved": "2026-12-13T15:31:31.210Z",
+      "sha256": "05819c848fbca173f5e7ca21f30aa6ec7173f8280e6fd9179b40e9e583e94b0b"
     }
   ],
-  "updateDate": "2026-03-08T10:31:14Z",
-  "id": {
-    "bioguide": "G000574",
-    "lis": "S432",
-    "fec": [
-      "H4AZ07043",
-      "S4AZ00139"
-    ],
+  "firstName": "Ruben",
+  "lis": "S432",
+  "officialWebsiteUrl": "https://www.gallego.senate.gov/",
+  "ids": {
+    "fec": "H4AZ07043,S4AZ00139",
     "govtrack": 412612,
     "opensecrets": "N00036097",
     "thomas": "02226",
@@ -151,58 +57,11 @@
     "icpsr": 21502,
     "votesmart": 123732,
     "ballotpedia": "Ruben Gallego",
-    "pictorial": 12908,
+    "pictorial": 12908
+  },
+  "social": {
     "twitter": "RepRubenGallego",
     "facebook": "RepRubenGallego",
-    "twitter_id": 2966570782,
-    "instagram": "reprubengallego",
-    "bluesky": "gallego.senate.gov",
-    "threads": "senrubengallego"
-  },
-  "name": {
-    "first": "Ruben",
-    "last": "Gallego",
-    "official_full": "Ruben Gallego"
-  },
-  "bio": {
-    "gender": "M",
-    "birthday": "1979-11-20"
-  },
-  "latest_term": {
-    "type": "sen",
-    "start": "2025-01-03",
-    "end": "2031-01-03",
-    "state": "AZ",
-    "class": 1,
-    "state_rank": "junior",
-    "party": "Democrat",
-    "url": "https://www.gallego.senate.gov",
-    "address": "302 Hart Senate Office Building Washington DC 20510",
-    "office": "302 Hart Senate Office Building",
-    "phone": "202-224-4521",
-    "contact_form": "https://www.gallego.senate.gov/connect/"
-  },
-  "lis_member_id": "S432",
-  "committees": [
-    {
-      "name": "Commission on Security and Cooperation in Europe",
-      "code": "JCSE00"
-    },
-    {
-      "name": "Committee on Energy and Natural Resources",
-      "code": "SSEG00"
-    },
-    {
-      "name": "Committee on Homeland Security and Governmental Affairs",
-      "code": "SSGA00"
-    },
-    {
-      "name": "Committee on Veterans' Affairs",
-      "code": "SSVA00"
-    },
-    {
-      "name": "Committee on Banking, Housing, and Urban Affairs",
-      "code": "SSBK00"
-    }
-  ]
+    "instagram": "reprubengallego"
+  }
 }

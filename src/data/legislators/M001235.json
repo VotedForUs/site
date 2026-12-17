@@ -1,128 +1,59 @@
 {
-  "addressInformation": {
-    "city": "Washington",
-    "district": "DC",
-    "officeAddress": "1337 Longworth House Office Building",
-    "phoneNumber": "(202) 225-2711",
-    "zipCode": 20515
-  },
-  "bioguideId": "M001235",
-  "birthYear": "1980",
-  "cosponsoredLegislation": {
-    "count": 119,
-    "url": "https://api.congress.gov/v3/member/M001235/cosponsored-legislation"
-  },
-  "currentMember": true,
-  "depiction": {
-    "attribution": "Image courtesy of the Member",
-    "imageUrl": "/images/legislators/M001235.jpg"
-  },
-  "directOrderName": "Riley M. Moore",
-  "district": 2,
-  "firstName": "Riley",
-  "honorificName": "Mr.",
-  "invertedOrderName": "Moore, Riley M.",
+  "bioguide": "M001235",
+  "displayName": "Riley M. Moore",
   "lastName": "Moore",
-  "middleName": "M.",
-  "officialWebsiteUrl": "https://rileymoore.house.gov/",
+  "sortName": "moore riley m",
+  "knownAs": [],
+  "chamber": "house",
+  "state": "WV",
+  "party": "R",
   "partyHistory": [
     {
-      "partyAbbreviation": "R",
-      "partyName": "Republican",
-      "startYear": 2025
+      "party": "R",
+      "start": "2025-01-03"
     }
   ],
-  "previousNames": [
-    {
-      "directOrderName": "Riley Moore",
-      "endDate": "2025-01-10T17:36:18Z",
-      "firstName": "Riley",
-      "honorificName": "Mr.",
-      "invertedOrderName": "Moore, Riley",
-      "lastName": "Moore",
-      "middleName": "M.",
-      "startDate": "2025-01-03T17:00:00Z"
-    },
-    {
-      "directOrderName": "Riley Moore",
-      "endDate": "2025-01-17T04:59:59Z",
-      "firstName": "Riley",
-      "honorificName": "Mr.",
-      "invertedOrderName": "Moore, Riley",
-      "lastName": "Moore",
-      "middleName": "M.",
-      "startDate": "2025-01-10T17:36:19Z"
-    },
-    {
-      "directOrderName": "Riley Moore",
-      "endDate": "2025-04-28T13:04:27Z",
-      "firstName": "Riley",
-      "honorificName": "Mr.",
-      "invertedOrderName": "Moore, Riley",
-      "lastName": "Moore",
-      "middleName": "M.",
-      "startDate": "2025-01-17T05:00:00Z"
-    },
-    {
-      "directOrderName": "Riley M. Moore",
-      "firstName": "Riley",
-      "honorificName": "Mr.",
-      "invertedOrderName": "Moore, Riley M.",
-      "lastName": "Moore",
-      "middleName": "M.",
-      "startDate": "2025-04-28T13:04:28Z"
-    }
-  ],
-  "sponsoredLegislation": {
-    "count": 15,
-    "url": "https://api.congress.gov/v3/member/M001235/sponsored-legislation"
+  "current": true,
+  "portrait": {
+    "file": "portraits/M001235.jpg",
+    "sourceUrl": "https://www.congress.gov/img/member/677449fd0b34857ecc909131_200.jpg",
+    "attribution": "Image courtesy of the Member"
   },
-  "state": "West Virginia",
-  "terms": [
+  "sources": [
     {
-      "chamber": "House of Representatives",
-      "congress": 119,
-      "district": 2,
-      "memberType": "Representative",
-      "startYear": 2025,
-      "stateCode": "WV",
-      "stateName": "West Virginia"
+      "url": "https://raw.githubusercontent.com/unitedstates/congress-legislators/main/legislators-historical.yaml",
+      "retrieved": "2026-12-14T02:22:17.006Z",
+      "sha256": "1f0363d15fe61482002cc34bfeec629d5bfda6e1cf51ed911b0dfeeb2e6e7170"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/unitedstates/congress-legislators/main/legislators-current.yaml",
+      "retrieved": "2026-12-14T02:22:16.533Z",
+      "sha256": "1758d2f9070b812a31430b92f5bf7f1f4ee67781a9200a65332af40cfebfc06e"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/unitedstates/congress-legislators/main/legislators-social-media.yaml",
+      "retrieved": "2026-12-14T02:22:16.496Z",
+      "sha256": "b469a0f3641099f473f08c2c505aa2dc7307fa16064924893c56cc10c4829bb6"
+    },
+    {
+      "url": "https://api.congress.gov/v3/member/M001235?format=json",
+      "retrieved": "2026-12-13T15:33:48.969Z",
+      "sha256": "74882b51af39c75ee8beca896bdccd28552c4228fa121367232bd085545d7838"
     }
   ],
-  "updateDate": "2025-09-24T07:40:20Z",
-  "id": {
-    "bioguide": "M001235",
-    "fec": [
-      "H4WV02205"
-    ],
+  "firstName": "Riley",
+  "district": 2,
+  "officialWebsiteUrl": "https://rileymoore.house.gov/",
+  "ids": {
+    "fec": "H4WV02205",
     "govtrack": 457031,
     "opensecrets": "N00051965",
     "wikipedia": "Riley Moore",
     "wikidata": "Q93769958",
-    "google_entity_id": "kg:/g/11c506zp3v",
+    "google_entity_id": "kg:/g/11c506zp3v"
+  },
+  "social": {
     "twitter": "RepRileyMoore",
     "instagram": "reprileymoore"
-  },
-  "name": {
-    "first": "Riley",
-    "middle": "M.",
-    "last": "Moore",
-    "official_full": "Riley M. Moore"
-  },
-  "bio": {
-    "gender": "M",
-    "birthday": "1980-07-01"
-  },
-  "latest_term": {
-    "type": "rep",
-    "start": "2025-01-03",
-    "end": "2027-01-03",
-    "state": "WV",
-    "district": 2,
-    "party": "Republican",
-    "address": "1337 Longworth House Office Building Washington DC 20515-4802",
-    "office": "1337 Longworth House Office Building",
-    "phone": "202-225-2711",
-    "url": "https://rileymoore.house.gov"
   }
 }

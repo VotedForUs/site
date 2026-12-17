@@ -1,121 +1,51 @@
 {
-  "addressInformation": {
-    "city": "Washington",
-    "district": "DC",
-    "officeAddress": "267 Cannon House Office Building",
-    "phoneNumber": "(202) 225-6030",
-    "zipCode": 20515
-  },
-  "bioguideId": "T000480",
-  "birthYear": "1984",
-  "cosponsoredLegislation": {
-    "count": 898,
-    "url": "https://api.congress.gov/v3/member/T000480/cosponsored-legislation"
-  },
-  "currentMember": true,
-  "depiction": {
-    "attribution": "Image courtesy of the Member",
-    "imageUrl": "/images/legislators/T000480.jpg"
-  },
-  "directOrderName": "William R. Timmons IV",
-  "district": 4,
-  "firstName": "William",
-  "honorificName": "Mr.",
-  "invertedOrderName": "Timmons, William R.",
+  "bioguide": "T000480",
+  "displayName": "William R. Timmons IV",
   "lastName": "Timmons",
-  "middleName": "R.",
-  "officialWebsiteUrl": "https://timmons.house.gov/",
+  "sortName": "timmons william r",
+  "knownAs": [],
+  "chamber": "house",
+  "state": "SC",
+  "party": "R",
   "partyHistory": [
     {
-      "partyAbbreviation": "R",
-      "partyName": "Republican",
-      "startYear": 2019
+      "party": "R",
+      "start": "2019-01-03"
     }
   ],
-  "previousNames": [
-    {
-      "directOrderName": "William R. Timmons IV",
-      "endDate": "2024-02-27T13:20:57Z",
-      "firstName": "William",
-      "honorificName": "Mr.",
-      "invertedOrderName": "Timmons, William R. IV",
-      "lastName": "Timmons",
-      "middleName": "R.",
-      "startDate": "2019-01-03T05:00:00Z"
-    },
-    {
-      "directOrderName": "William R. Timmons IV",
-      "endDate": "2024-06-03T03:59:59Z",
-      "firstName": "William",
-      "honorificName": "Mr.",
-      "invertedOrderName": "Timmons, William R.",
-      "lastName": "Timmons",
-      "middleName": "R.",
-      "startDate": "2024-02-27T13:20:58Z"
-    },
-    {
-      "directOrderName": "William R. Timmons IV",
-      "firstName": "William",
-      "honorificName": "Mr.",
-      "invertedOrderName": "Timmons, William R.",
-      "lastName": "Timmons",
-      "middleName": "R.",
-      "startDate": "2024-06-03T04:00:00Z"
-    }
-  ],
-  "sponsoredLegislation": {
-    "count": 38,
-    "url": "https://api.congress.gov/v3/member/T000480/sponsored-legislation"
+  "current": true,
+  "portrait": {
+    "file": "portraits/T000480.jpg",
+    "sourceUrl": "https://www.congress.gov/img/member/t000480_200.jpg",
+    "attribution": "Image courtesy of the Member"
   },
-  "state": "South Carolina",
-  "suffixName": "IV",
-  "terms": [
+  "sources": [
     {
-      "chamber": "House of Representatives",
-      "congress": 116,
-      "district": 4,
-      "endYear": 2021,
-      "memberType": "Representative",
-      "startYear": 2019,
-      "stateCode": "SC",
-      "stateName": "South Carolina"
+      "url": "https://raw.githubusercontent.com/unitedstates/congress-legislators/main/legislators-historical.yaml",
+      "retrieved": "2026-12-14T02:22:17.006Z",
+      "sha256": "1f0363d15fe61482002cc34bfeec629d5bfda6e1cf51ed911b0dfeeb2e6e7170"
     },
     {
-      "chamber": "House of Representatives",
-      "congress": 117,
-      "district": 4,
-      "endYear": 2023,
-      "memberType": "Representative",
-      "startYear": 2021,
-      "stateCode": "SC",
-      "stateName": "South Carolina"
+      "url": "https://raw.githubusercontent.com/unitedstates/congress-legislators/main/legislators-current.yaml",
+      "retrieved": "2026-12-14T02:22:16.533Z",
+      "sha256": "1758d2f9070b812a31430b92f5bf7f1f4ee67781a9200a65332af40cfebfc06e"
     },
     {
-      "chamber": "House of Representatives",
-      "congress": 118,
-      "district": 4,
-      "endYear": 2025,
-      "memberType": "Representative",
-      "startYear": 2023,
-      "stateCode": "SC",
-      "stateName": "South Carolina"
+      "url": "https://raw.githubusercontent.com/unitedstates/congress-legislators/main/legislators-social-media.yaml",
+      "retrieved": "2026-12-14T02:22:16.496Z",
+      "sha256": "b469a0f3641099f473f08c2c505aa2dc7307fa16064924893c56cc10c4829bb6"
     },
     {
-      "chamber": "House of Representatives",
-      "congress": 119,
-      "district": 4,
-      "memberType": "Representative",
-      "startYear": 2025,
-      "stateCode": "SC",
-      "stateName": "South Carolina"
+      "url": "https://api.congress.gov/v3/member/T000480?format=json",
+      "retrieved": "2026-12-13T15:35:34.052Z",
+      "sha256": "f17ad0979306388931d079750cc8c47b235516f220b6fd659d90592473cb4d64"
     }
   ],
-  "updateDate": "2025-09-24T07:40:16Z",
-  "id": {
-    "bioguide": "T000480",
-    "fec": [
-      "H8SC04250"
-    ],
+  "firstName": "William",
+  "district": 4,
+  "officialWebsiteUrl": "https://timmons.house.gov/",
+  "ids": {
+    "fec": "H8SC04250",
     "govtrack": 412815,
     "wikipedia": "William Timmons",
     "wikidata": "Q28837296",
@@ -124,32 +54,11 @@
     "votesmart": 168923,
     "icpsr": 21974,
     "ballotpedia": "William Timmons",
-    "pictorial": 13244,
+    "pictorial": 13244
+  },
+  "social": {
     "twitter": "RepTimmons",
-    "twitter_id": 1079770852302958600,
     "facebook": "reptimmons",
     "instagram": "reptimmons"
-  },
-  "name": {
-    "first": "William",
-    "middle": "R.",
-    "last": "Timmons",
-    "official_full": "William R. Timmons IV"
-  },
-  "bio": {
-    "gender": "M",
-    "birthday": "1984-04-30"
-  },
-  "latest_term": {
-    "type": "rep",
-    "start": "2025-01-03",
-    "end": "2027-01-03",
-    "state": "SC",
-    "district": 4,
-    "party": "Republican",
-    "url": "https://timmons.house.gov",
-    "address": "267 Cannon House Office Building Washington DC 20515-4004",
-    "office": "267 Cannon House Office Building",
-    "phone": "202-225-6030"
   }
 }

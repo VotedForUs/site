@@ -1,116 +1,51 @@
 {
-  "addressInformation": {
-    "city": "Washington",
-    "district": "DC",
-    "officeAddress": "2246 Rayburn House Office Building",
-    "phoneNumber": "(202) 225-4501",
-    "zipCode": 20515
-  },
-  "bioguideId": "M001208",
-  "birthYear": "1960",
-  "cosponsoredLegislation": {
-    "count": 1300,
-    "url": "https://api.congress.gov/v3/member/M001208/cosponsored-legislation"
-  },
-  "currentMember": true,
-  "depiction": {
-    "attribution": "Image courtesy of the Member",
-    "imageUrl": "/images/legislators/M001208.jpg"
-  },
-  "directOrderName": "Lucy McBath",
-  "district": 6,
-  "firstName": "Lucy",
-  "honorificName": "Mrs.",
-  "invertedOrderName": "McBath, Lucy",
+  "bioguide": "M001208",
+  "displayName": "Lucy McBath",
   "lastName": "McBath",
-  "officialWebsiteUrl": "https://mcbath.house.gov",
+  "sortName": "mcbath lucy",
+  "knownAs": [],
+  "chamber": "house",
+  "state": "GA",
+  "party": "D",
   "partyHistory": [
     {
-      "partyAbbreviation": "D",
-      "partyName": "Democratic",
-      "startYear": 2019
+      "party": "D",
+      "start": "2019-01-03"
     }
   ],
-  "previousNames": [
-    {
-      "directOrderName": "Lucy McBath",
-      "endDate": "2024-06-03T03:59:59Z",
-      "firstName": "Lucy",
-      "honorificName": "Mrs.",
-      "invertedOrderName": "McBath, Lucy",
-      "lastName": "McBath",
-      "startDate": "2023-06-01T04:00:00Z"
-    },
-    {
-      "directOrderName": "Lucy McBath",
-      "endDate": "2023-06-01T03:59:59Z",
-      "firstName": "Lucy",
-      "honorificName": "Mrs.",
-      "invertedOrderName": "McBath, Lucy",
-      "lastName": "McBath",
-      "startDate": "2019-01-03T05:00:00Z"
-    },
-    {
-      "directOrderName": "Lucy McBath",
-      "firstName": "Lucy",
-      "honorificName": "Mrs.",
-      "invertedOrderName": "McBath, Lucy",
-      "lastName": "McBath",
-      "startDate": "2024-06-03T04:00:00Z"
-    }
-  ],
-  "sponsoredLegislation": {
-    "count": 68,
-    "url": "https://api.congress.gov/v3/member/M001208/sponsored-legislation"
+  "current": true,
+  "portrait": {
+    "file": "portraits/M001208.jpg",
+    "sourceUrl": "https://www.congress.gov/img/member/m001208_200.jpg",
+    "attribution": "Image courtesy of the Member"
   },
-  "state": "Georgia",
-  "terms": [
+  "sources": [
     {
-      "chamber": "House of Representatives",
-      "congress": 116,
-      "district": 6,
-      "endYear": 2021,
-      "memberType": "Representative",
-      "startYear": 2019,
-      "stateCode": "GA",
-      "stateName": "Georgia"
+      "url": "https://raw.githubusercontent.com/unitedstates/congress-legislators/main/legislators-historical.yaml",
+      "retrieved": "2026-12-14T02:22:17.006Z",
+      "sha256": "1f0363d15fe61482002cc34bfeec629d5bfda6e1cf51ed911b0dfeeb2e6e7170"
     },
     {
-      "chamber": "House of Representatives",
-      "congress": 117,
-      "district": 6,
-      "endYear": 2023,
-      "memberType": "Representative",
-      "startYear": 2021,
-      "stateCode": "GA",
-      "stateName": "Georgia"
+      "url": "https://raw.githubusercontent.com/unitedstates/congress-legislators/main/legislators-current.yaml",
+      "retrieved": "2026-12-14T02:22:16.533Z",
+      "sha256": "1758d2f9070b812a31430b92f5bf7f1f4ee67781a9200a65332af40cfebfc06e"
     },
     {
-      "chamber": "House of Representatives",
-      "congress": 118,
-      "district": 7,
-      "endYear": 2025,
-      "memberType": "Representative",
-      "startYear": 2023,
-      "stateCode": "GA",
-      "stateName": "Georgia"
+      "url": "https://raw.githubusercontent.com/unitedstates/congress-legislators/main/legislators-social-media.yaml",
+      "retrieved": "2026-12-14T02:22:16.496Z",
+      "sha256": "b469a0f3641099f473f08c2c505aa2dc7307fa16064924893c56cc10c4829bb6"
     },
     {
-      "chamber": "House of Representatives",
-      "congress": 119,
-      "district": 6,
-      "memberType": "Representative",
-      "startYear": 2025,
-      "stateCode": "GA",
-      "stateName": "Georgia"
+      "url": "https://api.congress.gov/v3/member/M001208?format=json",
+      "retrieved": "2026-12-13T15:33:30.203Z",
+      "sha256": "2c66bcc3d7e54850fa39ba775d45bb9e8dddcece486d6e601d3ffa9a670f594a"
     }
   ],
-  "updateDate": "2025-09-24T07:40:19Z",
-  "id": {
-    "bioguide": "M001208",
-    "fec": [
-      "H8GA06393"
-    ],
+  "firstName": "Lucy",
+  "district": 6,
+  "officialWebsiteUrl": "https://mcbath.house.gov",
+  "ids": {
+    "fec": "H8GA06393",
     "govtrack": 412769,
     "wikipedia": "Lucy McBath",
     "wikidata": "Q54358424",
@@ -119,32 +54,11 @@
     "votesmart": 178538,
     "icpsr": 21944,
     "ballotpedia": "Lucy McBath",
-    "pictorial": 13016,
+    "pictorial": 13016
+  },
+  "social": {
     "twitter": "RepLucyMcBath",
-    "twitter_id": 1082380458976051200,
     "facebook": "RepLucyMcBath",
-    "instagram": "replucymcbath",
-    "bluesky": "mcbath.house.gov"
-  },
-  "name": {
-    "first": "Lucy",
-    "last": "McBath",
-    "official_full": "Lucy McBath"
-  },
-  "bio": {
-    "gender": "F",
-    "birthday": "1960-06-01"
-  },
-  "latest_term": {
-    "type": "rep",
-    "start": "2025-01-03",
-    "end": "2027-01-03",
-    "state": "GA",
-    "district": 6,
-    "party": "Democrat",
-    "url": "https://mcbath.house.gov",
-    "address": "2246 Rayburn House Office Building Washington DC 20515-1006",
-    "office": "2246 Rayburn House Office Building",
-    "phone": "202-225-4501"
+    "instagram": "replucymcbath"
   }
 }

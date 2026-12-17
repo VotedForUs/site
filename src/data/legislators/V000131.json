@@ -1,153 +1,59 @@
 {
-  "addressInformation": {
-    "city": "Washington",
-    "district": "DC",
-    "officeAddress": "2186 Rayburn House Office Building",
-    "phoneNumber": "(202) 225-9897",
-    "zipCode": 20515
-  },
-  "bioguideId": "V000131",
-  "birthYear": "1971",
-  "cosponsoredLegislation": {
-    "count": 2503,
-    "url": "https://api.congress.gov/v3/member/V000131/cosponsored-legislation"
-  },
-  "currentMember": true,
-  "depiction": {
-    "attribution": "Image courtesy of the Member",
-    "imageUrl": "/images/legislators/V000131.jpg"
-  },
-  "directOrderName": "Marc A. Veasey",
-  "district": 33,
-  "firstName": "Marc",
-  "honorificName": "Mr.",
-  "invertedOrderName": "Veasey, Marc A.",
+  "bioguide": "V000131",
+  "displayName": "Marc A. Veasey",
   "lastName": "Veasey",
-  "middleName": "A.",
-  "officialWebsiteUrl": "https://veasey.house.gov",
+  "sortName": "veasey marc a",
+  "knownAs": [],
+  "chamber": "house",
+  "state": "TX",
+  "party": "D",
   "partyHistory": [
     {
-      "partyAbbreviation": "D",
-      "partyName": "Democratic",
-      "startYear": 2013
-    }
-  ],
-  "previousNames": [
-    {
-      "directOrderName": "Marc A. Veasey",
-      "endDate": "2024-06-03T03:59:59Z",
-      "firstName": "Marc",
-      "honorificName": "Mr.",
-      "invertedOrderName": "Veasey, Marc A.",
-      "lastName": "Veasey",
-      "middleName": "A.",
-      "startDate": "2013-01-03T05:00:00Z"
+      "party": "D",
+      "start": "2013-01-03",
+      "end": "2015-01-03"
     },
     {
-      "directOrderName": "Marc A. Veasey",
-      "endDate": "2025-01-17T04:59:59Z",
-      "firstName": "Marc",
-      "honorificName": "Mr.",
-      "invertedOrderName": "Veasey, Marc A.",
-      "lastName": "Veasey",
-      "middleName": "A.",
-      "startDate": "2024-06-03T04:00:00Z"
-    },
-    {
-      "directOrderName": "Marc A. Veasey",
-      "firstName": "Marc",
-      "honorificName": "Mr.",
-      "invertedOrderName": "Veasey, Marc A.",
-      "lastName": "Veasey",
-      "middleName": "A.",
-      "startDate": "2025-01-17T05:00:00Z"
+      "party": "D",
+      "start": "2015-01-06"
     }
   ],
-  "sponsoredLegislation": {
-    "count": 123,
-    "url": "https://api.congress.gov/v3/member/V000131/sponsored-legislation"
+  "current": true,
+  "portrait": {
+    "file": "portraits/V000131.jpg",
+    "sourceUrl": "https://www.congress.gov/img/member/v000131_200.jpg",
+    "attribution": "Image courtesy of the Member"
   },
-  "state": "Texas",
-  "terms": [
+  "sources": [
     {
-      "chamber": "House of Representatives",
-      "congress": 113,
-      "district": 33,
-      "endYear": 2015,
-      "memberType": "Representative",
-      "startYear": 2013,
-      "stateCode": "TX",
-      "stateName": "Texas"
+      "url": "https://raw.githubusercontent.com/unitedstates/congress-legislators/main/legislators-historical.yaml",
+      "retrieved": "2026-12-14T02:22:17.006Z",
+      "sha256": "1f0363d15fe61482002cc34bfeec629d5bfda6e1cf51ed911b0dfeeb2e6e7170"
     },
     {
-      "chamber": "House of Representatives",
-      "congress": 114,
-      "district": 33,
-      "endYear": 2017,
-      "memberType": "Representative",
-      "startYear": 2015,
-      "stateCode": "TX",
-      "stateName": "Texas"
+      "url": "https://raw.githubusercontent.com/unitedstates/congress-legislators/main/legislators-current.yaml",
+      "retrieved": "2026-12-14T02:22:16.533Z",
+      "sha256": "1758d2f9070b812a31430b92f5bf7f1f4ee67781a9200a65332af40cfebfc06e"
     },
     {
-      "chamber": "House of Representatives",
-      "congress": 115,
-      "district": 33,
-      "endYear": 2019,
-      "memberType": "Representative",
-      "startYear": 2017,
-      "stateCode": "TX",
-      "stateName": "Texas"
+      "url": "https://raw.githubusercontent.com/unitedstates/congress-legislators/main/legislators-social-media.yaml",
+      "retrieved": "2026-12-14T02:22:16.496Z",
+      "sha256": "b469a0f3641099f473f08c2c505aa2dc7307fa16064924893c56cc10c4829bb6"
     },
     {
-      "chamber": "House of Representatives",
-      "congress": 116,
-      "district": 33,
-      "endYear": 2021,
-      "memberType": "Representative",
-      "startYear": 2019,
-      "stateCode": "TX",
-      "stateName": "Texas"
-    },
-    {
-      "chamber": "House of Representatives",
-      "congress": 117,
-      "district": 33,
-      "endYear": 2023,
-      "memberType": "Representative",
-      "startYear": 2021,
-      "stateCode": "TX",
-      "stateName": "Texas"
-    },
-    {
-      "chamber": "House of Representatives",
-      "congress": 118,
-      "district": 33,
-      "endYear": 2025,
-      "memberType": "Representative",
-      "startYear": 2023,
-      "stateCode": "TX",
-      "stateName": "Texas"
-    },
-    {
-      "chamber": "House of Representatives",
-      "congress": 119,
-      "district": 33,
-      "memberType": "Representative",
-      "startYear": 2025,
-      "stateCode": "TX",
-      "stateName": "Texas"
+      "url": "https://api.congress.gov/v3/member/V000131?format=json",
+      "retrieved": "2026-12-13T15:35:45.309Z",
+      "sha256": "c8cd9fde67c2bb7b880ea52343f7ae50564e17bf1810ee92abe90b7f05fa3611"
     }
   ],
-  "updateDate": "2025-09-24T07:40:13Z",
-  "id": {
+  "firstName": "Marc",
+  "district": 33,
+  "officialWebsiteUrl": "https://veasey.house.gov",
+  "ids": {
     "govtrack": 412579,
-    "bioguide": "V000131",
     "thomas": "02166",
     "cspan": 79466,
-    "fec": [
-      "H2TX33073"
-    ],
+    "fec": "H2TX33073",
     "votesmart": 49671,
     "wikipedia": "Marc Veasey",
     "opensecrets": "N00033839",
@@ -156,36 +62,12 @@
     "icpsr": 21365,
     "wikidata": "Q4068811",
     "google_entity_id": "kg:/m/0kmnfw5",
-    "pictorial": 13290,
+    "pictorial": 13290
+  },
+  "social": {
     "twitter": "RepVeasey",
     "facebook": "CongressmanMarcVeasey",
     "youtube": "marcveasey",
-    "youtube_id": "UC2CRp1KF5uljZyhDRPR-72Q",
-    "instagram": "repveasey",
-    "instagram_id": 676925345,
-    "twitter_id": 1074129612
-  },
-  "name": {
-    "first": "Marc",
-    "last": "Veasey",
-    "middle": "A.",
-    "official_full": "Marc A. Veasey"
-  },
-  "bio": {
-    "gender": "M",
-    "birthday": "1971-01-03"
-  },
-  "latest_term": {
-    "type": "rep",
-    "start": "2025-01-03",
-    "end": "2027-01-03",
-    "state": "TX",
-    "district": 33,
-    "party": "Democrat",
-    "url": "https://veasey.house.gov",
-    "rss_url": "http://veasey.house.gov/rss.xml",
-    "address": "2186 Rayburn House Office Building Washington DC 20515-4333",
-    "office": "2186 Rayburn House Office Building",
-    "phone": "202-225-9897"
+    "instagram": "repveasey"
   }
 }

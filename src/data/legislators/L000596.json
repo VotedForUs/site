@@ -1,104 +1,51 @@
 {
-  "addressInformation": {
-    "city": "Washington",
-    "district": "DC",
-    "officeAddress": "226 Cannon House Office Building",
-    "phoneNumber": "(202) 225-5961",
-    "zipCode": 20515
-  },
-  "bioguideId": "L000596",
-  "birthYear": "1989",
-  "cosponsoredLegislation": {
-    "count": 562,
-    "url": "https://api.congress.gov/v3/member/L000596/cosponsored-legislation"
-  },
-  "currentMember": true,
-  "depiction": {
-    "attribution": "Image courtesy of the Member",
-    "imageUrl": "/images/legislators/L000596.jpg"
-  },
-  "directOrderName": "Anna Paulina Luna",
-  "district": 13,
-  "firstName": "Anna Paulina",
-  "honorificName": "Mrs.",
-  "invertedOrderName": "Luna, Anna Paulina",
+  "bioguide": "L000596",
+  "displayName": "Anna Paulina Luna",
   "lastName": "Luna",
-  "officialWebsiteUrl": "https://luna.house.gov",
+  "sortName": "luna anna paulina",
+  "knownAs": [],
+  "chamber": "house",
+  "state": "FL",
+  "party": "R",
   "partyHistory": [
     {
-      "partyAbbreviation": "R",
-      "partyName": "Republican",
-      "startYear": 2023
+      "party": "R",
+      "start": "2023-01-03"
     }
   ],
-  "previousNames": [
-    {
-      "directOrderName": "Anna Paulina Luna",
-      "endDate": "2024-06-03T03:59:59Z",
-      "firstName": "Anna Paulina",
-      "honorificName": "Mrs.",
-      "invertedOrderName": "Luna, Anna Paulina",
-      "lastName": "Luna",
-      "startDate": "2024-02-27T13:20:50Z"
-    },
-    {
-      "directOrderName": "Anna Paulina Luna",
-      "endDate": "2024-02-27T13:20:49Z",
-      "firstName": "Anna Paulina",
-      "invertedOrderName": "Luna, Anna Paulina",
-      "lastName": "Luna",
-      "startDate": "2023-01-03T17:00:00Z"
-    },
-    {
-      "directOrderName": "Anna Paulina Luna",
-      "endDate": "2025-01-17T04:59:59Z",
-      "firstName": "Anna Paulina",
-      "honorificName": "Mrs.",
-      "invertedOrderName": "Luna, Anna Paulina",
-      "lastName": "Luna",
-      "startDate": "2024-06-03T04:00:00Z"
-    },
-    {
-      "directOrderName": "Anna Paulina Luna",
-      "firstName": "Anna Paulina",
-      "honorificName": "Mrs.",
-      "invertedOrderName": "Luna, Anna Paulina",
-      "lastName": "Luna",
-      "startDate": "2025-01-17T05:00:00Z"
-    }
-  ],
-  "sponsoredLegislation": {
-    "count": 74,
-    "url": "https://api.congress.gov/v3/member/L000596/sponsored-legislation"
+  "current": true,
+  "portrait": {
+    "file": "portraits/L000596.jpg",
+    "sourceUrl": "https://www.congress.gov/img/member/l000596_200.jpg",
+    "attribution": "Image courtesy of the Member"
   },
-  "state": "Florida",
-  "terms": [
+  "sources": [
     {
-      "chamber": "House of Representatives",
-      "congress": 118,
-      "district": 13,
-      "endYear": 2025,
-      "memberType": "Representative",
-      "startYear": 2023,
-      "stateCode": "FL",
-      "stateName": "Florida"
+      "url": "https://raw.githubusercontent.com/unitedstates/congress-legislators/main/legislators-historical.yaml",
+      "retrieved": "2026-12-14T02:22:17.006Z",
+      "sha256": "1f0363d15fe61482002cc34bfeec629d5bfda6e1cf51ed911b0dfeeb2e6e7170"
     },
     {
-      "chamber": "House of Representatives",
-      "congress": 119,
-      "district": 13,
-      "memberType": "Representative",
-      "startYear": 2025,
-      "stateCode": "FL",
-      "stateName": "Florida"
+      "url": "https://raw.githubusercontent.com/unitedstates/congress-legislators/main/legislators-current.yaml",
+      "retrieved": "2026-12-14T02:22:16.533Z",
+      "sha256": "1758d2f9070b812a31430b92f5bf7f1f4ee67781a9200a65332af40cfebfc06e"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/unitedstates/congress-legislators/main/legislators-social-media.yaml",
+      "retrieved": "2026-12-14T02:22:16.496Z",
+      "sha256": "b469a0f3641099f473f08c2c505aa2dc7307fa16064924893c56cc10c4829bb6"
+    },
+    {
+      "url": "https://api.congress.gov/v3/member/L000596?format=json",
+      "retrieved": "2026-12-13T15:33:00.935Z",
+      "sha256": "2d12cda1de0b49bd5b54fc5d86a7bb363009e1b97491b2e63e4ad1484fb1799c"
     }
   ],
-  "updateDate": "2025-09-24T07:40:18Z",
-  "id": {
-    "bioguide": "L000596",
-    "fec": [
-      "H0FL13158"
-    ],
+  "firstName": "Anna",
+  "district": 13,
+  "officialWebsiteUrl": "https://luna.house.gov",
+  "ids": {
+    "fec": "H0FL13158",
     "govtrack": 456891,
     "opensecrets": "N00045228",
     "wikidata": "Q112805534",
@@ -106,32 +53,11 @@
     "votesmart": 191344,
     "ballotpedia": "Anna Paulina Luna",
     "pictorial": 12994,
-    "google_entity_id": "kg:/g/11t46lj9rw",
+    "google_entity_id": "kg:/g/11t46lj9rw"
+  },
+  "social": {
     "twitter": "RepLuna",
-    "twitter_id": 1610230835289923600,
-    "instagram": "repluna",
-    "youtube": "RepLuna"
-  },
-  "name": {
-    "first": "Anna",
-    "middle": "Paulina",
-    "last": "Luna",
-    "official_full": "Anna Paulina Luna"
-  },
-  "bio": {
-    "gender": "F",
-    "birthday": "1989-05-06"
-  },
-  "latest_term": {
-    "type": "rep",
-    "start": "2025-01-03",
-    "end": "2027-01-03",
-    "state": "FL",
-    "district": 13,
-    "party": "Republican",
-    "url": "https://luna.house.gov",
-    "address": "226 Cannon House Office Building Washington DC 20515-0913",
-    "office": "226 Cannon House Office Building",
-    "phone": "202-225-5961"
+    "youtube": "RepLuna",
+    "instagram": "repluna"
   }
 }

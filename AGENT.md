@@ -11,21 +11,21 @@ Static Astro site for **[VotedFor.Us](https://votedfor.us)**: present congressio
 | Field | Value |
 |-------|--------|
 | Package | `@votedforus/site` |
-| Stack | Astro **7** (static), TypeScript, Node **24** (`.nvmrc`) |
+| Stack | Astro **7** (static), TypeScript, Node **26** (`.nvmrc`) |
 | Site URL | `https://votedfor.us` (`astro.config.mjs` `site`) |
 | Output | `output: 'static'` → `dist/` |
 | Data dependency | `@votedforus/votes` (published registry package; provides `vfu` CLI) |
-| Tooling meta-package | `@votedforus/common` → `@scottnath/devx` (Astro, Storybook, semantic-release plugins, tsx, etc.) |
+| Tooling meta-package | `@scottnath/devx` 3 (Astro, Storybook 11, Chromatic, semantic-release plugins, tsx, Zod) |
 
 ## Runtime / install
 
-- Node `>=24` — run `node -v`; if mismatch, `nvm use`.
+- Node `>=26` (devx 3 requires it) — run `node -v`; if mismatch, `nvm use`.
 - `.npmrc` must include both scopes:
   - `@votedforus:registry=https://npm.pkg.github.com`
   - `@scottnath:registry=https://npm.pkg.github.com`
 - **Never** install `@votedforus/votes` via `file:` / `link:` — registry only (`npm.pkg.github.com`).
-- Direct deps: `@votedforus/votes`. Dev: `@votedforus/common`, `@drop-in/graffiti`, `puppeteer`, `@types/node`.
-- Astro / Storybook / TypeScript / Zod arrive **transitively** via `@votedforus/common` → `@scottnath/devx`.
+- Direct deps: `@votedforus/votes`. Dev: `@scottnath/devx`, `typescript`, `@drop-in/graffiti`, `puppeteer`, `@types/node`.
+- Astro / Storybook / Chromatic / Zod / tsx arrive **transitively** via `@scottnath/devx`. `typescript` is listed directly: devx does not pass it on.
 
 ## Domain rules (must respect)
 
@@ -33,15 +33,21 @@ Static Astro site for **[VotedFor.Us](https://votedfor.us)**: present congressio
 
 Vote content selection and synthesis live in the votes package (`CongressApi`, CLI writers). See that repo’s `AGENT.md` for recorded-vote kinds, bill inclusion, UC/voice synthesis, and stable vote `id`s. Site agents should:
 
-1. Treat `src/data/**` as the source of truth for **what** to show.
-2. Use votes helpers for **how** to label outcomes when displaying — e.g. `isVotePassed`, `getBillState` from `@votedforus/votes`.
+1. Treat `src/data/**` as the source of truth for **what** to show. Read it through `src/utils/votesData.ts` (`loadVotesData`), which validates every file against the package's Zod schemas (`src/votes.zod.ts`, a copy of the package's `dist/types.zod.ts`).
+2. Use votes helpers for **how** to read the data — e.g. `RosterIndex` (who held a seat on a date), `castCategory`, `getBillState` from `@votedforus/votes`.
 3. Change inclusion/synthesis rules in **votes**, then regenerate data — not by filtering inventively in Astro pages.
 
 ### Owned by site (presentation)
 
-1. **Canonical legislator×vote URL** — `/v/{voteId}/{bioguideId}`. Legacy path under `/bills/.../[voteId]/[bioguideid]` **redirects** here.
+1. **Only identities are pages** — a bill, a vote (its roll), a member. A combination is the identity's page plus a query string, opened in place by a custom element, because static hosting serves no other deep link:
+   - one member's cast on a vote → `/votes/{voteId}?member={bioguide}` (`vfu-vote-roll` opens the card)
+   - one member's votes on a bill → `/members/{bioguide}?bill={billId}` (`vfu-member-record`), plus `&vote={voteId}` for the card
+   Never add a prerendered route per member×vote or member×bill: that was 351,000 pages and a 67 GB build. Build every such URL with `src/utils/voteLinks.ts`.
+   - **Share stubs** — `/votes/{voteId}/{bioguide}` is a ~1 KB file written by `scripts/build-share-stubs.ts` (not Astro) holding the link-preview tags and a hand-off to the `?member=` URL. Which casts get one is `src/shareConfig.ts`: every cast on `SHARE_SAMPLE_BILLS` by default, every cast there is under `SHARE_STUBS=all` (launch only). A card shares its stub where one was built and the `?member=` URL otherwise.
 2. **Editorial overlays** — optional display tweaks in `src/content/editorial/` (titles, vote-action copy, acronyms); they refine presentation, they do not invent votes.
-3. **UI grouping** — e.g. `BillsTable` groups using `getBillState` from votes; grouping is presentation over data already on disk.
+3. **UI grouping** — e.g. `BillList` groups by the bill state (`getBillState` from votes) that the finder index already carries; grouping is presentation over data already on disk.
+4. **Bills only, for now** — the site shows votes on bills (and amendment and procedural votes on them). A vote on a nomination or treaty alone is in the data but has no page: `VotesData.votes` holds only votes with a bill.
+5. **Consent votes** — a voice or unanimous-consent vote records no positions. The data gives every voting member seated that day `noRecordedObjection`; the site shows that as **Yea**, always with the kind named beside it (`castTag`, `displayCast`).
 
 ## Routes (`src/pages/`)
 
@@ -49,56 +55,61 @@ Vote content selection and synthesis live in the votes package (`CongressApi`, C
 
 | Route | File | Role |
 |-------|------|------|
-| `/` | `index.astro` | Home |
+| `/` | `index.astro` | Votes list: every vote newest first, seven voting days at a time; rows open in place (`vfu-votes-list`); `?vote=` opens one, `?q=` searches |
 | `/about` | `about.astro` | Stub |
 | `/404` | `404.astro` | Not found (`disableIndexing`) |
-| `/bills/[term]` | `bills/[term]/index.astro` | Term bill list |
-| `/bills/[term]/[billType]` | `…/[billType]/index.astro` | Bills of that type |
-| `/bills/[term]/[billType]/[billNumber]` | `…/[billNumber]/index.astro` | Bill detail + votes + actions |
-| `/bills/…/[voteId]` | `…/[voteId]/index.astro` | Single recorded vote + `VoteRoll` |
-| `/bills/…/[voteId]/[bioguideid]` | `…/[bioguideid].astro` | Redirect alias → `/v/…` |
-| `/v/[voteId]/[bioguideId]` | `v/[voteId]/[bioguideId].astro` | Canonical one-liner vote page + OG path |
-| `/legislators` | `legislators.astro` | Hub |
-| `/legislators/senate` | `legislators/senate.astro` | Senate roster |
-| `/legislators/house` | `legislators/house.astro` | House roster |
-| `/legislators/[bioguideid]` | `legislators/[bioguideid].astro` | Profile + history |
-| `/changelog` | `changelog.astro` | Data-update index |
-| `/changelog/[id]` | `changelog/[id].astro` | One update |
+| `/bills` | `bills/index.astro` | Congresses with bills (the "Bills" crumb's target) |
+| `/bills/[term]` | `bills/[term]/index.astro` | Term bill list, grouped by status (`/bills/119`) |
+| `/bills/[term]/[billType]` | `bills/[term]/[billType].astro` | Bills of that type (`/bills/119/hr`) |
+| `/bills/[billId]` | `bills/[billId].astro` | Bill detail + votes + timeline + CRS summary + sources (`/bills/119-hr-1`). A congress is a number and a bill id never is, so this and `/bills/[term]` never claim the same path |
+| `/votes/[voteId]` | `votes/[voteId].astro` | One vote + `VoteRoll` (`/votes/119-s-1-3`, `/votes/119-s-20251008-s254-uc`); `?member=` opens that member's card in place |
+| `/votes/[voteId]/[bioguide]` | *(no route)* — `scripts/build-share-stubs.ts` | Share stub: preview tags + hand-off to `?member=` |
+| `/members` | `members.astro` | Members finder (`MembersFinder`): search every member; House / Senate chips link to the chamber pages |
+| `/members/senate` | `members/senate.astro` | Members finder over senators only |
+| `/members/house` | `members/house.astro` | Members finder over representatives only |
+| `/members/[bioguideid]` | `members/[bioguideid].astro` | Member record; `?bill=` and `&vote=` open in place |
+| `/changelog` | `changelog/index.astro` | Every vote data sync that changed the data, by month (`changelog.ts`) |
+| `/changelog/[id]` | `changelog/[id].astro` | One sync (`{date}-{runId}`): the votes it added and corrected, newer/older links |
 
 ### WIP / non-product
 
 | Route | Notes |
 |-------|--------|
 | `/social-card-design` | OG design playground (`noindex`). Not the Puppeteer capture URL. See `.cursor/social-cards.md`. |
+| `/review/vote-panels` | The four votes-list panel treatments side by side (`noindex`). Built only for PR previews (`SITE_NOINDEX=true`) and dev — no file in production. |
 
-**Do not expect:** `/congress/…`, root `/house`/`/senate`, or `/social-card-voted` (capture route **missing**; generator still targets it).
+**Do not expect:** `/congress/…`, root `/house`/`/senate`, `/v/…`, `/legislators/…`, `/bills/{term}/{type}/{n}/…` (the v2 URLs; there are no redirects), or any social-card route in a build (`/social-card-capture` exists under `astro dev` only).
 
-## Data & content collections
+## Data
 
-**On-disk layout** (not flat `bills-*.json` from old README):
+**On-disk layout** — what `vfu votes-sync` writes (`@votedforus/votes` 3), plus the changelog:
 
 ```
 src/data/
-  bills/{congress}/{type}/{number}.json
+  {congress}/votes/{voteId}.json        roll calls, and voice / unanimous-consent votes
+  {congress}/bills/{billId}.json        titles, CRS summaries, status, merged timeline, finalVotes, voteIds
+  {congress}/amendments/{id}.json
+  {congress}/nominations/  treaties/    in the data; not shown
+  {congress}/rosters/{house|senate}.json   who held each seat, and when
   legislators/{BIOGUIDE}.json
-  changelog/{id}.json
-  changelog.json
+  legislators/portraits/{BIOGUIDE}.jpg
+  changelog/{date}-{runId}.md           one per sync: the run's --summary
 ```
 
-**Collections** (`src/content.config.ts`): `bills`, `recordedVotes`, `legislatorVotes`, `legislators`, `senators`, `representatives`, `changelog`.
+Ids: votes `119-h-2-123` (congress, chamber, session, roll) or `119-s-20251008-s254-uc` / `…-vv` (no roll call); bills `119-hr-1`. Lowercase.
+
+There are no content collections. `src/utils/votesData.ts` reads everything once per process (`loadVotesData`), and pages and scripts take what they need from it. `VOTES_DATA_DIR` points it elsewhere (`scripts/fixtures/votes` is a real, trimmed sample the tests and stories use).
+
+**Generated indexes** (`npm run finder:index`, before `astro build`; not committed):
+
+- `public/finder/` — `scripts/build-finder-index.ts`: finder rows (`members.json`, `bills.json`), the shared `votes.json` and per-member casts.
+- `public/votes/` — `scripts/build-votes-index.ts`: the votes list (`index.json`, every vote newest first with tally, party split and final-chamber flag) and `weeks/{n}.json` (member positions per seven voting days). Shapes and readers in `src/utils/votesList.ts`; plan in `VOTES-SPEC.md`.
 
 **Editorial overlays** (`src/content/editorial/`): `bill-titles/`, `vote-actions/`, `acronyms.json` — preferred titles/actions for display.
 
-**Images:** canonical local headshots at `public/images/legislators/{BIOGUIDE}.jpg` (matches `legislators:generate --images`). Daily data PRs include this folder. Portraits re-download when the Congress.gov member `updateDate` changes (`vfu` + `.cache/congress/memberImageDates-*.json`).
+**Images:** headshots are served from `public/images/legislators/{BIOGUIDE}.jpg`, copied there from `src/data/legislators/portraits/` by `npm run portraits` (the first step of `finder:index`). The copy is git-ignored.
 
-Generate / refresh data (via `vfu` from votes):
-
-```bash
-npm run legislators:generate
-npm run voted-bills-sync:generate
-npm run build-from-cache
-npm run generate-change-summary
-```
+**Refreshing the data** is `.github/workflows/votes-data.yml`: it runs `vfu votes-sync --output src/data`, writes the run's summary to `src/data/changelog/{date}-{runId}.md`, and commits both to `redesign`. Start a run by editing `.github/votes-data-run` (its `limit=` and `legislators=` lines set the options) or by dispatching the workflow. Locally: `CONGRESS_API_KEY=… npm run votes:sync`.
 
 ## Key modules
 
@@ -111,11 +122,12 @@ npm run generate-change-summary
 
 | Component | Role |
 |-----------|------|
-| `BillsTable.astro` | Bills grouped by bill state |
-| `VoteTable.astro` / `ActionsTable.astro` | Votes list / actions timeline |
+| `BillList.astro` / `BillResultRow.astro` | A congress's bills (all or one type), grouped by bill state, from the finder index |
+| `VoteTable.astro` / `BillTimeline.astro` | Votes list / actions timeline (the votes package merges the timeline; `billTimeline.ts` groups it by day) |
+| `Sources.astro` | Where a vote or bill file came from: host, retrieved date, checksum |
 | `VoteRoll.astro` / `VoteRollRow.astro` | Sortable roll-call UI |
 | `Voted.astro` | Page one-liner (not the OG card) |
-| `Legislator.astro` / `LegislatorList.astro` | Profile / roster |
+| `MemberRecord.astro` / `MemberResultRow.astro` | Member page / one member row (finder and rosters), with the Current/Former tag |
 | `SiteName.astro` | Brand wordmark |
 | `social-cards/VotedCard.astro` | 1200×630 OG card UI |
 | `social-cards/VotedFromResolver.astro` | Disk resolve → card props |
@@ -127,52 +139,111 @@ Note: `Breadcrumbs.astro` is **misnamed** (renders vote UI). Layout nav crumbs c
 | Area | Paths |
 |------|--------|
 | Shared vote view (page + card) | `legislatorVoteView.ts`, `legislatorVoteDisplay.ts`, `voteCastKind.ts` |
-| Resolvers | `resolveLegislatorVoteViewAstro.ts` (prod), `resolveLegislatorVoteViewFromFiles.ts` (Storybook/design) |
+| Vote data | `votesData.ts` (load, casts, rosters, final votes), `voteLine.ts` (a vote's title and one-line summary), `voteRollRows.ts`, `memberRecord.ts`, `partyName.ts` (the data stores party letters) |
+| Resolver | `resolveLegislatorVoteViewFromFiles.ts` — a member's card for a vote, from the vote data (capture page, resolver story, fixture generator) |
 | Bill titles | `billTitle.ts`, `cleanDisapprovalTitle.ts`, `applyAcronyms.ts`, `shortenBillTitleBoilerplate.ts` |
 | Legislation labels | `billLegislationFormat.ts` |
 | Vote roll UI | `voteRollDisplay.ts`, `voteRollLanes.ts`, `voteRollSortOrders.ts` |
-| Incremental build | `buildManifest.ts` + `scripts/incremental-check.ts` |
+| Changelog | `changelog.ts` — reads the sync summaries |
 | Card types | `src/types/votedCard.ts` (`VotedCardProps`) |
 
 **Invariant:** page copy and OG card props must share `legislatorVoteView` / `toVotedCardProps` — do not invent a second string builder for the generator.
 
-## Social cards (status)
+## Social cards
 
-Plans: `.cursor/social-cards.md` (finish), `.cursor/site-cleanup.md` (cleanup — done).
+A share card is a 1200×630 PNG of one member's cast on one vote, drawn from the
+same `VotedCard` the dialog shows.
 
-| Done | Not done |
-|------|----------|
-| `VotedCard`, view layer, Storybook, `/social-card-design`, Layout `socialCardPath`, small PNGs in `public/social-cards/v/` | `/social-card-voted` capture route, generator reconnect, PNG existence CI, digests |
+| Piece | Where |
+|-------|-------|
+| Which casts | `SHARE_SAMPLE_BILLS` in `src/shareConfig.ts` — a list of bill ids. Every member's cast on every recorded vote on those bills gets a share stub **and** a card image (about 2,000 today). Add a bill id to widen the sample. |
+| Capture route | `src/dev/social-card-capture.astro` — `/social-card-capture?voteId=…` (a whole vote), `&bioguideId=…` (one cast, to look at) or `?default`. Injected by `astro.config.mjs` under `astro dev` only; no build emits it. The server resolves every card through `legislatorVoteView`; `window.vfuShowCast(id)` swaps one in. A vote that does not resolve is a 404, never a sample. |
+| Generator | `scripts/generate-social-cards.ts` (`npm run social-cards`) — starts Astro's dev server in-process, loads each vote once, and screenshots each member. Prints the rate and what it means for all ~360,000 casts. About 10 a second on 2 CPUs. |
+| Output | `public/social-cards/{voteId}/{bioguideId}.png` — **git-ignored**, drawn by the PR preview workflow on every run. `public/social-card-default.png` (the site-wide `og:image`) is committed. |
+| Launch | `SOCIAL_CARDS_BASE=https://…` points every stub's `og:image` at an image host, and `SHARE_STUBS=all` writes a stub per cast. Drawing all the images and standing up that host are not done. |
 
 ```bash
-npm run storybook          # card stories
-npm run social-cards       # Puppeteer — currently 404s on /social-card-voted
+npm run social-cards                          # every cast on the sample bills + the default
+npm run social-cards -- 119-hr-4405           # one bill
+npm run social-cards -- 119-s-1-3/A000382     # one cast
+npm run social-cards -- --default             # only the default image
+npm run storybook                             # card stories
 ```
+
+Puppeteer needs a Chrome: its own download, or `PUPPETEER_EXECUTABLE_PATH`.
+Do not edit files under `src/` while the generator runs.
+
+## PR previews
+
+`.github/workflows/pr-preview.yml` publishes every pull request as a
+Cloudflare **Worker Preview** at
+`https://pr-<number>-votedforus-site.<account>.workers.dev`, rebuilds it on
+every push, and deletes it when the pull request closes. `wrangler.jsonc`
+describes the Worker: no code, just the files in `dist/`. GitHub Pages serves
+one site per repository and has no per-branch environments, so production
+stays on Pages (`deploy-site.yml`) and only previews are on Cloudflare.
+
+- Secrets: `CLOUDFLARE_API_TOKEN` (edit Workers Scripts) and `CLOUDFLARE_ACCOUNT_ID`.
+- A preview builds the pull request's own code and `src/data`, draws the
+  sample share cards, and sets `SITE_URL` to its own address and
+  `SITE_NOINDEX=true`.
+- Cloudflare's free plan allows 20,000 files per preview and 100 previews; a
+  preview is about 8,000 files. `SHARE_STUBS=all` (360,000 stubs) will not fit.
+- Worker Previews are in open beta.
+
+The site also builds under a sub-path (`BASE_URL`), and that is tested: keep
+**every internal link going through `withBaseUrl` / `voteLinks.ts`**.
 
 ## Scripts
 
 | Script | Purpose |
 |--------|---------|
 | `npm run dev` | Astro dev server |
-| `npm run build` | Incremental check → Astro build → merge/save `dist-cache` |
-| `npm run build:full` | `FORCE_FULL_REBUILD=true` full build |
+| `npm run build` | Portraits → finder and votes indexes → Astro build → share stubs. Every page, every time |
+| `npm run share:stubs` | Write share stubs into an existing `dist/` |
 | `npm run build:test` | Limited bills (`BILLS_PER_TYPE_LIMIT=40`) |
-| `npm test` | Node test runner + coverage (`src/**/*.test.ts`, `scripts/**/*.test.ts`) |
+| `npm run build:smoke` | Limited build (`BILLS_PER_TYPE_LIMIT=2 LEGISLATORS_LIMIT=20`) with the finder index and share stubs — about 320 pages in half a minute |
+| `npm test` | devx's Node test runner (`test.config.js`) + coverage over every `*.test.ts` in `src/` and `scripts/` |
 | `npm run test:types` | `astro check` |
 | `npm run storybook` | Storybook on `:6006` |
+| `npm run build-storybook` | Static Storybook in `storybook-static/` (pre-renders every story) |
+| `npm run check:storybook` | Fails unless every story in `storybook-static/` pre-rendered |
+| `npm run verify` | `test:types` → `test` → `build:smoke` → `build-storybook` → `check:storybook`; what CI and release run. Run it before every push |
+| `npm run votes:sync` | `vfu votes-sync --output src/data` (needs `CONGRESS_API_KEY`) |
+| `npm run deps:check` | `npm outdated` |
 
-Env knobs: `FORCE_FULL_REBUILD`, `BILLS_PER_TYPE_LIMIT`, `LEGISLATORS_LIMIT`, `BASE_URL`.
+Env knobs: `VOTES_DATA_DIR` (default `src/data`), `BILLS_PER_TYPE_LIMIT`, `LEGISLATORS_LIMIT`, `BASE_URL`, `SITE_URL` (origin for absolute URLs; default `https://votedfor.us`), `SITE_NOINDEX` (`true` = every page noindex), `SHARE_STUBS` (`all` = a stub for every cast), `SOCIAL_CARDS_BASE` (where card images are served from, when not this site).
 
 ## Build / deploy
 
-- Incremental: `scripts/INCREMENTAL-BUILD.md` — digests + `dist-cache/` reuse.
-- After layout/component changes that affect many pages, use **full rebuild** or stale HTML can remain.
-- CI: `.github/workflows/ci.yml`, `deploy-site.yml` (Pages), `daily-data-update.yml`, `release.yml`.
-- Release: `release.config.mjs` extends `@votedforus/common`.
+- Every build is a full build: pages are built from the vote data alone, so there is nothing to carry over between builds.
+- CI: `.github/workflows/ci.yml` (`npm run verify` + actionlint, on pull requests into `main` and `redesign`), `chromatic.yml` (every push), `pr-preview.yml`, `deploy-site.yml` (Pages), `release.yml`, `votes-data.yml`. `deploy-site.yml` is disabled while the live site is frozen; leave it disabled and unedited. It still runs the v2 incremental build (`scripts/incremental-check.ts`, `dist-cache/`), which is gone: it needs `npm run build` before it is turned back on.
+- Release: `release.config.mjs` extends devx's preset (`@scottnath/devx`) and appends ☑️ to its patch rules as both `:ballot_box_with_check:` (the shortcode gitmoji uses for ☑️) and `:ballot_box:`. Without the first, ☑️ data commits never release.
+- **Merge without squashing.** semantic-release reads each gitmoji commit on `main`; a squash replaces them with the PR title and drops the dependency lines from the release notes.
+
+## Dependency updates
+
+Made by hand, in a pull request, following devx's [docs/dependency-updates.md](https://github.com/scottnath/devx/blob/main/docs/dependency-updates.md). devx 3 removed the reusable daily update workflow, so there is none here.
+
+1. `npm run deps:check`, then read the release notes of each direct dependency that moved.
+2. Update, then `npm run verify`. Fix what breaks in the same PR, as separate commits.
+3. Commit with ⬆️ and one `- name: old → new` line per changed dependency in the body; the release notes are built from those lines.
+4. Push and review Chromatic: accept intended visual changes; a play-function failure is always a regression.
+
+Astro, Storybook and their kin move when `@scottnath/devx` moves; bump devx rather than adding them directly.
+
+## Storybook
+
+- Stories use `preview.meta({...})` / `meta.story({...})` from `.storybook/preview.ts` (devx's `defineAstroPreview`).
+- Write `component: X` with **no cast**. `X as unknown as AstroComponentFactory` hides the component from Storybook's indexer, and the static build then shows "No prerendered HTML was found" for every story. Types come from `@storybook-astro/framework`, not `@storybook-astro/renderer/types`.
+- **Every story has a `play` function** asserting what it renders from its args (`expect`, `userEvent`, `waitFor` from `storybook/test`). No fetching in plays. Plays that touch a custom element first `await customElements.whenDefined(…)`. Where parties are shown, assert D, R, I order; never add analysis labels.
+- `npm run check:storybook` (part of `verify`) fails when a story did not pre-render; `storybook build` itself still succeeds in that case.
+- `astro.config.mjs` bundles `@storybook-astro/framework` into the `prerender` Vite environment. `storybook build` needs it; remove it once the framework sets it itself.
+- **Chromatic** (`chromatic.yml`, `CHROMATIC_PROJECT_TOKEN`) builds the static Storybook on every push, snapshots each story and runs its play function. It is the only place the static Storybook is published; PR previews carry the site alone.
 
 ## Testing conventions
 
-- Native **Node.js test runner** + `node:assert` + `tsx` — not Jest/Mocha.
+- Native **Node.js test runner** (devx's `runNodeTests`, configured in `test.config.js`) + `node:assert` + `tsx` — not Jest/Mocha.
 - Typecheck via **`astro check`**.
 - Colocate `*.test.ts` with source or under `scripts/`.
 - Prefer mock utility classes when mocking fetch/fs (project rules).
@@ -182,15 +253,15 @@ Env knobs: `FORCE_FULL_REBUILD`, `BILLS_PER_TYPE_LIMIT`, `LEGISLATORS_LIMIT`, `B
 1. Trust **this file + source** over README for routes and `src/data/` layout.
 2. Do not `file:`-link votes; use GitHub Packages.
 3. Image root is `/images/legislators/{BIOGUIDE}.jpg`, not `/img/member/`.
-4. Social-card generator is **broken** until Phase 1 in `.cursor/social-cards.md`.
+4. Card images are not committed. After changing `VotedCard`, look at the PR preview, or run `npm run social-cards -- <voteId>/<bioguide>` locally.
 5. `.cursor/vote-roll-handoff.md` is **obsolete** (references deleted pages/assets).
-6. Commits: Gitmoji format (see `.cursor/rules/gitmoji-commits.mdc`).
+6. Commits: Gitmoji format (see `.cursor/rules/gitmoji-commits.mdc` and devx's [how-to-write-a-commit.md](https://github.com/scottnath/devx/blob/main/docs/how-to-write-a-commit.md)).
 7. Confirm before large refactors; prefer multiple-choice questions when asking the human.
+8. Never cast `component` in a story; see [Storybook](#storybook).
 
 ## Related packages
 
 | Package | Role |
 |---------|------|
 | `@votedforus/votes` | Library + `vfu` CLI; Congress.gov fetch, recorded-vote synthesis, types |
-| `@votedforus/common` | Release presets + transitive `@scottnath/devx` tooling |
-| `@scottnath/devx` | Astro/Storybook/ATProto meta-tooling (import Storybook helpers from here) |
+| `@scottnath/devx` | Release preset, test runner, Astro/Storybook/Chromatic tooling (import Storybook helpers from here). Its AT Protocol features are not used yet |

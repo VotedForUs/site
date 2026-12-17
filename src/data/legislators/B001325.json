@@ -1,116 +1,61 @@
 {
-  "addressInformation": {
-    "city": "Washington",
-    "district": "DC",
-    "officeAddress": "1530 Longworth House Office Building",
-    "phoneNumber": "(202) 225-5301",
-    "zipCode": 20515
-  },
-  "bioguideId": "B001325",
-  "birthYear": "1970",
-  "cosponsoredLegislation": {
-    "count": 218,
-    "url": "https://api.congress.gov/v3/member/B001325/cosponsored-legislation"
-  },
-  "currentMember": true,
-  "depiction": {
-    "attribution": "Image courtesy of the Member",
-    "imageUrl": "/images/legislators/B001325.jpg"
-  },
-  "directOrderName": "Sheri Biggs",
-  "district": 3,
-  "firstName": "Sheri",
-  "honorificName": "Mrs.",
-  "invertedOrderName": "Biggs, Sheri",
+  "bioguide": "B001325",
+  "displayName": "Sheri Biggs",
   "lastName": "Biggs",
-  "officialWebsiteUrl": "https://sheribiggs.house.gov/",
+  "sortName": "biggs sheri lynn",
+  "knownAs": [],
+  "chamber": "house",
+  "state": "SC",
+  "party": "R",
   "partyHistory": [
     {
-      "partyAbbreviation": "R",
-      "partyName": "Republican",
-      "startYear": 2025
+      "party": "R",
+      "start": "2025-01-03"
     }
   ],
-  "previousNames": [
-    {
-      "directOrderName": "Sheri Biggs",
-      "endDate": "2025-01-10T17:36:18Z",
-      "firstName": "Sheri",
-      "honorificName": "Mrs.",
-      "invertedOrderName": "Biggs, Sheri",
-      "lastName": "Biggs",
-      "startDate": "2025-01-03T17:00:00Z"
-    },
-    {
-      "directOrderName": "Sheri Biggs",
-      "endDate": "2025-01-17T04:59:59Z",
-      "firstName": "Sheri",
-      "honorificName": "Mrs.",
-      "invertedOrderName": "Biggs, Sheri",
-      "lastName": "Biggs",
-      "startDate": "2025-01-10T17:36:19Z"
-    },
-    {
-      "directOrderName": "Sheri Biggs",
-      "firstName": "Sheri",
-      "honorificName": "Mrs.",
-      "invertedOrderName": "Biggs, Sheri",
-      "lastName": "Biggs",
-      "startDate": "2025-01-17T05:00:00Z"
-    }
-  ],
-  "sponsoredLegislation": {
-    "count": 11,
-    "url": "https://api.congress.gov/v3/member/B001325/sponsored-legislation"
+  "current": true,
+  "portrait": {
+    "file": "portraits/B001325.jpg",
+    "sourceUrl": "https://www.congress.gov/img/member/677422990b34857ecc909052_200.jpg",
+    "attribution": "Image courtesy of the Member"
   },
-  "state": "South Carolina",
-  "terms": [
+  "sources": [
     {
-      "chamber": "House of Representatives",
-      "congress": 119,
-      "district": 3,
-      "memberType": "Representative",
-      "startYear": 2025,
-      "stateCode": "SC",
-      "stateName": "South Carolina"
+      "url": "https://raw.githubusercontent.com/unitedstates/congress-legislators/main/legislators-historical.yaml",
+      "retrieved": "2026-12-14T02:22:17.006Z",
+      "sha256": "1f0363d15fe61482002cc34bfeec629d5bfda6e1cf51ed911b0dfeeb2e6e7170"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/unitedstates/congress-legislators/main/legislators-current.yaml",
+      "retrieved": "2026-12-14T02:22:16.533Z",
+      "sha256": "1758d2f9070b812a31430b92f5bf7f1f4ee67781a9200a65332af40cfebfc06e"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/unitedstates/congress-legislators/main/legislators-social-media.yaml",
+      "retrieved": "2026-12-14T02:22:16.496Z",
+      "sha256": "b469a0f3641099f473f08c2c505aa2dc7307fa16064924893c56cc10c4829bb6"
+    },
+    {
+      "url": "https://api.congress.gov/v3/member/B001325?format=json",
+      "retrieved": "2026-12-13T15:29:36.895Z",
+      "sha256": "859638b796d50b8b6b6372ba341594cdb1623ebf0eaf69a9da54cd5a4a9a28e8"
     }
   ],
-  "updateDate": "2025-09-24T07:40:20Z",
-  "id": {
-    "bioguide": "B001325",
-    "fec": [
-      "H4SC01313"
-    ],
+  "firstName": "Sheri",
+  "district": 3,
+  "officialWebsiteUrl": "https://sheribiggs.house.gov/",
+  "ids": {
+    "fec": "H4SC01313",
     "govtrack": 457020,
     "opensecrets": "N00054222",
     "wikipedia": "Sheri Biggs",
     "wikidata": "Q130979821",
     "votesmart": 216183,
-    "ballotpedia": "Sheri Biggs",
+    "ballotpedia": "Sheri Biggs"
+  },
+  "social": {
     "twitter": "repsheribiggs",
     "facebook": "RepSheriBiggs",
     "instagram": "RepSheriBiggs"
-  },
-  "name": {
-    "first": "Sheri",
-    "middle": "Lynn",
-    "last": "Biggs",
-    "official_full": "Sheri Biggs"
-  },
-  "bio": {
-    "gender": "F",
-    "birthday": "1970-03-28"
-  },
-  "latest_term": {
-    "type": "rep",
-    "start": "2025-01-03",
-    "end": "2027-01-03",
-    "state": "SC",
-    "district": 3,
-    "party": "Republican",
-    "address": "1530 Longworth House Office Building Washington DC 20515-4003",
-    "office": "1530 Longworth House Office Building",
-    "phone": "202-225-5301",
-    "url": "https://sheribiggs.house.gov"
   }
 }

@@ -1,0 +1,120 @@
+{
+  "id": "119-hconres-74",
+  "congress": 119,
+  "type": "hconres",
+  "number": 74,
+  "title": "Providing for a joint session of Congress to receive a message from the President.",
+  "titles": [
+    {
+      "title": "Providing for a joint session of Congress to receive a message from the President.",
+      "titleType": "Display Title"
+    },
+    {
+      "title": "Providing for a joint session of Congress to receive a message from the President.",
+      "titleType": "Official Title from EH (Engrossed in House) bill text",
+      "chamberName": "House",
+      "billTextVersionCode": "EH"
+    },
+    {
+      "title": "Providing for a joint session of Congress to receive a message from the President.",
+      "titleType": "Official Title as Introduced"
+    }
+  ],
+  "crsSummaries": [],
+  "relatedBills": [],
+  "laws": [],
+  "status": "inProgress",
+  "timeline": [
+    {
+      "actionDate": "2026-02-10",
+      "actor": null,
+      "text": "Submitted in House",
+      "voteIds": [],
+      "actionTime": "00:00:00"
+    },
+    {
+      "actionDate": "2026-02-10",
+      "actor": "House",
+      "text": "Considered as privileged matter. (consideration: CR H2116-2117)",
+      "voteIds": [],
+      "actionTime": "21:57:35"
+    },
+    {
+      "actionDate": "2026-02-10",
+      "actor": "House",
+      "text": "On agreeing to the resolution Agreed to without objection. (text: CR H2116-2117)",
+      "voteIds": [
+        "119-h-20260210-hconres74-uc"
+      ],
+      "actionTime": "21:58:11"
+    },
+    {
+      "actionDate": "2026-02-10",
+      "actor": "House",
+      "text": "Motion to reconsider laid on the table Agreed to without objection.",
+      "voteIds": [],
+      "actionTime": "21:58:15"
+    },
+    {
+      "actionDate": "2026-02-11",
+      "actor": "Senate",
+      "text": "Received in the Senate.",
+      "voteIds": []
+    },
+    {
+      "actionDate": "2026-02-12",
+      "actor": "Senate",
+      "text": "Resolution agreed to in Senate without amendment by Unanimous Consent. (consideration: CR S616)",
+      "voteIds": [
+        "119-s-20260212-hconres74-uc"
+      ]
+    },
+    {
+      "actionDate": "2026-02-12",
+      "actor": "Senate",
+      "text": "Message on Senate action sent to the House.",
+      "voteIds": []
+    }
+  ],
+  "finalVotes": {},
+  "voteIds": [
+    "119-h-20260210-hconres74-uc",
+    "119-s-20260212-hconres74-uc"
+  ],
+  "sources": [
+    {
+      "url": "https://api.congress.gov/v3/bill/119/hconres/74?format=json",
+      "retrieved": "2026-12-14T02:26:54.835Z",
+      "sha256": "e9385d09c45e0351697a783c5c794c51722df3e15557e79f31242556d2f80740"
+    },
+    {
+      "url": "https://api.congress.gov/v3/bill/119/hconres/74/actions?format=json&limit=250&offset=0",
+      "retrieved": "2026-12-14T02:26:54.473Z",
+      "sha256": "f5ce10a770fa72bdfdba4357b0f8de693cebba737276ebf2cdbf3710b7717c53"
+    },
+    {
+      "url": "https://api.congress.gov/v3/bill/119/hconres/74/titles?format=json&limit=250",
+      "retrieved": "2026-12-14T02:26:55.715Z",
+      "sha256": "9fcea3edc195c7fed7fcc7926f06a0118264838d6b021209d8216df145b0e5ff"
+    },
+    {
+      "url": "https://api.congress.gov/v3/bill/119/hconres/74/summaries?format=json&limit=250&offset=0",
+      "retrieved": "2026-12-14T02:26:56.475Z",
+      "sha256": "4d584b7ab525e064c38cd47b630918d3c36439efb11269749dbf4beab71ac148"
+    },
+    {
+      "url": "https://api.congress.gov/v3/bill/119/hconres/74/relatedbills?format=json&limit=250&offset=0",
+      "retrieved": "2026-12-14T02:26:57.240Z",
+      "sha256": "40aa8722c8922aa0d9146d78232c23a997443ccd0e9403dca962c1531607041f"
+    }
+  ],
+  "introducedDate": "2026-02-10",
+  "originChamber": "house",
+  "sponsor": "M001199",
+  "policyArea": "Congress",
+  "latestAction": {
+    "actionDate": "2026-02-12",
+    "text": "Message on Senate action sent to the House."
+  },
+  "updateDate": "2026-07-10T15:08:29Z"
+}
