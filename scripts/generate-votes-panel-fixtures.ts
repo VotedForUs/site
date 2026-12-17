@@ -44,7 +44,7 @@ export function panelFixtures(data: VotesData): PanelFixtures {
       const leg = data.legislators.get(b);
       if (!leg) return [];
       const [last, full, p, s, d] = toVoteMember(leg);
-      return [{ b, last, full, p, s, ...(d === undefined ? {} : { d }), cast }];
+      return [{ b, last, full, p, s, ...(d == null ? {} : { d }), cast }];
     })
     .sort((a, b) => a.last.localeCompare(b.last) || a.b.localeCompare(b.b));
 
