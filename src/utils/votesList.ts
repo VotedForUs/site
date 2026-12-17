@@ -47,8 +47,12 @@ export type VoteListRow = {
   w: number;   // which `weeks/{w}.json` holds its member positions
 };
 
-/** `[surname, full name, party letter, state, district?]` — `members.json`. */
-export type VoteMember = [string, string, string, string, number?];
+/**
+ * `[surname, full name, party letter, state, district?, portrait?]` — `members.json`.
+ * District is `null` when there is none and a portrait follows; portrait is `1`
+ * when the site serves one at `/images/legislators/{bioguide}.jpg`.
+ */
+export type VoteMember = [string, string, string, string, (number | null)?, 1?];
 
 /** One cast code per roster seat. */
 export type CastCode = 'Y' | 'N' | 'P' | 'V' | '-';
