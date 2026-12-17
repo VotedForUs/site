@@ -2,6 +2,7 @@
  * The votes list index, built from real `vfu votes-sync` output
  * (`scripts/fixtures/votes`, see its README).
  */
+import { memberCastsForDisplay } from '../src/utils/memberCastsForDisplay.js';
 import { describe, it } from 'node:test';
 import { strict as assert } from 'node:assert';
 import * as fs from 'node:fs';
@@ -65,13 +66,15 @@ describe('toVotesList', () => {
   const { rows, casts } = toVotesList(data);
   const byId = new Map(rows.map(r => [r.i, r]));
 
-  it('lists every vote on a bill newest first, consent votes without a tally', () => {
+  it('lists every vote on a bill newest first, consent votes without a tally but with their members', () => {
     assert.deepEqual(rows.map(r => r.i), ['119-s-2-251', '119-h-2-123', '119-s-20251008-s254-uc']);
     const consent = byId.get('119-s-20251008-s254-uc') as VoteListRow;
     assert.equal(consent.k, 'unanimous-consent');
     assert.equal(consent.y, undefined);
     assert.equal(consent.r, undefined);
-    assert.ok(!casts.has(consent.i));
+    // Every voting senator seated that day, as a Yea by consent (memberCastsForDisplay)
+    assert.deepEqual(casts.get(consent.i), memberCastsForDisplay(data, data.votes.find(v => v.id === consent.i)!));
+    assert.ok(Object.values(casts.get(consent.i)!).every(c => c === 'Yea'));
   });
 
   it('names the bill, chamber, question and outcome', () => {
@@ -126,8 +129,12 @@ describe('toVoteWeeks', () => {
     for (const [cast, ids] of Object.entries(senate.positions)) for (const id of ids) assert.equal(back[id], cast);
   });
 
-  it('gives a consent vote no casts', () => {
-    assert.equal(week.v['119-s-20251008-s254-uc'], undefined);
+  it('lists a consent vote\'s seated members as Yea, and round-trips through castsForVote', () => {
+    const row = rows.find(r => r.i === '119-s-20251008-s254-uc') as VoteListRow;
+    const back = castsForVote(week, row);
+    const want = memberCastsForDisplay(data, data.votes.find(v => v.id === row.i)!);
+    assert.equal(back.length, Object.keys(want).length);
+    for (const [id, cast] of back) assert.equal(cast, want[id]);
   });
 });
 
@@ -151,8 +158,8 @@ describe('writeVotesIndex', () => {
       const index = JSON.parse(fs.readFileSync(path.join(outDir, 'index.json'), 'utf8')) as VoteListRow[];
       assert.equal(index.length, 3);
       const members = JSON.parse(fs.readFileSync(path.join(outDir, 'members.json'), 'utf8')) as Record<string, unknown>;
-      const onRolls = new Set([...Object.values(senate.positions), ...Object.values(house.positions)].flat());
-      assert.equal(Object.keys(members).length, onRolls.size, 'only members on some roll');
+      const listed = new Set([...toVotesList(data).casts.values()].flatMap(c => Object.keys(c)));
+      assert.equal(Object.keys(members).length, listed.size, 'only members on some vote\'s list');
       assert.ok(fs.existsSync(path.join(outDir, 'weeks', '0.json')));
     } finally {
       fs.rmSync(outDir, { recursive: true, force: true });

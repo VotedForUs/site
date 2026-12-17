@@ -241,14 +241,14 @@ export class VfuVotesList extends HTMLElement {
     const row = await this.#rowFor(id);
     if (!row) return;
     let entries: ReturnType<typeof panelEntries> = [];
-    if (!row.k) {
-      if (!this.#weeks.has(row.w)) panel.innerHTML = `<p class="panel-hint">Loading…</p>`;
-      try {
-        entries = panelEntries(castsForVote(await this.#week(row.w), row), this.#members);
-      } catch {
-        panel.innerHTML = `<p class="panel-hint">This vote’s roll did not load. <a href="${rowEl.querySelector('a')?.getAttribute('href') ?? '#'}">Open the vote’s page</a>.</p>`;
-        return;
-      }
+    // Every vote has a member list: a roll call's casts, or on a voice or
+    // consent vote each member seated that day (a Yea by consent)
+    if (!this.#weeks.has(row.w)) panel.innerHTML = `<p class="panel-hint">Loading…</p>`;
+    try {
+      entries = panelEntries(castsForVote(await this.#week(row.w), row), this.#members);
+    } catch {
+      panel.innerHTML = `<p class="panel-hint">This vote’s members did not load. <a href="${rowEl.querySelector('a')?.getAttribute('href') ?? '#'}">Open the vote’s page</a>.</p>`;
+      return;
     }
     if (this.#openId !== id) return; // closed while loading
     panel.innerHTML = renderPanel({ row, entries, mine: this.#mine, state: this.#stateChip, layout: this.#layout, base: this.base });

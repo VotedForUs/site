@@ -137,7 +137,23 @@ describe('renderPanel', () => {
     assert.match(renderPanel({ row: row(), entries, mine: { members: [] }, layout: 'cast' }), /Pin a member/);
   });
 
-  it('says a voice vote has no roll', () => {
+  it('lists a unanimous-consent vote\'s senators, linked to each one\'s vote, with the kind named above and on every badge', () => {
+    const yeas = entries.map(e => ({ ...e, cast: 'Yea' }));
+    const html = renderPanel({ row: row({ k: 'unanimous-consent', c: 'senate' }), entries: yeas, mine: { members: [] }, layout: 'cast' });
+    assert.match(html, /Passed by unanimous consent\. No member-by-member record is kept for unanimous consent, but any senator could have demanded a recorded vote and none did, so each senator seated that day is listed as a Yea by unanimous consent\./);
+    for (const e of yeas) assert.ok(html.includes(`data-member="${e.b}"`), `${e.b} is listed`);
+    assert.match(html, /<a href="[^"]*\/members\/[^"]+"/, 'each member links to their vote');
+    assert.match(html, /title="Yea by unanimous consent"/);
+    assert.ok(html.includes('panel-states'), 'state chips, as on a roll call');
+    assert.match(renderPanel({ row: row({ k: 'unanimous-consent', c: 'senate' }), entries: yeas, mine: { members: [] }, layout: 'state' }), /class="cast-badge" data-cast="Yea" title="Yea by unanimous consent"/, 'on each member\'s badge too');
+    const voice = renderPanel({ row: row({ k: 'voice', c: 'house' }), entries: yeas, mine: { members: [] }, layout: 'cast' });
+    assert.match(voice, /any member could have demanded a recorded vote and none did, so each member seated that day is listed as a Yea by voice vote\./);
+    assert.match(voice, /title="Yea by voice vote"/);
+    const roll = renderPanel({ row: row(), entries, mine: { members: [] }, layout: 'cast' });
+    assert.ok(!roll.includes('panel-consent'), 'a roll call has no consent note');
+  });
+
+  it('says a voice vote has no roll when there is no member list', () => {
     const html = renderPanel({ row: row({ k: 'voice' }), entries: [], mine: { members: [] }, layout: 'cast' });
     assert.match(html, /Passed by a voice vote\. No member-by-member record is kept for a voice vote\./);
     assert.ok(!html.includes('panel-states'));

@@ -15,6 +15,14 @@ export const houseVote = data.house as unknown as Fixture;
 export const senateVote = data.senate as unknown as Fixture;
 /** A vote with no roll call — in the sample, a unanimous-consent vote. */
 export const voiceVote = { row: data.voice.row as unknown as VoteListRow, entries: [] as PanelEntry[] };
+/**
+ * The same unanimous-consent vote with its member list: each senator seated that
+ * day, a Yea by consent (the sample's Senate roll stands in for that day's seats).
+ */
+export const consentVote = {
+  row: voiceVote.row,
+  entries: senateVote.entries.map((e) => ({ ...e, cast: 'Yea' })) as PanelEntry[],
+};
 export const fixtureBills = data.bills as unknown as BillRow[];
 
 /** A reader who saved New York and pinned two members from elsewhere. */

@@ -115,8 +115,14 @@ function memberChip(e: PanelEntry, model: PanelModel, showCast: boolean): string
     `<button type="button" class="member-pin" data-pin="${esc(e.b)}" aria-pressed="${pinned}" ` +
       `aria-label="${pinned ? 'Unpin' : 'Pin'} ${esc(e.full)}">${pinned ? '★' : '☆'}</button>` +
     `<a href="${esc(href)}" title="${esc(e.full)}">${esc(e.last)} <span class="member-ps">${esc(partyState(e))}</span></a>` +
-    (showCast ? `<span class="cast-badge" data-cast="${esc(e.cast)}" title="${esc(e.cast)}">${esc(CAST_SHORT[e.cast] ?? e.cast)}</span>` : '') +
+    (showCast ? `<span class="cast-badge" data-cast="${esc(e.cast)}" title="${esc(castTitle(e.cast, model))}">${esc(CAST_SHORT[e.cast] ?? e.cast)}</span>` : '') +
   `</span>`;
+}
+
+/** A cast as its badge's title reads: on a vote with no roll call, with the kind of vote named. */
+function castTitle(cast: string, model: PanelModel): string {
+  if (!model.row.k) return cast;
+  return `${cast} by ${model.row.k === 'voice' ? 'voice vote' : 'unanimous consent'}`;
 }
 
 function chipList(entries: PanelEntry[], model: PanelModel, showCast: boolean): string {
@@ -127,7 +133,7 @@ function chipList(entries: PanelEntry[], model: PanelModel, showCast: boolean): 
 export function renderByCast(model: PanelModel): string {
   return `<div class="panel-cast">` + byCast(model.entries).map(group =>
     `<section class="cast-col" data-group data-cast="${esc(group.cast)}">` +
-      `<h4><span class="cast-badge" data-cast="${esc(group.cast)}">${esc(group.cast)}</span> <span class="count">${group.entries.length}</span></h4>` +
+      `<h4><span class="cast-badge" data-cast="${esc(group.cast)}" title="${esc(castTitle(group.cast, model))}">${esc(group.cast)}</span> <span class="count">${group.entries.length}</span></h4>` +
       chipList(group.entries, model, false) +
     `</section>`).join('') + `</div>`;
 }
@@ -138,7 +144,7 @@ export function renderByParty(model: PanelModel): string {
     `<section class="party-lane" data-group data-party="${esc(group.party)}">` +
       `<h4>${esc(partyHeading(group.party))} <span class="count">${group.casts.map(c => `${esc(c.cast)} ${c.entries.length}`).join(' · ')}</span></h4>` +
       group.casts.map(c =>
-        `<div class="lane-cast" data-group><p class="lane-label">${esc(c.cast)}</p>${chipList(c.entries, model, false)}</div>`,
+        `<div class="lane-cast" data-group><p class="lane-label" title="${esc(castTitle(c.cast, model))}">${esc(c.cast)}</p>${chipList(c.entries, model, false)}</div>`,
       ).join('') +
     `</section>`).join('') + `</div>`;
 }
@@ -202,12 +208,20 @@ export function renderPanel(model: PanelModel): string {
     `<a href="${esc(billPath(model.row.b, base))}">Bill page</a>` +
   `</p>`;
 
-  if (model.row.k || !model.entries.length) {
-    const what = model.row.k === 'voice' ? 'a voice vote' : model.row.k ? 'unanimous consent' : 'this vote';
-    const result = resultLabel(model.row.s);
+  const what = model.row.k === 'voice' ? 'a voice vote' : model.row.k ? 'unanimous consent' : 'this vote';
+  const result = resultLabel(model.row.s);
+  if (!model.entries.length) {
     return `<div class="panel-inner">${links}<p class="panel-hint">${result ? `${esc(result)} by ${what}. ` : ''}` +
       `No member-by-member record is kept for ${what}.</p></div>`;
   }
+  // A Yea on a vote with no roll call is only defensible with the kind of vote
+  // named beside it (see VoteTable.astro), so the panel says so above the list.
+  const who = model.row.c === 'senate' ? 'senator' : 'member';
+  const consentNote = model.row.k
+    ? `<p class="panel-hint panel-consent">${result ? `${esc(result)} by ${what}. ` : ''}` +
+      `No member-by-member record is kept for ${what}, but any ${who} could have demanded a recorded vote and none did, ` +
+      `so each ${who} seated that day is listed as a Yea by ${model.row.k === 'voice' ? 'voice vote' : 'unanimous consent'}.</p>`
+    : '';
 
   const states = statesOn(model.entries);
   const stateChips = `<div class="panel-states" role="group" aria-label="Show one state">` +
@@ -225,6 +239,7 @@ export function renderPanel(model: PanelModel): string {
 
   return `<div class="panel-inner" data-layout-current="${model.layout}">` +
     `<div class="panel-head">${links}${layouts}</div>` +
+    consentNote +
     stateChips + saveState +
     renderMine(model) +
     // The state chip narrows the roll, never the reader's own members.
