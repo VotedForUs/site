@@ -89,10 +89,16 @@ export function partySplitOf(vote: Extract<VoteFile, { kind: 'roll-call' }>): Pa
   return split.length ? split : undefined;
 }
 
-/** One member as the panel names them: surname, full name, party, state (and district). */
+/**
+ * One member as the panel and its vote card name them: surname, full name,
+ * party, state, and district and portrait where there are any. A portrait is
+ * the one `copy-portraits` serves, which is the one the legislator file names.
+ */
 export function toVoteMember(leg: LegislatorFile): VoteMember {
   const member: VoteMember = [leg.lastName, leg.displayName, partyLetter(leg.party), leg.state.toUpperCase()];
-  if (leg.chamber === 'house' && typeof leg.district === 'number') member.push(leg.district);
+  const district = leg.chamber === 'house' && typeof leg.district === 'number' ? leg.district : null;
+  if (leg.portrait.file) member.push(district, 1);
+  else if (district != null) member.push(district);
   return member;
 }
 
