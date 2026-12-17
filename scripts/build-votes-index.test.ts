@@ -133,10 +133,21 @@ describe('toVoteWeeks', () => {
 
 describe('toVoteMember', () => {
   it('names a member by surname, with party, state and a representative\'s district', () => {
-    const rep = [...data.legislators.values()].find(l => l.chamber === 'house' && typeof l.district === 'number')!;
+    const base = [...data.legislators.values()].find(l => l.chamber === 'house' && typeof l.district === 'number')!;
+    const rep = { ...base, portrait: { ...base.portrait, file: null } } as typeof base;
     assert.deepEqual(toVoteMember(rep), [rep.lastName, rep.displayName, rep.party.charAt(0), rep.state, rep.district]);
-    const sen = [...data.legislators.values()].find(l => l.chamber === 'senate')!;
+    const senBase = [...data.legislators.values()].find(l => l.chamber === 'senate')!;
+    const sen = { ...senBase, portrait: { ...senBase.portrait, file: null } } as typeof senBase;
     assert.equal(toVoteMember(sen).length, 4);
+  });
+
+  it('flags a portrait the site serves, holding the district place with null for a senator', () => {
+    const base = [...data.legislators.values()].find(l => l.chamber === 'senate')!;
+    const sen = { ...base, portrait: { ...base.portrait, file: `portraits/${base.bioguide}.jpg` } } as typeof base;
+    assert.deepEqual(toVoteMember(sen).slice(4), [null, 1]);
+    const repBase = [...data.legislators.values()].find(l => l.chamber === 'house' && typeof l.district === 'number')!;
+    const rep = { ...repBase, portrait: { ...repBase.portrait, file: `portraits/${repBase.bioguide}.jpg` } } as typeof repBase;
+    assert.deepEqual(toVoteMember(rep).slice(4), [rep.district, 1]);
   });
 });
 

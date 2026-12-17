@@ -14,12 +14,11 @@
 import * as fs from 'node:fs';
 import * as path from 'node:path';
 
-export const HEADSHOT_DIR = path.join('images', 'legislators');
+import { HEADSHOT_PUBLIC_DIR, headshotPath } from './headshot-path.js';
 
-/** The public path for a member's portrait, whether or not it exists. */
-export function headshotPath(bioguideId: string): string {
-  return `/${HEADSHOT_DIR.split(path.sep).join('/')}/${bioguideId}.jpg`;
-}
+export { headshotPath };
+
+export const HEADSHOT_DIR = path.join(...HEADSHOT_PUBLIC_DIR.split('/'));
 
 /** Keyed by directory: one build reads one, a test may read another. */
 const cache = new Map<string, Set<string>>();
