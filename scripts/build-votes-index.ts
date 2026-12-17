@@ -25,6 +25,7 @@ import { gzipSync } from 'node:zlib';
 import { fileURLToPath } from 'node:url';
 import type { LegislatorFile, VoteFile } from '@votedforus/votes/types';
 import { getEditorialVoteAction } from '../src/utils/editorial.js';
+import { memberCastsForDisplay } from '../src/utils/memberCastsForDisplay.js';
 import { isFinalChamberVote, loadVotesData, voteDay, type VotesData } from '../src/utils/votesData.js';
 import {
   DAYS_PER_WEEK,
@@ -104,8 +105,11 @@ function newestFirst(a: VoteListRow, b: VoteListRow): number {
 }
 
 /**
- * One row per vote, newest first, with each row's week; and the roll-call
- * positions the week files are built from.
+ * One row per vote, newest first, with each row's week; and the positions the
+ * week files are built from: a roll call's casts as recorded, and on a voice or
+ * unanimous-consent vote a Yea by consent for every voting member seated that
+ * day (see `memberCastsForDisplay`), so the panel can list them and link each
+ * member's vote.
  */
 export function toVotesList(data: VotesData): { rows: VoteListRow[]; casts: Map<string, Record<string, string>> } {
   const rows: VoteListRow[] = [];
@@ -138,6 +142,7 @@ export function toVotesList(data: VotesData): { rows: VoteListRow[]; casts: Map<
       casts.set(vote.id, roll);
     } else {
       row.k = vote.kind;
+      casts.set(vote.id, memberCastsForDisplay(data, vote));
     }
     rows.push(row);
   }
@@ -228,7 +233,7 @@ export function writeVotesIndex(options: {
 
   const report: VotesIndexReport = {
     votes: rows.length,
-    rollCalls: casts.size,
+    rollCalls: rows.filter(r => !r.k).length,
     weeks: weeks.length,
     indexBytes: Buffer.byteLength(indexJson),
     indexGzip: gzipSync(indexJson).length,

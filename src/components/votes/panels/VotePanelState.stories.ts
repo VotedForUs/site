@@ -6,7 +6,7 @@
 import preview from '../../../../.storybook/preview';
 import { expect, within } from 'storybook/test';
 import VotePanelState from './VotePanelState.astro';
-import { houseVote, savedMine, senateVote, voiceVote } from '../fixtures';
+import { houseVote, savedMine, senateVote, voiceVote, consentVote } from '../fixtures';
 
 /** What every treatment must show for the same vote: the links, every member once, and parties in D, R, I order. */
 async function expectPanel(root: HTMLElement, args: { entries: { b: string }[]; mine?: { members: string[] }; state?: string }) {
@@ -16,6 +16,9 @@ async function expectPanel(root: HTMLElement, args: { entries: { b: string }[]; 
   if (args.entries.length === 0) {
     await expect(canvas.getByText(/No member-by-member record is kept for (a voice vote|unanimous consent)\./)).toBeVisible();
     return;
+  }
+  if ((args as { row?: { k?: string } }).row?.k) {
+    await expect(canvas.getByText(/listed as a Yea by (voice vote|unanimous consent)\./)).toBeVisible();
   }
   const shown = new Set([...root.querySelectorAll<HTMLElement>('[data-member]')].map((el) => el.dataset.member));
   await expect(shown.size).toBe(args.state ? shown.size : args.entries.length);
@@ -59,5 +62,11 @@ export const OneState = meta.story({
 /** A voice vote has no roll to lay out. */
 export const VoiceVote = meta.story({
   args: voiceVote,
+  play: async ({ canvasElement, args }) => expectPanel(canvasElement, args),
+});
+
+/** Unanimous consent: no roll, but every senator seated that day is listed, as a Yea by consent, each linked to their vote. */
+export const UnanimousConsent = meta.story({
+  args: consentVote,
   play: async ({ canvasElement, args }) => expectPanel(canvasElement, args),
 });
