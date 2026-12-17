@@ -8,6 +8,11 @@
  *   breath, their member positions, so every shown row opens instantly.
  * - Search and the toggles cover every vote. They need the full index and the
  *   finder's bill rows, fetched once on first use.
+ * - A member's name in an open vote opens their vote card over the list
+ *   (modifier-clicks still go to the member's page), with previous and next
+ *   stepping through the members in the order the panel shows them. The
+ *   address gains `&member=<bioguide>`, so the card reopens on reload and the
+ *   back button closes it. The full vote page and bill page links still leave.
  *
  * What it reads:
  *
@@ -22,9 +27,11 @@ import type { BillRow } from '../../utils/finderMatch/index.js';
 import { castsForVote, type VoteListRow, type VoteMember, type VoteWeek } from '../../utils/votesList.js';
 import {
   filterVotes, groupByDay, hasFilters, panelEntries, parseMyMembers, searchVotes,
-  type MyMembers, type VoteFilters,
+  type MyMembers, type PanelEntry, type VoteFilters,
 } from '../../utils/votesListView.js';
 import { PANEL_LAYOUTS, renderDayHeading, renderPanel, renderVoteRow, type PanelLayout } from './render.js';
+import { applyVoteCard } from '../../utils/memberVoteCard.js';
+import { listVoteCardFields } from '../../utils/votesListCard.js';
 
 const MINE_KEY = 'vfu:my-members';
 const LAYOUT_KEY = 'vfu:panel-layout';
@@ -72,11 +79,20 @@ export class VfuVotesList extends HTMLElement {
   #input: HTMLInputElement | null = null;
   #statusDefault = '';
   #searchTimer: ReturnType<typeof setTimeout> | undefined;
+  /** The open vote's members, as its panel last listed them. */
+  #entries: PanelEntry[] = [];
+  #card: HTMLElement | null = null;
+  /** Whose card is open over the list, if anyone's. */
+  #cardMember: string | null = null;
+  /** True while this element closes the dialog itself, so close is not a dismissal. */
+  #silentCardClose = false;
 
   get base(): string { return this.getAttribute('base') || '/'; }
   get votesBase(): string { return this.getAttribute('votes-base') || '/votes/'; }
   get finderBase(): string { return this.getAttribute('finder-base') || '/finder/'; }
   get weekCount(): number { return Number(this.getAttribute('week-count')) || 0; }
+  get shareOrigin(): string { return this.getAttribute('share-origin') || window.location.origin; }
+  get shareStubScope(): string { return this.getAttribute('share-stub-scope') ?? ''; }
 
   connectedCallback() {
     this.#browse = this.querySelector('[data-votes-browse]');
@@ -103,6 +119,10 @@ export class VfuVotesList extends HTMLElement {
     this.querySelector('form')?.addEventListener('submit', this.#onSubmit);
     this.#input?.addEventListener('input', this.#onInput);
     this.#more?.addEventListener('click', () => void this.#showMore());
+    this.#card = this.querySelector('vfu-vote-card');
+    this.#card?.addEventListener('vfu-vote-close', this.#onCardClose);
+    this.#card?.addEventListener('vfu-vote-step', this.#onCardStep);
+    window.addEventListener('popstate', this.#onPopState);
 
     const q = params.get('q');
     if (q && this.#input) {
@@ -110,15 +130,21 @@ export class VfuVotesList extends HTMLElement {
       this.#query = q;
     }
     const vote = params.get('vote');
+    const member = params.get('member');
     void (async () => {
       if (this.#query) await this.#applySearch(false);
       if (vote) await this.#openFromLink(vote);
+      // A shared or reloaded card: open it over the vote it names.
+      if (vote && member && this.#openId === vote) await this.#showCard(member, { push: false });
     })();
   }
 
   disconnectedCallback() {
     this.removeEventListener('click', this.#onClick);
     this.removeEventListener('keydown', this.#onKeydown);
+    this.#card?.removeEventListener('vfu-vote-close', this.#onCardClose);
+    this.#card?.removeEventListener('vfu-vote-step', this.#onCardStep);
+    window.removeEventListener('popstate', this.#onPopState);
   }
 
   // ── Data ───────────────────────────────────────────────────────────────
@@ -251,6 +277,7 @@ export class VfuVotesList extends HTMLElement {
       return;
     }
     if (this.#openId !== id) return; // closed while loading
+    this.#entries = entries;
     panel.innerHTML = renderPanel({ row, entries, mine: this.#mine, state: this.#stateChip, layout: this.#layout, base: this.base });
   }
 
@@ -277,6 +304,9 @@ export class VfuVotesList extends HTMLElement {
 
   #close(writeUrl = true) {
     if (!this.#openId) return;
+    this.#hideCard();
+    this.#cardMember = null;
+    this.#entries = [];
     for (const rowEl of this.querySelectorAll<HTMLElement>(`[data-vote-row="${CSS.escape(this.#openId)}"]`)) {
       rowEl.removeAttribute('data-open');
       rowEl.querySelector('[data-vote-toggle]')?.setAttribute('aria-expanded', 'false');
@@ -307,11 +337,112 @@ export class VfuVotesList extends HTMLElement {
   }
 
   #writeUrl() {
+    const href = this.#listHref(this.#cardMember);
+    if (href !== this.#currentHref()) window.history.replaceState(null, '', href);
+  }
+
+  /** This page's address with the open vote, the search, and a member's card or none. */
+  #listHref(member: string | null): string {
     const url = new URL(window.location.href);
     if (this.#openId) url.searchParams.set('vote', this.#openId); else url.searchParams.delete('vote');
     if (this.#query.trim()) url.searchParams.set('q', this.#query.trim()); else url.searchParams.delete('q');
-    if (url.href !== window.location.href) window.history.replaceState(null, '', url);
+    if (this.#openId && member) url.searchParams.set('member', member); else url.searchParams.delete('member');
+    return url.pathname + url.search + url.hash;
   }
+
+  #currentHref(): string {
+    return window.location.pathname + window.location.search + window.location.hash;
+  }
+
+  #pushUrl(href: string) {
+    if (href !== this.#currentHref()) window.history.pushState(null, '', href);
+  }
+
+  // ── Member card ────────────────────────────────────────────────────────
+
+  /**
+   * The open panel's members in the order it shows them, each once — the
+   * order previous and next step through. "Your members" is a shortcut to
+   * names listed again below it, so it is not counted.
+   */
+  #shownOrder(): string[] {
+    const panel = this.#openId ? this.#rowEl(this.#openId)?.querySelector('[data-vote-panel]') : null;
+    const seen = new Set<string>();
+    for (const chip of panel?.querySelectorAll<HTMLElement>('.member-chip[data-member]') ?? []) {
+      if (chip.closest('[data-mine]')) continue;
+      seen.add(chip.dataset.member as string);
+    }
+    return [...seen];
+  }
+
+  /**
+   * Fill the dialog with one member's cast on the open vote and show it.
+   *
+   * @param bioguideId - The member
+   * @param options.push - Whether to push the `&member=` address
+   */
+  async #showCard(bioguideId: string, { push }: { push: boolean }) {
+    const id = this.#openId;
+    if (!this.#card || !id) return;
+    const entry = this.#entries.find((e) => e.b === bioguideId);
+    const row = await this.#rowFor(id);
+    if (!entry || !row) return; // not on this vote
+    let billTitle = row.b;
+    try { billTitle = (await this.#billMap()).get(row.b)?.h ?? row.b; } catch { /* the id will do */ }
+    if (this.#openId !== id) return; // the vote closed meanwhile
+
+    const order = this.#shownOrder();
+    const at = order.indexOf(bioguideId);
+    applyVoteCard(this.#card, listVoteCardFields({
+      row,
+      entry,
+      billTitle,
+      prev: at > 0 ? order[at - 1] : null,
+      next: at >= 0 && at < order.length - 1 ? order[at + 1] : null,
+      hrefFor: (member) => this.#listHref(member),
+      shareOrigin: this.shareOrigin,
+      shareStubScope: this.shareStubScope,
+      base: this.base,
+    }));
+    this.#cardMember = bioguideId;
+    const dialog = this.#card.querySelector('dialog');
+    if (dialog && !dialog.open) dialog.showModal();
+    if (push) this.#pushUrl(this.#listHref(bioguideId));
+  }
+
+  /** Close the dialog without treating it as the reader dismissing it. */
+  #hideCard() {
+    const dialog = this.#card?.querySelector('dialog');
+    if (!dialog?.open) return;
+    this.#silentCardClose = true;
+    dialog.close();
+    this.#silentCardClose = false;
+  }
+
+  /** The reader dismissed the card: the address goes back to the open vote. */
+  #onCardClose = () => {
+    if (this.#silentCardClose) return;
+    this.#cardMember = null;
+    this.#pushUrl(this.#listHref(null));
+  };
+
+  #onCardStep = (event: Event) => {
+    const href = (event as CustomEvent<{ href?: string }>).detail?.href;
+    const member = href ? new URL(href, window.location.href).searchParams.get('member') : null;
+    if (member) void this.#showCard(member, { push: true });
+  };
+
+  /** Back and forward move between cards, and close the card at the vote. */
+  #onPopState = () => {
+    const params = new URLSearchParams(window.location.search);
+    const member = params.get('member');
+    if (member && params.get('vote') === this.#openId) {
+      void this.#showCard(member, { push: false });
+    } else {
+      this.#hideCard();
+      this.#cardMember = null;
+    }
+  };
 
   // ── Events ─────────────────────────────────────────────────────────────
 
@@ -343,6 +474,15 @@ export class VfuVotesList extends HTMLElement {
     }
 
     if (!this.#openId) return;
+    // A member's name opens their card here; a modifier-click still goes to their page.
+    const memberLink = target.closest<HTMLAnchorElement>('.member-chip[data-member] a[href]');
+    if (memberLink && this.#card) {
+      if (event.metaKey || event.ctrlKey || event.shiftKey || event.altKey || event.button !== 0) return;
+      event.preventDefault();
+      const b = memberLink.closest<HTMLElement>('.member-chip')?.dataset.member;
+      if (b) void this.#showCard(b, { push: true });
+      return;
+    }
     const stateChip = target.closest<HTMLButtonElement>('[data-state-chip]');
     if (stateChip) {
       this.#stateChip = stateChip.dataset.stateChip || undefined;

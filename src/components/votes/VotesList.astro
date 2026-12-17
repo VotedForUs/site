@@ -22,6 +22,9 @@ import type { BillRow } from '../../utils/finderMatch/index.js';
 import { groupByDay } from '../../utils/votesListView.js';
 import { withBaseUrl } from '../../utils/withBaseUrl';
 import { DAYS_PER_WEEK } from '../../utils/votesList.js';
+import VfuVoteCard from '../VfuVoteCard.astro';
+import { SHARE_STUB_SCOPE } from '../../shareConfig.js';
+import { seoConfig } from '../../../utils/seoConfig';
 
 interface Props {
   /** An index in place of the built one — Storybook. */
@@ -50,6 +53,8 @@ const firstHtml = days
   finder-base={withBaseUrl('/finder/', base)}
   week-count={weekCount}
   vote-count={rows.length}
+  share-origin={seoConfig.baseURL}
+  share-stub-scope={SHARE_STUB_SCOPE}
 >
   <form class="votes-form" role="search" novalidate>
     <div class="field-group">
@@ -95,6 +100,33 @@ const firstHtml = days
       <script type="application/json" data-votes-json="members" set:html={JSON.stringify(built.members ?? {})} />
       <script type="application/json" data-votes-json="rows-0" set:html={JSON.stringify(firstWeek)} />
       <script type="application/json" data-votes-json="week-0" set:html={JSON.stringify(built.firstWeek ?? { r: { house: [], senate: [] }, v: {} })} />
+      {/* A member's name in an open vote opens their card over the list. The
+          element fills every slot before the dialog is first shown. */}
+      <VfuVoteCard
+        voteId=""
+        bioguideId=""
+        closeHref=""
+        shareUrl=""
+        card={{
+          nameTitle: '',
+          party: '',
+          stateName: '',
+          chamber: 'sen',
+          state: '',
+          imageUrl: '',
+          voteCast: 'Yea',
+          voteTitle: '',
+          legislationIdentifier: '',
+          legislationType: '',
+          billTitle: '',
+          displayName: '',
+          memberSubtitle: '',
+          voteVerb: 'voted',
+          emoji: '',
+          actionLabel: 'Yea',
+          bioguideId: 'placeholder',
+        }}
+      />
     </Fragment>
   ) : (
     <p>The list of votes is unavailable right now. <a href={withBaseUrl('/bills/119', base)}>Browse the bills</a> instead.</p>

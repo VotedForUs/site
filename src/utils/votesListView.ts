@@ -164,6 +164,8 @@ export type PanelEntry = {
   p: string;
   s: string;
   d?: number;
+  /** True when the site serves this member's portrait. */
+  img?: boolean;
   cast: string;
 };
 
@@ -183,6 +185,7 @@ export function panelEntries(casts: Array<[string, string]>, members: Record<str
       if (!m) return { b, last: b, full: b, p: '', s: '', cast };
       const entry: PanelEntry = { b, last: m[0], full: m[1], p: m[2], s: m[3], cast };
       if (m[4] != null) entry.d = m[4];
+      if (m[5] === 1) entry.img = true;
       return entry;
     })
     .sort((a, b) => a.last.localeCompare(b.last) || a.full.localeCompare(b.full) || a.b.localeCompare(b.b));
