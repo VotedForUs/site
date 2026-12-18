@@ -1,0 +1,305 @@
+/**
+ * One vote's roll, in every view, from one copy of the HTML (`render.ts`).
+ *
+ * The HTML is grouped by state. Every other view is drawn here from the
+ * checked radio, with `:has()` on the vote's own element:
+ *
+ *   by vote / by party  the state groups step aside (display: contents) and
+ *                       each member is placed in its cast's or party's
+ *                       column of one grid
+ *   seats               each member is a square, its name shown on hover
+ *                       or focus
+ *
+ * That is the whole view without script. `vfu-vote-event` then moves the
+ * members into the view's order, so reading and Tab order match the screen.
+ */
+.vote-event {
+  container-type: inline-size;
+  --ve-gap: var(--pad-s, 0.75rem);
+  --ve-yea: var(--primary);
+  --ve-nay: var(--error);
+  --ve-other: var(--fg-subtle);
+  display: grid;
+  gap: var(--ve-gap);
+}
+
+.ve-head > * { margin: 0; }
+.ve-meta,
+.ve-links { color: var(--fg-muted); font-size: 0.8125rem; }
+.ve-question { font-size: 1.125rem; }
+.ve-result { font-weight: 650; }
+.ve-about a { font-family: var(--font-mono); font-weight: 650; }
+.ve-note { color: var(--fg-muted); font-size: 0.875rem; margin: 0; }
+
+/* ── Tally and parties: summaries, and the column heads of the grid views ── */
+.ve-tally,
+.ve-parties {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--pad-xs, 0.5rem) var(--pad-m, 1rem);
+  margin: 0;
+}
+.ve-tally > div,
+.ve-parties > div { display: flex; gap: 0.35em; align-items: baseline; }
+.ve-tally dt,
+.ve-parties dt { font-weight: 650; }
+.ve-tally dd,
+.ve-parties dd { margin: 0; font-family: var(--font-mono); }
+.ve-tally [data-empty] { color: var(--fg-muted); }
+
+/* The parties strip only heads the views it labels. */
+.ve-parties { display: none; }
+
+/* ── Controls ── */
+.ve-controls {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: var(--pad-xs, 0.5rem) var(--pad-m, 1rem);
+}
+.ve-views {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--pad-xs, 0.5rem);
+  border: 0;
+  padding: 0;
+  margin: 0;
+}
+.ve-views legend {
+  float: left;
+  margin-inline-end: var(--pad-xs, 0.5rem);
+  font-weight: 650;
+}
+.ve-views label,
+.ve-mine-toggle {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.3em;
+  cursor: pointer;
+}
+.ve-filter select { font: inherit; }
+
+/* Script decides who "my members" are, so the toggle shows only once it runs. */
+.ve-mine-toggle { display: none; }
+vfu-vote-event:defined .ve-mine-toggle { display: inline-flex; }
+
+/* ── The roll, by state (the HTML's own order) ── */
+.ve-roll ol { list-style: none; margin: 0; padding: 0; }
+.ve-states { display: grid; gap: var(--ve-gap); }
+.ve-state {
+  /* Off-screen delegations skip rendering until scrolled to. */
+  content-visibility: auto;
+  contain-intrinsic-size: auto 4rem;
+}
+.ve-state-name { font-size: 0.875rem; margin: 0 0 0.25rem; }
+.ve-count { font-weight: 400; color: var(--fg-muted); font-family: var(--font-mono); font-size: 0.75rem; }
+.ve-members {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.25rem var(--pad-s, 0.75rem);
+}
+.ve-member {
+  display: inline-flex;
+  /* center, not baseline: baseline drops the 24px link below its row and onto the next. */
+  align-items: center;
+  gap: 0.35em;
+  white-space: nowrap;
+}
+/* 24px tall at least: a target size WCAG 2.2 (2.5.8) accepts without spacing. */
+.ve-name {
+  display: inline-block;
+  min-block-size: 24px;
+  line-height: 24px;
+  color: var(--fg);
+  text-decoration: none;
+}
+.ve-name:hover,
+.ve-name:focus-visible { text-decoration: underline; }
+.ve-ps { font-family: var(--font-mono); font-size: 0.6875rem; color: var(--fg-muted); }
+.ve-cast {
+  font-family: var(--font-mono);
+  font-size: 0.625rem;
+  font-weight: 700;
+  padding: 0 3px;
+  border: 1px solid currentColor;
+}
+.ve-member[data-cast='Yea'] .ve-cast { color: var(--ve-yea); }
+.ve-member[data-cast='Nay'] .ve-cast { color: var(--ve-nay); }
+.ve-member:is([data-cast='Present'], [data-cast='Not Voting']) .ve-cast { color: var(--fg-muted); }
+
+/* A member the reader pinned, or from their saved state. */
+.ve-member[data-mine] .ve-name { font-weight: 700; }
+.ve-member[data-mine]::before { content: '★'; color: var(--fg-muted); }
+.vote-event:has(.ve-mine-toggle input:checked) :is(.ve-member:not([data-mine]), .ve-state:not(:has([data-mine]))) {
+  display: none;
+}
+
+/* ── By vote, by party: one grid, a column per cast or party ── */
+.vote-event:has(.ve-views :is([value='cast'], [value='party']):checked) {
+  & .ve-list {
+    display: grid;
+    gap: 0.25rem var(--ve-gap);
+    /* dense: a member with a fixed column takes the first free row in it,
+       instead of the row after the last placed member, which leaves gaps. */
+    grid-auto-flow: row dense;
+    align-items: baseline;
+  }
+  & :is(.ve-state, .ve-members) { display: contents; }
+  & .ve-state-name { display: none; }
+}
+.vote-event:has(.ve-views [value='cast']:checked) .ve-tally,
+.vote-event:has(.ve-views [value='party']:checked) .ve-parties { display: grid; gap: var(--ve-gap); }
+.vote-event:has(.ve-views [value='cast']:checked) {
+  & :is(.ve-list, .ve-tally) { grid-template-columns: repeat(var(--ve-cast-cols, 4), minmax(0, 1fr)); }
+  & .ve-tally [data-empty] { display: none; }
+  & .ve-cast { display: none; }
+}
+.vote-event:has(.ve-views [value='party']:checked) {
+  & :is(.ve-list, .ve-parties) { grid-template-columns: repeat(var(--ve-party-cols, 3), minmax(0, 1fr)); }
+}
+.vote-event:has(.ve-views [value='cast']:checked) [data-cast-col='1'],
+.vote-event:has(.ve-views [value='party']:checked) [data-party-col='1'] { grid-column: 1; }
+.vote-event:has(.ve-views [value='cast']:checked) [data-cast-col='2'],
+.vote-event:has(.ve-views [value='party']:checked) [data-party-col='2'] { grid-column: 2; }
+.vote-event:has(.ve-views [value='cast']:checked) [data-cast-col='3'],
+.vote-event:has(.ve-views [value='party']:checked) [data-party-col='3'] { grid-column: 3; }
+.vote-event:has(.ve-views [value='cast']:checked) [data-cast-col='4'],
+.vote-event:has(.ve-views [value='party']:checked) [data-party-col='4'] { grid-column: 4; }
+
+/* Narrow: one column. The element marks where each group starts. */
+@container (width < 36rem) {
+  .vote-event:has(.ve-views :is([value='cast'], [value='party']):checked) {
+    & :is(.ve-list, .ve-tally, .ve-parties) { grid-template-columns: minmax(0, 1fr); }
+    & .ve-list > [data-group-start]::before {
+      content: attr(data-group-start);
+      display: block;
+      width: 100%;
+      margin-block-start: var(--ve-gap);
+      font-weight: 650;
+    }
+    & .ve-list > [data-group-start] { flex-wrap: wrap; }
+    & .ve-tally { display: flex; }
+    & .ve-parties { display: none; }
+    & .ve-list [data-cast-col],
+    & .ve-list [data-party-col] { grid-column: 1; }
+  }
+}
+
+/* ── Seats: a square per member, filled by cast ── */
+.vote-event:has(.ve-views [value='seats']:checked) {
+  & .ve-parties { display: flex; }
+  & .ve-list {
+    display: grid;
+    /* 24px squares: the smallest target WCAG 2.2 (2.5.8) accepts unspaced. */
+    grid-template-columns: repeat(auto-fill, 24px);
+    gap: 3px;
+  }
+  & :is(.ve-state, .ve-members) { display: contents; }
+  & .ve-state-name { display: none; }
+  /* A new party starts a new row. */
+  & .ve-list > [data-group-start] { grid-column-start: 1; }
+  & .ve-member {
+    position: relative;
+    display: block;
+    inline-size: 24px;
+    block-size: 24px;
+    border: 2px solid var(--ve-other);
+  }
+  & .ve-member[data-cast='Yea'] { background: var(--ve-yea); border-color: var(--ve-yea); }
+  /* Shape as well as colour (WCAG 1.4.1): Nay is an outline with a bar. */
+  & .ve-member[data-cast='Nay'] {
+    border-color: var(--ve-nay);
+    background: linear-gradient(var(--ve-nay), var(--ve-nay)) center / 100% 3px no-repeat;
+  }
+  & .ve-member[data-cast='Present'] { border-style: dotted; }
+  & .ve-member[data-cast='Not Voting'] { border-style: dashed; opacity: 0.6; }
+  & .ve-member[data-mine] { outline: 2px solid var(--fg); outline-offset: 1px; }
+  & .ve-member[data-mine]::before { content: none; }
+  /* The link fills the square; its text and the cast stay for screen readers. */
+  & .ve-name { position: absolute; inset: 0; }
+  & .ve-name > *,
+  & .ve-cast {
+    position: absolute;
+    inline-size: 1px;
+    block-size: 1px;
+    overflow: hidden;
+    clip-path: inset(50%);
+    white-space: nowrap;
+  }
+  /* Hover or focus names the seat. Escape hides it (the element sets data-dismissed). */
+  & .ve-member:is(:hover, :focus-within):not([data-dismissed]) .ve-name::after {
+    content: attr(data-label);
+    position: absolute;
+    inset-block-end: calc(100% + 4px);
+    inset-inline-start: 0;
+    z-index: 2;
+    padding: 0.2rem 0.4rem;
+    background: var(--fg);
+    color: var(--bg);
+    font-size: 0.75rem;
+    white-space: nowrap;
+  }
+  & .ve-name:focus-visible { outline: var(--focus-ring, 2px solid currentColor); outline-offset: 2px; }
+}
+
+@media (forced-colors: active) {
+  .vote-event:has(.ve-views [value='seats']:checked) .ve-member[data-cast='Yea'] { background: CanvasText; }
+}
+
+/* ── One state (generated: one rule per state and territory code) ── */
+.vote-event:has(.ve-filter option[value='AL']:checked) :is(.ve-state, .ve-member):not([data-s='AL']) { display: none; }
+.vote-event:has(.ve-filter option[value='AK']:checked) :is(.ve-state, .ve-member):not([data-s='AK']) { display: none; }
+.vote-event:has(.ve-filter option[value='AZ']:checked) :is(.ve-state, .ve-member):not([data-s='AZ']) { display: none; }
+.vote-event:has(.ve-filter option[value='AR']:checked) :is(.ve-state, .ve-member):not([data-s='AR']) { display: none; }
+.vote-event:has(.ve-filter option[value='CA']:checked) :is(.ve-state, .ve-member):not([data-s='CA']) { display: none; }
+.vote-event:has(.ve-filter option[value='CO']:checked) :is(.ve-state, .ve-member):not([data-s='CO']) { display: none; }
+.vote-event:has(.ve-filter option[value='CT']:checked) :is(.ve-state, .ve-member):not([data-s='CT']) { display: none; }
+.vote-event:has(.ve-filter option[value='DE']:checked) :is(.ve-state, .ve-member):not([data-s='DE']) { display: none; }
+.vote-event:has(.ve-filter option[value='DC']:checked) :is(.ve-state, .ve-member):not([data-s='DC']) { display: none; }
+.vote-event:has(.ve-filter option[value='FL']:checked) :is(.ve-state, .ve-member):not([data-s='FL']) { display: none; }
+.vote-event:has(.ve-filter option[value='GA']:checked) :is(.ve-state, .ve-member):not([data-s='GA']) { display: none; }
+.vote-event:has(.ve-filter option[value='HI']:checked) :is(.ve-state, .ve-member):not([data-s='HI']) { display: none; }
+.vote-event:has(.ve-filter option[value='ID']:checked) :is(.ve-state, .ve-member):not([data-s='ID']) { display: none; }
+.vote-event:has(.ve-filter option[value='IL']:checked) :is(.ve-state, .ve-member):not([data-s='IL']) { display: none; }
+.vote-event:has(.ve-filter option[value='IN']:checked) :is(.ve-state, .ve-member):not([data-s='IN']) { display: none; }
+.vote-event:has(.ve-filter option[value='IA']:checked) :is(.ve-state, .ve-member):not([data-s='IA']) { display: none; }
+.vote-event:has(.ve-filter option[value='KS']:checked) :is(.ve-state, .ve-member):not([data-s='KS']) { display: none; }
+.vote-event:has(.ve-filter option[value='KY']:checked) :is(.ve-state, .ve-member):not([data-s='KY']) { display: none; }
+.vote-event:has(.ve-filter option[value='LA']:checked) :is(.ve-state, .ve-member):not([data-s='LA']) { display: none; }
+.vote-event:has(.ve-filter option[value='ME']:checked) :is(.ve-state, .ve-member):not([data-s='ME']) { display: none; }
+.vote-event:has(.ve-filter option[value='MD']:checked) :is(.ve-state, .ve-member):not([data-s='MD']) { display: none; }
+.vote-event:has(.ve-filter option[value='MA']:checked) :is(.ve-state, .ve-member):not([data-s='MA']) { display: none; }
+.vote-event:has(.ve-filter option[value='MI']:checked) :is(.ve-state, .ve-member):not([data-s='MI']) { display: none; }
+.vote-event:has(.ve-filter option[value='MN']:checked) :is(.ve-state, .ve-member):not([data-s='MN']) { display: none; }
+.vote-event:has(.ve-filter option[value='MS']:checked) :is(.ve-state, .ve-member):not([data-s='MS']) { display: none; }
+.vote-event:has(.ve-filter option[value='MO']:checked) :is(.ve-state, .ve-member):not([data-s='MO']) { display: none; }
+.vote-event:has(.ve-filter option[value='MT']:checked) :is(.ve-state, .ve-member):not([data-s='MT']) { display: none; }
+.vote-event:has(.ve-filter option[value='NE']:checked) :is(.ve-state, .ve-member):not([data-s='NE']) { display: none; }
+.vote-event:has(.ve-filter option[value='NV']:checked) :is(.ve-state, .ve-member):not([data-s='NV']) { display: none; }
+.vote-event:has(.ve-filter option[value='NH']:checked) :is(.ve-state, .ve-member):not([data-s='NH']) { display: none; }
+.vote-event:has(.ve-filter option[value='NJ']:checked) :is(.ve-state, .ve-member):not([data-s='NJ']) { display: none; }
+.vote-event:has(.ve-filter option[value='NM']:checked) :is(.ve-state, .ve-member):not([data-s='NM']) { display: none; }
+.vote-event:has(.ve-filter option[value='NY']:checked) :is(.ve-state, .ve-member):not([data-s='NY']) { display: none; }
+.vote-event:has(.ve-filter option[value='NC']:checked) :is(.ve-state, .ve-member):not([data-s='NC']) { display: none; }
+.vote-event:has(.ve-filter option[value='ND']:checked) :is(.ve-state, .ve-member):not([data-s='ND']) { display: none; }
+.vote-event:has(.ve-filter option[value='OH']:checked) :is(.ve-state, .ve-member):not([data-s='OH']) { display: none; }
+.vote-event:has(.ve-filter option[value='OK']:checked) :is(.ve-state, .ve-member):not([data-s='OK']) { display: none; }
+.vote-event:has(.ve-filter option[value='OR']:checked) :is(.ve-state, .ve-member):not([data-s='OR']) { display: none; }
+.vote-event:has(.ve-filter option[value='PA']:checked) :is(.ve-state, .ve-member):not([data-s='PA']) { display: none; }
+.vote-event:has(.ve-filter option[value='RI']:checked) :is(.ve-state, .ve-member):not([data-s='RI']) { display: none; }
+.vote-event:has(.ve-filter option[value='SC']:checked) :is(.ve-state, .ve-member):not([data-s='SC']) { display: none; }
+.vote-event:has(.ve-filter option[value='SD']:checked) :is(.ve-state, .ve-member):not([data-s='SD']) { display: none; }
+.vote-event:has(.ve-filter option[value='TN']:checked) :is(.ve-state, .ve-member):not([data-s='TN']) { display: none; }
+.vote-event:has(.ve-filter option[value='TX']:checked) :is(.ve-state, .ve-member):not([data-s='TX']) { display: none; }
+.vote-event:has(.ve-filter option[value='UT']:checked) :is(.ve-state, .ve-member):not([data-s='UT']) { display: none; }
+.vote-event:has(.ve-filter option[value='VT']:checked) :is(.ve-state, .ve-member):not([data-s='VT']) { display: none; }
+.vote-event:has(.ve-filter option[value='VA']:checked) :is(.ve-state, .ve-member):not([data-s='VA']) { display: none; }
+.vote-event:has(.ve-filter option[value='WA']:checked) :is(.ve-state, .ve-member):not([data-s='WA']) { display: none; }
+.vote-event:has(.ve-filter option[value='WV']:checked) :is(.ve-state, .ve-member):not([data-s='WV']) { display: none; }
+.vote-event:has(.ve-filter option[value='WI']:checked) :is(.ve-state, .ve-member):not([data-s='WI']) { display: none; }
+.vote-event:has(.ve-filter option[value='WY']:checked) :is(.ve-state, .ve-member):not([data-s='WY']) { display: none; }
+.vote-event:has(.ve-filter option[value='AS']:checked) :is(.ve-state, .ve-member):not([data-s='AS']) { display: none; }
+.vote-event:has(.ve-filter option[value='GU']:checked) :is(.ve-state, .ve-member):not([data-s='GU']) { display: none; }
+.vote-event:has(.ve-filter option[value='MP']:checked) :is(.ve-state, .ve-member):not([data-s='MP']) { display: none; }
+.vote-event:has(.ve-filter option[value='PR']:checked) :is(.ve-state, .ve-member):not([data-s='PR']) { display: none; }
+.vote-event:has(.ve-filter option[value='VI']:checked) :is(.ve-state, .ve-member):not([data-s='VI']) { display: none; }
