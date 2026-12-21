@@ -206,6 +206,8 @@ All data is validated against Zod schemas at build time, ensuring type safety ac
 | `npm test` | Unit tests (devx's Node test runner) with coverage |
 | `npm run test:types` | `astro check` |
 | `npm run build:smoke` | Limited build for checks |
+| `npm run test:microdata` | Check the microdata on built pages, or on files or URLs given after `--` |
+| `npm run microdata:remote` | The same check, by validator.schema.org |
 | `npm run storybook` | Storybook on port 6006 |
 | `npm run build-storybook` / `npm run check:storybook` | Static Storybook, and the check that every story pre-rendered |
 | `npm run verify` | Everything CI runs; run before pushing |
