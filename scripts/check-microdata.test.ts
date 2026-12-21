@@ -4,7 +4,7 @@ import * as fs from 'node:fs';
 import * as os from 'node:os';
 import * as path from 'node:path';
 import { readMicrodata, type MicrodataItem } from './microdata/read.js';
-import { checkPage, voteProblems } from './microdata/check.js';
+import { checkPage, siteProblems } from './microdata/check.js';
 import { validateItems } from './microdata/validate.js';
 import { buildVocabulary, formatVocabulary } from './build-schema-vocabulary.js';
 import { RemoteFormatError, parseRemoteReply } from './microdata/remote.js';
@@ -106,8 +106,8 @@ describe('checkPage', () => {
   });
 });
 
-describe('voteProblems', () => {
-  const problemsIn = (html: string) => voteProblems(readMicrodata(html, URL_));
+describe('siteProblems', () => {
+  const problemsIn = (html: string) => siteProblems(readMicrodata(html, URL_));
 
   it('wants a member, a position and a subject', () => {
     assert.equal(problemsIn('<p itemscope itemtype="https://schema.org/VoteAction"></p>').length, 3);
