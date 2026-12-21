@@ -33,22 +33,37 @@ describe('renderVoteEvent', () => {
   it('is one Event with every member’s vote in it, once', () => {
     assert.equal(count(html, `itemtype="${SCHEMA.event}"`), 1);
     assert.equal(count(html, `itemtype="${SCHEMA.voteAction}"`), entries.length);
-    assert.equal(count(html, `itemprop="${ELI.consistsOf}"`), entries.length);
-    for (const e of entries) assert.equal(count(html, `data-b="${e.b}"`), 1, e.b);
+    for (const e of entries) assert.equal(count(html, `<meta itemprop="identifier" content="${e.b}">`), 1, e.b);
+  });
+
+  it('keeps each member to microdata and three short data hooks: no class, id or per-view attribute', () => {
+    const members = [...html.matchAll(/<li itemscope[^>]*>/g)].map((m) => m[0]);
+    assert.equal(members.length, entries.length);
+    for (const li of members) {
+      assert.match(li, /^<li itemscope itemtype="https:\/\/schema\.org\/VoteAction" itemref="ve-119-h-1-40-ref" data-p="[A-Z]" data-s="[A-Z]{2}" data-cast="[A-Za-z ]+">$/);
+    }
+    assert.doesNotMatch(html, /http:\/\/data\.europa\.eu[^"]*consists_of|data-label|data-cast-col|data-party-col|data-b=|data-last=/);
+  });
+
+  it('writes each party once, and every member names theirs', () => {
+    assert.equal(count(html, `itemprop="affiliation"`), 2);
+    assert.match(html, /<span id="ve-119-h-1-40-party-R" itemprop="affiliation" itemscope itemtype="https:\/\/schema.org\/Organization"><meta itemprop="name" content="Republican"><\/span>/);
+    assert.equal(count(html, `itemtype="${SCHEMA.person}" itemref="ve-119-h-1-40-party-R"`), 3);
+    assert.equal(count(html, `itemtype="${SCHEMA.person}" itemref="ve-119-h-1-40-party-D"`), 2);
   });
 
   it('gives each member exactly one link, so one Tab stop', () => {
-    const members = html.split('<li class="ve-member"').slice(1);
+    const members = html.split('<li itemscope').slice(1);
     assert.equal(members.length, entries.length);
     for (const m of members) assert.equal(count(m.split('</li>')[0], '<a '), 1);
   });
 
-  it('writes the bill and the time once, and every member points at them', () => {
-    assert.equal(count(html, 'id="ve-119-h-1-40-object"'), 1);
-    assert.equal(count(html, 'id="ve-119-h-1-40-when"'), 1);
-    assert.equal(count(html, 'itemref="ve-119-h-1-40-object ve-119-h-1-40-when"'), entries.length);
-    assert.match(html, /<header class="ve-head" itemscope [^>]*itemref="ve-119-h-1-40-tally ve-119-h-1-40-roll"/);
-    assert.match(html, /<link id="ve-119-h-1-40-object" itemprop="object" href="https:\/\/votedfor.us\/bills\/119-hr-26">/);
+  it('writes the vote and the time once, and every member’s vote points at them', () => {
+    assert.equal(count(html, 'id="ve-119-h-1-40-ref"'), 1);
+    assert.equal(count(html, 'itemref="ve-119-h-1-40-ref"'), entries.length);
+    assert.match(html, /<div hidden id="ve-119-h-1-40-ref"><link itemprop="object" href="https:\/\/votedfor.us\/votes\/119-h-1-40"><meta itemprop="startTime" content="2025-02-12T20:05:00Z"><\/div>/);
+    // The object is the Event itself, by its itemid.
+    assert.match(html, /<header class="ve-head" itemscope itemtype="https:\/\/schema.org\/Event" itemid="https:\/\/votedfor.us\/votes\/119-h-1-40" itemref="ve-119-h-1-40-tally">/);
   });
 
   it('carries the official counts as ELI-DL properties', () => {
@@ -57,30 +72,28 @@ describe('renderVoteEvent', () => {
   });
 
   it('groups members by state A–Z, each by district', () => {
-    const states = [...html.matchAll(/<li class="ve-state" data-s="([A-Z]+)"/g)].map((m) => m[1]);
+    const states = [...html.matchAll(/<li data-s="([A-Z]+)"><h4>/g)].map((m) => m[1]);
     assert.deepEqual(states, ['AL', 'NY', 'OK', 'TX']);
-    const start = html.indexOf('<li class="ve-state" data-s="NY"');
+    const start = html.indexOf('<li data-s="NY">');
     const ny = html.slice(start, html.indexOf('</ol>', start));
     assert.ok(ny.indexOf('G000599') < ny.indexOf('R000579'), 'NY-10 before NY-18');
-    assert.match(html, /New York <span class="ve-count">Nay 2<\/span>/);
+    assert.match(html, /<h4>New York <span>Nay 2<\/span><\/h4>/);
   });
 
   it('names an at-large seat by its state alone', () => {
     const vt = renderVoteEvent({ row: row(), entries: [{ b: 'B001318', last: 'Balint', full: 'Becca Balint', p: 'D', s: 'VT', d: 0, cast: 'Nay' }] });
-    assert.match(vt, /<span class="ve-ps">D-VT<\/span>/);
+    assert.match(vt, />Balint <span>D-VT<\/span><\/a>/);
     assert.match(vt, /content="Representative, VT at large"/);
-  });
-
-  it('numbers grid columns by the casts and parties on this vote only', () => {
-    assert.match(html, /--ve-cast-cols:2;--ve-party-cols:2/);
-    assert.match(html, /data-b="R000579"[^>]*data-cast-col="2" data-party-col="1"/);
-    assert.match(html, /data-b="X000001"[^>]*data-cast-col="1" data-party-col="2"/);
   });
 
   it('renders no view: the radios start on the one asked for, the HTML stays by state', () => {
     const cast = renderVoteEvent({ row: row(), entries, bill, view: 'cast' });
     assert.match(cast, /value="cast" checked/);
     assert.equal(cast.replace(' checked', ''), html.replace(' checked', '').replace(/https:\/\/votedfor\.us/g, ''));
+  });
+
+  it('offers three views: by state, by vote, by party', () => {
+    assert.deepEqual([...html.matchAll(/type="radio" name="[^"]+" value="([a-z]+)"/g)].map((m) => m[1]), ['state', 'cast', 'party']);
   });
 
   it('escapes every value', () => {
@@ -123,7 +136,6 @@ describe('view orders', () => {
 
   it('by party: D, R, I, never by size; then cast; then surname', () => {
     assert.deepEqual(ids('party'), ['G000599', 'R000579', 'A000055', 'C000001', 'X000001']);
-    assert.deepEqual(ids('seats'), ids('party'));
   });
 
   it('names the group each member starts', () => {

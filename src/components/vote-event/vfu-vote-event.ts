@@ -1,15 +1,22 @@
 /**
  * `<vfu-vote-event>` — what script adds to one vote's HTML (`render.ts`).
  *
- * CSS already draws every view. This element only does what CSS cannot:
+ * CSS already draws every view. This element only does what CSS cannot, or
+ * cannot cheaply:
  *
- * - **Order.** Moves the member elements into the chosen view's order, so
- *   reading and Tab order follow the columns on screen. The elements are moved,
- *   never rebuilt: the microdata, and focus inside them, stay as they are.
- * - **Memory.** Remembers the view, and marks the reader's members (pinned, or
- *   from their saved state) with `data-mine` for the CSS to show.
+ * - **Order.** Moves the members into the chosen view's order, so reading and
+ *   Tab order follow the columns on screen. The elements are moved, never
+ *   rebuilt: their microdata, and focus inside them, stay as they are.
+ * - **Filters.** One state, or only the reader's members, by `hidden`. CSS
+ *   could do the state filter alone, but only with a rule per state, and those
+ *   56 rules were two thirds of the page's style time.
+ * - **Memory.** Remembers the view; marks the reader's members (pinned, or
+ *   from their saved state) with `data-mine`.
  * - **Announcing.** One status message per change, never one per member.
- * - **Escape.** Hides a seat's hover label (WCAG 1.4.13).
+ *
+ * Sort keys are read from the markup itself — the bioguide id and surname
+ * from the member's microdata and link, party, state and cast from the three
+ * `data-*` hooks — so the HTML carries nothing for script alone.
  */
 import {
   VOTE_EVENT_VIEWS, VOTE_EVENT_VIEW_LABELS, compareForView, groupOf, type MemberKey, type VoteEventView,
@@ -29,9 +36,14 @@ const storage = {
   },
 };
 
-function keyOf(el: HTMLElement): MemberKey {
-  const { b = '', last = '', p = '', s = '', cast = '', d } = el.dataset;
-  return { b, last, p, s, cast, d: d == null ? undefined : Number(d) };
+type Member = { el: HTMLElement; key: MemberKey; home: HTMLElement; state: HTMLElement };
+
+function readMember(el: HTMLElement): Member {
+  const { p = '', s = '', cast = '' } = el.dataset;
+  const b = el.querySelector('meta[itemprop="identifier"]')?.getAttribute('content') ?? '';
+  const last = el.querySelector('a')?.firstChild?.textContent?.trim() ?? '';
+  const home = el.parentElement as HTMLElement;
+  return { el, key: { b, last, p, s, cast }, home, state: home.closest('li') as HTMLElement };
 }
 
 /** Move without losing state where the browser can (`moveBefore`), else append. */
@@ -42,75 +54,69 @@ function moveTo(list: HTMLElement, node: HTMLElement) {
 }
 
 export class VfuVoteEvent extends HTMLElement {
-  #members: HTMLElement[] = [];
-  /** Each member's own state list, where the "by state" view puts it back. */
-  #home = new Map<HTMLElement, HTMLElement>();
+  /** In the HTML's order, which is the by-state view's order. */
+  #members: Member[] = [];
   #states: HTMLElement | null = null;
   #flat: HTMLElement | null = null;
   #status: HTMLElement | null = null;
+  #select: HTMLSelectElement | null = null;
+  #onlyMine: HTMLInputElement | null = null;
   #view: VoteEventView = 'state';
 
   connectedCallback() {
     this.#states = this.querySelector('.ve-states');
     this.#flat = this.querySelector('.ve-flat');
     this.#status = this.querySelector('[data-ve-status]');
-    this.#members = [...this.querySelectorAll<HTMLElement>('.ve-member')];
-    for (const m of this.#members) this.#home.set(m, m.parentElement as HTMLElement);
+    this.#select = this.querySelector('.ve-filter select');
+    this.#onlyMine = this.querySelector('.ve-filter input[type="checkbox"]');
     if (!this.#states || !this.#flat) return;
+    this.#members = [...this.#states.querySelectorAll<HTMLElement>('.ve-members > li')].map(readMember);
 
-    this.#markMine();
+    const mine = parseMyMembers(storage.get(MINE_KEY));
+    for (const m of this.#members) m.el.toggleAttribute('data-mine', isMine(m.key, mine));
+
     // A radio the reader changed before this script ran wins; then the view
     // they last chose; then the one the HTML was written with.
     const radios = [...this.querySelectorAll<HTMLInputElement>('.ve-views input')];
     const picked = radios.find((r) => r.checked && !r.defaultChecked)?.value;
     const saved = storage.get(VIEW_KEY);
     const remembered = saved && (VOTE_EVENT_VIEWS as readonly string[]).includes(saved) ? saved : undefined;
-    const start = (picked ?? remembered ?? this.#radio()?.value ?? 'state') as VoteEventView;
-    const radio = this.querySelector<HTMLInputElement>(`.ve-views input[value="${start}"]`);
+    const start = (picked ?? remembered ?? radios.find((r) => r.checked)?.value ?? 'state') as VoteEventView;
+    const radio = radios.find((r) => r.value === start);
     if (radio) radio.checked = true;
     this.#apply(start, false);
+    this.#filter(false);
 
     this.addEventListener('change', this.#onChange);
-    this.addEventListener('keydown', this.#onKeydown);
-    this.addEventListener('focusout', this.#onLeave);
-    this.addEventListener('pointerout', this.#onLeave);
   }
 
   disconnectedCallback() {
     this.removeEventListener('change', this.#onChange);
-    this.removeEventListener('keydown', this.#onKeydown);
-    this.removeEventListener('focusout', this.#onLeave);
-    this.removeEventListener('pointerout', this.#onLeave);
   }
 
   /** The view now shown. */
   get view(): VoteEventView { return this.#view; }
-
-  #radio(): HTMLInputElement | null {
-    return this.querySelector<HTMLInputElement>('.ve-views input:checked');
-  }
 
   /** Put the members in a view's order. Grouped-by-state is the HTML's own order. */
   #apply(view: VoteEventView, announce = true) {
     const states = this.#states!;
     const flat = this.#flat!;
     this.#view = view;
-    for (const m of this.#members) m.removeAttribute('data-group-start');
+    for (const m of this.#members) m.el.removeAttribute('data-group-start');
     if (view === 'state') {
-      const compare = compareForView('state');
-      for (const m of [...this.#members].sort((a, b) => compare(keyOf(a), keyOf(b)))) moveTo(this.#home.get(m)!, m);
+      for (const m of this.#members) moveTo(m.home, m.el);
       states.hidden = false;
       flat.hidden = true;
     } else {
       const compare = compareForView(view);
       let group = '';
-      for (const m of [...this.#members].sort((a, b) => compare(keyOf(a), keyOf(b)))) {
-        const g = groupOf(view, keyOf(m));
+      for (const m of [...this.#members].sort((a, b) => compare(a.key, b.key))) {
+        const g = groupOf(view, m.key);
         if (g !== group) {
-          m.setAttribute('data-group-start', view === 'cast' ? g : partyHeading(g));
+          m.el.setAttribute('data-group-start', view === 'cast' ? g : partyHeading(g));
           group = g;
         }
-        moveTo(flat, m);
+        moveTo(flat, m.el);
       }
       flat.hidden = false;
       states.hidden = true;
@@ -121,42 +127,36 @@ export class VfuVoteEvent extends HTMLElement {
     }
   }
 
-  #markMine() {
-    const mine = parseMyMembers(storage.get(MINE_KEY));
-    for (const m of this.#members) m.toggleAttribute('data-mine', isMine(keyOf(m), mine));
+  /** Hide every member outside the chosen state, or not the reader's; and any state left empty. */
+  #filter(announce = true) {
+    const state = this.#select?.value ?? '';
+    const onlyMine = Boolean(this.#onlyMine?.checked);
+    const shown = new Set<HTMLElement>();
+    for (const m of this.#members) {
+      const show = (!state || m.key.s === state) && (!onlyMine || m.el.hasAttribute('data-mine'));
+      m.el.hidden = !show;
+      if (show) shown.add(m.state);
+    }
+    for (const li of this.#states!.children as HTMLCollectionOf<HTMLElement>) li.hidden = !shown.has(li);
+    if (announce) this.#say();
   }
 
   /** One message for the change just made: what is shown, and how many. */
   #say() {
     if (!this.#status) return;
-    const select = this.querySelector<HTMLSelectElement>('.ve-filter select');
-    const onlyMine = this.querySelector<HTMLInputElement>('.ve-mine-toggle input')?.checked;
-    const shown = this.#members.filter((m) =>
-      (!select?.value || m.dataset.s === select.value) && (!onlyMine || m.hasAttribute('data-mine')));
-    const where = select?.value ? `, ${select.selectedOptions[0]?.textContent}` : '';
-    const whose = onlyMine ? ', my members only' : '';
-    this.#status.textContent = `${VOTE_EVENT_VIEW_LABELS[this.#view]}${where}${whose}: ${shown.length} of ${this.#members.length} members`;
+    const shown = this.#members.filter((m) => !m.el.hidden).length;
+    const where = this.#select?.value ? `, ${this.#select.selectedOptions[0]?.textContent}` : '';
+    const whose = this.#onlyMine?.checked ? ', my members only' : '';
+    this.#status.textContent = `${VOTE_EVENT_VIEW_LABELS[this.#view]}${where}${whose}: ${shown} of ${this.#members.length} members`;
   }
 
   #onChange = (event: Event) => {
-    const target = event.target as HTMLInputElement | HTMLSelectElement;
-    if (target.closest('.ve-views') && target instanceof HTMLInputElement && target.checked) {
-      this.#apply(target.value as VoteEventView);
+    const target = event.target as HTMLElement;
+    if (target instanceof HTMLInputElement && target.type === 'radio' && target.closest('.ve-views')) {
+      if (target.checked) this.#apply(target.value as VoteEventView);
       return;
     }
-    if (target.closest('.ve-filter, .ve-mine-toggle')) this.#say();
-  };
-
-  #onKeydown = (event: KeyboardEvent) => {
-    if (event.key !== 'Escape') return;
-    const member = (event.target as HTMLElement).closest<HTMLElement>('.ve-member');
-    member?.setAttribute('data-dismissed', '');
-    for (const hovered of this.querySelectorAll<HTMLElement>('.ve-member:hover')) hovered.setAttribute('data-dismissed', '');
-  };
-
-  #onLeave = (event: Event) => {
-    const member = (event.target as HTMLElement).closest?.('.ve-member');
-    member?.removeAttribute('data-dismissed');
+    if (target.closest('.ve-filter')) this.#filter();
   };
 }
 

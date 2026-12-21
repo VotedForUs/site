@@ -12,14 +12,13 @@ import { comparePartyLetters, type VoteListRow } from '../../utils/votesList.js'
 import { stateNameFromCode } from '../../utils/stateNames.js';
 
 /** The ways the roll can be shown. The HTML is always in the first. */
-export const VOTE_EVENT_VIEWS = ['state', 'cast', 'party', 'seats'] as const;
+export const VOTE_EVENT_VIEWS = ['state', 'cast', 'party'] as const;
 export type VoteEventView = (typeof VOTE_EVENT_VIEWS)[number];
 
 export const VOTE_EVENT_VIEW_LABELS: Record<VoteEventView, string> = {
   state: 'By state',
   cast: 'By vote',
   party: 'By party',
-  seats: 'Seats',
 };
 
 /** What the member elements carry for sorting: the `data-*` attributes, read back. */
@@ -39,14 +38,12 @@ const byState = (a: MemberKey, b: MemberKey) => a.s.localeCompare(b.s) || (a.d ?
  * - state: state A–Z, district, surname — the order the HTML is written in
  * - cast: Yea, Nay, Present, Not voting; then party (D, R, I); then surname
  * - party: party (D, R, I); then cast; then surname
- * - seats: as party
  */
 export function compareForView(view: VoteEventView): (a: MemberKey, b: MemberKey) => number {
   switch (view) {
     case 'cast':
       return (a, b) => castRank(a.cast) - castRank(b.cast) || comparePartyLetters(a.p, b.p) || byName(a, b);
     case 'party':
-    case 'seats':
       return (a, b) => comparePartyLetters(a.p, b.p) || castRank(a.cast) - castRank(b.cast) || byName(a, b);
     default:
       return byState;
@@ -56,7 +53,7 @@ export function compareForView(view: VoteEventView): (a: MemberKey, b: MemberKey
 /** The group a member starts in a view, for the label a one-column layout shows. */
 export function groupOf(view: VoteEventView, m: MemberKey): string {
   if (view === 'cast') return m.cast;
-  if (view === 'party' || view === 'seats') return m.p;
+  if (view === 'party') return m.p;
   return m.s;
 }
 
