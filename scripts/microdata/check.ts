@@ -21,12 +21,12 @@ export function countProblems(problems: Array<Omit<Problem, 'count'>>): Problem[
 }
 
 /**
- * What no vocabulary knows: a vote names a member, their position and what it
+ * The site's own rules, which no vocabulary knows: a vote names a member, their position and what it
  * was on, once per member.
  *
  * @param items - The page's top-level items
  */
-export function voteProblems(items: MicrodataItem[]): string[] {
+export function siteProblems(items: MicrodataItem[]): string[] {
   const problems: string[] = [];
   const cast = new Set<string>();
   for (const item of everyItem(items)) {
@@ -60,6 +60,6 @@ export function checkPage(html: string, pageUrl: string): PageReport {
   const items = readMicrodata(html, pageUrl);
   const types: Record<string, number> = {};
   for (const item of items) types[typeName(item)] = (types[typeName(item)] ?? 0) + 1;
-  const votes = voteProblems(items).map((message) => ({ severity: 'error' as const, message }));
+  const votes = siteProblems(items).map((message) => ({ severity: 'error' as const, message }));
   return { types, problems: countProblems([...votes, ...validateItems(items)]) };
 }
