@@ -205,6 +205,8 @@ The site also builds under a sub-path (`BASE_URL`), and that is tested: keep
 | `npm run build:smoke` | Limited build (`BILLS_PER_TYPE_LIMIT=2 LEGISLATORS_LIMIT=20`) with the finder index and share stubs — about 320 pages in half a minute |
 | `npm test` | devx's Node test runner (`test.config.js`) + coverage over every `*.test.ts` in `src/` and `scripts/` |
 | `npm run test:types` | `astro check` |
+| `npm run test:microdata` | Checks the microdata on one built vote, bill and member page, or on the files or URLs given after `--`. See [Microdata](#microdata) |
+| `npm run microdata:remote` | The same pages, checked by validator.schema.org |
 | `npm run storybook` | Storybook on `:6006` |
 | `npm run build-storybook` | Static Storybook in `storybook-static/` (pre-renders every story) |
 | `npm run check:storybook` | Fails unless every story in `storybook-static/` pre-rendered |
@@ -247,6 +249,17 @@ Astro, Storybook and their kin move when `@scottnath/devx` moves; bump devx rath
 - Typecheck via **`astro check`**.
 - Colocate `*.test.ts` with source or under `scripts/`.
 - Prefer mock utility classes when mocking fetch/fs (project rules).
+
+## Microdata
+
+`npm run test:microdata` needs built pages (`npm run build:smoke`) or a running server (`-- http://localhost:4321/votes/119-s-1-3`). It exits 1 on errors, 2 if it could not run.
+
+- `scripts/microdata/read.ts` reads the page by the HTML standard's rules and hands it to two npm validators as JSON-LD. Do not point either validator at the HTML: both ignore `itemref` and misread `<link>` and `<time>`.
+- `scripts/microdata/check.ts` holds the site's own rules: a `VoteAction` names its member, their position and what it was on, once per member, and no value is empty.
+- schema.org's vocabulary is pinned (`SCHEMA_ORG_VERSION`), downloaded once into `.cache/`, then read from disk.
+- `npm run microdata:remote` posts the pages to an endpoint validator.schema.org does not document. Run it by hand; nothing automatic may depend on it.
+- Neither is part of `verify`: vote and member pages do not pass yet.
+- Google's Rich Results Test has no API and no rich result for votes. Use it on a PR preview when adding a type it supports, such as breadcrumbs.
 
 ## Agent pitfalls
 
