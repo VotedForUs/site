@@ -2,10 +2,8 @@
  * Reads a page's microdata the way the HTML standard says to
  * (https://html.spec.whatwg.org/multipage/microdata.html).
  *
- * The npm validators have readers of their own, but both ignore `itemref` and
- * take the text of a `<time>` or the emptiness of a `<link>` for its value, so
- * they report errors a page does not have. They are given what this reads,
- * as JSON-LD, instead.
+ * The readers inside npm's microdata validators ignore `itemref` and take a
+ * `<time>`'s text for its value, so they report errors a page does not have.
  */
 import { parse, type DefaultTreeAdapterTypes as T } from 'parse5';
 
@@ -17,6 +15,8 @@ export type MicrodataItem = {
   types: string[];
   id?: string;
   properties: Record<string, MicrodataValue[]>;
+  /** Which `itemscope` it is, counting from 0 in the page's order. */
+  position: number;
 };
 
 const SCHEMA_ORG = /^https?:\/\/schema\.org\//;
@@ -74,12 +74,14 @@ export function readMicrodata(html: string, pageUrl: string): MicrodataItem[] {
   walk(parse(html));
 
   const base = resolveUrl(attr(all.find((el) => el.tagName === 'base') ?? all[0], 'href'), pageUrl) || pageUrl;
+  const elements = all.filter((el) => attr(el, 'itemscope') !== undefined);
+  const positions = new Map(elements.map((el, i) => [el, i]));
   const scopes = new Map<T.Element, MicrodataItem>();
 
   const readItem = (scope: T.Element): MicrodataItem => {
     const done = scopes.get(scope);
     if (done) return done;
-    const item: MicrodataItem = { types: tokens(attr(scope, 'itemtype')), properties: {} };
+    const item: MicrodataItem = { types: tokens(attr(scope, 'itemtype')), properties: {}, position: positions.get(scope)! };
     // Kept before its properties are read, so an item that names itself through itemref ends.
     scopes.set(scope, item);
     const id = attr(scope, 'itemid')?.trim();
@@ -105,7 +107,6 @@ export function readMicrodata(html: string, pageUrl: string): MicrodataItem[] {
     return item;
   };
 
-  const elements = all.filter((el) => attr(el, 'itemscope') !== undefined);
   for (const el of elements) readItem(el);
   const byItemId = new Map([...scopes.values()].filter((i) => i.id).map((i) => [i.id!, i]));
   for (const item of scopes.values()) {
@@ -125,27 +126,19 @@ export function shortName(iri: string): string {
   return iri.replace(SCHEMA_ORG, '');
 }
 
-/**
- * An item as JSON-LD, holding only what schema.org defines: a property from
- * another vocabulary (an absolute address, such as ELI-DL's counts) is legal
- * microdata that a schema.org validator can say nothing about.
- *
- * @param item - The item
- * @param path - The items it is inside of; an item is never written within itself
- */
-export function toJsonLd(item: MicrodataItem, path: MicrodataItem[] = []): Record<string, unknown> {
-  const types = item.types.map(shortName);
-  const node: Record<string, unknown> = path.length ? {} : { '@context': 'https://schema.org' };
-  if (types.length) node['@type'] = types.length === 1 ? types[0] : types;
-  if (item.id) node['@id'] = item.id;
-  for (const [iri, values] of Object.entries(item.properties)) {
-    const name = shortName(iri);
-    if (/^[a-z][a-z0-9+.-]*:/i.test(name)) continue;
-    const out = values.map((v) => {
-      if (typeof v === 'string') return shortName(v);
-      return v === item || path.includes(v) ? { '@id': v.id } : toJsonLd(v, [...path, item]);
-    });
-    node[name] = out.length === 1 ? out[0] : out;
-  }
-  return node;
+/** Whether a property's value is an item, not text. */
+export function isItem(value: MicrodataValue | undefined): value is MicrodataItem {
+  return typeof value === 'object';
+}
+
+/** Items and all those inside them, each once however many others point at it. */
+export function everyItem(items: MicrodataItem[]): Set<MicrodataItem> {
+  const found = new Set<MicrodataItem>();
+  const visit = (item: MicrodataItem) => {
+    if (found.has(item)) return;
+    found.add(item);
+    Object.values(item.properties).flat().filter(isItem).forEach(visit);
+  };
+  items.forEach(visit);
+  return found;
 }

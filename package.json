@@ -21,6 +21,7 @@
     "test:types": "astro check",
     "test:microdata": "tsx scripts/check-microdata.ts",
     "microdata:remote": "tsx scripts/check-microdata.ts --remote",
+    "microdata:vocabulary": "tsx scripts/build-schema-vocabulary.ts",
     "social-cards": "tsx scripts/generate-social-cards.ts",
     "storybook": "storybook dev -p 6006",
     "build-storybook": "storybook build",
@@ -37,13 +38,12 @@
     "@votedforus/votes": "^3.2.0"
   },
   "devDependencies": {
-    "@adobe/structured-data-validator": "^1.7.1",
     "@drop-in/graffiti": "^4.30.0",
     "@scottnath/devx": "^3.0.0",
     "@types/node": "^26.6.12",
+    "@types/react": "^19.3.4",
     "parse5": "^8.1.1",
     "puppeteer": "^25.0.4",
-    "schemata-validator": "^0.5.0",
     "typescript": "^6.0.3"
   },
   "engines": {
