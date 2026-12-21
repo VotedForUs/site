@@ -51,12 +51,17 @@ const Note = styled.div<{ severity: ItemProblem['severity'] }>(({ theme, severit
 
 type Shared = { problems: Map<MicrodataItem, ItemProblem[]>; locate: (positions: number[]) => void; located: string };
 
-/** What tells one item from the next in a list: its name, or else its first text. */
+/**
+ * What tells one item from the next in a list: its name, or else the name of
+ * the first item in it that has one, and its own first text.
+ */
 function label(item: MicrodataItem): string {
-  const values = [...(item.properties.name ?? []), ...Object.values(item.properties).flat()];
-  const text = values.find((v): v is string => typeof v === 'string' && v !== '');
-  const inner = values.find(isItem);
-  return text ?? (inner && inner !== item ? String(inner.properties.name?.find((v) => typeof v === 'string') ?? '') : '');
+  const firstText = (values: MicrodataValue[] = []) => values.find((v): v is string => typeof v === 'string' && v !== '');
+  const name = firstText(item.properties.name);
+  if (name) return name;
+  const values = Object.values(item.properties).flat();
+  const inner = values.filter(isItem).map((i) => firstText(i.properties.name)).find(Boolean);
+  return [inner, firstText(values)].filter(Boolean).join(' · ');
 }
 
 function LocateButton({ positions, shared, what }: { positions: number[]; shared: Shared; what: string }) {
