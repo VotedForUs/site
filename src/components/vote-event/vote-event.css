@@ -16,6 +16,10 @@
  * Every rule here runs against ~435 members on a House vote. A rule per value
  * (state, column number) multiplies that; the 56 per-state filter rules this
  * file once had were two thirds of the page's style time.
+ *
+ * Filtering by state, or to the reader's members, belongs to the page — one
+ * control for every vote on it — which sets `state` and `only-mine` on each
+ * `vfu-vote-event`.
  */
 .vote-event {
   container-type: inline-size;
@@ -72,18 +76,14 @@
   margin-inline-end: var(--pad-xs, 0.5rem);
   font-weight: 650;
 }
-.ve-views label,
-.ve-filter {
+.ve-views label {
   display: inline-flex;
   align-items: center;
   gap: 0.3em;
   cursor: pointer;
 }
-.ve-filter select { font: inherit; }
-
-/* The filters are script's (see vfu-vote-event.ts), so they show only once it runs. */
-.ve-filter { display: none; }
-vfu-vote-event:defined .ve-filter { display: inline-flex; }
+/* One state chosen on the page: by state would be a single group, so it is not offered. */
+vfu-vote-event[state]:not([state='']) .ve-views label:has([value='state']) { display: none; }
 
 /* ── The roll, by state (the HTML's own order) ── */
 .ve-roll ol { list-style: none; margin: 0; padding: 0; }

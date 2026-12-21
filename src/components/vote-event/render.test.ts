@@ -80,7 +80,6 @@ describe('renderVoteEvent', () => {
     const named = renderVoteEvent({ row: row(), entries: ['AR', 'AZ', 'AK', 'AL'].map((st, i) =>
       ({ b: `X00000${i}`, last: `M${i}`, full: `M ${i}`, p: 'R', s: st, d: 1, cast: 'Yea' })) });
     assert.deepEqual([...named.matchAll(/<li data-s="([A-Z]+)"><h4>([^<]+) /g)].map((m) => m[2]), ['Alabama', 'Alaska', 'Arizona', 'Arkansas']);
-    assert.deepEqual([...named.matchAll(/<option value="([A-Z]+)">/g)].map((m) => m[1]), ['AL', 'AK', 'AZ', 'AR']);
     const start = html.indexOf('<li data-s="NY">');
     const ny = html.slice(start, html.indexOf('</ol>', start));
     assert.ok(ny.indexOf('G000599') < ny.indexOf('R000579'), 'NY-10 before NY-18');
@@ -99,8 +98,9 @@ describe('renderVoteEvent', () => {
     assert.equal(cast.replace(' checked', ''), html.replace(' checked', '').replace(/https:\/\/votedfor\.us/g, ''));
   });
 
-  it('offers three views: by state, by vote, by party', () => {
+  it('offers three views, and no filters: state and "my members" belong to the page', () => {
     assert.deepEqual([...html.matchAll(/type="radio" name="[^"]+" value="([a-z]+)"/g)].map((m) => m[1]), ['state', 'cast', 'party']);
+    assert.doesNotMatch(html, /<select|type="checkbox"/);
   });
 
   it('escapes every value', () => {
