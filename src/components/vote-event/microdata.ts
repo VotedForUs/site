@@ -10,8 +10,15 @@
  *   the vote          schema.org Event, additionalType ELI-DL Vote
  *   its counts        ELI-DL number_of_votes_favor / _against
  *   what it was on    schema.org Legislation (about)
- *   each member's     schema.org VoteAction, attached to the vote with
- *   vote              ELI-DL consists_of, carrying agent (Person) and actionOption
+ *   each member's     schema.org VoteAction: agent (Person), actionOption, and
+ *   vote              object = the Event, by its itemid
+ *
+ * ELI-DL is used only where schema.org has nothing — the counts, and saying
+ * this Event is a vote — and only once per vote, never per member. The link
+ * from a member's vote to the vote is schema.org's own `object`, pointing at
+ * the Event's itemid, not ELI-DL's consists_of from the Event down: the
+ * member's vote then needs no property on it at all, and that property's
+ * 70-character IRI was on every one of 435 members.
  *
  * Every IRI is here, so a change of vocabulary is a change to this file.
  */
@@ -31,7 +38,6 @@ export const ELI = {
   vote: `${ELI_DL}Vote`,
   favor: `${ELI_DL}number_of_votes_favor`,
   against: `${ELI_DL}number_of_votes_against`,
-  consistsOf: `${ELI_DL}consists_of`,
 } as const;
 
 /** A microdata item: its types, id, and properties (a value is text or a nested item). */
@@ -99,4 +105,14 @@ export function textOf(item: MicrodataItem, name: string): string {
 /** The nested items under a property. */
 export function itemsOf(item: MicrodataItem, name: string): MicrodataItem[] {
   return (item.properties[name] ?? []).filter((v): v is MicrodataItem => typeof v !== 'string');
+}
+
+/**
+ * Every top-level item under an element: an `itemscope` that is no other
+ * item's property, the way a crawler lists what a page holds.
+ *
+ * @param root - Where to look
+ */
+export function topLevelItems(root: ParentNode): MicrodataItem[] {
+  return [...root.querySelectorAll('[itemscope]:not([itemprop])')].map(readItem);
 }
