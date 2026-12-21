@@ -6,6 +6,8 @@ import { renderVoteEvent } from './render.js';
 import { compareForView, groupOf, stateGroups, tally } from './model.js';
 import { ELI, SCHEMA } from './microdata.js';
 import { houseVote, senateVote, consentVote, voiceVote } from '../votes/fixtures/index.js';
+import { readMicrodata } from '../../../scripts/microdata/read.js';
+import { siteProblems } from '../../../scripts/microdata/check.js';
 
 const row = (over: Partial<VoteListRow> = {}): VoteListRow => ({
   i: '119-h-1-40', b: '119-hr-26', c: 'house', r: 40, q: 'On Passage', s: 'passed', d: '2025-02-12',
@@ -74,6 +76,11 @@ describe('renderVoteEvent', () => {
   it('groups members by state A–Z, each by district', () => {
     const states = [...html.matchAll(/<li data-s="([A-Z]+)"><h4>/g)].map((m) => m[1]);
     assert.deepEqual(states, ['AL', 'NY', 'OK', 'TX']);
+    // By the name shown, not the code: Alabama, Alaska, Arizona, Arkansas.
+    const named = renderVoteEvent({ row: row(), entries: ['AR', 'AZ', 'AK', 'AL'].map((st, i) =>
+      ({ b: `X00000${i}`, last: `M${i}`, full: `M ${i}`, p: 'R', s: st, d: 1, cast: 'Yea' })) });
+    assert.deepEqual([...named.matchAll(/<li data-s="([A-Z]+)"><h4>([^<]+) /g)].map((m) => m[2]), ['Alabama', 'Alaska', 'Arizona', 'Arkansas']);
+    assert.deepEqual([...named.matchAll(/<option value="([A-Z]+)">/g)].map((m) => m[1]), ['AL', 'AK', 'AZ', 'AR']);
     const start = html.indexOf('<li data-s="NY">');
     const ny = html.slice(start, html.indexOf('</ol>', start));
     assert.ok(ny.indexOf('G000599') < ny.indexOf('R000579'), 'NY-10 before NY-18');
@@ -147,4 +154,22 @@ describe('view orders', () => {
     assert.deepEqual(tally(row(), entries).map((c) => c.n), [3, 2, 0, 0]);
     assert.deepEqual(tally(row({ y: undefined }), entries), [{ cast: 'Yea', n: 3 }, { cast: 'Nay', n: 2 }]);
   });
+});
+
+describe('microdata, read the way npm run test:microdata reads it', () => {
+  const cases = [['a House roll call', houseVote], ['a Senate roll call', senateVote],
+    ['unanimous consent', consentVote], ['no member record', voiceVote]] as const;
+  for (const [name, vote] of cases) {
+    it(`passes the site’s own rules: ${name}`, () => {
+      const html = renderVoteEvent({ ...vote, base: '/', origin: 'https://votedfor.us' });
+      const items = readMicrodata(`<!doctype html><body>${html}</body>`, 'https://votedfor.us/votes/');
+      assert.deepEqual(siteProblems(items), []);
+      const of = (type: string) => items.filter((i) => i.types.includes(`https://schema.org/${type}`));
+      assert.equal(of('Event').length, 1);
+      assert.equal(of('VoteAction').length, vote.entries.length);
+      // The reader hands back the Event itself for the object's itemid.
+      const [event] = of('Event');
+      for (const action of of('VoteAction')) assert.deepEqual(action.properties.object, [event]);
+    });
+  }
 });

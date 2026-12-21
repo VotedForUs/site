@@ -30,12 +30,16 @@ const castRank = (cast: string) => {
 };
 
 const byName = (a: MemberKey, b: MemberKey) => a.last.localeCompare(b.last) || a.b.localeCompare(b.b);
-const byState = (a: MemberKey, b: MemberKey) => a.s.localeCompare(b.s) || (a.d ?? 0) - (b.d ?? 0) || byName(a, b);
+/** A state's name as the heading shows it; a code with no name sorts after every state. */
+const stateName = (code: string) => stateNameFromCode(code) || `\uffff${code}`;
+const byState = (a: MemberKey, b: MemberKey) =>
+  stateName(a.s).localeCompare(stateName(b.s)) || (a.d ?? 0) - (b.d ?? 0) || byName(a, b);
 
 /**
  * The order of a view.
  *
- * - state: state A–Z, district, surname — the order the HTML is written in
+ * - state: state by name A–Z (Alabama before Alaska), district, surname —
+ *   the order the HTML is written in
  * - cast: Yea, Nay, Present, Not voting; then party (D, R, I); then surname
  * - party: party (D, R, I); then cast; then surname
  */
@@ -70,7 +74,7 @@ export function castCounts(members: PanelEntry[]): Array<{ cast: string; n: numb
   return CAST_ORDER.map((cast) => ({ cast, n: members.filter((m) => m.cast === cast).length })).filter((c) => c.n > 0);
 }
 
-/** Members by state, A–Z by code, each by district then surname. */
+/** Members by state, A–Z by the state's name, each by district then surname. */
 export function stateGroups(entries: PanelEntry[]): StateGroup[] {
   const map = new Map<string, PanelEntry[]>();
   for (const e of [...entries].sort(compareForView('state'))) map.set(e.s, [...(map.get(e.s) ?? []), e]);
