@@ -18,7 +18,7 @@ import type { PanelEntry } from '../../utils/votesListView.js';
 const VIEW_KEY = 'vfu:vote-event-view';
 const MINE_KEY = 'vfu:my-members';
 
-type Args = { entries: PanelEntry[]; view?: VoteEventView };
+type Args = { entries: PanelEntry[]; view?: VoteEventView; state?: string; onlyMine?: boolean };
 
 /** A fixture vote with its bill's finder row, as the list would join it. */
 const withBill = <T extends { row: { b: string } }>(vote: T) => ({ ...vote, bill: fixtureBills.find((b) => b.i === vote.row.b) });
@@ -120,31 +120,74 @@ export const SwitchingViews = meta.story({
   },
 });
 
-/** One state: the select hides every other delegation, in any view. */
-export const OneState = meta.story({
-  args: { view: 'party' },
-  play: async ({ canvasElement, userEvent }) => {
+const shownMembers = (root: HTMLElement) =>
+  [...root.querySelectorAll<HTMLElement>('li[itemscope]')].filter((m) => m.checkVisibility());
+
+/** The page chose California: only its delegation shows, by vote, and "By state" is not offered. */
+export const PageChoseAState = meta.story({
+  args: { state: 'CA' },
+  play: async ({ canvasElement }) => {
     const canvas = within(canvasElement);
-    await ready(canvasElement);
-    await userEvent.selectOptions(canvas.getByRole('combobox', { name: 'State' }), 'CA');
-    const shown = [...canvasElement.querySelectorAll<HTMLElement>('li[itemscope]')].filter((m) => m.checkVisibility());
+    await expectOrder(canvasElement, 'cast');
+    await expect(canvas.getByRole('radio', { name: 'By vote' })).toBeChecked();
+    await expect(canvas.queryByRole('radio', { name: 'By state' })).toBeNull();
+    const shown = shownMembers(canvasElement);
     await expect(shown.length).toBeGreaterThan(0);
     for (const m of shown) await expect(m.dataset.s).toBe('CA');
   },
 });
 
-/** The reader saved New York and pinned two members: marked, and "Only my members" narrows to them. */
-export const MyMembers = meta.story({
+/**
+ * The page changes its state control while the vote is open, the way the
+ * list will: "By state" gives way to "By vote", and comes back when the state
+ * is cleared. A view the reader picks themselves stays.
+ */
+export const PageChangesState = meta.story({
+  play: async ({ canvasElement, userEvent }) => {
+    const canvas = within(canvasElement);
+    const el = canvasElement.querySelector('vfu-vote-event') as HTMLElement & { view: VoteEventView };
+    await expectOrder(canvasElement, 'state');
+
+    el.setAttribute('state', 'NY');
+    await expectOrder(canvasElement, 'cast');
+    await expect(canvas.queryByRole('radio', { name: 'By state' })).toBeNull();
+    for (const m of shownMembers(canvasElement)) await expect(m.dataset.s).toBe('NY');
+
+    el.removeAttribute('state');
+    await expectOrder(canvasElement, 'state');
+    await expect(shownMembers(canvasElement)).toHaveLength(houseVote.entries.length);
+
+    // Chosen by the reader, By party outlasts the page's state.
+    await userEvent.click(canvas.getByRole('radio', { name: 'By party' }));
+    el.setAttribute('state', 'TX');
+    await expectOrder(canvasElement, 'party');
+    el.removeAttribute('state');
+    await expectOrder(canvasElement, 'party');
+  },
+});
+
+/** The reader saved New York and pinned two members, and the page chose "only my members". */
+export const PageChoseMyMembers = meta.story({
+  args: { onlyMine: true },
   beforeEach: () => {
     try { localStorage.setItem(MINE_KEY, JSON.stringify(savedMine)); } catch { /* blocked */ }
   },
-  play: async ({ canvasElement, userEvent }) => {
-    const canvas = within(canvasElement);
+  play: async ({ canvasElement }) => {
     await ready(canvasElement);
-    await userEvent.click(canvas.getByRole('checkbox', { name: 'Only my members' }));
-    const shown = [...canvasElement.querySelectorAll<HTMLElement>('li[itemscope]')].filter((m) => m.checkVisibility());
+    const shown = shownMembers(canvasElement);
     await expect(shown.length).toBeGreaterThan(0);
     for (const m of shown) await expect(m).toHaveAttribute('data-mine');
+  },
+});
+
+/** Neither filter is the vote's own: it has no state control and no "my members" control. */
+export const NoFilterControls = meta.story({
+  play: async ({ canvasElement }) => {
+    const canvas = within(canvasElement);
+    await ready(canvasElement);
+    await expect(canvas.queryByRole('combobox')).toBeNull();
+    await expect(canvas.queryByRole('checkbox')).toBeNull();
+    await expect(canvas.getAllByRole('radio').map((r) => (r as HTMLInputElement).value)).toEqual(['state', 'cast', 'party']);
   },
 });
 

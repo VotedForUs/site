@@ -157,12 +157,6 @@ export function renderVoteEvent(model: VoteEventModel): string {
         `<label><input type="radio" name="${id}-view" value="${v}"${v === view ? ' checked' : ''}> ${esc(VOTE_EVENT_VIEW_LABELS[v])}</label>`,
       ).join('') +
     `</fieldset>` +
-    // Both filters need script (see vfu-vote-event.ts), so CSS shows them only once it runs.
-    `<label class="ve-filter">State <select name="${id}-state">` +
-      `<option value="">All states</option>` +
-      groups.map((g) => `<option value="${esc(g.state)}">${esc(g.name)}</option>`).join('') +
-    `</select></label>` +
-    `<label class="ve-filter"><input type="checkbox" name="${id}-mine"> Only my members</label>` +
   `</div>`;
 
   const roll = `<div class="ve-roll">` +
