@@ -1,0 +1,76 @@
+{
+  "id": "119-samdt-5501",
+  "congress": 119,
+  "type": "samdt",
+  "number": 5501,
+  "timeline": [
+    {
+      "actionDate": "2026-06-03",
+      "actor": null,
+      "text": "Senate amendment submitted",
+      "voteIds": []
+    },
+    {
+      "actionDate": "2026-06-04",
+      "actor": null,
+      "text": "Roll call votes on amendments in Senate: Motion to waive all budgetary discipline with respect to amendment SA 5501, not having achieved 60 votes in the affirmative, rejected in Senate by Yea-Nay Vote. 51 - 47. Record Vote Number: 145.",
+      "voteIds": [
+        "119-s-2-145"
+      ]
+    },
+    {
+      "actionDate": "2026-06-04",
+      "actor": null,
+      "text": "Senate amendment proposed (on the floor): Amendment SA 5501 proposed by Senator Hickenlooper.",
+      "voteIds": []
+    },
+    {
+      "actionDate": "2026-06-04",
+      "actor": "Senate",
+      "text": "Amendment SA 5501 proposed by Senator Hickenlooper. To prohibit the distribution of Federal funds to individuals convicted of certain crimes.",
+      "voteIds": []
+    },
+    {
+      "actionDate": "2026-06-04",
+      "actor": "Senate",
+      "text": "Point of order that the amendment violates section 313(b)(1)(c) of the CBA raised in Senate with respect to amendment SA 5501.",
+      "voteIds": []
+    },
+    {
+      "actionDate": "2026-06-04",
+      "actor": "Senate",
+      "text": "Motion to waive all budgetary discipline with respect to amendment SA 5501, not having achieved 60 votes in the affirmative, rejected in Senate by Yea-Nay Vote. 51 - 47. Record Vote Number: 145.",
+      "voteIds": [
+        "119-s-2-145"
+      ]
+    },
+    {
+      "actionDate": "2026-06-04",
+      "actor": "Senate",
+      "text": "Amendment SA 5501 ruled out of order by the chair.",
+      "voteIds": []
+    }
+  ],
+  "voteIds": [
+    "119-s-2-145"
+  ],
+  "updateDate": "2026-09-04T20:27:52Z",
+  "sources": [
+    {
+      "url": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/s/BILLSTATUS-119s2.xml",
+      "retrieved": "2026-12-14T02:24:35.422Z",
+      "sha256": "320224873910017695464be7c47fdc7313467e35b9ccc41d587cdf7222a72750"
+    }
+  ],
+  "chamber": "senate",
+  "purpose": "To prohibit the distribution of Federal funds to individuals convicted of certain crimes.",
+  "sponsor": "H000273",
+  "amends": {
+    "type": "bill",
+    "id": "119-s-2"
+  },
+  "latestAction": {
+    "actionDate": "2026-06-04",
+    "text": "Amendment SA 5501 ruled out of order by the chair."
+  }
+}

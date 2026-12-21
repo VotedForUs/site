@@ -1,129 +1,53 @@
 {
-  "addressInformation": {
-    "city": "Washington",
-    "district": "DC",
-    "officeAddress": "1105 Longworth House Office Building",
-    "phoneNumber": "(202) 225-4001",
-    "zipCode": 20515
-  },
-  "bioguideId": "E000296",
-  "birthYear": "1954",
-  "cosponsoredLegislation": {
-    "count": 3031,
-    "url": "https://api.congress.gov/v3/member/E000296/cosponsored-legislation"
-  },
-  "currentMember": true,
-  "depiction": {
-    "attribution": "Congressional Pictorial Directory",
-    "imageUrl": "/images/legislators/E000296.jpg"
-  },
-  "directOrderName": "Dwight Evans",
-  "district": 3,
-  "firstName": "Dwight",
-  "honorificName": "Mr.",
-  "invertedOrderName": "Evans, Dwight",
+  "bioguide": "E000296",
+  "displayName": "Dwight Evans",
   "lastName": "Evans",
-  "officialWebsiteUrl": "https://evans.house.gov/",
+  "sortName": "evans dwight",
+  "knownAs": [],
+  "chamber": "house",
+  "state": "PA",
+  "party": "D",
   "partyHistory": [
     {
-      "partyAbbreviation": "D",
-      "partyName": "Democratic",
-      "startYear": 2016
+      "party": "D",
+      "start": "2016-11-14"
     }
   ],
-  "previousNames": [
-    {
-      "directOrderName": "Dwight Evans",
-      "endDate": "2024-06-03T03:59:59Z",
-      "firstName": "Dwight",
-      "honorificName": "Mr.",
-      "invertedOrderName": "Evans, Dwight",
-      "lastName": "Evans",
-      "startDate": "2016-11-14T00:00:00Z"
-    },
-    {
-      "directOrderName": "Dwight Evans",
-      "firstName": "Dwight",
-      "honorificName": "Mr.",
-      "invertedOrderName": "Evans, Dwight",
-      "lastName": "Evans",
-      "startDate": "2024-06-03T04:00:00Z"
-    }
-  ],
-  "sponsoredLegislation": {
-    "count": 61,
-    "url": "https://api.congress.gov/v3/member/E000296/sponsored-legislation"
+  "current": true,
+  "portrait": {
+    "file": "portraits/E000296.jpg",
+    "sourceUrl": "https://www.congress.gov/img/member/115_rp_pa_2_evans_dwight_200.jpg",
+    "attribution": "Congressional Pictorial Directory"
   },
-  "state": "Pennsylvania",
-  "terms": [
+  "sources": [
     {
-      "chamber": "House of Representatives",
-      "congress": 114,
-      "district": 2,
-      "endYear": 2017,
-      "memberType": "Representative",
-      "startYear": 2016,
-      "stateCode": "PA",
-      "stateName": "Pennsylvania"
+      "url": "https://raw.githubusercontent.com/unitedstates/congress-legislators/main/legislators-historical.yaml",
+      "retrieved": "2026-12-14T02:22:17.006Z",
+      "sha256": "1f0363d15fe61482002cc34bfeec629d5bfda6e1cf51ed911b0dfeeb2e6e7170"
     },
     {
-      "chamber": "House of Representatives",
-      "congress": 115,
-      "district": 2,
-      "endYear": 2019,
-      "memberType": "Representative",
-      "startYear": 2017,
-      "stateCode": "PA",
-      "stateName": "Pennsylvania"
+      "url": "https://raw.githubusercontent.com/unitedstates/congress-legislators/main/legislators-current.yaml",
+      "retrieved": "2026-12-14T02:22:16.533Z",
+      "sha256": "1758d2f9070b812a31430b92f5bf7f1f4ee67781a9200a65332af40cfebfc06e"
     },
     {
-      "chamber": "House of Representatives",
-      "congress": 116,
-      "district": 3,
-      "endYear": 2021,
-      "memberType": "Representative",
-      "startYear": 2019,
-      "stateCode": "PA",
-      "stateName": "Pennsylvania"
+      "url": "https://raw.githubusercontent.com/unitedstates/congress-legislators/main/legislators-social-media.yaml",
+      "retrieved": "2026-12-14T02:22:16.496Z",
+      "sha256": "b469a0f3641099f473f08c2c505aa2dc7307fa16064924893c56cc10c4829bb6"
     },
     {
-      "chamber": "House of Representatives",
-      "congress": 117,
-      "district": 3,
-      "endYear": 2023,
-      "memberType": "Representative",
-      "startYear": 2021,
-      "stateCode": "PA",
-      "stateName": "Pennsylvania"
-    },
-    {
-      "chamber": "House of Representatives",
-      "congress": 118,
-      "district": 3,
-      "endYear": 2025,
-      "memberType": "Representative",
-      "startYear": 2023,
-      "stateCode": "PA",
-      "stateName": "Pennsylvania"
-    },
-    {
-      "chamber": "House of Representatives",
-      "congress": 119,
-      "district": 3,
-      "memberType": "Representative",
-      "startYear": 2025,
-      "stateCode": "PA",
-      "stateName": "Pennsylvania"
+      "url": "https://api.congress.gov/v3/member/E000296?format=json",
+      "retrieved": "2026-12-13T15:30:44.339Z",
+      "sha256": "d5d6edc636b06c1aac4ceb19f6e74ff84dd72dc26eb3529b66643a1b930f5b32"
     }
   ],
-  "updateDate": "2025-09-24T07:40:16Z",
-  "id": {
-    "bioguide": "E000296",
+  "firstName": "Dwight",
+  "district": 3,
+  "officialWebsiteUrl": "https://evans.house.gov/",
+  "ids": {
     "govtrack": 412677,
     "opensecrets": "N00038450",
-    "fec": [
-      "H6PA02171"
-    ],
+    "fec": "H6PA02171",
     "cspan": 56729,
     "wikipedia": "Dwight Evans (politician)",
     "ballotpedia": "Dwight Evans",
@@ -132,34 +56,11 @@
     "votesmart": 9128,
     "maplight": 2167,
     "icpsr": 21566,
-    "pictorial": 13223,
+    "pictorial": 13223
+  },
+  "social": {
     "twitter": "RepDwightEvans",
-    "twitter_id": 90639372,
     "facebook": "RepDwightEvans",
-    "instagram": "repdwightevans",
-    "mastodon": "@repdwightevans@mastodon.world",
-    "bluesky": "repdwightevans.bsky.social"
-  },
-  "name": {
-    "first": "Dwight",
-    "last": "Evans",
-    "official_full": "Dwight Evans"
-  },
-  "bio": {
-    "birthday": "1954-05-16",
-    "gender": "M"
-  },
-  "latest_term": {
-    "type": "rep",
-    "start": "2025-01-03",
-    "end": "2027-01-03",
-    "state": "PA",
-    "district": 3,
-    "party": "Democrat",
-    "url": "https://evans.house.gov",
-    "rss_url": "https://evans.house.gov/rss.xml",
-    "address": "1105 Longworth House Office Building Washington DC 20515-3803",
-    "office": "1105 Longworth House Office Building",
-    "phone": "202-225-4001"
+    "instagram": "repdwightevans"
   }
 }

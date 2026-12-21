@@ -1,94 +1,51 @@
 {
-  "addressInformation": {
-    "city": "Washington",
-    "district": "DC",
-    "officeAddress": "455 Russell Senate Office Building  Washington, DC 20510",
-    "phoneNumber": "(202) 224-4124",
-    "zipCode": 20510
-  },
-  "bioguideId": "T000278",
-  "birthYear": "1954",
-  "cosponsoredLegislation": {
-    "count": 635,
-    "url": "https://api.congress.gov/v3/member/T000278/cosponsored-legislation"
-  },
-  "currentMember": true,
-  "depiction": {
-    "attribution": "<a href=\"http://www.senate.gov/artandhistory/history/common/generic/Photo_Collection_of_the_Senate_Historical_Office.htm\">Courtesy U.S. Senate Historical Office</a>",
-    "imageUrl": "/images/legislators/T000278.jpg"
-  },
-  "directOrderName": "Tommy Tuberville",
-  "firstName": "Tommy",
-  "honorificName": "Mr.",
-  "invertedOrderName": "Tuberville, Tommy",
+  "bioguide": "T000278",
+  "displayName": "Tommy Tuberville",
   "lastName": "Tuberville",
-  "officialWebsiteUrl": "https://www.tuberville.senate.gov",
+  "sortName": "tuberville tommy hawley",
+  "knownAs": [],
+  "chamber": "senate",
+  "state": "AL",
+  "party": "R",
   "partyHistory": [
     {
-      "partyAbbreviation": "R",
-      "partyName": "Republican",
-      "startYear": 2021
+      "party": "R",
+      "start": "2021-01-03"
     }
   ],
-  "previousNames": [
-    {
-      "directOrderName": "Tommy Tuberville",
-      "firstName": "Tommy",
-      "honorificName": "Mr.",
-      "invertedOrderName": "Tuberville, Tommy",
-      "lastName": "Tuberville",
-      "startDate": "2023-04-25T06:35:00Z"
-    },
-    {
-      "directOrderName": "Tommy Tuberville",
-      "endDate": "2023-04-25T06:34:59Z",
-      "firstName": "Tommy",
-      "honorificName": "Mr.",
-      "invertedOrderName": "Tuberville, Tommy",
-      "lastName": "Tuberville",
-      "startDate": "2021-01-03T17:00:00Z"
-    }
-  ],
-  "sponsoredLegislation": {
-    "count": 305,
-    "url": "https://api.congress.gov/v3/member/T000278/sponsored-legislation"
+  "current": true,
+  "portrait": {
+    "file": "portraits/T000278.jpg",
+    "sourceUrl": "https://www.congress.gov/img/member/t000278_200.jpg",
+    "attribution": "<a href=\"http://www.senate.gov/artandhistory/history/common/generic/Photo_Collection_of_the_Senate_Historical_Office.htm\">Courtesy U.S. Senate Historical Office</a>"
   },
-  "state": "Alabama",
-  "terms": [
+  "sources": [
     {
-      "chamber": "Senate",
-      "congress": 117,
-      "endYear": 2023,
-      "memberType": "Senator",
-      "startYear": 2021,
-      "stateCode": "AL",
-      "stateName": "Alabama"
+      "url": "https://raw.githubusercontent.com/unitedstates/congress-legislators/main/legislators-historical.yaml",
+      "retrieved": "2026-12-14T02:22:17.006Z",
+      "sha256": "1f0363d15fe61482002cc34bfeec629d5bfda6e1cf51ed911b0dfeeb2e6e7170"
     },
     {
-      "chamber": "Senate",
-      "congress": 118,
-      "endYear": 2025,
-      "memberType": "Senator",
-      "startYear": 2023,
-      "stateCode": "AL",
-      "stateName": "Alabama"
+      "url": "https://raw.githubusercontent.com/unitedstates/congress-legislators/main/legislators-current.yaml",
+      "retrieved": "2026-12-14T02:22:16.533Z",
+      "sha256": "1758d2f9070b812a31430b92f5bf7f1f4ee67781a9200a65332af40cfebfc06e"
     },
     {
-      "chamber": "Senate",
-      "congress": 119,
-      "memberType": "Senator",
-      "startYear": 2025,
-      "stateCode": "AL",
-      "stateName": "Alabama"
+      "url": "https://raw.githubusercontent.com/unitedstates/congress-legislators/main/legislators-social-media.yaml",
+      "retrieved": "2026-12-14T02:22:16.496Z",
+      "sha256": "b469a0f3641099f473f08c2c505aa2dc7307fa16064924893c56cc10c4829bb6"
+    },
+    {
+      "url": "https://api.congress.gov/v3/member/T000278?format=json",
+      "retrieved": "2026-12-13T15:35:26.545Z",
+      "sha256": "648b4f11b107ec96cf8b44d5169f7f9bec4833eceb72220503ec9ee3d9c208c8"
     }
   ],
-  "updateDate": "2026-03-08T10:32:53Z",
-  "id": {
-    "bioguide": "T000278",
-    "lis": "S412",
-    "fec": [
-      "S0AL00230"
-    ],
+  "firstName": "Tommy",
+  "lis": "S412",
+  "officialWebsiteUrl": "https://www.tuberville.senate.gov",
+  "ids": {
+    "fec": "S0AL00230",
     "opensecrets": "N00044434",
     "govtrack": 456796,
     "wikidata": "Q7819948",
@@ -96,58 +53,11 @@
     "google_entity_id": "kg:/m/04tmr4",
     "votesmart": 188306,
     "ballotpedia": "Tommy Tuberville",
-    "pictorial": 13365,
+    "pictorial": 13365
+  },
+  "social": {
     "twitter": "SenTuberville",
-    "twitter_id": 1345739193721487400,
     "facebook": "SenatorTuberville",
     "instagram": "sentuberville"
-  },
-  "name": {
-    "first": "Tommy",
-    "middle": "Hawley",
-    "last": "Tuberville",
-    "official_full": "Tommy Tuberville"
-  },
-  "bio": {
-    "gender": "M",
-    "birthday": "1954-09-18"
-  },
-  "latest_term": {
-    "type": "sen",
-    "start": "2021-01-03",
-    "end": "2027-01-03",
-    "state": "AL",
-    "class": 2,
-    "state_rank": "senior",
-    "party": "Republican",
-    "url": "https://www.tuberville.senate.gov",
-    "contact_form": "https://www.tuberville.senate.gov/contact/contact-form/",
-    "address": "455 Russell Senate Office Building Washington DC 20510",
-    "office": "455 Russell Senate Office Building",
-    "phone": "202-224-4124",
-    "fax": "202-225-0562"
-  },
-  "lis_member_id": "S412",
-  "committees": [
-    {
-      "name": "Special Committee on Aging",
-      "code": "SPAG00"
-    },
-    {
-      "name": "Committee on Agriculture, Nutrition, and Forestry",
-      "code": "SSAF00"
-    },
-    {
-      "name": "Committee on Armed Services",
-      "code": "SSAS00"
-    },
-    {
-      "name": "Committee on Veterans' Affairs",
-      "code": "SSVA00"
-    },
-    {
-      "name": "Committee on Health, Education, Labor, and Pensions",
-      "code": "SSHR00"
-    }
-  ]
+  }
 }

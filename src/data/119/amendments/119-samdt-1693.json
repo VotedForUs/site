@@ -1,0 +1,77 @@
+{
+  "id": "119-samdt-1693",
+  "congress": 119,
+  "type": "samdt",
+  "number": 1693,
+  "timeline": [
+    {
+      "actionDate": "2025-04-03",
+      "actor": null,
+      "text": "Senate amendment submitted",
+      "voteIds": []
+    },
+    {
+      "actionDate": "2025-04-05",
+      "actor": null,
+      "text": "Roll call votes on amendments in Senate: Amendment SA 1693 not agreed to in Senate by Yea-Nay Vote. 49 - 50. Record Vote Number: 186.",
+      "voteIds": [
+        "119-s-1-186"
+      ]
+    },
+    {
+      "actionDate": "2025-04-05",
+      "actor": null,
+      "text": "Senate amendment not agreed to: Amendment SA 1693 not agreed to in Senate by Yea-Nay Vote. 49 - 50. Record Vote Number: 186.",
+      "voteIds": [
+        "119-s-1-186"
+      ]
+    },
+    {
+      "actionDate": "2025-04-05",
+      "actor": null,
+      "text": "Senate amendment proposed (on the floor): Amendment SA 1693 proposed by Senator Baldwin to Amendment SA 1717.",
+      "voteIds": []
+    },
+    {
+      "actionDate": "2025-04-05",
+      "actor": "Senate",
+      "text": "Amendment SA 1693 proposed by Senator Baldwin to Amendment SA 1717. (consideration: CR S2356) To establish a deficit-neutral reserve fund relating to preventing a reduction in Medicaid funding that could lead to rural hospital closures, cost increases for individuals with other kinds of insurance, or higher rates of uncompensated care.",
+      "voteIds": []
+    },
+    {
+      "actionDate": "2025-04-05",
+      "actor": "Senate",
+      "text": "Amendment SA 1693 not agreed to in Senate by Yea-Nay Vote. 49 - 50. Record Vote Number: 186.",
+      "voteIds": [
+        "119-s-1-186"
+      ]
+    }
+  ],
+  "voteIds": [
+    "119-s-1-186"
+  ],
+  "updateDate": "2025-04-05T05:35:37Z",
+  "sources": [
+    {
+      "url": "https://api.congress.gov/v3/amendment/119/samdt/1693?format=json",
+      "retrieved": "2026-12-14T03:04:34.482Z",
+      "sha256": "86d71a377c6943c08b3c305a0639da960d55cdeb7c8a4a16724e76b60cc47915"
+    },
+    {
+      "url": "https://api.congress.gov/v3/amendment/119/samdt/1693/actions?format=json&limit=250&offset=0",
+      "retrieved": "2026-12-14T03:04:34.024Z",
+      "sha256": "8a0b11ccb8370a13f67fc5ef6626983c3951968878ea735381dba105f353cb61"
+    }
+  ],
+  "chamber": "senate",
+  "purpose": "To establish a deficit-neutral reserve fund relating to preventing a reduction in Medicaid funding that could lead to rural hospital closures, cost increases for individuals with other kinds of insurance, or higher rates of uncompensated care.",
+  "sponsor": "B001230",
+  "amends": {
+    "type": "amendment",
+    "id": "119-samdt-1717"
+  },
+  "latestAction": {
+    "actionDate": "2025-04-05",
+    "text": "Amendment SA 1693 not agreed to in Senate by Yea-Nay Vote. 49 - 50. Record Vote Number: 186."
+  }
+}

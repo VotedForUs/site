@@ -1,0 +1,136 @@
+{
+  "id": "119-hres-198",
+  "congress": 119,
+  "type": "hres",
+  "number": 198,
+  "title": "Providing for the expenses of certain committees of the House of Representatives in the One Hundred Nineteenth Congress.",
+  "titles": [
+    {
+      "title": "Providing for the expenses of certain committees of the House of Representatives in the One Hundred Nineteenth Congress.",
+      "titleType": "Display Title"
+    },
+    {
+      "title": "Providing for the expenses of certain committees of the House of Representatives in the One Hundred Nineteenth Congress.",
+      "titleType": "Official Title from EH (Engrossed in House) bill text",
+      "chamberName": "House",
+      "billTextVersionCode": "EH"
+    },
+    {
+      "title": "Providing for the expenses of certain committees of the House of Representatives in the One Hundred Nineteenth Congress.",
+      "titleType": "Official Title as Introduced",
+      "billTextVersionCode": "IH"
+    }
+  ],
+  "crsSummaries": [],
+  "relatedBills": [],
+  "laws": [],
+  "status": "inProgress",
+  "timeline": [
+    {
+      "actionDate": "2025-03-06",
+      "actor": null,
+      "text": "Submitted in House",
+      "voteIds": []
+    },
+    {
+      "actionDate": "2025-03-06",
+      "actor": "House",
+      "text": "Referred to the House Committee on House Administration.",
+      "voteIds": []
+    },
+    {
+      "actionDate": "2025-03-11",
+      "actor": "House",
+      "text": "Committee Consideration and Mark-up Session Held",
+      "voteIds": []
+    },
+    {
+      "actionDate": "2025-03-11",
+      "actor": "House",
+      "text": "Ordered to be Reported (Amended) by Voice Vote.",
+      "voteIds": []
+    },
+    {
+      "actionDate": "2025-03-18",
+      "actor": "House",
+      "text": "Reported (Amended) by the Committee on House Administration. H. Rept. 119-17.",
+      "voteIds": []
+    },
+    {
+      "actionDate": "2025-03-18",
+      "actor": "House",
+      "text": "Placed on the House Calendar, Calendar No. 9.",
+      "voteIds": []
+    },
+    {
+      "actionDate": "2025-03-24",
+      "actor": "House",
+      "text": "Mr. Steil asked unanimous consent to take from the Speaker's table and consider.",
+      "voteIds": [],
+      "actionTime": "19:12:36"
+    },
+    {
+      "actionDate": "2025-03-24",
+      "actor": "House",
+      "text": "Considered by unanimous consent. (consideration: CR H1215-1216)",
+      "voteIds": [],
+      "actionTime": "19:13:11"
+    },
+    {
+      "actionDate": "2025-03-24",
+      "actor": "House",
+      "text": "On agreeing to the resolution, as amended Agreed to without objection. (text of amendment in the nature of a substitute: CR H1215-1216)",
+      "voteIds": [
+        "119-h-20250324-hres198-uc"
+      ],
+      "actionTime": "19:13:43"
+    },
+    {
+      "actionDate": "2025-03-24",
+      "actor": "House",
+      "text": "Motion to reconsider laid on the table Agreed to without objection.",
+      "voteIds": [],
+      "actionTime": "19:13:47"
+    }
+  ],
+  "finalVotes": {},
+  "voteIds": [
+    "119-h-20250324-hres198-uc"
+  ],
+  "sources": [
+    {
+      "url": "https://api.congress.gov/v3/bill/119/hres/198?format=json",
+      "retrieved": "2026-12-14T02:50:29.291Z",
+      "sha256": "eed082a7a48d3d3fb3f7df6409d237b7c828f8b8ab0ca7c05bb7d7fcebbe7abd"
+    },
+    {
+      "url": "https://api.congress.gov/v3/bill/119/hres/198/actions?format=json&limit=250&offset=0",
+      "retrieved": "2026-12-14T02:50:28.487Z",
+      "sha256": "0acda21dba9bb971fed5fd082cd5b0b7930a86299507fb36238c81dd2cdfa3c0"
+    },
+    {
+      "url": "https://api.congress.gov/v3/bill/119/hres/198/titles?format=json&limit=250",
+      "retrieved": "2026-12-14T02:50:29.874Z",
+      "sha256": "3d302139a8f4b60d6464949c95e6146c18bf6bb17d3eae45783c1398fdf47726"
+    },
+    {
+      "url": "https://api.congress.gov/v3/bill/119/hres/198/summaries?format=json&limit=250&offset=0",
+      "retrieved": "2026-12-14T02:50:30.533Z",
+      "sha256": "10e894ae80d07adffddb11d7ec9771fa486839dd743e0bd3c7283e50ad1e67ab"
+    },
+    {
+      "url": "https://api.congress.gov/v3/bill/119/hres/198/relatedbills?format=json&limit=250&offset=0",
+      "retrieved": "2026-12-14T02:50:31.176Z",
+      "sha256": "25778ab783a0d6c542038dc3fac491ca16caa86a4faa37cc4e7551b925f41418"
+    }
+  ],
+  "introducedDate": "2025-03-06",
+  "originChamber": "house",
+  "sponsor": "S001213",
+  "policyArea": "Congress",
+  "latestAction": {
+    "actionDate": "2025-03-24",
+    "text": "Motion to reconsider laid on the table Agreed to without objection."
+  },
+  "updateDate": "2026-07-11T21:24:27Z"
+}

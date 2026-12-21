@@ -1,0 +1,77 @@
+{
+  "id": "119-hamdt-12",
+  "congress": 119,
+  "type": "hamdt",
+  "number": 12,
+  "timeline": [
+    {
+      "actionDate": "2025-03-25",
+      "actor": null,
+      "text": "House Amendment Offered",
+      "voteIds": [],
+      "actionTime": "15:26:25"
+    },
+    {
+      "actionDate": "2025-03-25",
+      "actor": null,
+      "text": "Amendment (A003) offered by Mr. Scott (VA). (consideration: CR H1254-1257; text of amendment in the nature of a substitute: CR H1254-1256)",
+      "voteIds": [],
+      "actionTime": "15:26:25"
+    },
+    {
+      "actionDate": "2025-03-27",
+      "actor": null,
+      "text": "Roll call votes on amendments in House",
+      "voteIds": [
+        "119-h-1-79"
+      ],
+      "actionTime": "10:32:53"
+    },
+    {
+      "actionDate": "2025-03-27",
+      "actor": null,
+      "text": "House amendment not agreed to: On agreeing to the Scott (VA) amendment (A003) Failed by recorded vote: 199 - 214 (Roll no. 79).",
+      "voteIds": [
+        "119-h-1-79"
+      ],
+      "actionTime": "10:32:53"
+    },
+    {
+      "actionDate": "2025-03-27",
+      "actor": null,
+      "text": "On agreeing to the Scott (VA) amendment (A003) Failed by recorded vote: 199 - 214 (Roll no. 79).",
+      "voteIds": [
+        "119-h-1-79"
+      ],
+      "actionTime": "10:32:53"
+    }
+  ],
+  "voteIds": [
+    "119-h-1-79"
+  ],
+  "updateDate": "2025-07-15T08:09:13Z",
+  "sources": [
+    {
+      "url": "https://api.congress.gov/v3/amendment/119/hamdt/12?format=json",
+      "retrieved": "2026-12-14T02:24:53.251Z",
+      "sha256": "eb47b361b913a8d5fb16cef8773d866d7243bb01772054359c01cf7e66c3e19c"
+    },
+    {
+      "url": "https://api.congress.gov/v3/amendment/119/hamdt/12/actions?format=json&limit=250&offset=0",
+      "retrieved": "2026-12-14T02:24:52.423Z",
+      "sha256": "821aaa331d692daacc6a25064ef721f5cffe1596325c17e985218357397e23bf"
+    }
+  ],
+  "chamber": "house",
+  "purpose": "Amendment sought to amend section 117 to streamline foreign gift and contract reporting, align reporting with other federal research security compliance requirements, establish sanctions for noncompliance and require the Secretary of Education to conduct negotiated rulemaking to receive stakeholder feedback.",
+  "description": "An amendment numbered 3 printed in House Report 119-38 to amend Section 117 to streamline foreign gift and contract reporting, aligns reporting with other federal research security compliance requirements, establishes sanctions for noncompliance and requires the Secretary of Education to conduct negotiated rulemaking to receive stakeholder feedback.",
+  "sponsor": "S000185",
+  "amends": {
+    "type": "bill",
+    "id": "119-hr-1048"
+  },
+  "latestAction": {
+    "actionDate": "2025-03-27",
+    "text": "On agreeing to the Scott (VA) amendment (A003) Failed by recorded vote: 199 - 214 (Roll no. 79)."
+  }
+}

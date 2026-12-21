@@ -1,140 +1,51 @@
 {
-  "addressInformation": {
-    "city": "Washington",
-    "district": "DC",
-    "officeAddress": "1502 Longworth House Office Building",
-    "phoneNumber": "(202) 225-6111",
-    "zipCode": 20515
-  },
-  "bioguideId": "B001296",
-  "birthYear": "1977",
-  "cosponsoredLegislation": {
-    "count": 2244,
-    "url": "https://api.congress.gov/v3/member/B001296/cosponsored-legislation"
-  },
-  "currentMember": true,
-  "depiction": {
-    "attribution": "Image courtesy of the Member",
-    "imageUrl": "/images/legislators/B001296.jpg"
-  },
-  "directOrderName": "Brendan F. Boyle",
-  "district": 2,
-  "firstName": "Brendan",
-  "honorificName": "Mr.",
-  "invertedOrderName": "Boyle, Brendan F.",
+  "bioguide": "B001296",
+  "displayName": "Brendan F. Boyle",
   "lastName": "Boyle",
-  "middleName": "F.",
-  "officialWebsiteUrl": "https://boyle.house.gov/",
+  "sortName": "boyle brendan f",
+  "knownAs": [],
+  "chamber": "house",
+  "state": "PA",
+  "party": "D",
   "partyHistory": [
     {
-      "partyAbbreviation": "D",
-      "partyName": "Democratic",
-      "startYear": 2015
+      "party": "D",
+      "start": "2015-01-06"
     }
   ],
-  "previousNames": [
-    {
-      "directOrderName": "Brendan F. Boyle",
-      "endDate": "2023-06-01T03:59:59Z",
-      "firstName": "Brendan",
-      "honorificName": "Mr.",
-      "invertedOrderName": "Boyle, Brendan F.",
-      "lastName": "Boyle",
-      "middleName": "F.",
-      "startDate": "2015-01-06T05:00:00Z"
-    },
-    {
-      "directOrderName": "Brendan F. Boyle",
-      "endDate": "2024-06-03T03:59:59Z",
-      "firstName": "Brendan",
-      "honorificName": "Mr.",
-      "invertedOrderName": "Boyle, Brendan F.",
-      "lastName": "Boyle",
-      "middleName": "F.",
-      "startDate": "2023-06-01T04:00:00Z"
-    },
-    {
-      "directOrderName": "Brendan F. Boyle",
-      "firstName": "Brendan",
-      "honorificName": "Mr.",
-      "invertedOrderName": "Boyle, Brendan F.",
-      "lastName": "Boyle",
-      "middleName": "F.",
-      "startDate": "2024-06-03T04:00:00Z"
-    }
-  ],
-  "sponsoredLegislation": {
-    "count": 128,
-    "url": "https://api.congress.gov/v3/member/B001296/sponsored-legislation"
+  "current": true,
+  "portrait": {
+    "file": "portraits/B001296.jpg",
+    "sourceUrl": "https://www.congress.gov/img/member/69b30d648b7b84825b02d362_200.jpg",
+    "attribution": "Image courtesy of the Member"
   },
-  "state": "Pennsylvania",
-  "terms": [
+  "sources": [
     {
-      "chamber": "House of Representatives",
-      "congress": 114,
-      "district": 13,
-      "endYear": 2017,
-      "memberType": "Representative",
-      "startYear": 2015,
-      "stateCode": "PA",
-      "stateName": "Pennsylvania"
+      "url": "https://raw.githubusercontent.com/unitedstates/congress-legislators/main/legislators-historical.yaml",
+      "retrieved": "2026-12-14T02:22:17.006Z",
+      "sha256": "1f0363d15fe61482002cc34bfeec629d5bfda6e1cf51ed911b0dfeeb2e6e7170"
     },
     {
-      "chamber": "House of Representatives",
-      "congress": 115,
-      "district": 13,
-      "endYear": 2019,
-      "memberType": "Representative",
-      "startYear": 2017,
-      "stateCode": "PA",
-      "stateName": "Pennsylvania"
+      "url": "https://raw.githubusercontent.com/unitedstates/congress-legislators/main/legislators-current.yaml",
+      "retrieved": "2026-12-14T02:22:16.533Z",
+      "sha256": "1758d2f9070b812a31430b92f5bf7f1f4ee67781a9200a65332af40cfebfc06e"
     },
     {
-      "chamber": "House of Representatives",
-      "congress": 116,
-      "district": 2,
-      "endYear": 2021,
-      "memberType": "Representative",
-      "startYear": 2019,
-      "stateCode": "PA",
-      "stateName": "Pennsylvania"
+      "url": "https://raw.githubusercontent.com/unitedstates/congress-legislators/main/legislators-social-media.yaml",
+      "retrieved": "2026-12-14T02:22:16.496Z",
+      "sha256": "b469a0f3641099f473f08c2c505aa2dc7307fa16064924893c56cc10c4829bb6"
     },
     {
-      "chamber": "House of Representatives",
-      "congress": 117,
-      "district": 2,
-      "endYear": 2023,
-      "memberType": "Representative",
-      "startYear": 2021,
-      "stateCode": "PA",
-      "stateName": "Pennsylvania"
-    },
-    {
-      "chamber": "House of Representatives",
-      "congress": 118,
-      "district": 2,
-      "endYear": 2025,
-      "memberType": "Representative",
-      "startYear": 2023,
-      "stateCode": "PA",
-      "stateName": "Pennsylvania"
-    },
-    {
-      "chamber": "House of Representatives",
-      "congress": 119,
-      "district": 2,
-      "memberType": "Representative",
-      "startYear": 2025,
-      "stateCode": "PA",
-      "stateName": "Pennsylvania"
+      "url": "https://api.congress.gov/v3/member/B001296?format=json",
+      "retrieved": "2026-12-13T15:29:20.380Z",
+      "sha256": "5fdddd81c4ccabd26e452a7789baec68dd3ccafcbad2e496fb0ef28a01b46ed5"
     }
   ],
-  "updateDate": "2026-03-13T13:26:36Z",
-  "id": {
-    "bioguide": "B001296",
-    "fec": [
-      "H4PA13199"
-    ],
+  "firstName": "Brendan",
+  "district": 2,
+  "officialWebsiteUrl": "https://boyle.house.gov/",
+  "ids": {
+    "fec": "H4PA13199",
     "govtrack": 412652,
     "opensecrets": "N00035307",
     "thomas": "02267",
@@ -146,36 +57,11 @@
     "cspan": 76428,
     "icpsr": 21548,
     "ballotpedia": "Brendan Boyle",
-    "pictorial": 13222,
+    "pictorial": 13222
+  },
+  "social": {
     "twitter": "CongBoyle",
     "facebook": "CongressmanBoyle",
-    "twitter_id": 4304448314,
-    "youtube_id": "UCMP_Anj7lz4eZuSh8GwFqQQ",
-    "youtube": "congressmanboyle",
-    "mastodon": "@CongBoyle@mastodon.world",
-    "bluesky": "congressmanboyle.bsky.social",
-    "threads": "congressmanboyle"
-  },
-  "name": {
-    "first": "Brendan",
-    "middle": "F.",
-    "last": "Boyle",
-    "official_full": "Brendan F. Boyle"
-  },
-  "bio": {
-    "gender": "M",
-    "birthday": "1977-02-06"
-  },
-  "latest_term": {
-    "type": "rep",
-    "start": "2025-01-03",
-    "end": "2027-01-03",
-    "state": "PA",
-    "district": 2,
-    "party": "Democrat",
-    "url": "https://boyle.house.gov",
-    "address": "1502 Longworth House Office Building Washington DC 20515-3802",
-    "office": "1502 Longworth House Office Building",
-    "phone": "202-225-6111"
+    "youtube": "congressmanboyle"
   }
 }

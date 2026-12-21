@@ -1,0 +1,72 @@
+{
+  "id": "119-hamdt-97",
+  "congress": 119,
+  "type": "hamdt",
+  "number": 97,
+  "timeline": [
+    {
+      "actionDate": "2025-09-10",
+      "actor": null,
+      "text": "House Amendment Offered",
+      "voteIds": [],
+      "actionTime": "14:46:23"
+    },
+    {
+      "actionDate": "2025-09-10",
+      "actor": null,
+      "text": "Amendment (A021) offered by Mr. Biggs (AZ). (consideration: CR H4194-4196, H4225; text: CR H4194-4195)",
+      "voteIds": [],
+      "actionTime": "14:46:23"
+    },
+    {
+      "actionDate": "2025-09-10",
+      "actor": null,
+      "text": "Roll call votes on amendments in House",
+      "voteIds": [
+        "119-h-1-259"
+      ],
+      "actionTime": "17:37:33"
+    },
+    {
+      "actionDate": "2025-09-10",
+      "actor": null,
+      "text": "House amendment not agreed to: On agreeing to the Biggs (AZ) amendment (A021) Failed by recorded vote: 200 - 228 (Roll no. 259).",
+      "voteIds": [
+        "119-h-1-259"
+      ],
+      "actionTime": "17:37:33"
+    },
+    {
+      "actionDate": "2025-09-10",
+      "actor": null,
+      "text": "On agreeing to the Biggs (AZ) amendment (A021) Failed by recorded vote: 200 - 228 (Roll no. 259).",
+      "voteIds": [
+        "119-h-1-259"
+      ],
+      "actionTime": "17:37:33"
+    }
+  ],
+  "voteIds": [
+    "119-h-1-259"
+  ],
+  "updateDate": "2025-09-18T08:09:13Z",
+  "sources": [
+    {
+      "url": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/hr/BILLSTATUS-119hr3838.xml",
+      "retrieved": "2026-12-14T02:24:09.184Z",
+      "sha256": "a6197f13cd8b3c4d983de4af90da7724e5c722f27ac518629f087d38a3a17b99"
+    }
+  ],
+  "chamber": "house",
+  "purpose": "Amendment sought to prohibit the designation of military and certain National Guard lands as critical habitats under the Endangered Species Act when deemed necessary by the Department of Defense, and to exempt military personnel from Endangered Species Act prohibitions during national defense-related operations, including incidental harm to protected species.",
+  "description": "An amendment numbered 29 printed in Part A of House Report 119-255 to prohibit the designation of military and certain National Guard lands as critical habitats under the Endangered Species Act when deemed necessary by the Department of Defense. Exempts military personnel from Endangered Species Act prohibitions during national defense-related operations, including incidental harm to protected species.",
+  "sponsor": "B001302",
+  "amends": {
+    "type": "bill",
+    "id": "119-hr-3838"
+  },
+  "latestAction": {
+    "actionDate": "2025-09-10",
+    "text": "On agreeing to the Biggs (AZ) amendment (A021) Failed by recorded vote: 200 - 228 (Roll no. 259)."
+  }
+}

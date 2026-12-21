@@ -1,0 +1,77 @@
+{
+  "id": "119-samdt-2847",
+  "congress": 119,
+  "type": "samdt",
+  "number": 2847,
+  "timeline": [
+    {
+      "actionDate": "2025-07-01",
+      "actor": null,
+      "text": "Roll call votes on amendments in Senate: Amendment SA 2847 not agreed to in Senate by Yea-Nay Vote. 50 - 50. Record Vote Number: 367.",
+      "voteIds": [
+        "119-s-1-367"
+      ]
+    },
+    {
+      "actionDate": "2025-07-01",
+      "actor": null,
+      "text": "Senate amendment not agreed to: Amendment SA 2847 not agreed to in Senate by Yea-Nay Vote. 50 - 50. Record Vote Number: 367.",
+      "voteIds": [
+        "119-s-1-367"
+      ]
+    },
+    {
+      "actionDate": "2025-07-01",
+      "actor": null,
+      "text": "Senate amendment submitted",
+      "voteIds": []
+    },
+    {
+      "actionDate": "2025-07-01",
+      "actor": null,
+      "text": "Senate amendment proposed (on the floor): Amendment SA 2847 proposed by Senator Warner to Amendment SA 2360.",
+      "voteIds": []
+    },
+    {
+      "actionDate": "2025-07-01",
+      "actor": "Senate",
+      "text": "Amendment SA 2847 proposed by Senator Warner to Amendment SA 2360. (consideration: CR S4070-4071) Use of revenues from lease payments from Metropolitan Washington Airports for aviation safety improvements and other purposes.",
+      "voteIds": []
+    },
+    {
+      "actionDate": "2025-07-01",
+      "actor": "Senate",
+      "text": "Amendment SA 2847 not agreed to in Senate by Yea-Nay Vote. 50 - 50. Record Vote Number: 367.",
+      "voteIds": [
+        "119-s-1-367"
+      ]
+    }
+  ],
+  "voteIds": [
+    "119-s-1-367"
+  ],
+  "updateDate": "2026-03-12T15:06:53Z",
+  "sources": [
+    {
+      "url": "https://api.congress.gov/v3/amendment/119/samdt/2847?format=json",
+      "retrieved": "2026-12-14T03:05:32.913Z",
+      "sha256": "b33c98674e344075fa290e2993eab0930b26808d1fbbda412f39d1954c03af3d"
+    },
+    {
+      "url": "https://api.congress.gov/v3/amendment/119/samdt/2847/actions?format=json&limit=250&offset=0",
+      "retrieved": "2026-12-14T03:05:32.010Z",
+      "sha256": "a37e15bbcdbb291ac800d546e2ca0819e656e23838914317a7f09253bdab62e2"
+    }
+  ],
+  "chamber": "senate",
+  "purpose": "Use of revenues from lease payments from Metropolitan Washington Airports for aviation safety improvements and other purposes.",
+  "sponsor": "W000805",
+  "amends": {
+    "type": "amendment",
+    "id": "119-samdt-2360"
+  },
+  "latestAction": {
+    "actionDate": "2025-07-01",
+    "text": "Amendment SA 2847 not agreed to in Senate by Yea-Nay Vote. 50 - 50. Record Vote Number: 367."
+  }
+}

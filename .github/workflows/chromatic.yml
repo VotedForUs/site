@@ -1,0 +1,44 @@
+# Chromatic's documented GitHub Actions setup:
+# https://www.chromatic.com/docs/github-actions
+# Chromatic builds the static Storybook with the `build-storybook` script,
+# snapshots every story and runs its play function. A play function that
+# throws fails the build. This is the only place the static Storybook is
+# published; PR previews carry the site alone.
+name: Chromatic
+
+on:
+  push:
+  workflow_dispatch:
+
+jobs:
+  chromatic:
+    name: Run Chromatic
+    runs-on: ubuntu-latest
+    permissions:
+      contents: read
+      packages: read
+    steps:
+      - name: Checkout code
+        uses: actions/checkout@v7
+        with:
+          fetch-depth: 0
+
+      # @votedforus/votes and @scottnath/devx both install from GitHub
+      # Packages; .npmrc maps both scopes there, and this token reads both.
+      - uses: actions/setup-node@v7
+        with:
+          node-version-file: .nvmrc
+          cache: npm
+          registry-url: https://npm.pkg.github.com
+          scope: '@votedforus'
+
+      - name: Install dependencies
+        run: npm ci
+        env:
+          NODE_AUTH_TOKEN: ${{ secrets.PERSONAL_TOKEN }}
+          PUPPETEER_SKIP_DOWNLOAD: 'true'
+
+      - name: Run Chromatic
+        uses: chromaui/action@latest
+        with:
+          projectToken: ${{ secrets.CHROMATIC_PROJECT_TOKEN }}

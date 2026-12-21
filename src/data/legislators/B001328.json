@@ -1,85 +1,58 @@
 {
-  "addressInformation": {
-    "city": "Washington",
-    "district": "DC",
-    "officeAddress": "468 Cannon House Office Building",
-    "phoneNumber": "(202) 225-2939",
-    "zipCode": 20515
-  },
-  "bioguideId": "B001328",
-  "currentMember": true,
-  "directOrderName": "Everton Blair Jr.",
-  "district": 13,
-  "firstName": "Everton",
-  "honorificName": "Mr.",
-  "invertedOrderName": "Blair, Everton",
+  "bioguide": "B001328",
+  "displayName": "Everton Blair Jr.",
   "lastName": "Blair",
-  "officialWebsiteUrl": "https://blair.house.gov/",
+  "sortName": "blair everton",
+  "knownAs": [],
+  "chamber": "house",
+  "state": "GA",
+  "party": "D",
   "partyHistory": [
     {
-      "partyAbbreviation": "D",
-      "partyName": "Democratic",
-      "startYear": 2026
+      "party": "D",
+      "start": "2026-09-01"
     }
   ],
-  "previousNames": [
+  "current": true,
+  "portrait": {
+    "file": "portraits/B001328.jpg",
+    "sourceUrl": "https://www.congress.gov/img/member/6a9869d92a68122e10181e62_200.jpg",
+    "attribution": "Image courtesy of the Member"
+  },
+  "sources": [
     {
-      "directOrderName": "Everton Blair Jr.",
-      "firstName": "Everton",
-      "honorificName": "Mr.",
-      "invertedOrderName": "Blair, Everton",
-      "lastName": "Blair",
-      "startDate": "2026-08-28T04:00:00Z"
-    }
-  ],
-  "state": "Georgia",
-  "suffixName": "Jr.",
-  "terms": [
+      "url": "https://raw.githubusercontent.com/unitedstates/congress-legislators/main/legislators-historical.yaml",
+      "retrieved": "2026-12-14T02:22:17.006Z",
+      "sha256": "1f0363d15fe61482002cc34bfeec629d5bfda6e1cf51ed911b0dfeeb2e6e7170"
+    },
     {
-      "chamber": "House of Representatives",
-      "congress": 119,
-      "district": 13,
-      "memberType": "Representative",
-      "startYear": 2026,
-      "stateCode": "GA",
-      "stateName": "Georgia"
+      "url": "https://raw.githubusercontent.com/unitedstates/congress-legislators/main/legislators-current.yaml",
+      "retrieved": "2026-12-14T02:22:16.533Z",
+      "sha256": "1758d2f9070b812a31430b92f5bf7f1f4ee67781a9200a65332af40cfebfc06e"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/unitedstates/congress-legislators/main/legislators-social-media.yaml",
+      "retrieved": "2026-12-14T02:22:16.496Z",
+      "sha256": "b469a0f3641099f473f08c2c505aa2dc7307fa16064924893c56cc10c4829bb6"
+    },
+    {
+      "url": "https://api.congress.gov/v3/member/B001328?format=json",
+      "retrieved": "2026-12-13T15:29:39.148Z",
+      "sha256": "6dee7f68dcc3d8738af2ac0654e05d4e44ddd7cb1d8c1514ea51c3b26f867bd9"
     }
   ],
-  "updateDate": "2026-09-02T07:40:25Z",
-  "id": {
-    "bioguide": "B001328",
-    "fec": [
-      "H6GA13062"
-    ],
+  "firstName": "Everton",
+  "district": 13,
+  "officialWebsiteUrl": "https://blair.house.gov/",
+  "ids": {
+    "fec": "H6GA13062",
     "govtrack": 457045,
     "wikipedia": "Everton Blair",
     "wikidata": "Q141178872",
-    "ballotpedia": "Everton Blair Jr.",
+    "ballotpedia": "Everton Blair Jr."
+  },
+  "social": {
     "twitter": "repevertonblair",
-    "instagram": "congressmanblair",
-    "bluesky": "congressmanblair.bsky.social"
-  },
-  "name": {
-    "first": "Everton",
-    "last": "Blair",
-    "suffix": "Jr.",
-    "official_full": "Everton Blair Jr."
-  },
-  "bio": {
-    "gender": "M",
-    "birthday": "1992-04-23"
-  },
-  "latest_term": {
-    "type": "rep",
-    "start": "2026-09-01",
-    "end": "2027-01-03",
-    "how": "special-election",
-    "state": "GA",
-    "district": 13,
-    "party": "Democrat",
-    "address": "468 Cannon House Office Building Washington DC 20515-1013",
-    "office": "468 Cannon House Office Building",
-    "phone": "202-225-2939",
-    "url": "https://blair.house.gov/"
+    "instagram": "congressmanblair"
   }
 }

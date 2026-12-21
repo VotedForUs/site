@@ -1,102 +1,51 @@
 {
-  "addressInformation": {
-    "city": "Washington",
-    "district": "DC",
-    "officeAddress": "1714 Longworth House Office Building",
-    "phoneNumber": "(202) 225-2801",
-    "zipCode": 20515
-  },
-  "bioguideId": "J000301",
-  "birthYear": "1976",
-  "cosponsoredLegislation": {
-    "count": 710,
-    "url": "https://api.congress.gov/v3/member/J000301/cosponsored-legislation"
-  },
-  "currentMember": true,
-  "depiction": {
-    "attribution": "Image courtesy of the Member",
-    "imageUrl": "/images/legislators/J000301.jpg"
-  },
-  "directOrderName": "Dusty Johnson",
-  "firstName": "Dusty",
-  "honorificName": "Mr.",
-  "invertedOrderName": "Johnson, Dusty",
+  "bioguide": "J000301",
+  "displayName": "Dusty Johnson",
   "lastName": "Johnson",
-  "officialWebsiteUrl": "https://dustyjohnson.house.gov/",
+  "sortName": "johnson dusty",
+  "knownAs": [],
+  "chamber": "house",
+  "state": "SD",
+  "party": "R",
   "partyHistory": [
     {
-      "partyAbbreviation": "R",
-      "partyName": "Republican",
-      "startYear": 2019
+      "party": "R",
+      "start": "2019-01-03"
     }
   ],
-  "previousNames": [
-    {
-      "directOrderName": "Dusty Johnson",
-      "endDate": "2024-06-03T03:59:59Z",
-      "firstName": "Dusty",
-      "honorificName": "Mr.",
-      "invertedOrderName": "Johnson, Dusty",
-      "lastName": "Johnson",
-      "startDate": "2019-01-03T05:00:00Z"
-    },
-    {
-      "directOrderName": "Dusty Johnson",
-      "firstName": "Dusty",
-      "honorificName": "Mr.",
-      "invertedOrderName": "Johnson, Dusty",
-      "lastName": "Johnson",
-      "startDate": "2024-06-03T04:00:00Z"
-    }
-  ],
-  "sponsoredLegislation": {
-    "count": 132,
-    "url": "https://api.congress.gov/v3/member/J000301/sponsored-legislation"
+  "current": true,
+  "portrait": {
+    "file": "portraits/J000301.jpg",
+    "sourceUrl": "https://www.congress.gov/img/member/j000301_200.jpg",
+    "attribution": "Image courtesy of the Member"
   },
-  "state": "South Dakota",
-  "terms": [
+  "sources": [
     {
-      "chamber": "House of Representatives",
-      "congress": 116,
-      "endYear": 2021,
-      "memberType": "Representative",
-      "startYear": 2019,
-      "stateCode": "SD",
-      "stateName": "South Dakota"
+      "url": "https://raw.githubusercontent.com/unitedstates/congress-legislators/main/legislators-historical.yaml",
+      "retrieved": "2026-12-14T02:22:17.006Z",
+      "sha256": "1f0363d15fe61482002cc34bfeec629d5bfda6e1cf51ed911b0dfeeb2e6e7170"
     },
     {
-      "chamber": "House of Representatives",
-      "congress": 117,
-      "endYear": 2023,
-      "memberType": "Representative",
-      "startYear": 2021,
-      "stateCode": "SD",
-      "stateName": "South Dakota"
+      "url": "https://raw.githubusercontent.com/unitedstates/congress-legislators/main/legislators-current.yaml",
+      "retrieved": "2026-12-14T02:22:16.533Z",
+      "sha256": "1758d2f9070b812a31430b92f5bf7f1f4ee67781a9200a65332af40cfebfc06e"
     },
     {
-      "chamber": "House of Representatives",
-      "congress": 118,
-      "endYear": 2025,
-      "memberType": "Representative",
-      "startYear": 2023,
-      "stateCode": "SD",
-      "stateName": "South Dakota"
+      "url": "https://raw.githubusercontent.com/unitedstates/congress-legislators/main/legislators-social-media.yaml",
+      "retrieved": "2026-12-14T02:22:16.496Z",
+      "sha256": "b469a0f3641099f473f08c2c505aa2dc7307fa16064924893c56cc10c4829bb6"
     },
     {
-      "chamber": "House of Representatives",
-      "congress": 119,
-      "memberType": "Representative",
-      "startYear": 2025,
-      "stateCode": "SD",
-      "stateName": "South Dakota"
+      "url": "https://api.congress.gov/v3/member/J000301?format=json",
+      "retrieved": "2026-12-13T15:32:22.573Z",
+      "sha256": "4cb8ababfebab66548d09da041b873526f0d1fdfc901938c69c3eddeff2c1cfa"
     }
   ],
-  "updateDate": "2025-09-24T07:40:16Z",
-  "id": {
-    "bioguide": "J000301",
-    "fec": [
-      "H8SD01055"
-    ],
+  "firstName": "Dusty",
+  "district": 0,
+  "officialWebsiteUrl": "https://dustyjohnson.house.gov/",
+  "ids": {
+    "fec": "H8SD01055",
     "govtrack": 412816,
     "wikipedia": "Dusty Johnson",
     "wikidata": "Q30015838",
@@ -105,29 +54,9 @@
     "icpsr": 21935,
     "ballotpedia": "Dusty Johnson",
     "google_entity_id": "kg:/g/11dyzlcnbr",
-    "pictorial": 13248,
-    "twitter": "RepDustyJohnson",
-    "twitter_id": 1074782372594413600
+    "pictorial": 13248
   },
-  "name": {
-    "first": "Dusty",
-    "last": "Johnson",
-    "official_full": "Dusty Johnson"
-  },
-  "bio": {
-    "gender": "M",
-    "birthday": "1976-09-30"
-  },
-  "latest_term": {
-    "type": "rep",
-    "start": "2025-01-03",
-    "end": "2027-01-03",
-    "state": "SD",
-    "district": 0,
-    "party": "Republican",
-    "url": "https://dustyjohnson.house.gov",
-    "address": "1714 Longworth House Office Building Washington DC 20515-4100",
-    "office": "1714 Longworth House Office Building",
-    "phone": "202-225-2801"
+  "social": {
+    "twitter": "RepDustyJohnson"
   }
 }

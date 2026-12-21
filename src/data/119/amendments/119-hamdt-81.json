@@ -1,0 +1,72 @@
+{
+  "id": "119-hamdt-81",
+  "congress": 119,
+  "type": "hamdt",
+  "number": 81,
+  "timeline": [
+    {
+      "actionDate": "2025-09-09",
+      "actor": null,
+      "text": "House Amendment Offered",
+      "voteIds": [],
+      "actionTime": "15:54:03"
+    },
+    {
+      "actionDate": "2025-09-09",
+      "actor": null,
+      "text": "Amendment (A005) offered by Mr. Wilson (SC). (consideration: CR H4125-4126; text: CR H4125)",
+      "voteIds": [],
+      "actionTime": "15:54:03"
+    },
+    {
+      "actionDate": "2025-09-10",
+      "actor": null,
+      "text": "House amendment agreed to: On agreeing to the Wilson (SC) amendment (A005) Agreed to by recorded vote: 228 - 205 (Roll no. 252).",
+      "voteIds": [
+        "119-h-1-252"
+      ],
+      "actionTime": "17:15:30"
+    },
+    {
+      "actionDate": "2025-09-10",
+      "actor": null,
+      "text": "Roll call votes on amendments in House",
+      "voteIds": [
+        "119-h-1-252"
+      ],
+      "actionTime": "17:15:30"
+    },
+    {
+      "actionDate": "2025-09-10",
+      "actor": null,
+      "text": "On agreeing to the Wilson (SC) amendment (A005) Agreed to by recorded vote: 228 - 205 (Roll no. 252).",
+      "voteIds": [
+        "119-h-1-252"
+      ],
+      "actionTime": "17:15:30"
+    }
+  ],
+  "voteIds": [
+    "119-h-1-252"
+  ],
+  "updateDate": "2026-01-17T05:09:14Z",
+  "sources": [
+    {
+      "url": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/hr/BILLSTATUS-119hr3838.xml",
+      "retrieved": "2026-12-14T02:24:09.184Z",
+      "sha256": "a6197f13cd8b3c4d983de4af90da7724e5c722f27ac518629f087d38a3a17b99"
+    }
+  ],
+  "chamber": "house",
+  "purpose": "Amendment increases penalties for entering a military installation or violating national defense area security regulations.",
+  "description": "An amendment numbered 11 printed in House Report 119-255 to increase penalties for entering a military installation or violating national defense area security regulations.",
+  "sponsor": "W000795",
+  "amends": {
+    "type": "bill",
+    "id": "119-hr-3838"
+  },
+  "latestAction": {
+    "actionDate": "2025-09-10",
+    "text": "On agreeing to the Wilson (SC) amendment (A005) Agreed to by recorded vote: 228 - 205 (Roll no. 252)."
+  }
+}

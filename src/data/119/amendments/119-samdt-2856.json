@@ -1,0 +1,77 @@
+{
+  "id": "119-samdt-2856",
+  "congress": 119,
+  "type": "samdt",
+  "number": 2856,
+  "timeline": [
+    {
+      "actionDate": "2025-07-16",
+      "actor": null,
+      "text": "Senate amendment submitted",
+      "voteIds": []
+    },
+    {
+      "actionDate": "2025-07-16",
+      "actor": null,
+      "text": "Roll call votes on amendments in Senate: Amendment SA 2856 not agreed to in Senate by Yea-Nay Vote. 49 - 50. Record Vote Number: 393.",
+      "voteIds": [
+        "119-s-1-393"
+      ]
+    },
+    {
+      "actionDate": "2025-07-16",
+      "actor": null,
+      "text": "Senate amendment not agreed to: Amendment SA 2856 not agreed to in Senate by Yea-Nay Vote. 49 - 50. Record Vote Number: 393.",
+      "voteIds": [
+        "119-s-1-393"
+      ]
+    },
+    {
+      "actionDate": "2025-07-16",
+      "actor": null,
+      "text": "Senate amendment proposed (on the floor): Amendment SA 2856 proposed by Senator Coons to Amendment SA 2853.",
+      "voteIds": []
+    },
+    {
+      "actionDate": "2025-07-16",
+      "actor": "Senate",
+      "text": "Amendment SA 2856 proposed by Senator Coons to Amendment SA 2853. (consideration: CR S4400-4401) To strike the recession of amounts made available for international disaster assistance, to ensure the United States can compete with China and maintain our long tradition of providing lifesaving aid.",
+      "voteIds": []
+    },
+    {
+      "actionDate": "2025-07-16",
+      "actor": "Senate",
+      "text": "Amendment SA 2856 not agreed to in Senate by Yea-Nay Vote. 49 - 50. Record Vote Number: 393.",
+      "voteIds": [
+        "119-s-1-393"
+      ]
+    }
+  ],
+  "voteIds": [
+    "119-s-1-393"
+  ],
+  "updateDate": "2026-03-12T15:07:01Z",
+  "sources": [
+    {
+      "url": "https://api.congress.gov/v3/amendment/119/samdt/2856?format=json",
+      "retrieved": "2026-12-14T03:05:42.175Z",
+      "sha256": "c23ecf87b12a364ace561e2e5d03a49193321c5daa99f97c1a276960122d42d9"
+    },
+    {
+      "url": "https://api.congress.gov/v3/amendment/119/samdt/2856/actions?format=json&limit=250&offset=0",
+      "retrieved": "2026-12-14T03:05:41.549Z",
+      "sha256": "953a03cf42f139cc0bb8011d6fd3c6c9649b67120228aaeebc32497e8c1c96db"
+    }
+  ],
+  "chamber": "senate",
+  "purpose": "To strike the recession of amounts made available for international disaster assistance, to ensure the United States can compete with China and maintain our long tradition of providing lifesaving aid.",
+  "sponsor": "C001088",
+  "amends": {
+    "type": "amendment",
+    "id": "119-samdt-2853"
+  },
+  "latestAction": {
+    "actionDate": "2025-07-16",
+    "text": "Amendment SA 2856 not agreed to in Senate by Yea-Nay Vote. 49 - 50. Record Vote Number: 393."
+  }
+}

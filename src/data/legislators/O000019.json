@@ -1,106 +1,51 @@
 {
-  "addressInformation": {
-    "city": "Washington",
-    "district": "DC",
-    "officeAddress": "2433 Rayburn House Office Building",
-    "phoneNumber": "(202) 225-5861",
-    "zipCode": 20515
-  },
-  "bioguideId": "O000019",
-  "birthYear": "1970",
-  "cosponsoredLegislation": {
-    "count": 704,
-    "url": "https://api.congress.gov/v3/member/O000019/cosponsored-legislation"
-  },
-  "currentMember": true,
-  "depiction": {
-    "attribution": "Image courtesy of the Member",
-    "imageUrl": "/images/legislators/O000019.jpg"
-  },
-  "directOrderName": "Jay Obernolte",
-  "district": 23,
-  "firstName": "Jay",
-  "honorificName": "Mr.",
-  "invertedOrderName": "Obernolte, Jay",
+  "bioguide": "O000019",
+  "displayName": "Jay Obernolte",
   "lastName": "Obernolte",
-  "officialWebsiteUrl": "https://obernolte.house.gov",
+  "sortName": "obernolte jay phillip",
+  "knownAs": [],
+  "chamber": "house",
+  "state": "CA",
+  "party": "R",
   "partyHistory": [
     {
-      "partyAbbreviation": "R",
-      "partyName": "Republican",
-      "startYear": 2021
+      "party": "R",
+      "start": "2021-01-03"
     }
   ],
-  "previousNames": [
-    {
-      "directOrderName": "Jay Obernolte",
-      "endDate": "2024-06-03T03:59:59Z",
-      "firstName": "Jay",
-      "honorificName": "Mr.",
-      "invertedOrderName": "Obernolte, Jay",
-      "lastName": "Obernolte",
-      "startDate": "2021-01-03T17:00:00Z"
-    },
-    {
-      "directOrderName": "Jay Obernolte",
-      "endDate": "2025-01-17T04:59:59Z",
-      "firstName": "Jay",
-      "honorificName": "Mr.",
-      "invertedOrderName": "Obernolte, Jay",
-      "lastName": "Obernolte",
-      "startDate": "2024-06-03T04:00:00Z"
-    },
-    {
-      "directOrderName": "Jay Obernolte",
-      "firstName": "Jay",
-      "honorificName": "Mr.",
-      "invertedOrderName": "Obernolte, Jay",
-      "lastName": "Obernolte",
-      "startDate": "2025-01-17T05:00:00Z"
-    }
-  ],
-  "sponsoredLegislation": {
-    "count": 65,
-    "url": "https://api.congress.gov/v3/member/O000019/sponsored-legislation"
+  "current": true,
+  "portrait": {
+    "file": "portraits/O000019.jpg",
+    "sourceUrl": "https://www.congress.gov/img/member/o000019_200.jpg",
+    "attribution": "Image courtesy of the Member"
   },
-  "state": "California",
-  "terms": [
+  "sources": [
     {
-      "chamber": "House of Representatives",
-      "congress": 117,
-      "district": 8,
-      "endYear": 2023,
-      "memberType": "Representative",
-      "startYear": 2021,
-      "stateCode": "CA",
-      "stateName": "California"
+      "url": "https://raw.githubusercontent.com/unitedstates/congress-legislators/main/legislators-historical.yaml",
+      "retrieved": "2026-12-14T02:22:17.006Z",
+      "sha256": "1f0363d15fe61482002cc34bfeec629d5bfda6e1cf51ed911b0dfeeb2e6e7170"
     },
     {
-      "chamber": "House of Representatives",
-      "congress": 118,
-      "district": 23,
-      "endYear": 2025,
-      "memberType": "Representative",
-      "startYear": 2023,
-      "stateCode": "CA",
-      "stateName": "California"
+      "url": "https://raw.githubusercontent.com/unitedstates/congress-legislators/main/legislators-current.yaml",
+      "retrieved": "2026-12-14T02:22:16.533Z",
+      "sha256": "1758d2f9070b812a31430b92f5bf7f1f4ee67781a9200a65332af40cfebfc06e"
     },
     {
-      "chamber": "House of Representatives",
-      "congress": 119,
-      "district": 23,
-      "memberType": "Representative",
-      "startYear": 2025,
-      "stateCode": "CA",
-      "stateName": "California"
+      "url": "https://raw.githubusercontent.com/unitedstates/congress-legislators/main/legislators-social-media.yaml",
+      "retrieved": "2026-12-14T02:22:16.496Z",
+      "sha256": "b469a0f3641099f473f08c2c505aa2dc7307fa16064924893c56cc10c4829bb6"
+    },
+    {
+      "url": "https://api.congress.gov/v3/member/O000019?format=json",
+      "retrieved": "2026-12-13T15:34:04.729Z",
+      "sha256": "e65e5daadd85dbd61348d6bc12c6ed0c7b2178e0e00ca181e2253e06ac80cb00"
     }
   ],
-  "updateDate": "2025-09-24T07:40:17Z",
-  "id": {
-    "bioguide": "O000019",
-    "fec": [
-      "H0CA08135"
-    ],
+  "firstName": "Jay",
+  "district": 23,
+  "officialWebsiteUrl": "https://obernolte.house.gov",
+  "ids": {
+    "fec": "H0CA08135",
     "opensecrets": "N00045377",
     "govtrack": 456801,
     "wikidata": "Q16849797",
@@ -108,30 +53,9 @@
     "google_entity_id": "kg:/m/02hpvtf",
     "ballotpedia": "Jay Obernolte",
     "pictorial": 12937,
-    "votesmart": 151831,
-    "twitter": "JayObernolte",
-    "twitter_id": 272482466
+    "votesmart": 151831
   },
-  "name": {
-    "first": "Jay",
-    "middle": "Phillip",
-    "last": "Obernolte",
-    "official_full": "Jay Obernolte"
-  },
-  "bio": {
-    "gender": "M",
-    "birthday": "1970-08-18"
-  },
-  "latest_term": {
-    "type": "rep",
-    "start": "2025-01-03",
-    "end": "2027-01-03",
-    "state": "CA",
-    "district": 23,
-    "party": "Republican",
-    "url": "https://obernolte.house.gov",
-    "address": "2433 Rayburn House Office Building Washington DC 20515-0523",
-    "office": "2433 Rayburn House Office Building",
-    "phone": "202-225-5861"
+  "social": {
+    "twitter": "JayObernolte"
   }
 }

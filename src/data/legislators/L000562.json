@@ -1,205 +1,75 @@
 {
-  "addressInformation": {
-    "city": "Washington",
-    "district": "DC",
-    "officeAddress": "2109 Rayburn House Office Building",
-    "phoneNumber": "(202) 225-8273",
-    "zipCode": 20515
-  },
-  "bioguideId": "L000562",
-  "birthYear": "1955",
-  "cosponsoredLegislation": {
-    "count": 4411,
-    "url": "https://api.congress.gov/v3/member/L000562/cosponsored-legislation"
-  },
-  "currentMember": true,
-  "depiction": {
-    "attribution": "Image, Congressional Pictorial Directory, 109th.",
-    "imageUrl": "/images/legislators/L000562.jpg"
-  },
-  "directOrderName": "Stephen F. Lynch",
-  "district": 8,
-  "firstName": "Stephen",
-  "honorificName": "Mr.",
-  "invertedOrderName": "Lynch, Stephen F.",
+  "bioguide": "L000562",
+  "displayName": "Stephen F. Lynch",
   "lastName": "Lynch",
-  "middleName": "F.",
-  "officialWebsiteUrl": "https://lynch.house.gov/",
+  "sortName": "lynch stephen f",
+  "knownAs": [],
+  "chamber": "house",
+  "state": "MA",
+  "party": "D",
   "partyHistory": [
     {
-      "partyAbbreviation": "D",
-      "partyName": "Democratic",
-      "startYear": 2001
-    }
-  ],
-  "previousNames": [
-    {
-      "directOrderName": "Stephen F. Lynch",
-      "endDate": "2024-06-03T03:59:59Z",
-      "firstName": "Stephen",
-      "honorificName": "Mr.",
-      "invertedOrderName": "Lynch, Stephen F.",
-      "lastName": "Lynch",
-      "middleName": "F.",
-      "startDate": "2001-10-23T00:00:00Z"
+      "party": "D",
+      "start": "2001-10-23",
+      "end": "2003-01-03"
     },
     {
-      "directOrderName": "Stephen F. Lynch",
-      "firstName": "Stephen",
-      "honorificName": "Mr.",
-      "invertedOrderName": "Lynch, Stephen F.",
-      "lastName": "Lynch",
-      "middleName": "F.",
-      "startDate": "2024-06-03T04:00:00Z"
+      "party": "D",
+      "start": "2003-01-07",
+      "end": "2009-01-03"
+    },
+    {
+      "party": "D",
+      "start": "2009-01-06",
+      "end": "2011-01-03"
+    },
+    {
+      "party": "D",
+      "start": "2011-01-05",
+      "end": "2015-01-03"
+    },
+    {
+      "party": "D",
+      "start": "2015-01-06"
     }
   ],
-  "sponsoredLegislation": {
-    "count": 251,
-    "url": "https://api.congress.gov/v3/member/L000562/sponsored-legislation"
+  "current": true,
+  "portrait": {
+    "file": "portraits/L000562.jpg",
+    "sourceUrl": "https://www.congress.gov/img/member/6a46604a8b827ec333b929fe_200.jpg",
+    "attribution": "Image courtesy of the Member"
   },
-  "state": "Massachusetts",
-  "terms": [
+  "sources": [
     {
-      "chamber": "House of Representatives",
-      "congress": 107,
-      "district": 9,
-      "endYear": 2003,
-      "memberType": "Representative",
-      "startYear": 2001,
-      "stateCode": "MA",
-      "stateName": "Massachusetts"
+      "url": "https://raw.githubusercontent.com/unitedstates/congress-legislators/main/legislators-historical.yaml",
+      "retrieved": "2026-12-14T02:22:17.006Z",
+      "sha256": "1f0363d15fe61482002cc34bfeec629d5bfda6e1cf51ed911b0dfeeb2e6e7170"
     },
     {
-      "chamber": "House of Representatives",
-      "congress": 108,
-      "district": 9,
-      "endYear": 2005,
-      "memberType": "Representative",
-      "startYear": 2003,
-      "stateCode": "MA",
-      "stateName": "Massachusetts"
+      "url": "https://raw.githubusercontent.com/unitedstates/congress-legislators/main/legislators-current.yaml",
+      "retrieved": "2026-12-14T02:22:16.533Z",
+      "sha256": "1758d2f9070b812a31430b92f5bf7f1f4ee67781a9200a65332af40cfebfc06e"
     },
     {
-      "chamber": "House of Representatives",
-      "congress": 109,
-      "district": 9,
-      "endYear": 2007,
-      "memberType": "Representative",
-      "startYear": 2005,
-      "stateCode": "MA",
-      "stateName": "Massachusetts"
+      "url": "https://raw.githubusercontent.com/unitedstates/congress-legislators/main/legislators-social-media.yaml",
+      "retrieved": "2026-12-14T02:22:16.496Z",
+      "sha256": "b469a0f3641099f473f08c2c505aa2dc7307fa16064924893c56cc10c4829bb6"
     },
     {
-      "chamber": "House of Representatives",
-      "congress": 110,
-      "district": 9,
-      "endYear": 2009,
-      "memberType": "Representative",
-      "startYear": 2007,
-      "stateCode": "MA",
-      "stateName": "Massachusetts"
-    },
-    {
-      "chamber": "House of Representatives",
-      "congress": 111,
-      "district": 9,
-      "endYear": 2011,
-      "memberType": "Representative",
-      "startYear": 2009,
-      "stateCode": "MA",
-      "stateName": "Massachusetts"
-    },
-    {
-      "chamber": "House of Representatives",
-      "congress": 112,
-      "district": 9,
-      "endYear": 2013,
-      "memberType": "Representative",
-      "startYear": 2011,
-      "stateCode": "MA",
-      "stateName": "Massachusetts"
-    },
-    {
-      "chamber": "House of Representatives",
-      "congress": 113,
-      "district": 8,
-      "endYear": 2015,
-      "memberType": "Representative",
-      "startYear": 2013,
-      "stateCode": "MA",
-      "stateName": "Massachusetts"
-    },
-    {
-      "chamber": "House of Representatives",
-      "congress": 114,
-      "district": 8,
-      "endYear": 2017,
-      "memberType": "Representative",
-      "startYear": 2015,
-      "stateCode": "MA",
-      "stateName": "Massachusetts"
-    },
-    {
-      "chamber": "House of Representatives",
-      "congress": 115,
-      "district": 8,
-      "endYear": 2019,
-      "memberType": "Representative",
-      "startYear": 2017,
-      "stateCode": "MA",
-      "stateName": "Massachusetts"
-    },
-    {
-      "chamber": "House of Representatives",
-      "congress": 116,
-      "district": 8,
-      "endYear": 2021,
-      "memberType": "Representative",
-      "startYear": 2019,
-      "stateCode": "MA",
-      "stateName": "Massachusetts"
-    },
-    {
-      "chamber": "House of Representatives",
-      "congress": 117,
-      "district": 8,
-      "endYear": 2023,
-      "memberType": "Representative",
-      "startYear": 2021,
-      "stateCode": "MA",
-      "stateName": "Massachusetts"
-    },
-    {
-      "chamber": "House of Representatives",
-      "congress": 118,
-      "district": 8,
-      "endYear": 2025,
-      "memberType": "Representative",
-      "startYear": 2023,
-      "stateCode": "MA",
-      "stateName": "Massachusetts"
-    },
-    {
-      "chamber": "House of Representatives",
-      "congress": 119,
-      "district": 8,
-      "memberType": "Representative",
-      "startYear": 2025,
-      "stateCode": "MA",
-      "stateName": "Massachusetts"
+      "url": "https://api.congress.gov/v3/member/L000562?format=json",
+      "retrieved": "2026-12-13T15:32:51.174Z",
+      "sha256": "1321d01dfa29b2d1373f8e0bdfe8164abebd02eb8b5dd4b33dbef2b10257907e"
     }
   ],
-  "updateDate": "2025-09-24T07:40:13Z",
-  "id": {
-    "bioguide": "L000562",
+  "firstName": "Stephen",
+  "district": 8,
+  "officialWebsiteUrl": "https://lynch.house.gov/",
+  "ids": {
     "thomas": "01686",
     "govtrack": 400249,
     "opensecrets": "N00013855",
     "votesmart": 4844,
-    "fec": [
-      "H2MA09072",
-      "S0MA00083"
-    ],
+    "fec": "H2MA09072,S0MA00083",
     "cspan": 1000222,
     "wikipedia": "Stephen Lynch (politician)",
     "house_history": 17301,
@@ -208,36 +78,12 @@
     "icpsr": 20119,
     "wikidata": "Q2344921",
     "google_entity_id": "kg:/m/028vsz",
-    "pictorial": 13082,
+    "pictorial": 13082
+  },
+  "social": {
     "twitter": "RepStephenLynch",
     "facebook": "repstephenlynch",
     "youtube": "CongressmanStephenLynch",
-    "youtube_id": "UCxL4zG0YWqC5XTO4af_FOgw",
-    "twitter_id": 310310133,
-    "instagram": "repstephenlynch",
-    "bluesky": "lynch.house.gov"
-  },
-  "name": {
-    "first": "Stephen",
-    "middle": "F.",
-    "last": "Lynch",
-    "official_full": "Stephen F. Lynch"
-  },
-  "bio": {
-    "birthday": "1955-03-31",
-    "gender": "M"
-  },
-  "latest_term": {
-    "type": "rep",
-    "start": "2025-01-03",
-    "end": "2027-01-03",
-    "state": "MA",
-    "district": 8,
-    "party": "Democrat",
-    "url": "https://lynch.house.gov",
-    "rss_url": "http://lynch.house.gov/rss.xml",
-    "address": "2109 Rayburn House Office Building Washington DC 20515-2108",
-    "office": "2109 Rayburn House Office Building",
-    "phone": "202-225-8273"
+    "instagram": "repstephenlynch"
   }
 }

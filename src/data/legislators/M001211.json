@@ -1,110 +1,51 @@
 {
-  "addressInformation": {
-    "city": "Washington",
-    "district": "DC",
-    "officeAddress": "1740 Longworth House Office Building",
-    "phoneNumber": "(202) 225-5271",
-    "zipCode": 20515
-  },
-  "bioguideId": "M001211",
-  "birthYear": "1959",
-  "cosponsoredLegislation": {
-    "count": 1237,
-    "url": "https://api.congress.gov/v3/member/M001211/cosponsored-legislation"
-  },
-  "currentMember": true,
-  "depiction": {
-    "attribution": "Image courtesy of the Member",
-    "imageUrl": "/images/legislators/M001211.jpg"
-  },
-  "directOrderName": "Mary E. Miller",
-  "district": 15,
-  "firstName": "Mary",
-  "honorificName": "Mrs.",
-  "invertedOrderName": "Miller, Mary E.",
+  "bioguide": "M001211",
+  "displayName": "Mary E. Miller",
   "lastName": "Miller",
-  "middleName": "E.",
-  "officialWebsiteUrl": "https://marymiller.house.gov",
+  "sortName": "miller mary e",
+  "knownAs": [],
+  "chamber": "house",
+  "state": "IL",
+  "party": "R",
   "partyHistory": [
     {
-      "partyAbbreviation": "R",
-      "partyName": "Republican",
-      "startYear": 2021
+      "party": "R",
+      "start": "2021-01-03"
     }
   ],
-  "previousNames": [
-    {
-      "directOrderName": "Mary E. Miller",
-      "endDate": "2024-06-03T03:59:59Z",
-      "firstName": "Mary",
-      "honorificName": "Mrs.",
-      "invertedOrderName": "Miller, Mary E.",
-      "lastName": "Miller",
-      "middleName": "E.",
-      "startDate": "2023-06-01T04:00:00Z"
-    },
-    {
-      "directOrderName": "Mary E. Miller",
-      "endDate": "2023-06-01T03:59:59Z",
-      "firstName": "Mary",
-      "honorificName": "Mrs.",
-      "invertedOrderName": "Miller, Mary E.",
-      "lastName": "Miller",
-      "middleName": "E.",
-      "startDate": "2021-01-03T17:00:00Z"
-    },
-    {
-      "directOrderName": "Mary E. Miller",
-      "firstName": "Mary",
-      "honorificName": "Mrs.",
-      "invertedOrderName": "Miller, Mary E.",
-      "lastName": "Miller",
-      "middleName": "E.",
-      "startDate": "2024-06-03T04:00:00Z"
-    }
-  ],
-  "sponsoredLegislation": {
-    "count": 79,
-    "url": "https://api.congress.gov/v3/member/M001211/sponsored-legislation"
+  "current": true,
+  "portrait": {
+    "file": "portraits/M001211.jpg",
+    "sourceUrl": "https://www.congress.gov/img/member/m001211_200.jpg",
+    "attribution": "Image courtesy of the Member"
   },
-  "state": "Illinois",
-  "terms": [
+  "sources": [
     {
-      "chamber": "House of Representatives",
-      "congress": 117,
-      "district": 15,
-      "endYear": 2023,
-      "memberType": "Representative",
-      "startYear": 2021,
-      "stateCode": "IL",
-      "stateName": "Illinois"
+      "url": "https://raw.githubusercontent.com/unitedstates/congress-legislators/main/legislators-historical.yaml",
+      "retrieved": "2026-12-14T02:22:17.006Z",
+      "sha256": "1f0363d15fe61482002cc34bfeec629d5bfda6e1cf51ed911b0dfeeb2e6e7170"
     },
     {
-      "chamber": "House of Representatives",
-      "congress": 118,
-      "district": 15,
-      "endYear": 2025,
-      "memberType": "Representative",
-      "startYear": 2023,
-      "stateCode": "IL",
-      "stateName": "Illinois"
+      "url": "https://raw.githubusercontent.com/unitedstates/congress-legislators/main/legislators-current.yaml",
+      "retrieved": "2026-12-14T02:22:16.533Z",
+      "sha256": "1758d2f9070b812a31430b92f5bf7f1f4ee67781a9200a65332af40cfebfc06e"
     },
     {
-      "chamber": "House of Representatives",
-      "congress": 119,
-      "district": 15,
-      "memberType": "Representative",
-      "startYear": 2025,
-      "stateCode": "IL",
-      "stateName": "Illinois"
+      "url": "https://raw.githubusercontent.com/unitedstates/congress-legislators/main/legislators-social-media.yaml",
+      "retrieved": "2026-12-14T02:22:16.496Z",
+      "sha256": "b469a0f3641099f473f08c2c505aa2dc7307fa16064924893c56cc10c4829bb6"
+    },
+    {
+      "url": "https://api.congress.gov/v3/member/M001211?format=json",
+      "retrieved": "2026-12-13T15:33:31.703Z",
+      "sha256": "be5b7fc4ccb274e09d2f259c6a586ae49a8452864425ae0e616e700a42b42dde"
     }
   ],
-  "updateDate": "2025-09-24T07:40:16Z",
-  "id": {
-    "bioguide": "M001211",
-    "fec": [
-      "H0IL15129"
-    ],
+  "firstName": "Mary",
+  "district": 15,
+  "officialWebsiteUrl": "https://marymiller.house.gov",
+  "ids": {
+    "fec": "H0IL15129",
     "opensecrets": "N00045703",
     "govtrack": 456820,
     "wikidata": "Q101204553",
@@ -112,31 +53,10 @@
     "google_entity_id": "kg:/g/11fsd5mh_l",
     "pictorial": 13047,
     "votesmart": 187988,
-    "ballotpedia": "Mary Miller (Illinois)",
+    "ballotpedia": "Mary Miller (Illinois)"
+  },
+  "social": {
     "twitter": "RepMaryMiller",
-    "twitter_id": 1343656635907125200,
     "facebook": "RepMaryMiller"
-  },
-  "name": {
-    "first": "Mary",
-    "middle": "E.",
-    "last": "Miller",
-    "official_full": "Mary E. Miller"
-  },
-  "bio": {
-    "gender": "F",
-    "birthday": "1959-08-27"
-  },
-  "latest_term": {
-    "type": "rep",
-    "start": "2025-01-03",
-    "end": "2027-01-03",
-    "state": "IL",
-    "district": 15,
-    "party": "Republican",
-    "url": "https://marymiller.house.gov",
-    "address": "1740 Longworth House Office Building Washington DC 20515-1315",
-    "office": "1740 Longworth House Office Building",
-    "phone": "202-225-5271"
   }
 }

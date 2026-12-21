@@ -1,0 +1,77 @@
+{
+  "id": "119-samdt-878",
+  "congress": 119,
+  "type": "samdt",
+  "number": 878,
+  "timeline": [
+    {
+      "actionDate": "2025-02-20",
+      "actor": null,
+      "text": "Senate amendment submitted",
+      "voteIds": []
+    },
+    {
+      "actionDate": "2025-02-20",
+      "actor": null,
+      "text": "Senate amendment not agreed to: Amendment SA 878 not agreed to in Senate by Yea-Nay Vote. 47 - 53. Record Vote Number: 66.",
+      "voteIds": [
+        "119-s-1-66"
+      ]
+    },
+    {
+      "actionDate": "2025-02-20",
+      "actor": null,
+      "text": "Roll call votes on amendments in Senate: Amendment SA 878 not agreed to in Senate by Yea-Nay Vote. 47 - 53. Record Vote Number: 66.",
+      "voteIds": [
+        "119-s-1-66"
+      ]
+    },
+    {
+      "actionDate": "2025-02-20",
+      "actor": null,
+      "text": "Senate amendment proposed (on the floor): Amendment SA 878 proposed by Senator Murray.",
+      "voteIds": []
+    },
+    {
+      "actionDate": "2025-02-20",
+      "actor": "Senate",
+      "text": "Amendment SA 878 proposed by Senator Murray. (consideration: CR S1102) To strike the reconciliation instructions and create a reserve fund to implement a bipartisan, multi-year agreement to provide up to $171,000,000,000 in discretionary funding for defense and up to $171,000,000,000 in discretionary funding for other programs, accounts, and activities to address border, veterans, farmers, food and nutrition, disaster relief, and other needs.",
+      "voteIds": []
+    },
+    {
+      "actionDate": "2025-02-20",
+      "actor": "Senate",
+      "text": "Amendment SA 878 not agreed to in Senate by Yea-Nay Vote. 47 - 53. Record Vote Number: 66.",
+      "voteIds": [
+        "119-s-1-66"
+      ]
+    }
+  ],
+  "voteIds": [
+    "119-s-1-66"
+  ],
+  "updateDate": "2026-03-12T15:03:20Z",
+  "sources": [
+    {
+      "url": "https://api.congress.gov/v3/amendment/119/samdt/878?format=json",
+      "retrieved": "2026-12-14T03:06:28.554Z",
+      "sha256": "3a9c115ba8d3db2f9200fa0762b7a1b82b9b592aef73d9ab3736d0389c2e4f95"
+    },
+    {
+      "url": "https://api.congress.gov/v3/amendment/119/samdt/878/actions?format=json&limit=250&offset=0",
+      "retrieved": "2026-12-14T03:06:27.735Z",
+      "sha256": "a83b58e9ddea00368c42fa2f3d37abdb06423acfd88cf2430d9f4f54ee414bca"
+    }
+  ],
+  "chamber": "senate",
+  "purpose": "To strike the reconciliation instructions and create a reserve fund to implement a bipartisan, multi-year agreement to provide up to $171,000,000,000 in discretionary funding for defense and up to $171,000,000,000 in discretionary funding for other programs, accounts, and activities to address border, veterans, farmers, food and nutrition, disaster relief, and other needs.",
+  "sponsor": "M001111",
+  "amends": {
+    "type": "bill",
+    "id": "119-sconres-7"
+  },
+  "latestAction": {
+    "actionDate": "2025-02-20",
+    "text": "Amendment SA 878 not agreed to in Senate by Yea-Nay Vote. 47 - 53. Record Vote Number: 66."
+  }
+}

@@ -1,0 +1,20 @@
+---
+/**
+ * Members: the finder over every member of the 119th with a recorded vote.
+ * `/members/house` and `/members/senate` are the same page over one chamber;
+ * individual records live at `/members/[id]`.
+ *
+ * Prerendered, so `?q=` and `?type=` are read by `vfu-finder` at runtime — the
+ * finder writes them as the reader searches, so a search is a link someone
+ * can send.
+ */
+import Layout from '../layouts/Layout.astro';
+import MembersFinder from '../components/MembersFinder.astro';
+---
+
+<Layout
+  title="Members — VotedFor.Us"
+  description="Find any member of the 119th Congress with a recorded vote, by name or state."
+>
+  <MembersFinder />
+</Layout>

@@ -1,126 +1,51 @@
 {
-  "addressInformation": {
-    "city": "Washington",
-    "district": "DC",
-    "officeAddress": "2052 Rayburn House Office Building",
-    "phoneNumber": "(202) 225-2271",
-    "zipCode": 20515
-  },
-  "bioguideId": "C001119",
-  "birthYear": "1972",
-  "cosponsoredLegislation": {
-    "count": 2098,
-    "url": "https://api.congress.gov/v3/member/C001119/cosponsored-legislation"
-  },
-  "currentMember": true,
-  "depiction": {
-    "attribution": "Image courtesy of the Member",
-    "imageUrl": "/images/legislators/C001119.jpg"
-  },
-  "directOrderName": "Angie Craig",
-  "district": 2,
-  "firstName": "Angie",
-  "honorificName": "Ms.",
-  "invertedOrderName": "Craig, Angie",
+  "bioguide": "C001119",
+  "displayName": "Angie Craig",
   "lastName": "Craig",
-  "officialWebsiteUrl": "https://craig.house.gov",
+  "sortName": "craig angie",
+  "knownAs": [],
+  "chamber": "house",
+  "state": "MN",
+  "party": "D",
   "partyHistory": [
     {
-      "partyAbbreviation": "D",
-      "partyName": "Democratic",
-      "startYear": 2019
+      "party": "D",
+      "start": "2019-01-03"
     }
   ],
-  "previousNames": [
-    {
-      "directOrderName": "Angie Craig",
-      "endDate": "2024-02-27T13:20:53Z",
-      "firstName": "Angie",
-      "honorificName": "Mrs.",
-      "invertedOrderName": "Craig, Angie",
-      "lastName": "Craig",
-      "startDate": "2019-01-03T05:00:00Z"
-    },
-    {
-      "directOrderName": "Angie Craig",
-      "endDate": "2024-06-03T03:59:59Z",
-      "firstName": "Angie",
-      "honorificName": "Ms.",
-      "invertedOrderName": "Craig, Angie",
-      "lastName": "Craig",
-      "startDate": "2024-02-27T13:20:54Z"
-    },
-    {
-      "directOrderName": "Angie Craig",
-      "endDate": "2025-01-17T04:59:59Z",
-      "firstName": "Angie",
-      "honorificName": "Ms.",
-      "invertedOrderName": "Craig, Angie",
-      "lastName": "Craig",
-      "startDate": "2024-06-03T04:00:00Z"
-    },
-    {
-      "directOrderName": "Angie Craig",
-      "firstName": "Angie",
-      "honorificName": "Ms.",
-      "invertedOrderName": "Craig, Angie",
-      "lastName": "Craig",
-      "startDate": "2025-01-17T05:00:00Z"
-    }
-  ],
-  "sponsoredLegislation": {
-    "count": 114,
-    "url": "https://api.congress.gov/v3/member/C001119/sponsored-legislation"
+  "current": true,
+  "portrait": {
+    "file": "portraits/C001119.jpg",
+    "sourceUrl": "https://www.congress.gov/img/member/c001119_200.jpg",
+    "attribution": "Image courtesy of the Member"
   },
-  "state": "Minnesota",
-  "terms": [
+  "sources": [
     {
-      "chamber": "House of Representatives",
-      "congress": 116,
-      "district": 2,
-      "endYear": 2021,
-      "memberType": "Representative",
-      "startYear": 2019,
-      "stateCode": "MN",
-      "stateName": "Minnesota"
+      "url": "https://raw.githubusercontent.com/unitedstates/congress-legislators/main/legislators-historical.yaml",
+      "retrieved": "2026-12-14T02:22:17.006Z",
+      "sha256": "1f0363d15fe61482002cc34bfeec629d5bfda6e1cf51ed911b0dfeeb2e6e7170"
     },
     {
-      "chamber": "House of Representatives",
-      "congress": 117,
-      "district": 2,
-      "endYear": 2023,
-      "memberType": "Representative",
-      "startYear": 2021,
-      "stateCode": "MN",
-      "stateName": "Minnesota"
+      "url": "https://raw.githubusercontent.com/unitedstates/congress-legislators/main/legislators-current.yaml",
+      "retrieved": "2026-12-14T02:22:16.533Z",
+      "sha256": "1758d2f9070b812a31430b92f5bf7f1f4ee67781a9200a65332af40cfebfc06e"
     },
     {
-      "chamber": "House of Representatives",
-      "congress": 118,
-      "district": 2,
-      "endYear": 2025,
-      "memberType": "Representative",
-      "startYear": 2023,
-      "stateCode": "MN",
-      "stateName": "Minnesota"
+      "url": "https://raw.githubusercontent.com/unitedstates/congress-legislators/main/legislators-social-media.yaml",
+      "retrieved": "2026-12-14T02:22:16.496Z",
+      "sha256": "b469a0f3641099f473f08c2c505aa2dc7307fa16064924893c56cc10c4829bb6"
     },
     {
-      "chamber": "House of Representatives",
-      "congress": 119,
-      "district": 2,
-      "memberType": "Representative",
-      "startYear": 2025,
-      "stateCode": "MN",
-      "stateName": "Minnesota"
+      "url": "https://api.congress.gov/v3/member/C001119?format=json",
+      "retrieved": "2026-12-13T15:30:10.366Z",
+      "sha256": "99e32290f42a80d267bf90c40e27c2986356ebced0255f3dbe272164f0f63602"
     }
   ],
-  "updateDate": "2025-09-24T07:40:16Z",
-  "id": {
-    "bioguide": "C001119",
-    "fec": [
-      "H6MN02131",
-      "S6MN00499"
-    ],
+  "firstName": "Angie",
+  "district": 2,
+  "officialWebsiteUrl": "https://craig.house.gov",
+  "ids": {
+    "fec": "H6MN02131,S6MN00499",
     "govtrack": 412789,
     "opensecrets": "N00037039",
     "wikipedia": "Angie Craig",
@@ -129,30 +54,10 @@
     "ballotpedia": "Angie Craig",
     "icpsr": 21910,
     "google_entity_id": "kg:/g/11fjb43ny7",
-    "pictorial": 13108,
+    "pictorial": 13108
+  },
+  "social": {
     "twitter": "RepAngieCraig",
-    "twitter_id": 1080222360643485700,
     "facebook": "RepAngieCraig"
-  },
-  "name": {
-    "first": "Angie",
-    "last": "Craig",
-    "official_full": "Angie Craig"
-  },
-  "bio": {
-    "gender": "F",
-    "birthday": "1972-02-14"
-  },
-  "latest_term": {
-    "type": "rep",
-    "start": "2025-01-03",
-    "end": "2027-01-03",
-    "state": "MN",
-    "district": 2,
-    "party": "Democrat",
-    "url": "https://craig.house.gov",
-    "address": "2052 Rayburn House Office Building Washington DC 20515-2302",
-    "office": "2052 Rayburn House Office Building",
-    "phone": "202-225-2271"
   }
 }

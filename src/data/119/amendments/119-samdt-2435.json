@@ -1,0 +1,77 @@
+{
+  "id": "119-samdt-2435",
+  "congress": 119,
+  "type": "samdt",
+  "number": 2435,
+  "timeline": [
+    {
+      "actionDate": "2025-06-29",
+      "actor": null,
+      "text": "Senate amendment submitted",
+      "voteIds": []
+    },
+    {
+      "actionDate": "2025-07-01",
+      "actor": null,
+      "text": "Roll call votes on amendments in Senate: Amendment SA 2435, under the order of 7/1/2025, not having achieved 60 votes in the affirmative, not agreed to in Senate by Yea-Nay Vote. 47 - 53. Record Vote Number: 362.",
+      "voteIds": [
+        "119-s-1-362"
+      ]
+    },
+    {
+      "actionDate": "2025-07-01",
+      "actor": null,
+      "text": "Senate amendment not agreed to: Amendment SA 2435, under the order of 7/1/2025, not having achieved 60 votes in the affirmative, not agreed to in Senate by Yea-Nay Vote. 47 - 53. Record Vote Number: 362.",
+      "voteIds": [
+        "119-s-1-362"
+      ]
+    },
+    {
+      "actionDate": "2025-07-01",
+      "actor": null,
+      "text": "Senate amendment proposed (on the floor): Amendment SA 2435 proposed by Senator Sanders to Amendment SA 2360.",
+      "voteIds": []
+    },
+    {
+      "actionDate": "2025-07-01",
+      "actor": "Senate",
+      "text": "Amendment SA 2435 proposed by Senator Sanders to Amendment SA 2360. (consideration: CR S4066) To cut the price of prescription drugs under Medicare in half and expand Medicare to cover dental, vision, and hearing.",
+      "voteIds": []
+    },
+    {
+      "actionDate": "2025-07-01",
+      "actor": "Senate",
+      "text": "Amendment SA 2435, under the order of 7/1/2025, not having achieved 60 votes in the affirmative, not agreed to in Senate by Yea-Nay Vote. 47 - 53. Record Vote Number: 362.",
+      "voteIds": [
+        "119-s-1-362"
+      ]
+    }
+  ],
+  "voteIds": [
+    "119-s-1-362"
+  ],
+  "updateDate": "2026-03-12T15:06:51Z",
+  "sources": [
+    {
+      "url": "https://api.congress.gov/v3/amendment/119/samdt/2435?format=json",
+      "retrieved": "2026-12-14T03:05:06.602Z",
+      "sha256": "f940cd5baac4e7a227e3b23fad53b771372be91af3b8ddcc84de6ac957f88b01"
+    },
+    {
+      "url": "https://api.congress.gov/v3/amendment/119/samdt/2435/actions?format=json&limit=250&offset=0",
+      "retrieved": "2026-12-14T03:05:05.860Z",
+      "sha256": "c31316532784a9cf8f669eacbec2e782df756546a3e162d7f9273eb31de66155"
+    }
+  ],
+  "chamber": "senate",
+  "purpose": "To cut the price of prescription drugs under Medicare in half and expand Medicare to cover dental, vision, and hearing.",
+  "sponsor": "S000033",
+  "amends": {
+    "type": "amendment",
+    "id": "119-samdt-2360"
+  },
+  "latestAction": {
+    "actionDate": "2025-07-01",
+    "text": "Amendment SA 2435, under the order of 7/1/2025, not having achieved 60 votes in the affirmative, not agreed to in Senate by Yea-Nay Vote. 47 - 53. Record Vote Number: 362."
+  }
+}

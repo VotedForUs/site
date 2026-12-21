@@ -1,170 +1,65 @@
 {
-  "addressInformation": {
-    "city": "Washington",
-    "district": "DC",
-    "officeAddress": "2266 Rayburn House Office Building",
-    "phoneNumber": "(202) 225-6276",
-    "zipCode": 20515
-  },
-  "bioguideId": "W000798",
-  "birthYear": "1951",
-  "cosponsoredLegislation": {
-    "count": 2095,
-    "url": "https://api.congress.gov/v3/member/W000798/cosponsored-legislation"
-  },
-  "currentMember": true,
-  "depiction": {
-    "attribution": "Image courtesy of the Member",
-    "imageUrl": "/images/legislators/W000798.jpg"
-  },
-  "directOrderName": "Tim Walberg",
-  "district": 5,
-  "firstName": "Tim",
-  "honorificName": "Mr.",
-  "invertedOrderName": "Walberg, Tim",
+  "bioguide": "W000798",
+  "displayName": "Tim Walberg",
   "lastName": "Walberg",
-  "officialWebsiteUrl": "https://walberg.house.gov/",
+  "sortName": "walberg tim",
+  "knownAs": [],
+  "chamber": "house",
+  "state": "MI",
+  "party": "R",
   "partyHistory": [
     {
-      "partyAbbreviation": "R",
-      "partyName": "Republican",
-      "startYear": 2007
-    }
-  ],
-  "previousNames": [
-    {
-      "directOrderName": "Tim Walberg",
-      "endDate": "2011-01-01T05:00:00Z",
-      "firstName": "Timothy",
-      "honorificName": "Mr.",
-      "invertedOrderName": "Walberg, Timothy",
-      "lastName": "Walberg",
-      "startDate": "2007-01-03T05:00:00Z"
+      "party": "R",
+      "start": "2007-01-04",
+      "end": "2009-01-03"
     },
     {
-      "directOrderName": "Tim Walberg",
-      "endDate": "2024-06-03T03:59:59Z",
-      "firstName": "Tim",
-      "honorificName": "Mr.",
-      "invertedOrderName": "Walberg, Tim",
-      "lastName": "Walberg",
-      "startDate": "2011-01-01T05:00:00Z"
+      "party": "R",
+      "start": "2011-01-05",
+      "end": "2015-01-03"
     },
     {
-      "directOrderName": "Tim Walberg",
-      "firstName": "Tim",
-      "honorificName": "Mr.",
-      "invertedOrderName": "Walberg, Tim",
-      "lastName": "Walberg",
-      "startDate": "2024-06-03T04:00:00Z"
+      "party": "R",
+      "start": "2015-01-06"
     }
   ],
-  "sponsoredLegislation": {
-    "count": 218,
-    "url": "https://api.congress.gov/v3/member/W000798/sponsored-legislation"
+  "current": true,
+  "portrait": {
+    "file": "portraits/W000798.jpg",
+    "sourceUrl": "https://www.congress.gov/img/member/w000798_200.jpg",
+    "attribution": "Image courtesy of the Member"
   },
-  "state": "Michigan",
-  "terms": [
+  "sources": [
     {
-      "chamber": "House of Representatives",
-      "congress": 110,
-      "district": 7,
-      "endYear": 2009,
-      "memberType": "Representative",
-      "startYear": 2007,
-      "stateCode": "MI",
-      "stateName": "Michigan"
+      "url": "https://raw.githubusercontent.com/unitedstates/congress-legislators/main/legislators-historical.yaml",
+      "retrieved": "2026-12-14T02:22:17.006Z",
+      "sha256": "1f0363d15fe61482002cc34bfeec629d5bfda6e1cf51ed911b0dfeeb2e6e7170"
     },
     {
-      "chamber": "House of Representatives",
-      "congress": 112,
-      "district": 7,
-      "endYear": 2013,
-      "memberType": "Representative",
-      "startYear": 2011,
-      "stateCode": "MI",
-      "stateName": "Michigan"
+      "url": "https://raw.githubusercontent.com/unitedstates/congress-legislators/main/legislators-current.yaml",
+      "retrieved": "2026-12-14T02:22:16.533Z",
+      "sha256": "1758d2f9070b812a31430b92f5bf7f1f4ee67781a9200a65332af40cfebfc06e"
     },
     {
-      "chamber": "House of Representatives",
-      "congress": 113,
-      "district": 7,
-      "endYear": 2015,
-      "memberType": "Representative",
-      "startYear": 2013,
-      "stateCode": "MI",
-      "stateName": "Michigan"
+      "url": "https://raw.githubusercontent.com/unitedstates/congress-legislators/main/legislators-social-media.yaml",
+      "retrieved": "2026-12-14T02:22:16.496Z",
+      "sha256": "b469a0f3641099f473f08c2c505aa2dc7307fa16064924893c56cc10c4829bb6"
     },
     {
-      "chamber": "House of Representatives",
-      "congress": 114,
-      "district": 7,
-      "endYear": 2017,
-      "memberType": "Representative",
-      "startYear": 2015,
-      "stateCode": "MI",
-      "stateName": "Michigan"
-    },
-    {
-      "chamber": "House of Representatives",
-      "congress": 115,
-      "district": 7,
-      "endYear": 2019,
-      "memberType": "Representative",
-      "startYear": 2017,
-      "stateCode": "MI",
-      "stateName": "Michigan"
-    },
-    {
-      "chamber": "House of Representatives",
-      "congress": 116,
-      "district": 7,
-      "endYear": 2021,
-      "memberType": "Representative",
-      "startYear": 2019,
-      "stateCode": "MI",
-      "stateName": "Michigan"
-    },
-    {
-      "chamber": "House of Representatives",
-      "congress": 117,
-      "district": 7,
-      "endYear": 2023,
-      "memberType": "Representative",
-      "startYear": 2021,
-      "stateCode": "MI",
-      "stateName": "Michigan"
-    },
-    {
-      "chamber": "House of Representatives",
-      "congress": 118,
-      "district": 5,
-      "endYear": 2025,
-      "memberType": "Representative",
-      "startYear": 2023,
-      "stateCode": "MI",
-      "stateName": "Michigan"
-    },
-    {
-      "chamber": "House of Representatives",
-      "congress": 119,
-      "district": 5,
-      "memberType": "Representative",
-      "startYear": 2025,
-      "stateCode": "MI",
-      "stateName": "Michigan"
+      "url": "https://api.congress.gov/v3/member/W000798?format=json",
+      "retrieved": "2026-12-13T15:35:56.569Z",
+      "sha256": "2e86bb5bc97df561281cf9bf7c8236087159c49c7903de3af7bc99469b92b6ed"
     }
   ],
-  "updateDate": "2025-09-24T07:40:18Z",
-  "id": {
-    "bioguide": "W000798",
+  "firstName": "Tim",
+  "district": 5,
+  "officialWebsiteUrl": "https://walberg.house.gov/",
+  "ids": {
     "thomas": "01855",
     "govtrack": 412213,
     "opensecrets": "N00026368",
     "votesmart": 8618,
-    "fec": [
-      "H4MI07103"
-    ],
+    "fec": "H4MI07103",
     "cspan": 1022844,
     "wikipedia": "Tim Walberg",
     "ballotpedia": "Tim Walberg",
@@ -173,34 +68,12 @@
     "house_history": 24179,
     "wikidata": "Q978618",
     "google_entity_id": "kg:/m/0d7n3m",
-    "pictorial": 13098,
+    "pictorial": 13098
+  },
+  "social": {
     "twitter": "RepWalberg",
     "facebook": "RepWalberg",
     "youtube": "RepWalberg",
-    "youtube_id": "UChpf3_3Wn8f3qSJbsYXrhvg",
-    "twitter_id": 237862972,
     "instagram": "repwalberg"
-  },
-  "name": {
-    "first": "Tim",
-    "last": "Walberg",
-    "official_full": "Tim Walberg"
-  },
-  "bio": {
-    "gender": "M",
-    "birthday": "1951-04-12"
-  },
-  "latest_term": {
-    "type": "rep",
-    "start": "2025-01-03",
-    "end": "2027-01-03",
-    "state": "MI",
-    "district": 5,
-    "party": "Republican",
-    "url": "https://walberg.house.gov",
-    "rss_url": "http://walberg.house.gov/news/rss.aspx",
-    "address": "2266 Rayburn House Office Building Washington DC 20515-2205",
-    "office": "2266 Rayburn House Office Building",
-    "phone": "202-225-6276"
   }
 }

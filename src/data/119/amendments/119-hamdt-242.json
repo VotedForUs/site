@@ -1,0 +1,77 @@
+{
+  "id": "119-hamdt-242",
+  "congress": 119,
+  "type": "hamdt",
+  "number": 242,
+  "timeline": [
+    {
+      "actionDate": "2026-07-21",
+      "actor": null,
+      "text": "House Amendment Offered",
+      "voteIds": [],
+      "actionTime": "17:21:57"
+    },
+    {
+      "actionDate": "2026-07-21",
+      "actor": null,
+      "text": "Amendment (A001) offered by Ms. Boebert. (consideration: CR H4967-4968, H5008-5009; text: CR H4967)",
+      "voteIds": [],
+      "actionTime": "17:21:57"
+    },
+    {
+      "actionDate": "2026-07-21",
+      "actor": null,
+      "text": "House amendment not agreed to: On agreeing to the Boebert amendment (A001) Failed by recorded vote: 65 - 361 (Roll no. 255).",
+      "voteIds": [
+        "119-h-2-255"
+      ],
+      "actionTime": "21:03:20"
+    },
+    {
+      "actionDate": "2026-07-21",
+      "actor": null,
+      "text": "Roll call votes on amendments in House",
+      "voteIds": [
+        "119-h-2-255"
+      ],
+      "actionTime": "21:03:20"
+    },
+    {
+      "actionDate": "2026-07-21",
+      "actor": null,
+      "text": "On agreeing to the Boebert amendment (A001) Failed by recorded vote: 65 - 361 (Roll no. 255).",
+      "voteIds": [
+        "119-h-2-255"
+      ],
+      "actionTime": "21:03:20"
+    }
+  ],
+  "voteIds": [
+    "119-h-2-255"
+  ],
+  "updateDate": "2026-07-23T16:23:40Z",
+  "sources": [
+    {
+      "url": "https://api.congress.gov/v3/amendment/119/hamdt/242?format=json",
+      "retrieved": "2026-12-14T02:25:16.482Z",
+      "sha256": "38c74ce8a0addd9af41dc98ea6d5892a57e25ae59d87bb00f5a12e1cf075326f"
+    },
+    {
+      "url": "https://api.congress.gov/v3/amendment/119/hamdt/242/actions?format=json&limit=250&offset=0",
+      "retrieved": "2026-12-14T02:25:15.187Z",
+      "sha256": "fa40fb7760fd387b0f2f02653ab636e24a6deb75f74f17a64477e01de9cb9396"
+    }
+  ],
+  "chamber": "house",
+  "purpose": "Amendment sought to strike section 1213, relating to the deadline for the Afghanistan War Commission's final report, and maintain the current statutory reporting deadline.",
+  "description": "An amendment numbered 1 printed in Part A of House Report 119-755 to strike section 1213 relating to the deadline for the Afghanistan War Commission's final report, and maintain the current statutory reporting deadline.",
+  "sponsor": "B000825",
+  "amends": {
+    "type": "bill",
+    "id": "119-hr-8800"
+  },
+  "latestAction": {
+    "actionDate": "2026-07-21",
+    "text": "On agreeing to the Boebert amendment (A001) Failed by recorded vote: 65 - 361 (Roll no. 255)."
+  }
+}

@@ -1,0 +1,49 @@
+---
+/**
+ * One member's record: who they are and the bills they have voted on.
+ * URL: /members/[bioguideid] — one page per member with a cast on a vote the site shows.
+ */
+import Layout from '../../layouts/Layout.astro';
+import MemberRecord, { type MemberRecordMember } from '../../components/MemberRecord.astro';
+import { LEGISLATORS_LIMIT } from '../../buildConfig';
+import { localHeadshot } from '../../utils/headshot.js';
+import { groupMemberBills, memberVoteEntries } from '../../utils/memberRecord.js';
+import { partyName } from '../../utils/partyName.js';
+import { memberTitle } from '../../utils/voteRollRows.js';
+import { loadVotesData, memberCasts } from '../../utils/votesData.js';
+
+export function getStaticPaths() {
+  const data = loadVotesData();
+  const withCasts = [...memberCasts(data).keys()].filter((id) => data.legislators.has(id)).sort();
+  const limited = LEGISLATORS_LIMIT ? withCasts.slice(0, LEGISLATORS_LIMIT) : withCasts;
+  return limited.map((bioguideid) => ({ params: { bioguideid } }));
+}
+
+const { bioguideid } = Astro.params;
+const data = loadVotesData();
+const legislator = data.legislators.get(bioguideid);
+if (!legislator) throw new Error(`Legislator not found: ${bioguideid}`);
+
+const bills = groupMemberBills(memberVoteEntries(data, bioguideid));
+const name = `${memberTitle(legislator.chamber)} ${legislator.displayName}`;
+// A portrait shows only when we hold one, never hotlinked from Congress.gov.
+const member: MemberRecordMember = {
+  bioguide: legislator.bioguide,
+  nameTitle: name,
+  name: legislator.displayName,
+  party: partyName(legislator.party),
+  state: legislator.state,
+  district: legislator.chamber === 'house' ? legislator.district : undefined,
+  type: legislator.chamber === 'senate' ? 'sen' : 'rep',
+  imageUrl: localHeadshot(legislator.bioguide) ?? undefined,
+  status: legislator.current ? 'current' : 'former',
+};
+---
+
+<Layout
+  title={`${name} — voting record`}
+  description={`Every bill ${name} has cast a vote on.`}
+  breadcrumbLabels={{ [bioguideid as string]: name }}
+>
+  <MemberRecord member={member} bills={bills} />
+</Layout>

@@ -1,0 +1,134 @@
+{
+  "id": "119-sjres-77",
+  "congress": 119,
+  "type": "sjres",
+  "number": 77,
+  "title": "A joint resolution terminating the national emergency declared to impose duties on articles imported from Canada.",
+  "titles": [
+    {
+      "title": "A joint resolution terminating the national emergency declared to impose duties on articles imported from Canada.",
+      "titleType": "Official Title as Introduced",
+      "billTextVersionCode": "IS"
+    },
+    {
+      "title": "A joint resolution terminating the national emergency declared to impose duties on articles imported from Canada.",
+      "titleType": "Display Title"
+    }
+  ],
+  "crsSummaries": [
+    {
+      "actionDate": "2025-09-16",
+      "actionDesc": "Introduced in Senate",
+      "text": "<p>This joint resolution terminates the national emergency declared by President Donald J. Trump on February 1, 2025, which imposed an additional 25% tariff on most imports from Canada (except for Canadian energy or energy resources, which have an additional 10% tariff).</p>",
+      "updateDate": "2025-09-22T12:50:38Z",
+      "versionCode": "00"
+    }
+  ],
+  "relatedBills": [
+    {
+      "id": "119-sjres-37",
+      "relationships": [
+        {
+          "identifiedBy": "CRS",
+          "type": "Identical bill"
+        }
+      ]
+    }
+  ],
+  "laws": [],
+  "status": "inProgress",
+  "timeline": [
+    {
+      "actionDate": "2025-09-16",
+      "actor": null,
+      "text": "Introduced in Senate",
+      "voteIds": []
+    },
+    {
+      "actionDate": "2025-09-16",
+      "actor": "Senate",
+      "text": "Read twice and referred to the Committee on Finance.",
+      "voteIds": []
+    },
+    {
+      "actionDate": "2025-10-29",
+      "actor": "Senate",
+      "text": "Senate Committee on Finance discharged pursuant to the order of 10/07/2025.",
+      "voteIds": []
+    },
+    {
+      "actionDate": "2025-10-29",
+      "actor": "Senate",
+      "text": "Measure laid before Senate by unanimous consent. (consideration: CR S7811-7822)",
+      "voteIds": []
+    },
+    {
+      "actionDate": "2025-10-29",
+      "actor": "Senate",
+      "text": "Passed Senate without amendment by Yea-Nay Vote. 50 - 46. Record Vote Number: 598. (text: CR S7822)",
+      "voteIds": [
+        "119-s-1-598"
+      ]
+    },
+    {
+      "actionDate": "2025-10-30",
+      "actor": "Senate",
+      "text": "Message on Senate action sent to the House.",
+      "voteIds": []
+    },
+    {
+      "actionDate": "2025-10-31",
+      "actor": "House",
+      "text": "Received in the House.",
+      "voteIds": [],
+      "actionTime": "13:04:25"
+    },
+    {
+      "actionDate": "2025-10-31",
+      "actor": "House",
+      "text": "Held at the desk.",
+      "voteIds": [],
+      "actionTime": "13:15:12"
+    }
+  ],
+  "finalVotes": {},
+  "voteIds": [
+    "119-s-1-598"
+  ],
+  "sources": [
+    {
+      "url": "https://api.congress.gov/v3/bill/119/sjres/77?format=json",
+      "retrieved": "2026-12-14T03:07:21.779Z",
+      "sha256": "5d53d49e715952e616957ccdc7d52ad60cc70ff774eadc59eaf099dc52d20493"
+    },
+    {
+      "url": "https://api.congress.gov/v3/bill/119/sjres/77/actions?format=json&limit=250&offset=0",
+      "retrieved": "2026-12-14T03:07:21.166Z",
+      "sha256": "3cbdb9a4038e225ba44ba0b5a46fb9bffa2bbe624e0fd695a23012f627015868"
+    },
+    {
+      "url": "https://api.congress.gov/v3/bill/119/sjres/77/titles?format=json&limit=250",
+      "retrieved": "2026-12-14T03:07:22.433Z",
+      "sha256": "6c272487e7ca6d2639d12353a70e3cc1bc67261637224cc0a19a316822268e8e"
+    },
+    {
+      "url": "https://api.congress.gov/v3/bill/119/sjres/77/summaries?format=json&limit=250&offset=0",
+      "retrieved": "2026-12-14T03:07:23.170Z",
+      "sha256": "0c3dcca0ab403ffc411d7be1bb035972fcad6f3e95d3461e2ef6c68f8b3e9557"
+    },
+    {
+      "url": "https://api.congress.gov/v3/bill/119/sjres/77/relatedbills?format=json&limit=250&offset=0",
+      "retrieved": "2026-12-14T03:07:23.934Z",
+      "sha256": "cd2909f149e1a700a7345fddeac1965b5882ed0368c86f8f751a76b4c5e16315"
+    }
+  ],
+  "introducedDate": "2025-09-16",
+  "originChamber": "senate",
+  "sponsor": "K000384",
+  "policyArea": "Foreign Trade and International Finance",
+  "latestAction": {
+    "actionDate": "2025-10-31",
+    "text": "Held at the desk."
+  },
+  "updateDate": "2025-12-05T21:44:25Z"
+}

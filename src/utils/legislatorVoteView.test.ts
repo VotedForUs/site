@@ -9,9 +9,9 @@ import {
 
 const sampleVote = {
   bioguideId: 'S000033',
-  voteId: '119-SJRES-3-2',
+  voteId: '119-s-1-3',
   vote: 'Nay',
-  billId: '119-SJRES-3',
+  billId: '119-sjres-3',
   billType: 'SJRES',
   billNumber: '3',
   billTitle: 'A joint resolution example',
@@ -37,11 +37,11 @@ test('buildLegislatorVoteView assembles layered data', () => {
     sampleLegislator,
   );
 
-  assert.equal(view.ids.voteId, '119-SJRES-3-2');
+  assert.equal(view.ids.voteId, '119-s-1-3');
   assert.equal(view.legislator.party, 'Independent');
   assert.equal(view.legislator.stateName, 'Vermont');
   assert.equal(view.bill.legislationIdentifier, 'S.J. Res. 3');
-  assert.equal(view.page.socialCardPath, '/social-cards/v/119-SJRES-3-2/S000033.png');
+  assert.equal(view.page.socialCardPath, '/social-cards/119-s-1-3/S000033.png');
   assert.equal(view.display.actionLabel, 'Nay');
 });
 
@@ -60,6 +60,9 @@ test('toVotedCardProps maps card fields', () => {
   assert.equal(props.displayName, 'Sen. Bernie Sanders');
   assert.equal(props.actionLabel, 'Nay');
   assert.equal(props.voteVerb, 'voted');
+  assert.equal(props.schemaActionOption, 'Nay');
+  assert.equal(props.bioguideId, 'S000033');
+  assert.equal(props.billUrl, '/bills/119-sjres-3');
 });
 
 test('toPageVotedProps maps page fields', () => {

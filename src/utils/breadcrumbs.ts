@@ -3,84 +3,41 @@
  * Single source of truth: no need to repeat crumb arrays in every page.
  */
 
-import { BILL_TYPES } from '@votedforus/votes/types';
+import { parseVoteId } from '@votedforus/votes';
+import { formatLegislationIdentifier } from './billLegislationFormat.js';
+import { isBillId, isVoteId } from './voteLinks.js';
 
 export interface BreadcrumbItem {
   label: string;
   href: string;
 }
 
-function billTypeLabel(seg: string): string {
-  const lower = seg.toLowerCase();
-  return BILL_TYPES.includes(lower as (typeof BILL_TYPES)[number]) ? seg.toUpperCase() : seg;
-}
-
-/**
- * Parse short vote id (e.g. "119-SJRES-104-1") into congress, billType, billNumber, voteNum.
- * Returns undefined if not enough parts.
- */
-function parseVoteId(voteId: string): { congress: string; billType: string; billNumber: string; voteNum: string } | undefined {
-  const parts = voteId.split('-');
-  if (parts.length < 4) return undefined;
-  const voteNum = parts.pop()!;
-  const billNumber = parts.pop()!;
-  const billType = parts.pop() ?? ''; // e.g. SJRES, HR
-  const congress = parts.pop() ?? '';
-  return { congress, billType, billNumber, voteNum };
-}
-
-/**
- * Returns breadcrumb items for a given pathname.
- * /v/[voteId]/[bioguideId] gets the same structure as /bills/[term]/[billType]/[billNumber]/[voteId]/[bioguideId] (labels and full URL hrefs).
- * @param pathname - e.g. "/bills/119/hr/1" or "/v/119-HR-1-1/B000944"
- * @param options.pageTitle - Used as the label for the last (current) crumb when provided
- */
 export function getBreadcrumbsFromPath(
   pathname: string,
-  options?: { pageTitle?: string }
+  options?: { pageTitle?: string; labels?: Record<string, string>; base?: string }
 ): BreadcrumbItem[] {
-  const segments = pathname.split('/').filter(Boolean);
+  const base = (options?.base ?? '/').replace(/\/+$/, '');
+  const within = base && (pathname === base || pathname.startsWith(`${base}/`)) ? pathname.slice(base.length) : pathname;
+  const segments = within.split('/').filter(Boolean);
+  const home = { label: 'Votes', href: `${base}/` };
   if (segments.length === 0) {
-    return [{ label: 'Home', href: '/' }];
+    return [home];
   }
 
-  // Short URL /v/voteId/bioguideId: same breadcrumb structure as full bill vote page, with full URLs
-  if (segments[0] === 'v' && segments.length >= 2) {
-    const parsed = parseVoteId(segments[1]!);
-    if (parsed) {
-      const { congress, billType, billNumber, voteNum } = parsed;
-      const typeLower = billType.toLowerCase();
-      const base = `/bills/${congress}/${typeLower}/${billNumber}`;
-      const crumbs: BreadcrumbItem[] = [
-        { label: 'Home', href: '/' },
-        { label: 'Bills', href: '/bills' },
-        { label: `${congress}th Congress`, href: `/bills/${congress}` },
-        { label: billTypeLabel(typeLower), href: `/bills/${congress}/${typeLower}` },
-        { label: `${billTypeLabel(typeLower)} ${billNumber}`, href: base },
-        { label: `Vote ${voteNum}`, href: `${base}/${voteNum}` },
-      ];
-      if (segments[2]) {
-        crumbs.push({
-          label: options?.pageTitle ?? segments[2],
-          href: `${base}/${voteNum}/${segments[2]}`,
-        });
-      }
-      return crumbs;
-    }
-  }
-
-  const crumbs: BreadcrumbItem[] = [{ label: 'Home', href: '/' }];
+  const crumbs: BreadcrumbItem[] = [home];
   const pageTitle = options?.pageTitle;
 
   for (let i = 0; i < segments.length; i++) {
-    const href = '/' + segments.slice(0, i + 1).join('/');
+    // The votes list is the home page; there is no /votes page to link to.
+    if (i === 0 && segments[0] === 'votes') continue;
+    const href = `${base}/` + segments.slice(0, i + 1).join('/');
     const isLast = i === segments.length - 1;
     let label: string;
 
     if (isLast && pageTitle) {
       label = pageTitle;
     } else {
-      label = labelForSegment(segments, i);
+      label = options?.labels?.[segments[i]] ?? labelForSegment(segments, i);
     }
     crumbs.push({ label, href });
   }
@@ -88,29 +45,47 @@ export function getBreadcrumbsFromPath(
   return crumbs;
 }
 
+/**
+ * Default crumb label for one path segment.
+ *
+ * @param segments - Path parts after the leading slash
+ * @param index - Segment being labelled
+ * @returns Display label
+ */
 function labelForSegment(segments: string[], index: number): string {
   const seg = segments[index];
 
   if (index === 0) {
     if (seg === 'bills') return 'Bills';
-    if (seg === 'legislators') return 'Legislators';
+    if (seg === 'members') return 'Members';
     if (seg === 'about') return 'About';
     return seg.charAt(0).toUpperCase() + seg.slice(1);
   }
 
-  if (segments[0] === 'bills') {
-    if (index === 1 && /^\d+$/.test(seg)) return `${seg}th Congress`;
-    if (index === 2) return billTypeLabel(seg);
-    if (index === 3) return `${billTypeLabel(segments[2] ?? '')} ${seg}`;
-    if (index === 4) return `Vote ${seg}`;
-    if (index === 5) return seg; // bioguideid on vote page
+  if (segments[0] === 'bills' && index === 1 && isBillId(seg)) {
+    const [, type, number] = seg.split('-');
+    return formatLegislationIdentifier(type, number);
   }
 
-  if (segments[0] === 'legislators' && index === 1) {
+  if (segments[0] === 'votes') {
+    if (index === 1 && isVoteId(seg)) return voteLabel(seg);
+    if (index === 2) return seg; // bioguide on a shared card
+  }
+
+  if (segments[0] === 'members' && index === 1) {
     if (seg === 'senate') return 'Senate';
     if (seg === 'house') return 'House';
-    return seg; // bioguideId fallback when no pageTitle
+    return seg; // bioguideId, unless the page passed a name for it
   }
 
   return seg;
+}
+
+/** "Senate roll 3", "House voice vote" or "Senate unanimous consent". */
+function voteLabel(voteId: string): string {
+  const ref = parseVoteId(voteId);
+  if (!ref) return voteId;
+  const chamber = ref.chamber === 'senate' ? 'Senate' : 'House';
+  if (ref.kind === 'roll-call') return `${chamber} roll ${ref.rollNumber}`;
+  return `${chamber} ${ref.kind === 'voice' ? 'voice vote' : 'unanimous consent'}`;
 }

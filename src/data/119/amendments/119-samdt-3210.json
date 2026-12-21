@@ -1,0 +1,77 @@
+{
+  "id": "119-samdt-3210",
+  "congress": 119,
+  "type": "samdt",
+  "number": 3210,
+  "timeline": [
+    {
+      "actionDate": "2025-07-31",
+      "actor": null,
+      "text": "Senate amendment submitted",
+      "voteIds": []
+    },
+    {
+      "actionDate": "2025-10-09",
+      "actor": null,
+      "text": "Roll call votes on amendments in Senate: Amendment SA 3210, under the order of 10/9/2025, not having achieved 60 votes in the affirmative, not agreed to in Senate by Yea-Nay Vote. 46 - 52. Record Vote Number: 567.",
+      "voteIds": [
+        "119-s-1-567"
+      ]
+    },
+    {
+      "actionDate": "2025-10-09",
+      "actor": null,
+      "text": "Senate amendment not agreed to: Amendment SA 3210, under the order of 10/9/2025, not having achieved 60 votes in the affirmative, not agreed to in Senate by Yea-Nay Vote. 46 - 52. Record Vote Number: 567.",
+      "voteIds": [
+        "119-s-1-567"
+      ]
+    },
+    {
+      "actionDate": "2025-10-09",
+      "actor": null,
+      "text": "Senate amendment proposed (on the floor): Amendment SA 3210 proposed by Senator Duckworth to Amendment SA 3748.",
+      "voteIds": []
+    },
+    {
+      "actionDate": "2025-10-09",
+      "actor": "Senate",
+      "text": "Amendment SA 3210 proposed by Senator Duckworth to Amendment SA 3748. (consideration: CR S7072)",
+      "voteIds": []
+    },
+    {
+      "actionDate": "2025-10-09",
+      "actor": "Senate",
+      "text": "Amendment SA 3210, under the order of 10/9/2025, not having achieved 60 votes in the affirmative, not agreed to in Senate by Yea-Nay Vote. 46 - 52. Record Vote Number: 567.",
+      "voteIds": [
+        "119-s-1-567"
+      ]
+    }
+  ],
+  "voteIds": [
+    "119-s-1-567"
+  ],
+  "updateDate": "2026-06-17T11:08:31Z",
+  "sources": [
+    {
+      "url": "https://api.congress.gov/v3/amendment/119/samdt/3210?format=json",
+      "retrieved": "2026-12-14T03:06:00.038Z",
+      "sha256": "441ee1a37b2f8aec34f40b09a18d9858abe361d330b0960f689b75197c104dce"
+    },
+    {
+      "url": "https://api.congress.gov/v3/amendment/119/samdt/3210/actions?format=json&limit=250&offset=0",
+      "retrieved": "2026-12-14T03:05:59.243Z",
+      "sha256": "fd844cfa3b9a4e467f99f9add4460a403febc0f5a8cb3bcf0f5638e22d360919"
+    }
+  ],
+  "chamber": "senate",
+  "purpose": "To limit the provision of support by the Armed Forces to civilian law enforcement activities.",
+  "sponsor": "D000622",
+  "amends": {
+    "type": "amendment",
+    "id": "119-samdt-3748"
+  },
+  "latestAction": {
+    "actionDate": "2025-10-09",
+    "text": "Amendment SA 3210, under the order of 10/9/2025, not having achieved 60 votes in the affirmative, not agreed to in Senate by Yea-Nay Vote. 46 - 52. Record Vote Number: 567."
+  }
+}

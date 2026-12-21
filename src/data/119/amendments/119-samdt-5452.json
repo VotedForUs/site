@@ -1,0 +1,76 @@
+{
+  "id": "119-samdt-5452",
+  "congress": 119,
+  "type": "samdt",
+  "number": 5452,
+  "timeline": [
+    {
+      "actionDate": "2026-06-02",
+      "actor": null,
+      "text": "Senate amendment submitted",
+      "voteIds": []
+    },
+    {
+      "actionDate": "2026-06-04",
+      "actor": null,
+      "text": "Roll call votes on amendments in Senate: Motion to waive all applicable budgetary discipline with respect to amendment SA 5452, not having achieved 60 votes in the affirmative, rejected in Senate by Yea-Nay Vote. 15 - 84. Record Vote Number: 138.",
+      "voteIds": [
+        "119-s-2-138"
+      ]
+    },
+    {
+      "actionDate": "2026-06-04",
+      "actor": null,
+      "text": "Senate amendment proposed (on the floor): Amendment SA 5452 proposed by Senator Tillis to Amendment SA 5453.",
+      "voteIds": []
+    },
+    {
+      "actionDate": "2026-06-04",
+      "actor": "Senate",
+      "text": "Amendment SA 5452 proposed by Senator Tillis to Amendment SA 5453.",
+      "voteIds": []
+    },
+    {
+      "actionDate": "2026-06-04",
+      "actor": "Senate",
+      "text": "Point of order that the amendment violates section 302(f) of the CBA raised in Senate with respect to amendment SA 5452.",
+      "voteIds": []
+    },
+    {
+      "actionDate": "2026-06-04",
+      "actor": "Senate",
+      "text": "Motion to waive all applicable budgetary discipline with respect to amendment SA 5452, not having achieved 60 votes in the affirmative, rejected in Senate by Yea-Nay Vote. 15 - 84. Record Vote Number: 138.",
+      "voteIds": [
+        "119-s-2-138"
+      ]
+    },
+    {
+      "actionDate": "2026-06-04",
+      "actor": "Senate",
+      "text": "Amendment SA 5452 ruled out of order by the chair.",
+      "voteIds": []
+    }
+  ],
+  "voteIds": [
+    "119-s-2-138"
+  ],
+  "updateDate": "2026-09-05T11:08:23Z",
+  "sources": [
+    {
+      "url": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/s/BILLSTATUS-119s2.xml",
+      "retrieved": "2026-12-14T02:24:35.422Z",
+      "sha256": "320224873910017695464be7c47fdc7313467e35b9ccc41d587cdf7222a72750"
+    }
+  ],
+  "chamber": "senate",
+  "purpose": "To reallocate funds that would have been used for the Anti-Weaponization Fund to fraud enforcement.",
+  "sponsor": "T000476",
+  "amends": {
+    "type": "amendment",
+    "id": "119-samdt-5453"
+  },
+  "latestAction": {
+    "actionDate": "2026-06-04",
+    "text": "Amendment SA 5452 ruled out of order by the chair."
+  }
+}

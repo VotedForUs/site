@@ -1,169 +1,63 @@
 {
-  "addressInformation": {
-    "city": "Washington",
-    "district": "DC",
-    "officeAddress": "174 Cannon House Office Building",
-    "phoneNumber": "(202) 225-5065",
-    "zipCode": 20515
-  },
-  "bioguideId": "S001193",
-  "birthYear": "1980",
-  "cosponsoredLegislation": {
-    "count": 3313,
-    "url": "https://api.congress.gov/v3/member/S001193/cosponsored-legislation"
-  },
-  "currentMember": true,
-  "depiction": {
-    "attribution": "Image courtesy of the Member",
-    "imageUrl": "/images/legislators/S001193.jpg"
-  },
-  "directOrderName": "Eric Swalwell",
-  "district": 14,
-  "firstName": "Eric",
-  "honorificName": "Mr.",
-  "invertedOrderName": "Swalwell, Eric",
+  "bioguide": "S001193",
+  "displayName": "Eric Swalwell",
   "lastName": "Swalwell",
-  "officialWebsiteUrl": "https://swalwell.house.gov",
+  "sortName": "swalwell eric",
+  "knownAs": [],
+  "chamber": "house",
+  "state": "CA",
+  "party": "D",
   "partyHistory": [
     {
-      "partyAbbreviation": "D",
-      "partyName": "Democratic",
-      "startYear": 2013
-    }
-  ],
-  "previousNames": [
-    {
-      "directOrderName": "Eric Swalwell",
-      "endDate": "2024-06-03T03:59:59Z",
-      "firstName": "Eric",
-      "honorificName": "Mr.",
-      "invertedOrderName": "Swalwell, Eric",
-      "lastName": "Swalwell",
-      "startDate": "2013-01-03T05:00:00Z"
+      "party": "D",
+      "start": "2013-01-03",
+      "end": "2015-01-03"
     },
     {
-      "directOrderName": "Eric Swalwell",
-      "firstName": "Eric",
-      "honorificName": "Mr.",
-      "invertedOrderName": "Swalwell, Eric",
-      "lastName": "Swalwell",
-      "startDate": "2024-06-03T04:00:00Z"
+      "party": "D",
+      "start": "2015-01-06",
+      "end": "2026-04-14"
     }
   ],
-  "sponsoredLegislation": {
-    "count": 107,
-    "url": "https://api.congress.gov/v3/member/S001193/sponsored-legislation"
+  "current": false,
+  "portrait": {
+    "file": "portraits/S001193.jpg",
+    "sourceUrl": "https://www.congress.gov/img/member/s001193_200.jpg",
+    "attribution": "Image courtesy of the Member"
   },
-  "state": "California",
-  "terms": [
+  "sources": [
     {
-      "chamber": "House of Representatives",
-      "congress": 113,
-      "district": 15,
-      "endYear": 2015,
-      "memberType": "Representative",
-      "startYear": 2013,
-      "stateCode": "CA",
-      "stateName": "California"
+      "url": "https://raw.githubusercontent.com/unitedstates/congress-legislators/main/legislators-historical.yaml",
+      "retrieved": "2026-12-14T02:22:17.006Z",
+      "sha256": "1f0363d15fe61482002cc34bfeec629d5bfda6e1cf51ed911b0dfeeb2e6e7170"
     },
     {
-      "chamber": "House of Representatives",
-      "congress": 114,
-      "district": 15,
-      "endYear": 2017,
-      "memberType": "Representative",
-      "startYear": 2015,
-      "stateCode": "CA",
-      "stateName": "California"
+      "url": "https://raw.githubusercontent.com/unitedstates/congress-legislators/main/legislators-current.yaml",
+      "retrieved": "2026-12-14T02:22:16.533Z",
+      "sha256": "1758d2f9070b812a31430b92f5bf7f1f4ee67781a9200a65332af40cfebfc06e"
     },
     {
-      "chamber": "House of Representatives",
-      "congress": 115,
-      "district": 15,
-      "endYear": 2019,
-      "memberType": "Representative",
-      "startYear": 2017,
-      "stateCode": "CA",
-      "stateName": "California"
-    },
-    {
-      "chamber": "House of Representatives",
-      "congress": 116,
-      "district": 15,
-      "endYear": 2021,
-      "memberType": "Representative",
-      "startYear": 2019,
-      "stateCode": "CA",
-      "stateName": "California"
-    },
-    {
-      "chamber": "House of Representatives",
-      "congress": 117,
-      "district": 15,
-      "endYear": 2023,
-      "memberType": "Representative",
-      "startYear": 2021,
-      "stateCode": "CA",
-      "stateName": "California"
-    },
-    {
-      "chamber": "House of Representatives",
-      "congress": 118,
-      "district": 14,
-      "endYear": 2025,
-      "memberType": "Representative",
-      "startYear": 2023,
-      "stateCode": "CA",
-      "stateName": "California"
-    },
-    {
-      "chamber": "House of Representatives",
-      "congress": 119,
-      "district": 14,
-      "memberType": "Representative",
-      "startYear": 2025,
-      "stateCode": "CA",
-      "stateName": "California"
+      "url": "https://api.congress.gov/v3/member/S001193?format=json",
+      "retrieved": "2026-12-13T15:35:00.283Z",
+      "sha256": "faed30d0a35b4883e3e5fe2deca2e5430c53398e1273e8ff9e1a67c06938938a"
     }
   ],
-  "updateDate": "2025-09-24T07:40:17Z",
-  "id": {
+  "firstName": "Eric",
+  "district": 14,
+  "officialWebsiteUrl": "https://swalwell.house.gov",
+  "ids": {
     "govtrack": 412514,
-    "bioguide": "S001193",
     "thomas": "02104",
     "cspan": 79729,
     "opensecrets": "N00033508",
     "votesmart": 129529,
     "wikipedia": "Eric Swalwell",
-    "fec": [
-      "H2CA15094"
-    ],
+    "fec": "H2CA15094",
     "ballotpedia": "Eric Swalwell",
     "maplight": 1738,
     "icpsr": 21306,
     "wikidata": "Q3466996",
     "google_entity_id": "kg:/m/0ncq55g",
     "pictorial": 12928
-  },
-  "name": {
-    "first": "Eric",
-    "last": "Swalwell",
-    "official_full": "Eric Swalwell"
-  },
-  "bio": {
-    "gender": "M",
-    "birthday": "1980-11-16"
-  },
-  "latest_term": {
-    "type": "rep",
-    "start": "2025-01-03",
-    "end": "2026-04-14",
-    "state": "CA",
-    "district": 14,
-    "party": "Democrat",
-    "url": "https://swalwell.house.gov",
-    "address": "174 Cannon House Office Building Washington DC 20515-0514",
-    "office": "174 Cannon House Office Building",
-    "phone": "202-225-5065"
   }
 }

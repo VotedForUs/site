@@ -1,106 +1,53 @@
 {
-  "addressInformation": {
-    "city": "Washington",
-    "district": "DC",
-    "officeAddress": "309 Cannon House Office Building",
-    "phoneNumber": "(202) 225-3011",
-    "zipCode": 20515
-  },
-  "bioguideId": "O000086",
-  "birthYear": "1951",
-  "cosponsoredLegislation": {
-    "count": 838,
-    "url": "https://api.congress.gov/v3/member/O000086/cosponsored-legislation"
-  },
-  "currentMember": true,
-  "depiction": {
-    "attribution": "Image courtesy of the Member",
-    "imageUrl": "/images/legislators/O000086.jpg"
-  },
-  "directOrderName": "Burgess Owens",
-  "district": 4,
-  "firstName": "Burgess",
-  "honorificName": "Mr.",
-  "invertedOrderName": "Owens, Burgess",
+  "bioguide": "O000086",
+  "displayName": "Burgess Owens",
   "lastName": "Owens",
-  "officialWebsiteUrl": "https://owens.house.gov",
+  "sortName": "owens clarence",
+  "knownAs": [
+    "Clarence"
+  ],
+  "chamber": "house",
+  "state": "UT",
+  "party": "R",
   "partyHistory": [
     {
-      "partyAbbreviation": "R",
-      "partyName": "Republican",
-      "startYear": 2021
+      "party": "R",
+      "start": "2021-01-03"
     }
   ],
-  "previousNames": [
-    {
-      "directOrderName": "Burgess Owens",
-      "endDate": "2023-06-01T03:59:59Z",
-      "firstName": "Burgess",
-      "honorificName": "Mr.",
-      "invertedOrderName": "Owens, Burgess",
-      "lastName": "Owens",
-      "startDate": "2021-01-03T17:00:00Z"
-    },
-    {
-      "directOrderName": "Burgess Owens",
-      "endDate": "2024-06-03T03:59:59Z",
-      "firstName": "Burgess",
-      "honorificName": "Mr.",
-      "invertedOrderName": "Owens, Burgess",
-      "lastName": "Owens",
-      "startDate": "2023-06-01T04:00:00Z"
-    },
-    {
-      "directOrderName": "Burgess Owens",
-      "firstName": "Burgess",
-      "honorificName": "Mr.",
-      "invertedOrderName": "Owens, Burgess",
-      "lastName": "Owens",
-      "startDate": "2024-06-03T04:00:00Z"
-    }
-  ],
-  "sponsoredLegislation": {
-    "count": 57,
-    "url": "https://api.congress.gov/v3/member/O000086/sponsored-legislation"
+  "current": true,
+  "portrait": {
+    "file": "portraits/O000086.jpg",
+    "sourceUrl": "https://www.congress.gov/img/member/o000086_200.jpg",
+    "attribution": "Image courtesy of the Member"
   },
-  "state": "Utah",
-  "terms": [
+  "sources": [
     {
-      "chamber": "House of Representatives",
-      "congress": 117,
-      "district": 4,
-      "endYear": 2023,
-      "memberType": "Representative",
-      "startYear": 2021,
-      "stateCode": "UT",
-      "stateName": "Utah"
+      "url": "https://raw.githubusercontent.com/unitedstates/congress-legislators/main/legislators-historical.yaml",
+      "retrieved": "2026-12-14T02:22:17.006Z",
+      "sha256": "1f0363d15fe61482002cc34bfeec629d5bfda6e1cf51ed911b0dfeeb2e6e7170"
     },
     {
-      "chamber": "House of Representatives",
-      "congress": 118,
-      "district": 4,
-      "endYear": 2025,
-      "memberType": "Representative",
-      "startYear": 2023,
-      "stateCode": "UT",
-      "stateName": "Utah"
+      "url": "https://raw.githubusercontent.com/unitedstates/congress-legislators/main/legislators-current.yaml",
+      "retrieved": "2026-12-14T02:22:16.533Z",
+      "sha256": "1758d2f9070b812a31430b92f5bf7f1f4ee67781a9200a65332af40cfebfc06e"
     },
     {
-      "chamber": "House of Representatives",
-      "congress": 119,
-      "district": 4,
-      "memberType": "Representative",
-      "startYear": 2025,
-      "stateCode": "UT",
-      "stateName": "Utah"
+      "url": "https://raw.githubusercontent.com/unitedstates/congress-legislators/main/legislators-social-media.yaml",
+      "retrieved": "2026-12-14T02:22:16.496Z",
+      "sha256": "b469a0f3641099f473f08c2c505aa2dc7307fa16064924893c56cc10c4829bb6"
+    },
+    {
+      "url": "https://api.congress.gov/v3/member/O000086?format=json",
+      "retrieved": "2026-12-13T15:34:05.481Z",
+      "sha256": "6b5e02c977723575bb2a38d06fcee44608cfd17ca44afafa0369bcee1f2d39ee"
     }
   ],
-  "updateDate": "2025-09-24T07:40:17Z",
-  "id": {
-    "bioguide": "O000086",
-    "fec": [
-      "H0UT04076"
-    ],
+  "firstName": "Clarence",
+  "district": 4,
+  "officialWebsiteUrl": "https://owens.house.gov",
+  "ids": {
+    "fec": "H0UT04076",
     "opensecrets": "N00045812",
     "govtrack": 456852,
     "wikidata": "Q4998602",
@@ -108,33 +55,11 @@
     "google_entity_id": "kg:/m/0286z2f",
     "ballotpedia": "Burgess Owens",
     "pictorial": 13299,
-    "votesmart": 191166,
+    "votesmart": 191166
+  },
+  "social": {
     "twitter": "RepBurgessOwens",
-    "twitter_id": 1344481217685692400,
     "facebook": "CongressmanBurgessOwens",
-    "instagram": "repburgessowens",
-    "youtube_id": "UCxeB7xjbLDJM9Yw6brXsX6Q"
-  },
-  "name": {
-    "first": "Clarence",
-    "nickname": "Burgess",
-    "last": "Owens",
-    "official_full": "Burgess Owens"
-  },
-  "bio": {
-    "gender": "M",
-    "birthday": "1951-08-02"
-  },
-  "latest_term": {
-    "type": "rep",
-    "start": "2025-01-03",
-    "end": "2027-01-03",
-    "state": "UT",
-    "district": 4,
-    "party": "Republican",
-    "url": "https://owens.house.gov",
-    "address": "309 Cannon House Office Building Washington DC 20515-4404",
-    "office": "309 Cannon House Office Building",
-    "phone": "202-225-3011"
+    "instagram": "repburgessowens"
   }
 }

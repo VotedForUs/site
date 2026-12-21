@@ -1,0 +1,62 @@
+---
+/**
+ * Every vote data sync, newest first, by month.
+ * URL: /changelog
+ *
+ * Each row says what the sync changed in counts and opens its own page,
+ * which lists the votes. A sync is listed only once it changed the data:
+ * the data workflow commits a summary only with a data change.
+ */
+import Layout from '../../layouts/Layout.astro';
+import ResultGroup from '../../components/ResultGroup.astro';
+import ResultRow from '../../components/ResultRow.astro';
+import { groupByMonth, readChangelog, shortDate, summaryLine, updateNumbers } from '../../utils/changelog.js';
+import { withBaseUrl } from '../../utils/withBaseUrl';
+
+const base = import.meta.env.BASE_URL;
+const entries = readChangelog();
+const numbers = updateNumbers(entries);
+const months = groupByMonth(entries);
+---
+
+<Layout
+  title="Changelog — data updates"
+  description="Every update to the congressional vote data on VotedFor.Us: votes added, and votes corrected at the source."
+>
+  <section class="section stack">
+    <h1>Changelog</h1>
+    <p>
+      The vote data is synced from Congress.gov, the House Clerk and the Senate. Each update below says how many
+      votes it added or corrected, and opens to the list of those votes.
+    </p>
+
+    {entries.length === 0 && <p>No update has been recorded yet.</p>}
+
+    {months.map((group) => (
+      <ResultGroup label={group.label} count={group.entries.length}>
+        {group.entries.map((entry) => {
+          const number = numbers.get(entry.id);
+          const changed = entry.summary.addedCount + entry.summary.correctedCount;
+          return (
+            <ResultRow href={withBaseUrl(`/changelog/${entry.id}`, base)}>
+              <Fragment slot="lead"><time class="row-id" datetime={entry.date}>{shortDate(entry.date)}</time></Fragment>
+              <Fragment slot="title">{summaryLine(entry.summary)}</Fragment>
+              {number && <Fragment slot="meta">{`update ${number.n} of ${number.of} that day`}</Fragment>}
+              <Fragment slot="trailing">{`${changed.toLocaleString('en-US')} ${changed === 1 ? 'vote' : 'votes'}`}</Fragment>
+            </ResultRow>
+          );
+        })}
+      </ResultGroup>
+    ))}
+  </section>
+</Layout>
+
+<style>
+  /* The date is the row's identity here, as a bill's number is in a bill row,
+     and should not wrap between month and day. */
+  .row-id {
+    white-space: nowrap;
+    min-inline-size: 4.5rem;
+    text-align: center;
+  }
+</style>

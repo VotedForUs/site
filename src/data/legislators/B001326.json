@@ -1,134 +1,62 @@
 {
-  "addressInformation": {
-    "city": "Washington",
-    "district": "DC",
-    "officeAddress": "1508 Longworth House Office Building",
-    "phoneNumber": "(202) 225-5711",
-    "zipCode": 20515
-  },
-  "bioguideId": "B001326",
-  "birthYear": "1975",
-  "cosponsoredLegislation": {
-    "count": 261,
-    "url": "https://api.congress.gov/v3/member/B001326/cosponsored-legislation"
-  },
-  "currentMember": true,
-  "depiction": {
-    "attribution": "Image courtesy of the Member",
-    "imageUrl": "/images/legislators/B001326.jpg"
-  },
-  "directOrderName": "Janelle S. Bynum",
-  "district": 5,
-  "firstName": "Janelle",
-  "honorificName": "Ms.",
-  "invertedOrderName": "Bynum, Janelle S.",
+  "bioguide": "B001326",
+  "displayName": "Janelle S. Bynum",
   "lastName": "Bynum",
-  "middleName": "S.",
-  "officialWebsiteUrl": "https://bynum.house.gov/",
+  "sortName": "bynum janelle s",
+  "knownAs": [],
+  "chamber": "house",
+  "state": "OR",
+  "party": "D",
   "partyHistory": [
     {
-      "partyAbbreviation": "D",
-      "partyName": "Democratic",
-      "startYear": 2025
+      "party": "D",
+      "start": "2025-01-03"
     }
   ],
-  "previousNames": [
-    {
-      "directOrderName": "Janelle Bynum",
-      "endDate": "2025-01-10T17:36:18Z",
-      "firstName": "Janelle",
-      "honorificName": "Ms.",
-      "invertedOrderName": "Bynum, Janelle",
-      "lastName": "Bynum",
-      "middleName": "S.",
-      "startDate": "2025-01-03T17:00:00Z"
-    },
-    {
-      "directOrderName": "Janelle Bynum",
-      "endDate": "2025-01-17T04:59:59Z",
-      "firstName": "Janelle",
-      "honorificName": "Ms.",
-      "invertedOrderName": "Bynum, Janelle",
-      "lastName": "Bynum",
-      "middleName": "S.",
-      "startDate": "2025-01-10T17:36:19Z"
-    },
-    {
-      "directOrderName": "Janelle Bynum",
-      "endDate": "2025-04-28T13:04:24Z",
-      "firstName": "Janelle",
-      "honorificName": "Ms.",
-      "invertedOrderName": "Bynum, Janelle",
-      "lastName": "Bynum",
-      "middleName": "S.",
-      "startDate": "2025-01-17T05:00:00Z"
-    },
-    {
-      "directOrderName": "Janelle S. Bynum",
-      "firstName": "Janelle",
-      "honorificName": "Ms.",
-      "invertedOrderName": "Bynum, Janelle S.",
-      "lastName": "Bynum",
-      "middleName": "S.",
-      "startDate": "2025-04-28T13:04:25Z"
-    }
-  ],
-  "sponsoredLegislation": {
-    "count": 17,
-    "url": "https://api.congress.gov/v3/member/B001326/sponsored-legislation"
+  "current": true,
+  "portrait": {
+    "file": "portraits/B001326.jpg",
+    "sourceUrl": "https://www.congress.gov/img/member/677423150b34857ecc909059_200.jpg",
+    "attribution": "Image courtesy of the Member"
   },
-  "state": "Oregon",
-  "terms": [
+  "sources": [
     {
-      "chamber": "House of Representatives",
-      "congress": 119,
-      "district": 5,
-      "memberType": "Representative",
-      "startYear": 2025,
-      "stateCode": "OR",
-      "stateName": "Oregon"
+      "url": "https://raw.githubusercontent.com/unitedstates/congress-legislators/main/legislators-historical.yaml",
+      "retrieved": "2026-12-14T02:22:17.006Z",
+      "sha256": "1f0363d15fe61482002cc34bfeec629d5bfda6e1cf51ed911b0dfeeb2e6e7170"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/unitedstates/congress-legislators/main/legislators-current.yaml",
+      "retrieved": "2026-12-14T02:22:16.533Z",
+      "sha256": "1758d2f9070b812a31430b92f5bf7f1f4ee67781a9200a65332af40cfebfc06e"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/unitedstates/congress-legislators/main/legislators-social-media.yaml",
+      "retrieved": "2026-12-14T02:22:16.496Z",
+      "sha256": "b469a0f3641099f473f08c2c505aa2dc7307fa16064924893c56cc10c4829bb6"
+    },
+    {
+      "url": "https://api.congress.gov/v3/member/B001326?format=json",
+      "retrieved": "2026-12-13T15:29:37.645Z",
+      "sha256": "83a4b517d0593512449e6b3a877f5f7450998ef42f300f73870bbe1d2f130d9f"
     }
   ],
-  "updateDate": "2025-09-24T07:40:20Z",
-  "id": {
-    "bioguide": "B001326",
-    "fec": [
-      "H4OR05304"
-    ],
+  "firstName": "Janelle",
+  "district": 5,
+  "officialWebsiteUrl": "https://bynum.house.gov/",
+  "ids": {
+    "fec": "H4OR05304",
     "govtrack": 457016,
     "opensecrets": "N00052777",
     "wikipedia": "Janelle Bynum",
     "wikidata": "Q28507879",
     "votesmart": 168102,
     "ballotpedia": "Janelle Bynum",
-    "google_entity_id": "kg:/g/11c311drkv",
+    "google_entity_id": "kg:/g/11c311drkv"
+  },
+  "social": {
     "twitter": "RepBynum",
     "facebook": "repbynum",
-    "instagram": "repbynum",
-    "bluesky": "bynum.house.gov",
-    "threads": "repbynum",
-    "tiktok": "rep.bynum"
-  },
-  "name": {
-    "first": "Janelle",
-    "middle": "S.",
-    "last": "Bynum",
-    "official_full": "Janelle S. Bynum"
-  },
-  "bio": {
-    "gender": "F",
-    "birthday": "1975-01-31"
-  },
-  "latest_term": {
-    "type": "rep",
-    "start": "2025-01-03",
-    "end": "2027-01-03",
-    "state": "OR",
-    "district": 5,
-    "party": "Democrat",
-    "address": "1508 Longworth House Office Building Washington DC 20515-3705",
-    "office": "1508 Longworth House Office Building",
-    "phone": "202-225-5711",
-    "url": "https://bynum.house.gov"
+    "instagram": "repbynum"
   }
 }

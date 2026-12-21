@@ -1,0 +1,76 @@
+{
+  "id": "119-samdt-5159",
+  "congress": 119,
+  "type": "samdt",
+  "number": 5159,
+  "timeline": [
+    {
+      "actionDate": "2026-04-22",
+      "actor": null,
+      "text": "Senate amendment submitted",
+      "voteIds": []
+    },
+    {
+      "actionDate": "2026-04-23",
+      "actor": null,
+      "text": "Roll call votes on amendments in Senate: Motion to waive all applicable budgetary discipline with respect to amendment SA 5159, not having achieved 60 votes in the affirmative, rejected in Senate by Yea-Nay Vote. 49 - 49. Record Vote Number: 101.",
+      "voteIds": [
+        "119-s-2-101"
+      ]
+    },
+    {
+      "actionDate": "2026-04-23",
+      "actor": null,
+      "text": "Senate amendment proposed (on the floor): Amendment SA 5159 proposed by Senator Sanders.",
+      "voteIds": []
+    },
+    {
+      "actionDate": "2026-04-23",
+      "actor": "Senate",
+      "text": "Amendment SA 5159 proposed by Senator Sanders. (consideration: CR S1915-1916)",
+      "voteIds": []
+    },
+    {
+      "actionDate": "2026-04-23",
+      "actor": "Senate",
+      "text": "Point of order that the amendment violates section 305(b)(2) of the CBA raised in Senate with respect to amendment SA 5159.",
+      "voteIds": []
+    },
+    {
+      "actionDate": "2026-04-23",
+      "actor": "Senate",
+      "text": "Motion to waive all applicable budgetary discipline with respect to amendment SA 5159, not having achieved 60 votes in the affirmative, rejected in Senate by Yea-Nay Vote. 49 - 49. Record Vote Number: 101.",
+      "voteIds": [
+        "119-s-2-101"
+      ]
+    },
+    {
+      "actionDate": "2026-04-23",
+      "actor": "Senate",
+      "text": "Amendment SA 5159 ruled out of order by the chair.",
+      "voteIds": []
+    }
+  ],
+  "voteIds": [
+    "119-s-2-101"
+  ],
+  "updateDate": "2026-04-25T11:08:30Z",
+  "sources": [
+    {
+      "url": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/sconres/BILLSTATUS-119sconres33.xml",
+      "retrieved": "2026-12-14T02:24:41.420Z",
+      "sha256": "b8d5e9e8dde2c4a21e0e7da85fe0fcf24209b78ab22fc1a07929473b83925de7"
+    }
+  ],
+  "chamber": "senate",
+  "purpose": "To reduce the price of prescription drugs in the United States by more than 50 percent by adopting Most Favored Nation drug pricing so that the American people pay no more for prescription drugs than Europeans or Canadians.",
+  "sponsor": "S000033",
+  "amends": {
+    "type": "bill",
+    "id": "119-sconres-33"
+  },
+  "latestAction": {
+    "actionDate": "2026-04-23",
+    "text": "Amendment SA 5159 ruled out of order by the chair."
+  }
+}

@@ -1,0 +1,77 @@
+{
+  "id": "119-samdt-2817",
+  "congress": 119,
+  "type": "samdt",
+  "number": 2817,
+  "timeline": [
+    {
+      "actionDate": "2025-06-30",
+      "actor": null,
+      "text": "Senate amendment submitted",
+      "voteIds": []
+    },
+    {
+      "actionDate": "2025-07-01",
+      "actor": null,
+      "text": "Roll call votes on amendments in Senate: Amendment SA 2817 not agreed to in Senate by Yea-Nay Vote. 48 - 52. Record Vote Number: 361.",
+      "voteIds": [
+        "119-s-1-361"
+      ]
+    },
+    {
+      "actionDate": "2025-07-01",
+      "actor": null,
+      "text": "Senate amendment not agreed to: Amendment SA 2817 not agreed to in Senate by Yea-Nay Vote. 48 - 52. Record Vote Number: 361.",
+      "voteIds": [
+        "119-s-1-361"
+      ]
+    },
+    {
+      "actionDate": "2025-07-01",
+      "actor": null,
+      "text": "Senate amendment proposed (on the floor): Amendment SA 2817 proposed by Senator Kim to Amendment SA 2360.",
+      "voteIds": []
+    },
+    {
+      "actionDate": "2025-07-01",
+      "actor": "Senate",
+      "text": "Amendment SA 2817 proposed by Senator Kim to Amendment SA 2360. (consideration: CR S4065) To strike a provision relating to limitations on certain Medicaid payments.",
+      "voteIds": []
+    },
+    {
+      "actionDate": "2025-07-01",
+      "actor": "Senate",
+      "text": "Amendment SA 2817 not agreed to in Senate by Yea-Nay Vote. 48 - 52. Record Vote Number: 361.",
+      "voteIds": [
+        "119-s-1-361"
+      ]
+    }
+  ],
+  "voteIds": [
+    "119-s-1-361"
+  ],
+  "updateDate": "2026-03-12T15:06:53Z",
+  "sources": [
+    {
+      "url": "https://api.congress.gov/v3/amendment/119/samdt/2817?format=json",
+      "retrieved": "2026-12-14T03:05:31.101Z",
+      "sha256": "387813b45c704ce05d94fbef9dd129a94c0e14f51d2f5e9a8cb3efc253a96393"
+    },
+    {
+      "url": "https://api.congress.gov/v3/amendment/119/samdt/2817/actions?format=json&limit=250&offset=0",
+      "retrieved": "2026-12-14T03:05:28.958Z",
+      "sha256": "98c991340ccaa23290e99e638bbc961cf02638ffb957fc4cd5f444144c568cc0"
+    }
+  ],
+  "chamber": "senate",
+  "purpose": "To strike a provision relating to limitations on certain Medicaid payments.",
+  "sponsor": "K000394",
+  "amends": {
+    "type": "amendment",
+    "id": "119-samdt-2360"
+  },
+  "latestAction": {
+    "actionDate": "2025-07-01",
+    "text": "Amendment SA 2817 not agreed to in Senate by Yea-Nay Vote. 48 - 52. Record Vote Number: 361."
+  }
+}

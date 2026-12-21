@@ -1,137 +1,64 @@
 {
-  "addressInformation": {
-    "city": "Washington",
-    "district": "DC",
-    "officeAddress": "228 Cannon House Office Building",
-    "phoneNumber": "(202) 225-1188",
-    "zipCode": 20510
-  },
-  "bioguideId": "M001219",
-  "birthYear": "1962",
-  "cosponsoredLegislation": {
-    "count": 560,
-    "url": "https://api.congress.gov/v3/member/M001219/cosponsored-legislation"
-  },
-  "currentMember": true,
-  "depiction": {
-    "attribution": "Image courtesy of the Member",
-    "imageUrl": "/images/legislators/M001219.jpg"
-  },
-  "directOrderName": "James C. Moylan",
-  "firstName": "James",
-  "honorificName": "Mr.",
-  "invertedOrderName": "Moylan, James C.",
+  "bioguide": "M001219",
+  "displayName": "James C. Moylan",
   "lastName": "Moylan",
-  "middleName": "C.",
-  "officialWebsiteUrl": "https://moylan.house.gov",
+  "sortName": "moylan james jim camacho",
+  "knownAs": [
+    "James (Jim)"
+  ],
+  "chamber": "house",
+  "state": "GU",
+  "party": "R",
   "partyHistory": [
     {
-      "partyAbbreviation": "R",
-      "partyName": "Republican",
-      "startYear": 2023
+      "party": "R",
+      "start": "2023-01-03"
     }
   ],
-  "previousNames": [
-    {
-      "directOrderName": "James C. Moylan",
-      "endDate": "2024-06-03T03:59:59Z",
-      "firstName": "James",
-      "honorificName": "Mr.",
-      "invertedOrderName": "Moylan, James C.",
-      "lastName": "Moylan",
-      "middleName": "C.",
-      "startDate": "2024-02-27T13:20:51Z"
-    },
-    {
-      "directOrderName": "James C. Moylan",
-      "endDate": "2024-02-27T13:20:50Z",
-      "firstName": "James",
-      "invertedOrderName": "Moylan, James C.",
-      "lastName": "Moylan",
-      "middleName": "C.",
-      "startDate": "2023-01-03T17:00:00Z"
-    },
-    {
-      "directOrderName": "James C. Moylan",
-      "endDate": "2025-01-17T04:59:59Z",
-      "firstName": "James",
-      "honorificName": "Mr.",
-      "invertedOrderName": "Moylan, James C.",
-      "lastName": "Moylan",
-      "middleName": "C.",
-      "startDate": "2024-06-03T04:00:00Z"
-    },
-    {
-      "directOrderName": "James C. Moylan",
-      "firstName": "James",
-      "honorificName": "Mr.",
-      "invertedOrderName": "Moylan, James C.",
-      "lastName": "Moylan",
-      "middleName": "C.",
-      "startDate": "2025-01-17T05:00:00Z"
-    }
-  ],
-  "sponsoredLegislation": {
-    "count": 54,
-    "url": "https://api.congress.gov/v3/member/M001219/sponsored-legislation"
+  "current": true,
+  "portrait": {
+    "file": "portraits/M001219.jpg",
+    "sourceUrl": "https://www.congress.gov/img/member/m001219_200.jpg",
+    "attribution": "Image courtesy of the Member"
   },
-  "state": "Guam",
-  "terms": [
+  "sources": [
     {
-      "chamber": "House of Representatives",
-      "congress": 118,
-      "endYear": 2025,
-      "memberType": "Delegate",
-      "startYear": 2023,
-      "stateCode": "GU",
-      "stateName": "Guam"
+      "url": "https://raw.githubusercontent.com/unitedstates/congress-legislators/main/legislators-historical.yaml",
+      "retrieved": "2026-12-14T02:22:17.006Z",
+      "sha256": "1f0363d15fe61482002cc34bfeec629d5bfda6e1cf51ed911b0dfeeb2e6e7170"
     },
     {
-      "chamber": "House of Representatives",
-      "congress": 119,
-      "memberType": "Delegate",
-      "startYear": 2025,
-      "stateCode": "GU",
-      "stateName": "Guam"
+      "url": "https://raw.githubusercontent.com/unitedstates/congress-legislators/main/legislators-current.yaml",
+      "retrieved": "2026-12-14T02:22:16.533Z",
+      "sha256": "1758d2f9070b812a31430b92f5bf7f1f4ee67781a9200a65332af40cfebfc06e"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/unitedstates/congress-legislators/main/legislators-social-media.yaml",
+      "retrieved": "2026-12-14T02:22:16.496Z",
+      "sha256": "b469a0f3641099f473f08c2c505aa2dc7307fa16064924893c56cc10c4829bb6"
+    },
+    {
+      "url": "https://api.congress.gov/v3/member/M001219?format=json",
+      "retrieved": "2026-12-13T15:33:37.709Z",
+      "sha256": "bc7052e0cf74ecc8f1cac700cb430be3ec0c523ad66803a1e45692e5d0b553e3"
     }
   ],
-  "updateDate": "2025-09-24T07:40:18Z",
-  "id": {
-    "bioguide": "M001219",
-    "fec": [
-      "H2GU01031"
-    ],
+  "firstName": "James (Jim)",
+  "district": 0,
+  "officialWebsiteUrl": "https://moylan.house.gov",
+  "ids": {
+    "fec": "H2GU01031",
     "govtrack": 456896,
     "opensecrets": "N00050604",
     "wikidata": "Q114108969",
     "wikipedia": "James Moylan",
     "ballotpedia": "James Moylan",
     "pictorial": 13024,
-    "google_entity_id": "kg:/g/11kl4fdd3q",
+    "google_entity_id": "kg:/g/11kl4fdd3q"
+  },
+  "social": {
     "twitter": "JMoylanforGuam",
     "facebook": "100089324793869",
     "instagram": "repjamesmoylan"
-  },
-  "name": {
-    "first": "James (Jim)",
-    "middle": "Camacho",
-    "last": "Moylan",
-    "official_full": "James C. Moylan"
-  },
-  "bio": {
-    "gender": "M",
-    "birthday": "1962-07-18"
-  },
-  "latest_term": {
-    "type": "rep",
-    "start": "2025-01-03",
-    "end": "2027-01-03",
-    "state": "GU",
-    "district": 0,
-    "party": "Republican",
-    "url": "https://moylan.house.gov",
-    "address": "228 Cannon House Office Building Washington DC 20515-5301",
-    "office": "228 Cannon House Office Building",
-    "phone": "202-225-1188"
   }
 }

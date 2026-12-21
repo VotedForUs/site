@@ -1,0 +1,77 @@
+{
+  "id": "119-samdt-1310",
+  "congress": 119,
+  "type": "samdt",
+  "number": 1310,
+  "timeline": [
+    {
+      "actionDate": "2025-04-03",
+      "actor": null,
+      "text": "Senate amendment submitted",
+      "voteIds": []
+    },
+    {
+      "actionDate": "2025-04-04",
+      "actor": null,
+      "text": "Roll call votes on amendments in Senate: Amendment SA 1310 not agreed to in Senate by Yea-Nay Vote. 46 - 53. Record Vote Number: 174.",
+      "voteIds": [
+        "119-s-1-174"
+      ]
+    },
+    {
+      "actionDate": "2025-04-04",
+      "actor": null,
+      "text": "Senate amendment not agreed to: Amendment SA 1310 not agreed to in Senate by Yea-Nay Vote. 46 - 53. Record Vote Number: 174.",
+      "voteIds": [
+        "119-s-1-174"
+      ]
+    },
+    {
+      "actionDate": "2025-04-04",
+      "actor": null,
+      "text": "Senate amendment proposed (on the floor): Amendment SA 1310 proposed by Senator Warner to Amendment SA 1717.",
+      "voteIds": []
+    },
+    {
+      "actionDate": "2025-04-04",
+      "actor": "Senate",
+      "text": "Amendment SA 1310 proposed by Senator Warner to Amendment SA 1717. (consideration: CR S2345-2346) To establish a deficit-neutral reserve fund relating to strengthening protections for members of the Armed Forces by prohibiting the use of any commercial messaging application to transmit information revealing the timing, sequencing, or weapons to be used during impending United States military operations in foreign countries that may endanger the lives of members of the Armed Forces.",
+      "voteIds": []
+    },
+    {
+      "actionDate": "2025-04-04",
+      "actor": "Senate",
+      "text": "Amendment SA 1310 not agreed to in Senate by Yea-Nay Vote. 46 - 53. Record Vote Number: 174.",
+      "voteIds": [
+        "119-s-1-174"
+      ]
+    }
+  ],
+  "voteIds": [
+    "119-s-1-174"
+  ],
+  "updateDate": "2026-03-12T15:04:50Z",
+  "sources": [
+    {
+      "url": "https://api.congress.gov/v3/amendment/119/samdt/1310?format=json",
+      "retrieved": "2026-12-14T03:04:23.011Z",
+      "sha256": "c90eeb4a494913acc92a2b46f2aa9fdb90fa40444cd9f80761340ad9db5eb6bb"
+    },
+    {
+      "url": "https://api.congress.gov/v3/amendment/119/samdt/1310/actions?format=json&limit=250&offset=0",
+      "retrieved": "2026-12-14T03:04:21.699Z",
+      "sha256": "322faed9482e7e855ae149fcf8739349ad9ac42c02d31fce1f3fe94b8c1de7d3"
+    }
+  ],
+  "chamber": "senate",
+  "purpose": "To establish a deficit-neutral reserve fund relating to strengthening protections for members of the Armed Forces by prohibiting the use of any commercial messaging application to transmit information revealing the timing, sequencing, or weapons to be used during impending United States military operations in foreign countries that may endanger the lives of members of the Armed Forces.",
+  "sponsor": "W000805",
+  "amends": {
+    "type": "amendment",
+    "id": "119-samdt-1717"
+  },
+  "latestAction": {
+    "actionDate": "2025-04-04",
+    "text": "Amendment SA 1310 not agreed to in Senate by Yea-Nay Vote. 46 - 53. Record Vote Number: 174."
+  }
+}

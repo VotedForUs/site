@@ -1,154 +1,66 @@
 {
-  "addressInformation": {
-    "city": "Washington",
-    "district": "DC",
-    "officeAddress": "2332 Rayburn House Office Building",
-    "phoneNumber": "(202) 225-4365",
-    "zipCode": 20515
-  },
-  "bioguideId": "E000297",
-  "birthYear": "1954",
-  "cosponsoredLegislation": {
-    "count": 2867,
-    "url": "https://api.congress.gov/v3/member/E000297/cosponsored-legislation"
-  },
-  "currentMember": true,
-  "depiction": {
-    "attribution": "Image courtesy of the Member",
-    "imageUrl": "/images/legislators/E000297.jpg"
-  },
-  "directOrderName": "Adriano Espaillat",
-  "district": 13,
-  "firstName": "Adriano",
-  "honorificName": "Mr.",
-  "invertedOrderName": "Espaillat, Adriano",
+  "bioguide": "E000297",
+  "displayName": "Adriano Espaillat",
   "lastName": "Espaillat",
-  "officialWebsiteUrl": "https://espaillat.house.gov",
+  "sortName": "espaillat adriano",
+  "knownAs": [],
+  "chamber": "house",
+  "state": "NY",
+  "party": "D",
   "partyHistory": [
     {
-      "partyAbbreviation": "D",
-      "partyName": "Democratic",
-      "startYear": 2017
+      "party": "D",
+      "start": "2017-01-03"
     }
   ],
-  "previousNames": [
-    {
-      "directOrderName": "Adriano Espaillat",
-      "endDate": "2024-06-03T03:59:59Z",
-      "firstName": "Adriano",
-      "honorificName": "Mr.",
-      "invertedOrderName": "Espaillat, Adriano",
-      "lastName": "Espaillat",
-      "startDate": "2017-01-03T05:00:00Z"
-    },
-    {
-      "directOrderName": "Adriano Espaillat",
-      "firstName": "Adriano",
-      "honorificName": "Mr.",
-      "invertedOrderName": "Espaillat, Adriano",
-      "lastName": "Espaillat",
-      "startDate": "2024-06-03T04:00:00Z"
-    }
-  ],
-  "sponsoredLegislation": {
-    "count": 229,
-    "url": "https://api.congress.gov/v3/member/E000297/sponsored-legislation"
+  "current": true,
+  "portrait": {
+    "file": "portraits/E000297.jpg",
+    "sourceUrl": "https://www.congress.gov/img/member/e000297_200.jpg",
+    "attribution": "Image courtesy of the Member"
   },
-  "state": "New York",
-  "terms": [
+  "sources": [
     {
-      "chamber": "House of Representatives",
-      "congress": 115,
-      "district": 13,
-      "endYear": 2019,
-      "memberType": "Representative",
-      "startYear": 2017,
-      "stateCode": "NY",
-      "stateName": "New York"
+      "url": "https://raw.githubusercontent.com/unitedstates/congress-legislators/main/legislators-historical.yaml",
+      "retrieved": "2026-12-14T02:22:17.006Z",
+      "sha256": "1f0363d15fe61482002cc34bfeec629d5bfda6e1cf51ed911b0dfeeb2e6e7170"
     },
     {
-      "chamber": "House of Representatives",
-      "congress": 116,
-      "district": 13,
-      "endYear": 2021,
-      "memberType": "Representative",
-      "startYear": 2019,
-      "stateCode": "NY",
-      "stateName": "New York"
+      "url": "https://raw.githubusercontent.com/unitedstates/congress-legislators/main/legislators-current.yaml",
+      "retrieved": "2026-12-14T02:22:16.533Z",
+      "sha256": "1758d2f9070b812a31430b92f5bf7f1f4ee67781a9200a65332af40cfebfc06e"
     },
     {
-      "chamber": "House of Representatives",
-      "congress": 117,
-      "district": 13,
-      "endYear": 2023,
-      "memberType": "Representative",
-      "startYear": 2021,
-      "stateCode": "NY",
-      "stateName": "New York"
+      "url": "https://raw.githubusercontent.com/unitedstates/congress-legislators/main/legislators-social-media.yaml",
+      "retrieved": "2026-12-14T02:22:16.496Z",
+      "sha256": "b469a0f3641099f473f08c2c505aa2dc7307fa16064924893c56cc10c4829bb6"
     },
     {
-      "chamber": "House of Representatives",
-      "congress": 118,
-      "district": 13,
-      "endYear": 2025,
-      "memberType": "Representative",
-      "startYear": 2023,
-      "stateCode": "NY",
-      "stateName": "New York"
-    },
-    {
-      "chamber": "House of Representatives",
-      "congress": 119,
-      "district": 13,
-      "memberType": "Representative",
-      "startYear": 2025,
-      "stateCode": "NY",
-      "stateName": "New York"
+      "url": "https://api.congress.gov/v3/member/E000297?format=json",
+      "retrieved": "2026-12-13T15:30:45.089Z",
+      "sha256": "1103f5cf365d6a3e77db1d21b0bb49e0779c4ddc799f2ca5625f8155bc04e581"
     }
   ],
-  "updateDate": "2025-09-24T07:40:15Z",
-  "id": {
-    "bioguide": "E000297",
+  "firstName": "Adriano",
+  "district": 13,
+  "officialWebsiteUrl": "https://espaillat.house.gov",
+  "ids": {
     "govtrack": 412718,
     "wikipedia": "Adriano Espaillat",
     "wikidata": "Q4685569",
     "google_entity_id": "kg:/m/06nfs2",
     "votesmart": 14379,
-    "fec": [
-      "H2NY13096"
-    ],
+    "fec": "H2NY13096",
     "opensecrets": "N00034549",
     "maplight": 2230,
     "cspan": 68413,
     "icpsr": 21715,
     "ballotpedia": "Adriano Espaillat",
-    "pictorial": 13181,
-    "facebook": "RepEspaillat",
+    "pictorial": 13181
+  },
+  "social": {
     "twitter": "RepEspaillat",
-    "twitter_id": 817076257770836000,
-    "youtube_id": "UCi0niBYFhEY70Dz8InbX5OQ",
-    "instagram": "repespaillat",
-    "bluesky": "repespaillat.bsky.social"
-  },
-  "name": {
-    "first": "Adriano",
-    "last": "Espaillat",
-    "official_full": "Adriano Espaillat"
-  },
-  "bio": {
-    "gender": "M",
-    "birthday": "1954-09-27"
-  },
-  "latest_term": {
-    "type": "rep",
-    "start": "2025-01-03",
-    "end": "2027-01-03",
-    "state": "NY",
-    "district": 13,
-    "party": "Democrat",
-    "url": "https://espaillat.house.gov",
-    "address": "2332 Rayburn House Office Building Washington DC 20515-3213",
-    "office": "2332 Rayburn House Office Building",
-    "phone": "202-225-4365"
+    "facebook": "RepEspaillat",
+    "instagram": "repespaillat"
   }
 }

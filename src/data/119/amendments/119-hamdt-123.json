@@ -1,0 +1,77 @@
+{
+  "id": "119-hamdt-123",
+  "congress": 119,
+  "type": "hamdt",
+  "number": 123,
+  "timeline": [
+    {
+      "actionDate": "2025-12-10",
+      "actor": null,
+      "text": "House Amendment Offered",
+      "voteIds": [],
+      "actionTime": "20:39:36"
+    },
+    {
+      "actionDate": "2025-12-10",
+      "actor": null,
+      "text": "Amendment (A001) offered by Mr. Self. (consideration: CR H5547; text: CR H5547)",
+      "voteIds": [],
+      "actionTime": "20:39:36"
+    },
+    {
+      "actionDate": "2025-12-11",
+      "actor": null,
+      "text": "Roll call votes on amendments in House",
+      "voteIds": [
+        "119-h-1-325"
+      ],
+      "actionTime": "14:27:35"
+    },
+    {
+      "actionDate": "2025-12-11",
+      "actor": null,
+      "text": "House amendment not agreed to: On agreeing to the Self amendment (A001) Failed by recorded vote: 54 - 374 (Roll no. 325). (consideration: CR H5790-5791)",
+      "voteIds": [
+        "119-h-1-325"
+      ],
+      "actionTime": "14:27:35"
+    },
+    {
+      "actionDate": "2025-12-11",
+      "actor": null,
+      "text": "On agreeing to the Self amendment (A001) Failed by recorded vote: 54 - 374 (Roll no. 325). (consideration: CR H5790-5791)",
+      "voteIds": [
+        "119-h-1-325"
+      ],
+      "actionTime": "14:27:35"
+    }
+  ],
+  "voteIds": [
+    "119-h-1-325"
+  ],
+  "updateDate": "2025-12-13T09:09:13Z",
+  "sources": [
+    {
+      "url": "https://api.congress.gov/v3/amendment/119/hamdt/123?format=json",
+      "retrieved": "2026-12-14T02:24:54.686Z",
+      "sha256": "c594ec1852ba991071460559ce26ed0a146ef3872ee3987a28de9a933cdc28d0"
+    },
+    {
+      "url": "https://api.congress.gov/v3/amendment/119/hamdt/123/actions?format=json&limit=250&offset=0",
+      "retrieved": "2026-12-14T02:24:53.880Z",
+      "sha256": "7033c63d63588ec60187518f0f7de201c374c573fac6502b4f89248205a7b447"
+    }
+  ],
+  "chamber": "house",
+  "purpose": "Amendment sought to strike section 307 relating to enhancing multi-class share disclosures.",
+  "description": "An amendment numbered 1 printed in Part B of House Report 119-399 to strike section 307 relating to enhancing multi-class share disclosures.",
+  "sponsor": "S001224",
+  "amends": {
+    "type": "bill",
+    "id": "119-hr-3383"
+  },
+  "latestAction": {
+    "actionDate": "2025-12-11",
+    "text": "On agreeing to the Self amendment (A001) Failed by recorded vote: 54 - 374 (Roll no. 325). (consideration: CR H5790-5791)"
+  }
+}

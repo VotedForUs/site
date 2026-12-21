@@ -1,0 +1,136 @@
+{
+  "id": "119-hconres-66",
+  "congress": 119,
+  "type": "hconres",
+  "number": 66,
+  "title": "Directing the Secretary of the Senate to make a correction in the enrollment of the bill S. 1071.",
+  "titles": [
+    {
+      "title": "Directing the Secretary of the Senate to make a correction in the enrollment of the bill S. 1071.",
+      "titleType": "Display Title"
+    },
+    {
+      "title": "Directing the Secretary of the Senate to make a correction in the enrollment of the bill S. 1071.",
+      "titleType": "Official Title from EH (Engrossed in House) bill text",
+      "chamberName": "House",
+      "billTextVersionCode": "EH"
+    },
+    {
+      "title": "Directing the Secretary of the Senate to make a correction in the enrollment of the bill S. 1071.",
+      "titleType": "Official Title as Introduced"
+    }
+  ],
+  "crsSummaries": [],
+  "relatedBills": [
+    {
+      "id": "119-s-1071",
+      "relationships": [
+        {
+          "identifiedBy": "House",
+          "type": "Related bill"
+        }
+      ]
+    }
+  ],
+  "laws": [],
+  "status": "inProgress",
+  "timeline": [
+    {
+      "actionDate": "2025-12-11",
+      "actor": null,
+      "text": "Introduced in House",
+      "voteIds": []
+    },
+    {
+      "actionDate": "2025-12-11",
+      "actor": "House",
+      "text": "Mr. Rogers (AL) asked unanimous consent to consider as introduced.",
+      "voteIds": [],
+      "actionTime": "16:44:18"
+    },
+    {
+      "actionDate": "2025-12-11",
+      "actor": "House",
+      "text": "Considered by unanimous consent. (consideration: CR H5802)",
+      "voteIds": [],
+      "actionTime": "16:44:19"
+    },
+    {
+      "actionDate": "2025-12-11",
+      "actor": "House",
+      "text": "On agreeing to the resolution Agreed to without objection. (text: CR H5802)",
+      "voteIds": [
+        "119-h-20251211-hconres66-uc"
+      ],
+      "actionTime": "16:44:43"
+    },
+    {
+      "actionDate": "2025-12-11",
+      "actor": "House",
+      "text": "Motion to reconsider laid on the table Agreed to without objection.",
+      "voteIds": [],
+      "actionTime": "16:44:44"
+    },
+    {
+      "actionDate": "2025-12-15",
+      "actor": "Senate",
+      "text": "Received in the Senate.",
+      "voteIds": []
+    },
+    {
+      "actionDate": "2025-12-17",
+      "actor": "Senate",
+      "text": "Resolution agreed to in Senate without amendment by Unanimous Consent. (consideration: CR S8874; text: CR S8874)",
+      "voteIds": [
+        "119-s-20251217-hconres66-uc"
+      ]
+    },
+    {
+      "actionDate": "2025-12-18",
+      "actor": "Senate",
+      "text": "Message on Senate action sent to the House.",
+      "voteIds": []
+    }
+  ],
+  "finalVotes": {},
+  "voteIds": [
+    "119-h-20251211-hconres66-uc",
+    "119-s-20251217-hconres66-uc"
+  ],
+  "sources": [
+    {
+      "url": "https://api.congress.gov/v3/bill/119/hconres/66?format=json",
+      "retrieved": "2026-12-14T02:26:39.172Z",
+      "sha256": "cba3542c32edbe83ecb6fbd94d5ef57c277bed102e09e70fb59f1e3d83e4ad83"
+    },
+    {
+      "url": "https://api.congress.gov/v3/bill/119/hconres/66/actions?format=json&limit=250&offset=0",
+      "retrieved": "2026-12-14T02:26:38.513Z",
+      "sha256": "ec777db05ed82a9e19927b74d6717b0d577dd636ab7dcb59c3ef3f306b5f9304"
+    },
+    {
+      "url": "https://api.congress.gov/v3/bill/119/hconres/66/titles?format=json&limit=250",
+      "retrieved": "2026-12-14T02:26:39.818Z",
+      "sha256": "29ded47d6b22b40ee4138da0d9e342dc0212fb590e3ad40353354f5e06f3a5fb"
+    },
+    {
+      "url": "https://api.congress.gov/v3/bill/119/hconres/66/summaries?format=json&limit=250&offset=0",
+      "retrieved": "2026-12-14T02:26:40.550Z",
+      "sha256": "f128b8b103f2262dd0d4550aa4d84527e2660d91c47334cc9360731a965efb4e"
+    },
+    {
+      "url": "https://api.congress.gov/v3/bill/119/hconres/66/relatedbills?format=json&limit=250&offset=0",
+      "retrieved": "2026-12-14T02:26:41.336Z",
+      "sha256": "377bb175fc4ac656c751a755514a3a0558c654e215047d7e762180f8abfcb6f2"
+    }
+  ],
+  "introducedDate": "2025-12-11",
+  "originChamber": "house",
+  "sponsor": "R000575",
+  "policyArea": "Congress",
+  "latestAction": {
+    "actionDate": "2025-12-18",
+    "text": "Message on Senate action sent to the House."
+  },
+  "updateDate": "2026-07-10T15:08:29Z"
+}

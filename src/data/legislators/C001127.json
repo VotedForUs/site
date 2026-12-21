@@ -1,124 +1,47 @@
 {
-  "addressInformation": {
-    "city": "Washington",
-    "district": "DC",
-    "officeAddress": "2442 Rayburn House Office Building",
-    "phoneNumber": "(202) 225-1313",
-    "zipCode": 20515
-  },
-  "bioguideId": "C001127",
-  "birthYear": "1979",
-  "cosponsoredLegislation": {
-    "count": 1273,
-    "url": "https://api.congress.gov/v3/member/C001127/cosponsored-legislation"
-  },
-  "currentMember": true,
-  "depiction": {
-    "attribution": "Image courtesy of the Member",
-    "imageUrl": "/images/legislators/C001127.jpg"
-  },
-  "directOrderName": "Sheila Cherfilus-McCormick",
-  "district": 20,
-  "firstName": "Sheila",
-  "honorificName": "Mrs.",
-  "invertedOrderName": "Cherfilus-McCormick, Sheila",
+  "bioguide": "C001127",
+  "displayName": "Sheila Cherfilus-McCormick",
   "lastName": "Cherfilus-McCormick",
-  "officialWebsiteUrl": "https://cherfilus-mccormick.house.gov/",
+  "sortName": "cherfilus mccormick sheila",
+  "knownAs": [],
+  "chamber": "house",
+  "state": "FL",
+  "party": "D",
   "partyHistory": [
     {
-      "partyAbbreviation": "D",
-      "partyName": "Democratic",
-      "startYear": 2022
+      "party": "D",
+      "start": "2022-01-18",
+      "end": "2026-04-21"
     }
   ],
-  "previousNames": [
-    {
-      "directOrderName": "Sheila Cherfilus-McCormick",
-      "endDate": "2023-06-01T03:59:59Z",
-      "firstName": "Sheila",
-      "honorificName": "Mrs.",
-      "invertedOrderName": "Cherfilus-McCormick, Sheila",
-      "lastName": "Cherfilus-McCormick",
-      "startDate": "2022-01-18T05:00:00Z"
-    },
-    {
-      "directOrderName": "Sheila Cherfilus-McCormick",
-      "endDate": "2024-02-27T13:20:49Z",
-      "firstName": "Sheila",
-      "honorificName": "Mrs.",
-      "invertedOrderName": "Cherfilus-McCormick, Sheila",
-      "lastName": "Cherfilus-McCormick",
-      "startDate": "2023-06-01T04:00:00Z"
-    },
-    {
-      "directOrderName": "Sheila Cherfilus-McCormick",
-      "endDate": "2024-06-03T03:59:59Z",
-      "firstName": "Sheila",
-      "honorificName": "Mrs.",
-      "invertedOrderName": "Cherfilus-McCormick, Sheila",
-      "lastName": "Cherfilus-McCormick",
-      "startDate": "2024-02-27T13:20:50Z"
-    },
-    {
-      "directOrderName": "Sheila Cherfilus-McCormick",
-      "endDate": "2025-01-17T04:59:59Z",
-      "firstName": "Sheila",
-      "honorificName": "Mrs.",
-      "invertedOrderName": "Cherfilus-McCormick, Sheila",
-      "lastName": "Cherfilus-McCormick",
-      "startDate": "2024-06-03T04:00:00Z"
-    },
-    {
-      "directOrderName": "Sheila Cherfilus-McCormick",
-      "firstName": "Sheila",
-      "honorificName": "Mrs.",
-      "invertedOrderName": "Cherfilus-McCormick, Sheila",
-      "lastName": "Cherfilus-McCormick",
-      "startDate": "2025-01-17T05:00:00Z"
-    }
-  ],
-  "sponsoredLegislation": {
-    "count": 41,
-    "url": "https://api.congress.gov/v3/member/C001127/sponsored-legislation"
+  "current": false,
+  "portrait": {
+    "file": "portraits/C001127.jpg",
+    "sourceUrl": "https://www.congress.gov/img/member/c001127_200.jpg",
+    "attribution": "Image courtesy of the Member"
   },
-  "state": "Florida",
-  "terms": [
+  "sources": [
     {
-      "chamber": "House of Representatives",
-      "congress": 117,
-      "district": 20,
-      "endYear": 2023,
-      "memberType": "Representative",
-      "startYear": 2022,
-      "stateCode": "FL",
-      "stateName": "Florida"
+      "url": "https://raw.githubusercontent.com/unitedstates/congress-legislators/main/legislators-historical.yaml",
+      "retrieved": "2026-12-14T02:22:17.006Z",
+      "sha256": "1f0363d15fe61482002cc34bfeec629d5bfda6e1cf51ed911b0dfeeb2e6e7170"
     },
     {
-      "chamber": "House of Representatives",
-      "congress": 118,
-      "district": 20,
-      "endYear": 2025,
-      "memberType": "Representative",
-      "startYear": 2023,
-      "stateCode": "FL",
-      "stateName": "Florida"
+      "url": "https://raw.githubusercontent.com/unitedstates/congress-legislators/main/legislators-current.yaml",
+      "retrieved": "2026-12-14T02:22:16.533Z",
+      "sha256": "1758d2f9070b812a31430b92f5bf7f1f4ee67781a9200a65332af40cfebfc06e"
     },
     {
-      "chamber": "House of Representatives",
-      "congress": 119,
-      "district": 20,
-      "memberType": "Representative",
-      "startYear": 2025,
-      "stateCode": "FL",
-      "stateName": "Florida"
+      "url": "https://api.congress.gov/v3/member/C001127?format=json",
+      "retrieved": "2026-12-13T15:30:14.862Z",
+      "sha256": "45d466ae2673937450d00e02a7f2cfa08d106bddd62e0a50cee5a8ebe99df9c1"
     }
   ],
-  "updateDate": "2025-09-24T07:40:17Z",
-  "id": {
-    "bioguide": "C001127",
-    "fec": [
-      "H8FL20032"
-    ],
+  "firstName": "Sheila",
+  "district": 20,
+  "officialWebsiteUrl": "https://cherfilus-mccormick.house.gov",
+  "ids": {
+    "fec": "H8FL20032",
     "govtrack": 456865,
     "opensecrets": "N00043504",
     "wikipedia": "Sheila Cherfilus-McCormick",
@@ -127,26 +50,5 @@
     "google_entity_id": "kg:/g/11j8p2mk08",
     "votesmart": 182285,
     "ballotpedia": "Sheila Cherfilus-McCormick"
-  },
-  "name": {
-    "first": "Sheila",
-    "last": "Cherfilus-McCormick",
-    "official_full": "Sheila Cherfilus-McCormick"
-  },
-  "bio": {
-    "gender": "F",
-    "birthday": "1979-01-25"
-  },
-  "latest_term": {
-    "type": "rep",
-    "start": "2025-01-03",
-    "end": "2026-04-21",
-    "state": "FL",
-    "district": 20,
-    "party": "Democrat",
-    "url": "https://cherfilus-mccormick.house.gov",
-    "address": "2442 Rayburn House Office Building Washington DC 20515-0920",
-    "office": "2442 Rayburn House Office Building",
-    "phone": "202-225-1313"
   }
 }

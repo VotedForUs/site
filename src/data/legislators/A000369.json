@@ -1,156 +1,60 @@
 {
-  "addressInformation": {
-    "city": "Washington",
-    "district": "DC",
-    "officeAddress": "104 Cannon House Office Building",
-    "phoneNumber": "(202) 225-6155",
-    "zipCode": 20515
-  },
-  "bioguideId": "A000369",
-  "birthYear": "1958",
-  "cosponsoredLegislation": {
-    "count": 1570,
-    "url": "https://api.congress.gov/v3/member/A000369/cosponsored-legislation"
-  },
-  "currentMember": true,
-  "depiction": {
-    "attribution": "Image courtesy of the Member",
-    "imageUrl": "/images/legislators/A000369.jpg"
-  },
-  "directOrderName": "Mark E. Amodei",
-  "district": 2,
-  "firstName": "Mark",
-  "honorificName": "Mr.",
-  "invertedOrderName": "Amodei, Mark E.",
+  "bioguide": "A000369",
+  "displayName": "Mark E. Amodei",
   "lastName": "Amodei",
-  "middleName": "E.",
-  "officialWebsiteUrl": "https://amodei.house.gov",
+  "sortName": "amodei mark e",
+  "knownAs": [],
+  "chamber": "house",
+  "state": "NV",
+  "party": "R",
   "partyHistory": [
     {
-      "partyAbbreviation": "R",
-      "partyName": "Republican",
-      "startYear": 2011
-    }
-  ],
-  "previousNames": [
-    {
-      "directOrderName": "Mark E. Amodei",
-      "endDate": "2024-06-03T03:59:59Z",
-      "firstName": "Mark",
-      "honorificName": "Mr.",
-      "invertedOrderName": "Amodei, Mark E.",
-      "lastName": "Amodei",
-      "middleName": "E.",
-      "startDate": "2011-09-15T00:00:00Z"
+      "party": "R",
+      "start": "2011-09-13",
+      "end": "2015-01-03"
     },
     {
-      "directOrderName": "Mark E. Amodei",
-      "firstName": "Mark",
-      "honorificName": "Mr.",
-      "invertedOrderName": "Amodei, Mark E.",
-      "lastName": "Amodei",
-      "middleName": "E.",
-      "startDate": "2024-06-03T04:00:00Z"
+      "party": "R",
+      "start": "2015-01-06"
     }
   ],
-  "sponsoredLegislation": {
-    "count": 106,
-    "url": "https://api.congress.gov/v3/member/A000369/sponsored-legislation"
+  "current": true,
+  "portrait": {
+    "file": "portraits/A000369.jpg",
+    "sourceUrl": "https://www.congress.gov/img/member/a000369_200.jpg",
+    "attribution": "Image courtesy of the Member"
   },
-  "state": "Nevada",
-  "terms": [
+  "sources": [
     {
-      "chamber": "House of Representatives",
-      "congress": 112,
-      "district": 2,
-      "endYear": 2013,
-      "memberType": "Representative",
-      "startYear": 2011,
-      "stateCode": "NV",
-      "stateName": "Nevada"
+      "url": "https://raw.githubusercontent.com/unitedstates/congress-legislators/main/legislators-historical.yaml",
+      "retrieved": "2026-12-14T02:22:17.006Z",
+      "sha256": "1f0363d15fe61482002cc34bfeec629d5bfda6e1cf51ed911b0dfeeb2e6e7170"
     },
     {
-      "chamber": "House of Representatives",
-      "congress": 113,
-      "district": 2,
-      "endYear": 2015,
-      "memberType": "Representative",
-      "startYear": 2013,
-      "stateCode": "NV",
-      "stateName": "Nevada"
+      "url": "https://raw.githubusercontent.com/unitedstates/congress-legislators/main/legislators-current.yaml",
+      "retrieved": "2026-12-14T02:22:16.533Z",
+      "sha256": "1758d2f9070b812a31430b92f5bf7f1f4ee67781a9200a65332af40cfebfc06e"
     },
     {
-      "chamber": "House of Representatives",
-      "congress": 114,
-      "district": 2,
-      "endYear": 2017,
-      "memberType": "Representative",
-      "startYear": 2015,
-      "stateCode": "NV",
-      "stateName": "Nevada"
+      "url": "https://raw.githubusercontent.com/unitedstates/congress-legislators/main/legislators-social-media.yaml",
+      "retrieved": "2026-12-14T02:22:16.496Z",
+      "sha256": "b469a0f3641099f473f08c2c505aa2dc7307fa16064924893c56cc10c4829bb6"
     },
     {
-      "chamber": "House of Representatives",
-      "congress": 115,
-      "district": 2,
-      "endYear": 2019,
-      "memberType": "Representative",
-      "startYear": 2017,
-      "stateCode": "NV",
-      "stateName": "Nevada"
-    },
-    {
-      "chamber": "House of Representatives",
-      "congress": 116,
-      "district": 2,
-      "endYear": 2021,
-      "memberType": "Representative",
-      "startYear": 2019,
-      "stateCode": "NV",
-      "stateName": "Nevada"
-    },
-    {
-      "chamber": "House of Representatives",
-      "congress": 117,
-      "district": 2,
-      "endYear": 2023,
-      "memberType": "Representative",
-      "startYear": 2021,
-      "stateCode": "NV",
-      "stateName": "Nevada"
-    },
-    {
-      "chamber": "House of Representatives",
-      "congress": 118,
-      "district": 2,
-      "endYear": 2025,
-      "memberType": "Representative",
-      "startYear": 2023,
-      "stateCode": "NV",
-      "stateName": "Nevada"
-    },
-    {
-      "chamber": "House of Representatives",
-      "congress": 119,
-      "district": 2,
-      "memberType": "Representative",
-      "startYear": 2025,
-      "stateCode": "NV",
-      "stateName": "Nevada"
+      "url": "https://api.congress.gov/v3/member/A000369?format=json",
+      "retrieved": "2026-12-13T15:28:57.301Z",
+      "sha256": "b0ef9f599ef96a1e7750a2dd5b30d01403b679971b26d1e3ead72c04289dfd9e"
     }
   ],
-  "updateDate": "2025-09-24T07:40:13Z",
-  "id": {
-    "bioguide": "A000369",
+  "firstName": "Mark",
+  "district": 2,
+  "officialWebsiteUrl": "https://amodei.house.gov",
+  "ids": {
     "thomas": "02090",
     "govtrack": 412500,
     "opensecrets": "N00031177",
     "votesmart": 12537,
-    "fec": [
-      "H2NV02395",
-      "H1NV02017",
-      "S0NV00237"
-    ],
+    "fec": "H2NV02395,H1NV02017,S0NV00237",
     "cspan": 62817,
     "wikipedia": "Mark Amodei",
     "house_history": 8772,
@@ -159,35 +63,12 @@
     "icpsr": 21196,
     "wikidata": "Q23944",
     "google_entity_id": "kg:/m/03bzdkn",
-    "pictorial": 13166,
+    "pictorial": 13166
+  },
+  "social": {
     "twitter": "MarkAmodeiNV2",
     "facebook": "MarkAmodeiNV2",
     "youtube": "markamodeinv2",
-    "youtube_id": "UCjOGx2iqSn1r3BQxaVgYhYw",
-    "instagram": "MarkAmodeiNV2",
-    "twitter_id": 402719755
-  },
-  "name": {
-    "first": "Mark",
-    "middle": "E.",
-    "last": "Amodei",
-    "official_full": "Mark E. Amodei"
-  },
-  "bio": {
-    "birthday": "1958-06-12",
-    "gender": "M"
-  },
-  "latest_term": {
-    "type": "rep",
-    "start": "2025-01-03",
-    "end": "2027-01-03",
-    "state": "NV",
-    "district": 2,
-    "party": "Republican",
-    "url": "https://amodei.house.gov",
-    "rss_url": "http://amodei.house.gov/common/rss//?rss=49",
-    "address": "104 Cannon House Office Building Washington DC 20515-2802",
-    "office": "104 Cannon House Office Building",
-    "phone": "202-225-6155"
+    "instagram": "MarkAmodeiNV2"
   }
 }

@@ -1,115 +1,51 @@
 {
-  "addressInformation": {
-    "city": "Washington",
-    "district": "DC",
-    "officeAddress": "1710 Longworth House Office Building",
-    "phoneNumber": "(202) 225-2536",
-    "zipCode": 20515
-  },
-  "bioguideId": "D000032",
-  "birthYear": "1978",
-  "cosponsoredLegislation": {
-    "count": 1269,
-    "url": "https://api.congress.gov/v3/member/D000032/cosponsored-legislation"
-  },
-  "currentMember": true,
-  "depiction": {
-    "attribution": "Image courtesy of the Member",
-    "imageUrl": "/images/legislators/D000032.jpg"
-  },
-  "directOrderName": "Byron Donalds",
-  "district": 19,
-  "firstName": "Byron",
-  "honorificName": "Mr.",
-  "invertedOrderName": "Donalds, Byron",
+  "bioguide": "D000032",
+  "displayName": "Byron Donalds",
   "lastName": "Donalds",
-  "officialWebsiteUrl": "https://donalds.house.gov",
+  "sortName": "donalds byron lowell",
+  "knownAs": [],
+  "chamber": "house",
+  "state": "FL",
+  "party": "R",
   "partyHistory": [
     {
-      "partyAbbreviation": "R",
-      "partyName": "Republican",
-      "startYear": 2021
+      "party": "R",
+      "start": "2021-01-03"
     }
   ],
-  "previousNames": [
-    {
-      "directOrderName": "Byron Donalds",
-      "endDate": "2024-06-03T03:59:59Z",
-      "firstName": "Byron",
-      "honorificName": "Mr.",
-      "invertedOrderName": "Donalds, Byron",
-      "lastName": "Donalds",
-      "startDate": "2023-06-01T04:00:00Z"
-    },
-    {
-      "directOrderName": "Byron Donalds",
-      "endDate": "2023-06-01T03:59:59Z",
-      "firstName": "Byron",
-      "honorificName": "Mr.",
-      "invertedOrderName": "Donalds, Byron",
-      "lastName": "Donalds",
-      "startDate": "2021-01-03T17:00:00Z"
-    },
-    {
-      "directOrderName": "Byron Donalds",
-      "endDate": "2025-01-17T04:59:59Z",
-      "firstName": "Byron",
-      "honorificName": "Mr.",
-      "invertedOrderName": "Donalds, Byron",
-      "lastName": "Donalds",
-      "startDate": "2024-06-03T04:00:00Z"
-    },
-    {
-      "directOrderName": "Byron Donalds",
-      "firstName": "Byron",
-      "honorificName": "Mr.",
-      "invertedOrderName": "Donalds, Byron",
-      "lastName": "Donalds",
-      "startDate": "2025-01-17T05:00:00Z"
-    }
-  ],
-  "sponsoredLegislation": {
-    "count": 141,
-    "url": "https://api.congress.gov/v3/member/D000032/sponsored-legislation"
+  "current": true,
+  "portrait": {
+    "file": "portraits/D000032.jpg",
+    "sourceUrl": "https://www.congress.gov/img/member/d000032_200.jpg",
+    "attribution": "Image courtesy of the Member"
   },
-  "state": "Florida",
-  "terms": [
+  "sources": [
     {
-      "chamber": "House of Representatives",
-      "congress": 117,
-      "district": 19,
-      "endYear": 2023,
-      "memberType": "Representative",
-      "startYear": 2021,
-      "stateCode": "FL",
-      "stateName": "Florida"
+      "url": "https://raw.githubusercontent.com/unitedstates/congress-legislators/main/legislators-historical.yaml",
+      "retrieved": "2026-12-14T02:22:17.006Z",
+      "sha256": "1f0363d15fe61482002cc34bfeec629d5bfda6e1cf51ed911b0dfeeb2e6e7170"
     },
     {
-      "chamber": "House of Representatives",
-      "congress": 118,
-      "district": 19,
-      "endYear": 2025,
-      "memberType": "Representative",
-      "startYear": 2023,
-      "stateCode": "FL",
-      "stateName": "Florida"
+      "url": "https://raw.githubusercontent.com/unitedstates/congress-legislators/main/legislators-current.yaml",
+      "retrieved": "2026-12-14T02:22:16.533Z",
+      "sha256": "1758d2f9070b812a31430b92f5bf7f1f4ee67781a9200a65332af40cfebfc06e"
     },
     {
-      "chamber": "House of Representatives",
-      "congress": 119,
-      "district": 19,
-      "memberType": "Representative",
-      "startYear": 2025,
-      "stateCode": "FL",
-      "stateName": "Florida"
+      "url": "https://raw.githubusercontent.com/unitedstates/congress-legislators/main/legislators-social-media.yaml",
+      "retrieved": "2026-12-14T02:22:16.496Z",
+      "sha256": "b469a0f3641099f473f08c2c505aa2dc7307fa16064924893c56cc10c4829bb6"
+    },
+    {
+      "url": "https://api.congress.gov/v3/member/D000032?format=json",
+      "retrieved": "2026-12-13T15:30:23.408Z",
+      "sha256": "d35924ae7a56da77f06a3a31053d6435f596da79452d5fc3c75273a0d1374e12"
     }
   ],
-  "updateDate": "2025-09-24T07:40:16Z",
-  "id": {
-    "bioguide": "D000032",
-    "fec": [
-      "H2FL14186"
-    ],
+  "firstName": "Byron",
+  "district": 19,
+  "officialWebsiteUrl": "https://donalds.house.gov",
+  "ids": {
+    "fec": "H2FL14186",
     "opensecrets": "N00034016",
     "govtrack": 456808,
     "wikidata": "Q59726216",
@@ -117,32 +53,10 @@
     "google_entity_id": "kg:/g/11c1xk7pbn",
     "votesmart": 137655,
     "pictorial": 13000,
-    "ballotpedia": "Byron Donalds",
+    "ballotpedia": "Byron Donalds"
+  },
+  "social": {
     "twitter": "RepDonaldsPress",
-    "twitter_id": 1343968646050283500,
-    "instagram": "repdonaldspress",
-    "youtube_id": "UCjy0W7sksMz37IYY27tAZNQ"
-  },
-  "name": {
-    "first": "Byron",
-    "middle": "Lowell",
-    "last": "Donalds",
-    "official_full": "Byron Donalds"
-  },
-  "bio": {
-    "gender": "M",
-    "birthday": "1978-10-28"
-  },
-  "latest_term": {
-    "type": "rep",
-    "start": "2025-01-03",
-    "end": "2027-01-03",
-    "state": "FL",
-    "district": 19,
-    "party": "Republican",
-    "url": "https://donalds.house.gov",
-    "address": "1710 Longworth House Office Building Washington DC 20515-0919",
-    "office": "1710 Longworth House Office Building",
-    "phone": "202-225-2536"
+    "instagram": "repdonaldspress"
   }
 }

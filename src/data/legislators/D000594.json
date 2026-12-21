@@ -1,87 +1,53 @@
 {
-  "addressInformation": {
-    "city": "Washington",
-    "district": "DC",
-    "officeAddress": "1415 Longworth House Office Building",
-    "phoneNumber": "(202) 225-9901",
-    "zipCode": 20515
-  },
-  "bioguideId": "D000594",
-  "birthYear": "1974",
-  "cosponsoredLegislation": {
-    "count": 451,
-    "url": "https://api.congress.gov/v3/member/D000594/cosponsored-legislation"
-  },
-  "currentMember": true,
-  "depiction": {
-    "attribution": "Image courtesy of the Member",
-    "imageUrl": "/images/legislators/D000594.jpg"
-  },
-  "directOrderName": "Monica De La Cruz",
-  "district": 15,
-  "firstName": "Monica",
-  "honorificName": "Ms.",
-  "invertedOrderName": "De La Cruz, Monica",
+  "bioguide": "D000594",
+  "displayName": "Monica De La Cruz",
   "lastName": "De La Cruz",
-  "officialWebsiteUrl": "https://delacruz.house.gov",
+  "sortName": "de la cruz monica",
+  "knownAs": [
+    "Mónica"
+  ],
+  "chamber": "house",
+  "state": "TX",
+  "party": "R",
   "partyHistory": [
     {
-      "partyAbbreviation": "R",
-      "partyName": "Republican",
-      "startYear": 2023
+      "party": "R",
+      "start": "2023-01-03"
     }
   ],
-  "previousNames": [
-    {
-      "directOrderName": "Monica De La Cruz",
-      "endDate": "2024-06-03T03:59:59Z",
-      "firstName": "Monica",
-      "honorificName": "Ms.",
-      "invertedOrderName": "De La Cruz, Monica",
-      "lastName": "De La Cruz",
-      "startDate": "2023-01-03T17:00:00Z"
-    },
-    {
-      "directOrderName": "Monica De La Cruz",
-      "firstName": "Monica",
-      "honorificName": "Ms.",
-      "invertedOrderName": "De La Cruz, Monica",
-      "lastName": "De La Cruz",
-      "startDate": "2024-06-03T04:00:00Z"
-    }
-  ],
-  "sponsoredLegislation": {
-    "count": 58,
-    "url": "https://api.congress.gov/v3/member/D000594/sponsored-legislation"
+  "current": true,
+  "portrait": {
+    "file": "portraits/D000594.jpg",
+    "sourceUrl": "https://www.congress.gov/img/member/66d9fd54f440bf1dc174fbf6_200.jpg",
+    "attribution": "Image courtesy of the Member"
   },
-  "state": "Texas",
-  "terms": [
+  "sources": [
     {
-      "chamber": "House of Representatives",
-      "congress": 118,
-      "district": 15,
-      "endYear": 2025,
-      "memberType": "Representative",
-      "startYear": 2023,
-      "stateCode": "TX",
-      "stateName": "Texas"
+      "url": "https://raw.githubusercontent.com/unitedstates/congress-legislators/main/legislators-historical.yaml",
+      "retrieved": "2026-12-14T02:22:17.006Z",
+      "sha256": "1f0363d15fe61482002cc34bfeec629d5bfda6e1cf51ed911b0dfeeb2e6e7170"
     },
     {
-      "chamber": "House of Representatives",
-      "congress": 119,
-      "district": 15,
-      "memberType": "Representative",
-      "startYear": 2025,
-      "stateCode": "TX",
-      "stateName": "Texas"
+      "url": "https://raw.githubusercontent.com/unitedstates/congress-legislators/main/legislators-current.yaml",
+      "retrieved": "2026-12-14T02:22:16.533Z",
+      "sha256": "1758d2f9070b812a31430b92f5bf7f1f4ee67781a9200a65332af40cfebfc06e"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/unitedstates/congress-legislators/main/legislators-social-media.yaml",
+      "retrieved": "2026-12-14T02:22:16.496Z",
+      "sha256": "b469a0f3641099f473f08c2c505aa2dc7307fa16064924893c56cc10c4829bb6"
+    },
+    {
+      "url": "https://api.congress.gov/v3/member/D000594?format=json",
+      "retrieved": "2026-12-13T15:30:29.878Z",
+      "sha256": "3f1476aaa7237870cd0f03bdc596dc3011a3b45df58e41b5dd5a808cef9b526c"
     }
   ],
-  "updateDate": "2025-09-24T07:40:19Z",
-  "id": {
-    "bioguide": "D000594",
-    "fec": [
-      "H0TX15124"
-    ],
+  "firstName": "Mónica",
+  "district": 15,
+  "officialWebsiteUrl": "https://delacruz.house.gov",
+  "ids": {
+    "fec": "H0TX15124",
     "govtrack": 456943,
     "opensecrets": "N00045793",
     "wikidata": "Q115496109",
@@ -89,31 +55,12 @@
     "votesmart": 188292,
     "pictorial": 13272,
     "ballotpedia": "Monica De La Cruz",
-    "google_entity_id": "kg:/g/11j2j0jd0z",
+    "google_entity_id": "kg:/g/11j2j0jd0z"
+  },
+  "social": {
     "twitter": "RepMonicaDLC",
     "facebook": "RepMonicaDLC",
-    "instagram": "RepMonicaDLC",
-    "youtube": "RepMonicaDLC"
-  },
-  "name": {
-    "first": "Mónica",
-    "last": "De La Cruz",
-    "official_full": "Monica De La Cruz"
-  },
-  "bio": {
-    "gender": "F",
-    "birthday": "1974-11-11"
-  },
-  "latest_term": {
-    "type": "rep",
-    "start": "2025-01-03",
-    "end": "2027-01-03",
-    "state": "TX",
-    "district": 15,
-    "party": "Republican",
-    "url": "https://delacruz.house.gov",
-    "address": "1415 Longworth House Office Building Washington DC 20515-4315",
-    "office": "1415 Longworth House Office Building",
-    "phone": "202-225-9901"
+    "youtube": "RepMonicaDLC",
+    "instagram": "RepMonicaDLC"
   }
 }

@@ -1,110 +1,51 @@
 {
-  "addressInformation": {
-    "city": "Washington",
-    "district": "DC",
-    "officeAddress": "2162 Rayburn House Office Building",
-    "phoneNumber": "(202) 225-3931",
-    "zipCode": 20515
-  },
-  "bioguideId": "S000168",
-  "birthYear": "1961",
-  "cosponsoredLegislation": {
-    "count": 1271,
-    "url": "https://api.congress.gov/v3/member/S000168/cosponsored-legislation"
-  },
-  "currentMember": true,
-  "depiction": {
-    "attribution": "Image courtesy of the Member",
-    "imageUrl": "/images/legislators/S000168.jpg"
-  },
-  "directOrderName": "Maria Elvira Salazar",
-  "district": 27,
-  "firstName": "Maria",
-  "honorificName": "Ms.",
-  "invertedOrderName": "Salazar, Maria Elvira",
+  "bioguide": "S000168",
+  "displayName": "Maria Elvira Salazar",
   "lastName": "Salazar",
-  "middleName": "Elvira",
-  "officialWebsiteUrl": "https://salazar.house.gov",
+  "sortName": "salazar maria elvira",
+  "knownAs": [],
+  "chamber": "house",
+  "state": "FL",
+  "party": "R",
   "partyHistory": [
     {
-      "partyAbbreviation": "R",
-      "partyName": "Republican",
-      "startYear": 2021
+      "party": "R",
+      "start": "2021-01-03"
     }
   ],
-  "previousNames": [
-    {
-      "directOrderName": "Maria Elvira Salazar",
-      "endDate": "2024-06-03T03:59:59Z",
-      "firstName": "Maria",
-      "honorificName": "Ms.",
-      "invertedOrderName": "Salazar, Maria Elvira",
-      "lastName": "Salazar",
-      "middleName": "Elvira",
-      "startDate": "2023-06-01T04:00:00Z"
-    },
-    {
-      "directOrderName": "Maria Elvira Salazar",
-      "endDate": "2023-06-01T03:59:59Z",
-      "firstName": "Maria",
-      "honorificName": "Ms.",
-      "invertedOrderName": "Salazar, Maria Elvira",
-      "lastName": "Salazar",
-      "middleName": "Elvira",
-      "startDate": "2021-01-03T17:00:00Z"
-    },
-    {
-      "directOrderName": "Maria Elvira Salazar",
-      "firstName": "Maria",
-      "honorificName": "Ms.",
-      "invertedOrderName": "Salazar, Maria Elvira",
-      "lastName": "Salazar",
-      "middleName": "Elvira",
-      "startDate": "2024-06-03T04:00:00Z"
-    }
-  ],
-  "sponsoredLegislation": {
-    "count": 70,
-    "url": "https://api.congress.gov/v3/member/S000168/sponsored-legislation"
+  "current": true,
+  "portrait": {
+    "file": "portraits/S000168.jpg",
+    "sourceUrl": "https://www.congress.gov/img/member/s000168_200.jpg",
+    "attribution": "Image courtesy of the Member"
   },
-  "state": "Florida",
-  "terms": [
+  "sources": [
     {
-      "chamber": "House of Representatives",
-      "congress": 117,
-      "district": 27,
-      "endYear": 2023,
-      "memberType": "Representative",
-      "startYear": 2021,
-      "stateCode": "FL",
-      "stateName": "Florida"
+      "url": "https://raw.githubusercontent.com/unitedstates/congress-legislators/main/legislators-historical.yaml",
+      "retrieved": "2026-12-14T02:22:17.006Z",
+      "sha256": "1f0363d15fe61482002cc34bfeec629d5bfda6e1cf51ed911b0dfeeb2e6e7170"
     },
     {
-      "chamber": "House of Representatives",
-      "congress": 118,
-      "district": 27,
-      "endYear": 2025,
-      "memberType": "Representative",
-      "startYear": 2023,
-      "stateCode": "FL",
-      "stateName": "Florida"
+      "url": "https://raw.githubusercontent.com/unitedstates/congress-legislators/main/legislators-current.yaml",
+      "retrieved": "2026-12-14T02:22:16.533Z",
+      "sha256": "1758d2f9070b812a31430b92f5bf7f1f4ee67781a9200a65332af40cfebfc06e"
     },
     {
-      "chamber": "House of Representatives",
-      "congress": 119,
-      "district": 27,
-      "memberType": "Representative",
-      "startYear": 2025,
-      "stateCode": "FL",
-      "stateName": "Florida"
+      "url": "https://raw.githubusercontent.com/unitedstates/congress-legislators/main/legislators-social-media.yaml",
+      "retrieved": "2026-12-14T02:22:16.496Z",
+      "sha256": "b469a0f3641099f473f08c2c505aa2dc7307fa16064924893c56cc10c4829bb6"
+    },
+    {
+      "url": "https://api.congress.gov/v3/member/S000168?format=json",
+      "retrieved": "2026-12-13T15:34:43.764Z",
+      "sha256": "dfe57f15bbd9650dbbdcc31fb635394bacacd248de61b7997c2e2f4844924a48"
     }
   ],
-  "updateDate": "2025-09-24T07:40:16Z",
-  "id": {
-    "bioguide": "S000168",
-    "fec": [
-      "H8FL27185"
-    ],
+  "firstName": "Maria",
+  "district": 27,
+  "officialWebsiteUrl": "https://salazar.house.gov",
+  "ids": {
+    "fec": "H8FL27185",
     "opensecrets": "N00042810",
     "govtrack": 456810,
     "wikidata": "Q6003715",
@@ -112,32 +53,11 @@
     "google_entity_id": "kg:/g/1hb_g7r18",
     "votesmart": 182300,
     "pictorial": 13008,
-    "ballotpedia": "Maria Elvira Salazar",
+    "ballotpedia": "Maria Elvira Salazar"
+  },
+  "social": {
     "twitter": "RepMariaSalazar",
-    "twitter_id": 1325928411689349000,
     "facebook": "RepMariaSalazar",
     "instagram": "repmariasalazar"
-  },
-  "name": {
-    "first": "Maria",
-    "middle": "Elvira",
-    "last": "Salazar",
-    "official_full": "Maria Elvira Salazar"
-  },
-  "bio": {
-    "gender": "F",
-    "birthday": "1961-11-01"
-  },
-  "latest_term": {
-    "type": "rep",
-    "start": "2025-01-03",
-    "end": "2027-01-03",
-    "state": "FL",
-    "district": 27,
-    "party": "Republican",
-    "url": "https://salazar.house.gov",
-    "address": "2162 Rayburn House Office Building Washington DC 20515-0927",
-    "office": "2162 Rayburn House Office Building",
-    "phone": "202-225-3931"
   }
 }

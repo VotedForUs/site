@@ -1,0 +1,77 @@
+{
+  "id": "119-samdt-699",
+  "congress": 119,
+  "type": "samdt",
+  "number": 699,
+  "timeline": [
+    {
+      "actionDate": "2025-02-20",
+      "actor": null,
+      "text": "Senate amendment submitted",
+      "voteIds": []
+    },
+    {
+      "actionDate": "2025-02-21",
+      "actor": null,
+      "text": "Roll call votes on amendments in Senate: Amendment SA 699 not agreed to in Senate by Yea-Nay Vote. 48 - 52. Record Vote Number: 81.",
+      "voteIds": [
+        "119-s-1-81"
+      ]
+    },
+    {
+      "actionDate": "2025-02-21",
+      "actor": null,
+      "text": "Senate amendment not agreed to: Amendment SA 699 not agreed to in Senate by Yea-Nay Vote. 48 - 52. Record Vote Number: 81.",
+      "voteIds": [
+        "119-s-1-81"
+      ]
+    },
+    {
+      "actionDate": "2025-02-21",
+      "actor": null,
+      "text": "Senate amendment proposed (on the floor): Amendment SA 699 proposed by Senator Lujan.",
+      "voteIds": []
+    },
+    {
+      "actionDate": "2025-02-21",
+      "actor": "Senate",
+      "text": "Amendment SA 699 proposed by Senator Lujan. (consideration: CR S1112) To establish a deficit-neutral reserve fund relating to supporting police, which may include initiatives that provide funding directly to law enforcement agencies to hire or rehire additional career law enforcement officers in an effort to increase their community policing capacity and crime prevention efforts.",
+      "voteIds": []
+    },
+    {
+      "actionDate": "2025-02-21",
+      "actor": "Senate",
+      "text": "Amendment SA 699 not agreed to in Senate by Yea-Nay Vote. 48 - 52. Record Vote Number: 81.",
+      "voteIds": [
+        "119-s-1-81"
+      ]
+    }
+  ],
+  "voteIds": [
+    "119-s-1-81"
+  ],
+  "updateDate": "2025-02-21T07:39:01Z",
+  "sources": [
+    {
+      "url": "https://api.congress.gov/v3/amendment/119/samdt/699?format=json",
+      "retrieved": "2026-12-14T03:06:25.581Z",
+      "sha256": "6b9388c290438f31b9ec160ba72980ece148a9aa1f139b1f3d386257d96823a2"
+    },
+    {
+      "url": "https://api.congress.gov/v3/amendment/119/samdt/699/actions?format=json&limit=250&offset=0",
+      "retrieved": "2026-12-14T03:06:24.705Z",
+      "sha256": "a16987d467131b75dc7e0771583b2d869d8314497d3abe21679267f239192dde"
+    }
+  ],
+  "chamber": "senate",
+  "purpose": "To establish a deficit-neutral reserve fund relating to supporting police, which may include initiatives that provide funding directly to law enforcement agencies to hire or rehire additional career law enforcement officers in an effort to increase their community policing capacity and crime prevention efforts.",
+  "sponsor": "L000570",
+  "amends": {
+    "type": "bill",
+    "id": "119-sconres-7"
+  },
+  "latestAction": {
+    "actionDate": "2025-02-21",
+    "text": "Amendment SA 699 not agreed to in Senate by Yea-Nay Vote. 48 - 52. Record Vote Number: 81."
+  }
+}

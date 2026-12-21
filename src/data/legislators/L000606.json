@@ -1,116 +1,61 @@
 {
-  "addressInformation": {
-    "city": "Washington",
-    "district": "DC",
-    "officeAddress": "1507 Longworth House Office Building",
-    "phoneNumber": "(202) 225-2464",
-    "zipCode": 20515
-  },
-  "bioguideId": "L000606",
-  "birthYear": "1953",
-  "cosponsoredLegislation": {
-    "count": 338,
-    "url": "https://api.congress.gov/v3/member/L000606/cosponsored-legislation"
-  },
-  "currentMember": true,
-  "depiction": {
-    "attribution": "Image courtesy of the Member",
-    "imageUrl": "/images/legislators/L000606.jpg"
-  },
-  "directOrderName": "George Latimer",
-  "district": 16,
-  "firstName": "George",
-  "honorificName": "Mr.",
-  "invertedOrderName": "Latimer, George",
+  "bioguide": "L000606",
+  "displayName": "George Latimer",
   "lastName": "Latimer",
-  "officialWebsiteUrl": "https://latimer.house.gov/",
+  "sortName": "latimer george stephen",
+  "knownAs": [],
+  "chamber": "house",
+  "state": "NY",
+  "party": "D",
   "partyHistory": [
     {
-      "partyAbbreviation": "D",
-      "partyName": "Democratic",
-      "startYear": 2025
+      "party": "D",
+      "start": "2025-01-03"
     }
   ],
-  "previousNames": [
-    {
-      "directOrderName": "George Latimer",
-      "endDate": "2025-01-10T17:36:18Z",
-      "firstName": "George",
-      "honorificName": "Mr.",
-      "invertedOrderName": "Latimer, George",
-      "lastName": "Latimer",
-      "startDate": "2025-01-03T17:00:00Z"
-    },
-    {
-      "directOrderName": "George Latimer",
-      "endDate": "2025-01-17T04:59:59Z",
-      "firstName": "George",
-      "honorificName": "Mr.",
-      "invertedOrderName": "Latimer, George",
-      "lastName": "Latimer",
-      "startDate": "2025-01-10T17:36:19Z"
-    },
-    {
-      "directOrderName": "George Latimer",
-      "firstName": "George",
-      "honorificName": "Mr.",
-      "invertedOrderName": "Latimer, George",
-      "lastName": "Latimer",
-      "startDate": "2025-01-17T05:00:00Z"
-    }
-  ],
-  "sponsoredLegislation": {
-    "count": 5,
-    "url": "https://api.congress.gov/v3/member/L000606/sponsored-legislation"
+  "current": true,
+  "portrait": {
+    "file": "portraits/L000606.jpg",
+    "sourceUrl": "https://www.congress.gov/img/member/6774301b0b34857ecc909107_200.jpg",
+    "attribution": "Image courtesy of the Member"
   },
-  "state": "New York",
-  "terms": [
+  "sources": [
     {
-      "chamber": "House of Representatives",
-      "congress": 119,
-      "district": 16,
-      "memberType": "Representative",
-      "startYear": 2025,
-      "stateCode": "NY",
-      "stateName": "New York"
+      "url": "https://raw.githubusercontent.com/unitedstates/congress-legislators/main/legislators-historical.yaml",
+      "retrieved": "2026-12-14T02:22:17.006Z",
+      "sha256": "1f0363d15fe61482002cc34bfeec629d5bfda6e1cf51ed911b0dfeeb2e6e7170"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/unitedstates/congress-legislators/main/legislators-current.yaml",
+      "retrieved": "2026-12-14T02:22:16.533Z",
+      "sha256": "1758d2f9070b812a31430b92f5bf7f1f4ee67781a9200a65332af40cfebfc06e"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/unitedstates/congress-legislators/main/legislators-social-media.yaml",
+      "retrieved": "2026-12-14T02:22:16.496Z",
+      "sha256": "b469a0f3641099f473f08c2c505aa2dc7307fa16064924893c56cc10c4829bb6"
+    },
+    {
+      "url": "https://api.congress.gov/v3/member/L000606?format=json",
+      "retrieved": "2026-12-13T15:33:06.938Z",
+      "sha256": "d3f699bc278ce6cb2ed3b4fa4fadf62bfad56c199dd51bbc53a7efba619cf4a3"
     }
   ],
-  "updateDate": "2025-09-24T07:40:20Z",
-  "id": {
-    "bioguide": "L000606",
-    "fec": [
-      "H4NY16087"
-    ],
+  "firstName": "George",
+  "district": 16,
+  "officialWebsiteUrl": "https://latimer.house.gov/",
+  "ids": {
+    "fec": "H4NY16087",
     "govtrack": 457011,
     "opensecrets": "N00054136",
     "wikipedia": "George Latimer (New York politician)",
     "wikidata": "Q5544169",
     "votesmart": 44173,
-    "ballotpedia": "George Latimer (New York)",
+    "ballotpedia": "George Latimer (New York)"
+  },
+  "social": {
     "twitter": "RepGLatimer",
     "facebook": "61571201977917",
     "instagram": "repglatimer"
-  },
-  "name": {
-    "first": "George",
-    "middle": "Stephen",
-    "last": "Latimer",
-    "official_full": "George Latimer"
-  },
-  "bio": {
-    "gender": "M",
-    "birthday": "1953-11-22"
-  },
-  "latest_term": {
-    "type": "rep",
-    "start": "2025-01-03",
-    "end": "2027-01-03",
-    "state": "NY",
-    "district": 16,
-    "party": "Democrat",
-    "address": "1507 Longworth House Office Building Washington DC 20515-3216",
-    "office": "1507 Longworth House Office Building",
-    "phone": "202-225-2464",
-    "url": "https://latimer.house.gov"
   }
 }

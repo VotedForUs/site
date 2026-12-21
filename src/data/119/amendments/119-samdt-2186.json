@@ -1,0 +1,77 @@
+{
+  "id": "119-samdt-2186",
+  "congress": 119,
+  "type": "samdt",
+  "number": 2186,
+  "timeline": [
+    {
+      "actionDate": "2025-04-04",
+      "actor": null,
+      "text": "Roll call votes on amendments in Senate: Amendment SA 2186 not agreed to in Senate by Yea-Nay Vote. 49 - 50. Record Vote Number: 180.",
+      "voteIds": [
+        "119-s-1-180"
+      ]
+    },
+    {
+      "actionDate": "2025-04-04",
+      "actor": null,
+      "text": "Senate amendment not agreed to: Amendment SA 2186 not agreed to in Senate by Yea-Nay Vote. 49 - 50. Record Vote Number: 180.",
+      "voteIds": [
+        "119-s-1-180"
+      ]
+    },
+    {
+      "actionDate": "2025-04-04",
+      "actor": null,
+      "text": "Senate amendment submitted",
+      "voteIds": []
+    },
+    {
+      "actionDate": "2025-04-04",
+      "actor": null,
+      "text": "Senate amendment proposed (on the floor): Amendment SA 2186 proposed by Senator Ossoff to Amendment SA 1717.",
+      "voteIds": []
+    },
+    {
+      "actionDate": "2025-04-04",
+      "actor": "Senate",
+      "text": "Amendment SA 2186 proposed by Senator Ossoff to Amendment SA 1717. (consideration: CR S2351-2352) To establish a deficit-neutral reserve fund relating to reversing cuts to the Social Security Administration, which may include cuts ordered by the Department of Government Efficiency or any other cuts to seniors' services.",
+      "voteIds": []
+    },
+    {
+      "actionDate": "2025-04-04",
+      "actor": "Senate",
+      "text": "Amendment SA 2186 not agreed to in Senate by Yea-Nay Vote. 49 - 50. Record Vote Number: 180.",
+      "voteIds": [
+        "119-s-1-180"
+      ]
+    }
+  ],
+  "voteIds": [
+    "119-s-1-180"
+  ],
+  "updateDate": "2026-03-12T15:05:36Z",
+  "sources": [
+    {
+      "url": "https://api.congress.gov/v3/amendment/119/samdt/2186?format=json",
+      "retrieved": "2026-12-14T03:04:57.625Z",
+      "sha256": "ef3b9c70990b20caadd6b17179c91e8227daeff927ff26be44761329a9c8a2e5"
+    },
+    {
+      "url": "https://api.congress.gov/v3/amendment/119/samdt/2186/actions?format=json&limit=250&offset=0",
+      "retrieved": "2026-12-14T03:04:56.867Z",
+      "sha256": "8eeaa282d1049905c26421a52b7a75e39b7c35a9dac096f15b7bd256697a7a7a"
+    }
+  ],
+  "chamber": "senate",
+  "purpose": "To establish a deficit-neutral reserve fund relating to reversing cuts to the Social Security Administration, which may include cuts ordered by the Department of Government Efficiency or any other cuts to seniors' services.",
+  "sponsor": "O000174",
+  "amends": {
+    "type": "amendment",
+    "id": "119-samdt-1717"
+  },
+  "latestAction": {
+    "actionDate": "2025-04-04",
+    "text": "Amendment SA 2186 not agreed to in Senate by Yea-Nay Vote. 49 - 50. Record Vote Number: 180."
+  }
+}

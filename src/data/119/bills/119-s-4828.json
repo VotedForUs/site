@@ -1,0 +1,121 @@
+{
+  "id": "119-s-4828",
+  "congress": 119,
+  "type": "s",
+  "number": 4828,
+  "title": "Declaration of Independence Reaffirmation Act of 2026",
+  "titles": [
+    {
+      "title": "Declaration of Independence Reaffirmation Act of 2026",
+      "titleType": "Display Title"
+    },
+    {
+      "title": "Declaration of Independence Reaffirmation Act of 2026",
+      "titleType": "Short Title(s) as Passed Senate",
+      "chamberName": "Senate",
+      "billTextVersionCode": "ES"
+    },
+    {
+      "title": "A bill to reaffirm the Declaration of Independence as an Organic Law of the United States.",
+      "titleType": "Official Title as Introduced"
+    }
+  ],
+  "crsSummaries": [
+    {
+      "actionDate": "2026-06-18",
+      "actionDesc": "Passed Senate",
+      "text": "<p><strong>Declaration of Independence Reaffirmation Act of 2026</strong></p><p>This bill reaffirms and readopts the Declaration of Independence as an organic law of the United States and as the enduring charter of American independence, national sovereignty, natural rights, equal citizenship, and government by consent. (Organic laws are the laws that form the original foundation of a government.)</p>",
+      "updateDate": "2026-06-25T18:54:00Z",
+      "versionCode": "55"
+    }
+  ],
+  "relatedBills": [
+    {
+      "id": "119-hr-9589",
+      "relationships": [
+        {
+          "identifiedBy": "CRS",
+          "type": "Identical bill"
+        }
+      ]
+    }
+  ],
+  "laws": [],
+  "status": "inProgress",
+  "timeline": [
+    {
+      "actionDate": "2026-06-18",
+      "actor": null,
+      "text": "Introduced in Senate",
+      "voteIds": []
+    },
+    {
+      "actionDate": "2026-06-18",
+      "actor": "Senate",
+      "text": "Introduced in the Senate, read twice, considered, read the third time, and passed without amendment by Unanimous Consent. (consideration: CR S2917-2920; text: CR S2918-2920)",
+      "voteIds": [
+        "119-s-20260618-s4828-uc"
+      ]
+    },
+    {
+      "actionDate": "2026-06-23",
+      "actor": "Senate",
+      "text": "Message on Senate action sent to the House.",
+      "voteIds": []
+    },
+    {
+      "actionDate": "2026-06-23",
+      "actor": "House",
+      "text": "Received in the House.",
+      "voteIds": [],
+      "actionTime": "12:01:03"
+    },
+    {
+      "actionDate": "2026-06-23",
+      "actor": "House",
+      "text": "Held at the desk.",
+      "voteIds": [],
+      "actionTime": "12:12:19"
+    }
+  ],
+  "finalVotes": {},
+  "voteIds": [
+    "119-s-20260618-s4828-uc"
+  ],
+  "sources": [
+    {
+      "url": "https://api.congress.gov/v3/bill/119/s/4828?format=json",
+      "retrieved": "2026-12-14T03:00:08.694Z",
+      "sha256": "d3b507704880ec779c243b3f3477438a9709c0163612e6c47f9e9cbdc38f73f6"
+    },
+    {
+      "url": "https://api.congress.gov/v3/bill/119/s/4828/actions?format=json&limit=250&offset=0",
+      "retrieved": "2026-12-14T03:00:07.932Z",
+      "sha256": "847073c3d96e5bb9ec6069d10e8c24cb0940cb08afc3b557513197fb58dcbdc0"
+    },
+    {
+      "url": "https://api.congress.gov/v3/bill/119/s/4828/titles?format=json&limit=250",
+      "retrieved": "2026-12-14T03:00:10.736Z",
+      "sha256": "46e647430f0dcaaee13c69ef90322fa08e22a901bd67b0961d85e70f1180007e"
+    },
+    {
+      "url": "https://api.congress.gov/v3/bill/119/s/4828/summaries?format=json&limit=250&offset=0",
+      "retrieved": "2026-12-14T03:00:12.034Z",
+      "sha256": "dab58bdf5739199d7c913c75ac7d28310fb6e9ed50378b38cd4315285cde610f"
+    },
+    {
+      "url": "https://api.congress.gov/v3/bill/119/s/4828/relatedbills?format=json&limit=250&offset=0",
+      "retrieved": "2026-12-14T03:00:13.900Z",
+      "sha256": "73287b2782bdf6fdae2ad33d1613ea7d9631da330131cbc2d7be6ae1196a0373"
+    }
+  ],
+  "introducedDate": "2026-06-18",
+  "originChamber": "senate",
+  "sponsor": "S001227",
+  "policyArea": "Government Operations and Politics",
+  "latestAction": {
+    "actionDate": "2026-06-23",
+    "text": "Held at the desk."
+  },
+  "updateDate": "2026-07-14T21:24:17Z"
+}

@@ -1,0 +1,92 @@
+{
+  "id": "119-hres-978",
+  "congress": 119,
+  "type": "hres",
+  "number": 978,
+  "title": "Expressing the profound sorrow of the House of Representatives on the death of the Honorable Doug LaMalfa.",
+  "titles": [
+    {
+      "title": "Expressing the profound sorrow of the House of Representatives on the death of the Honorable Doug LaMalfa.",
+      "titleType": "Display Title"
+    },
+    {
+      "title": "Expressing the profound sorrow of the House of Representatives on the death of the Honorable Doug LaMalfa.",
+      "titleType": "Official Title as Introduced"
+    }
+  ],
+  "crsSummaries": [],
+  "relatedBills": [],
+  "laws": [],
+  "status": "inProgress",
+  "timeline": [
+    {
+      "actionDate": "2026-01-07",
+      "actor": null,
+      "text": "Introduced in House",
+      "voteIds": []
+    },
+    {
+      "actionDate": "2026-01-07",
+      "actor": "House",
+      "text": "Considered as privileged matter. (consideration: CR H112)",
+      "voteIds": [],
+      "actionTime": "12:03:48"
+    },
+    {
+      "actionDate": "2026-01-07",
+      "actor": "House",
+      "text": "On agreeing to the resolution Agreed to without objection. (text: CR H112)",
+      "voteIds": [
+        "119-h-20260107-hres978-uc"
+      ],
+      "actionTime": "12:04:08"
+    },
+    {
+      "actionDate": "2026-01-07",
+      "actor": "House",
+      "text": "Motion to reconsider laid on the table Agreed to without objection.",
+      "voteIds": [],
+      "actionTime": "12:04:14"
+    }
+  ],
+  "finalVotes": {},
+  "voteIds": [
+    "119-h-20260107-hres978-uc"
+  ],
+  "sources": [
+    {
+      "url": "https://api.congress.gov/v3/bill/119/hres/978?format=json",
+      "retrieved": "2026-12-14T02:54:44.685Z",
+      "sha256": "a1892210107997895971e3363b1354ecda0ea7e1b281b911352c5b19dc3e93c1"
+    },
+    {
+      "url": "https://api.congress.gov/v3/bill/119/hres/978/actions?format=json&limit=250&offset=0",
+      "retrieved": "2026-12-14T02:54:44.207Z",
+      "sha256": "167c5ec7567bb1d57643fa2a5684a3587c3f61e12d0fbbba0b0c2595fff8245a"
+    },
+    {
+      "url": "https://api.congress.gov/v3/bill/119/hres/978/titles?format=json&limit=250",
+      "retrieved": "2026-12-14T02:54:45.636Z",
+      "sha256": "664a3ba429d4acf2acbbb5f8b541244a84f4a80099219c4067f5205bb13d5e6e"
+    },
+    {
+      "url": "https://api.congress.gov/v3/bill/119/hres/978/summaries?format=json&limit=250&offset=0",
+      "retrieved": "2026-12-14T02:54:46.330Z",
+      "sha256": "fbca778f4a353203897e749a05d18ed809d48f9f3f8663045df114ecce51550f"
+    },
+    {
+      "url": "https://api.congress.gov/v3/bill/119/hres/978/relatedbills?format=json&limit=250&offset=0",
+      "retrieved": "2026-12-14T02:54:47.088Z",
+      "sha256": "6baa3e7f332d365e36509fe567bd5465c33ef2cd33d730c2667bd5060a2479d2"
+    }
+  ],
+  "introducedDate": "2026-01-07",
+  "originChamber": "house",
+  "sponsor": "C000059",
+  "policyArea": "Congress",
+  "latestAction": {
+    "actionDate": "2026-01-07",
+    "text": "Motion to reconsider laid on the table Agreed to without objection."
+  },
+  "updateDate": "2026-01-12T15:50:58Z"
+}

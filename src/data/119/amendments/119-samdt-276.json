@@ -1,0 +1,81 @@
+{
+  "id": "119-samdt-276",
+  "congress": 119,
+  "type": "samdt",
+  "number": 276,
+  "timeline": [
+    {
+      "actionDate": "2025-02-20",
+      "actor": null,
+      "text": "Senate amendment submitted",
+      "voteIds": []
+    },
+    {
+      "actionDate": "2025-02-20",
+      "actor": null,
+      "text": "Senate amendment proposed (on the floor): Amendment SA 276 proposed by Senator Baldwin.",
+      "voteIds": []
+    },
+    {
+      "actionDate": "2025-02-20",
+      "actor": "Senate",
+      "text": "Amendment SA 276 proposed by Senator Baldwin. (consideration: CR S1107-1108) To create a point of order against legislation that would take away health care from seniors, including those receiving care in nursing homes, through cuts to the Medicaid program.",
+      "voteIds": []
+    },
+    {
+      "actionDate": "2025-02-20",
+      "actor": "Senate",
+      "text": "Point of order that the amendment violates section 305(b)(2) of the CBA raised in Senate with respect to amendment SA 276.",
+      "voteIds": []
+    },
+    {
+      "actionDate": "2025-02-21",
+      "actor": null,
+      "text": "Roll call votes on amendments in Senate: Motion to waive all applicable budgetary discipline with respect to amendment SA 276 rejected in Senate by Yea-Nay Vote. 48 - 52. Record Vote Number: 74.",
+      "voteIds": [
+        "119-s-1-74"
+      ]
+    },
+    {
+      "actionDate": "2025-02-21",
+      "actor": "Senate",
+      "text": "Motion to waive all applicable budgetary discipline with respect to amendment SA 276 rejected in Senate by Yea-Nay Vote. 48 - 52. Record Vote Number: 74.",
+      "voteIds": [
+        "119-s-1-74"
+      ]
+    },
+    {
+      "actionDate": "2025-02-21",
+      "actor": "Senate",
+      "text": "Amendment SA 276 ruled out of order by the chair.",
+      "voteIds": []
+    }
+  ],
+  "voteIds": [
+    "119-s-1-74"
+  ],
+  "updateDate": "2025-02-21T05:12:22Z",
+  "sources": [
+    {
+      "url": "https://api.congress.gov/v3/amendment/119/samdt/276?format=json",
+      "retrieved": "2026-12-14T03:05:20.130Z",
+      "sha256": "2d36b0479d30ebeef2c13f61975b24f97b3129cdd8faa26d17868dbcd6c32a26"
+    },
+    {
+      "url": "https://api.congress.gov/v3/amendment/119/samdt/276/actions?format=json&limit=250&offset=0",
+      "retrieved": "2026-12-14T03:05:19.473Z",
+      "sha256": "9bd41858a5a47c694ad61b2316c369953e070e76b7f84305161909f4fb6894d3"
+    }
+  ],
+  "chamber": "senate",
+  "purpose": "To create a point of order against legislation that would take away health care from seniors, including those receiving care in nursing homes, through cuts to the Medicaid program.",
+  "sponsor": "B001230",
+  "amends": {
+    "type": "bill",
+    "id": "119-sconres-7"
+  },
+  "latestAction": {
+    "actionDate": "2025-02-21",
+    "text": "Amendment SA 276 ruled out of order by the chair."
+  }
+}

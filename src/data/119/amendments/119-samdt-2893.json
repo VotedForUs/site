@@ -1,0 +1,69 @@
+{
+  "id": "119-samdt-2893",
+  "congress": 119,
+  "type": "samdt",
+  "number": 2893,
+  "timeline": [
+    {
+      "actionDate": "2025-07-16",
+      "actor": null,
+      "text": "Senate amendment submitted",
+      "voteIds": []
+    },
+    {
+      "actionDate": "2025-07-17",
+      "actor": null,
+      "text": "Roll call votes on amendments in Senate: Motion to table amendment SA 2893 agreed to in Senate by Yea-Nay Vote. 51 - 47. Record Vote Number: 405.",
+      "voteIds": [
+        "119-s-1-405"
+      ]
+    },
+    {
+      "actionDate": "2025-07-17",
+      "actor": null,
+      "text": "Senate amendment proposed (on the floor): Amendment SA 2893 proposed by Senator Kelly for Senator Collins to Amendment SA 2853.",
+      "voteIds": []
+    },
+    {
+      "actionDate": "2025-07-17",
+      "actor": "Senate",
+      "text": "Amendment SA 2893 proposed by Senator Kelly for Senator Collins to Amendment SA 2853. (consideration: CR S4408-4409) In the nature of a substitute.",
+      "voteIds": []
+    },
+    {
+      "actionDate": "2025-07-17",
+      "actor": "Senate",
+      "text": "Motion to table amendment SA 2893 agreed to in Senate by Yea-Nay Vote. 51 - 47. Record Vote Number: 405.",
+      "voteIds": [
+        "119-s-1-405"
+      ]
+    }
+  ],
+  "voteIds": [
+    "119-s-1-405"
+  ],
+  "updateDate": "2025-07-17T05:01:25Z",
+  "sources": [
+    {
+      "url": "https://api.congress.gov/v3/amendment/119/samdt/2893?format=json",
+      "retrieved": "2026-12-14T03:05:50.990Z",
+      "sha256": "7625e5d4e5c7d4a73ca1d3bd9b7aa4df5b7883b88fd376047e337ef7977421a3"
+    },
+    {
+      "url": "https://api.congress.gov/v3/amendment/119/samdt/2893/actions?format=json&limit=250&offset=0",
+      "retrieved": "2026-12-14T03:05:50.228Z",
+      "sha256": "3092edbd358cb1e9d1d295ac313568a840b2436ae11ebc48c413aa01f02c66dc"
+    }
+  ],
+  "chamber": "senate",
+  "purpose": "In the nature of a substitute.",
+  "sponsor": "C001035",
+  "amends": {
+    "type": "amendment",
+    "id": "119-samdt-2853"
+  },
+  "latestAction": {
+    "actionDate": "2025-07-17",
+    "text": "Motion to table amendment SA 2893 agreed to in Senate by Yea-Nay Vote. 51 - 47. Record Vote Number: 405."
+  }
+}

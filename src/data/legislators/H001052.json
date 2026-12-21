@@ -1,160 +1,60 @@
 {
-  "addressInformation": {
-    "city": "Washington",
-    "district": "DC",
-    "officeAddress": "1536 Longworth House Office Building",
-    "phoneNumber": "(202) 225-5311",
-    "zipCode": 20515
-  },
-  "bioguideId": "H001052",
-  "birthYear": "1957",
-  "cosponsoredLegislation": {
-    "count": 1887,
-    "url": "https://api.congress.gov/v3/member/H001052/cosponsored-legislation"
-  },
-  "currentMember": true,
-  "depiction": {
-    "attribution": "GPO Member Guide",
-    "imageUrl": "/images/legislators/H001052.jpg"
-  },
-  "directOrderName": "Andy Harris",
-  "district": 1,
-  "firstName": "Andy",
-  "honorificName": "Mr.",
-  "invertedOrderName": "Harris, Andy",
+  "bioguide": "H001052",
+  "displayName": "Andy Harris",
   "lastName": "Harris",
-  "officialWebsiteUrl": "https://harris.house.gov/",
+  "sortName": "harris andy",
+  "knownAs": [],
+  "chamber": "house",
+  "state": "MD",
+  "party": "R",
   "partyHistory": [
     {
-      "partyAbbreviation": "R",
-      "partyName": "Republican",
-      "startYear": 2011
-    }
-  ],
-  "previousNames": [
-    {
-      "directOrderName": "Andy Harris",
-      "endDate": "2023-06-01T03:59:59Z",
-      "firstName": "Andy",
-      "honorificName": "Mr.",
-      "invertedOrderName": "Harris, Andy",
-      "lastName": "Harris",
-      "startDate": "2011-01-03T05:00:00Z"
+      "party": "R",
+      "start": "2011-01-05",
+      "end": "2015-01-03"
     },
     {
-      "directOrderName": "Andy Harris",
-      "endDate": "2024-06-03T03:59:59Z",
-      "firstName": "Andy",
-      "honorificName": "Mr.",
-      "invertedOrderName": "Harris, Andy",
-      "lastName": "Harris",
-      "startDate": "2023-06-01T04:00:00Z"
-    },
-    {
-      "directOrderName": "Andy Harris",
-      "firstName": "Andy",
-      "honorificName": "Mr.",
-      "invertedOrderName": "Harris, Andy",
-      "lastName": "Harris",
-      "startDate": "2024-06-03T04:00:00Z"
+      "party": "R",
+      "start": "2015-01-06"
     }
   ],
-  "sponsoredLegislation": {
-    "count": 48,
-    "url": "https://api.congress.gov/v3/member/H001052/sponsored-legislation"
+  "current": true,
+  "portrait": {
+    "file": "portraits/H001052.jpg",
+    "sourceUrl": "https://www.congress.gov/img/member/117_rp_md_1_harris_andy_200.jpg",
+    "attribution": "GPO Member Guide"
   },
-  "state": "Maryland",
-  "terms": [
+  "sources": [
     {
-      "chamber": "House of Representatives",
-      "congress": 112,
-      "district": 1,
-      "endYear": 2013,
-      "memberType": "Representative",
-      "startYear": 2011,
-      "stateCode": "MD",
-      "stateName": "Maryland"
+      "url": "https://raw.githubusercontent.com/unitedstates/congress-legislators/main/legislators-historical.yaml",
+      "retrieved": "2026-12-14T02:22:17.006Z",
+      "sha256": "1f0363d15fe61482002cc34bfeec629d5bfda6e1cf51ed911b0dfeeb2e6e7170"
     },
     {
-      "chamber": "House of Representatives",
-      "congress": 113,
-      "district": 1,
-      "endYear": 2015,
-      "memberType": "Representative",
-      "startYear": 2013,
-      "stateCode": "MD",
-      "stateName": "Maryland"
+      "url": "https://raw.githubusercontent.com/unitedstates/congress-legislators/main/legislators-current.yaml",
+      "retrieved": "2026-12-14T02:22:16.533Z",
+      "sha256": "1758d2f9070b812a31430b92f5bf7f1f4ee67781a9200a65332af40cfebfc06e"
     },
     {
-      "chamber": "House of Representatives",
-      "congress": 114,
-      "district": 1,
-      "endYear": 2017,
-      "memberType": "Representative",
-      "startYear": 2015,
-      "stateCode": "MD",
-      "stateName": "Maryland"
+      "url": "https://raw.githubusercontent.com/unitedstates/congress-legislators/main/legislators-social-media.yaml",
+      "retrieved": "2026-12-14T02:22:16.496Z",
+      "sha256": "b469a0f3641099f473f08c2c505aa2dc7307fa16064924893c56cc10c4829bb6"
     },
     {
-      "chamber": "House of Representatives",
-      "congress": 115,
-      "district": 1,
-      "endYear": 2019,
-      "memberType": "Representative",
-      "startYear": 2017,
-      "stateCode": "MD",
-      "stateName": "Maryland"
-    },
-    {
-      "chamber": "House of Representatives",
-      "congress": 116,
-      "district": 1,
-      "endYear": 2021,
-      "memberType": "Representative",
-      "startYear": 2019,
-      "stateCode": "MD",
-      "stateName": "Maryland"
-    },
-    {
-      "chamber": "House of Representatives",
-      "congress": 117,
-      "district": 1,
-      "endYear": 2023,
-      "memberType": "Representative",
-      "startYear": 2021,
-      "stateCode": "MD",
-      "stateName": "Maryland"
-    },
-    {
-      "chamber": "House of Representatives",
-      "congress": 118,
-      "district": 1,
-      "endYear": 2025,
-      "memberType": "Representative",
-      "startYear": 2023,
-      "stateCode": "MD",
-      "stateName": "Maryland"
-    },
-    {
-      "chamber": "House of Representatives",
-      "congress": 119,
-      "district": 1,
-      "memberType": "Representative",
-      "startYear": 2025,
-      "stateCode": "MD",
-      "stateName": "Maryland"
+      "url": "https://api.congress.gov/v3/member/H001052?format=json",
+      "retrieved": "2026-12-13T15:31:54.697Z",
+      "sha256": "bb9208ddd2e618ce133a82ce37a151d412a370b1f71f1b1c57b9d51d59b23b40"
     }
   ],
-  "updateDate": "2025-09-24T07:40:13Z",
-  "id": {
-    "bioguide": "H001052",
+  "firstName": "Andy",
+  "district": 1,
+  "officialWebsiteUrl": "https://harris.house.gov/",
+  "ids": {
     "thomas": "02026",
     "govtrack": 412434,
     "opensecrets": "N00029147",
     "votesmart": 19157,
-    "fec": [
-      "H8MD01094"
-    ],
+    "fec": "H8MD01094",
     "cspan": 1033464,
     "wikipedia": "Andy Harris (politician)",
     "house_history": 15599,
@@ -163,33 +63,11 @@
     "wikidata": "Q506639",
     "google_entity_id": "kg:/m/02852wc",
     "ballotpedia": "Andrew Harris",
-    "pictorial": 13084,
+    "pictorial": 13084
+  },
+  "social": {
     "twitter": "RepAndyHarrisMD",
     "facebook": "AndyHarrisMD",
-    "youtube": "RepAndyHarris",
-    "youtube_id": "UCvUuV7FiJfJi1yux4qozgMg",
-    "twitter_id": 960962340
-  },
-  "name": {
-    "first": "Andy",
-    "last": "Harris",
-    "official_full": "Andy Harris"
-  },
-  "bio": {
-    "birthday": "1957-01-25",
-    "gender": "M"
-  },
-  "latest_term": {
-    "type": "rep",
-    "start": "2025-01-03",
-    "end": "2027-01-03",
-    "state": "MD",
-    "district": 1,
-    "party": "Republican",
-    "url": "https://harris.house.gov",
-    "rss_url": "http://harris.house.gov/rss.xml",
-    "address": "1536 Longworth House Office Building Washington DC 20515-2001",
-    "office": "1536 Longworth House Office Building",
-    "phone": "202-225-5311"
+    "youtube": "RepAndyHarris"
   }
 }

@@ -1,233 +1,82 @@
 {
-  "addressInformation": {
-    "city": "Washington",
-    "district": "DC",
-    "officeAddress": "370 Cannon House Office Building",
-    "phoneNumber": "(202) 225-6101",
-    "zipCode": 20515
-  },
-  "bioguideId": "M000312",
-  "birthYear": "1959",
-  "cosponsoredLegislation": {
-    "count": 11779,
-    "url": "https://api.congress.gov/v3/member/M000312/cosponsored-legislation"
-  },
-  "currentMember": true,
-  "depiction": {
-    "attribution": "Congressional Pictorial Directory",
-    "imageUrl": "/images/legislators/M000312.jpg"
-  },
-  "directOrderName": "James P. McGovern",
-  "district": 2,
-  "firstName": "James",
-  "honorificName": "Mr.",
-  "invertedOrderName": "McGovern, James P.",
+  "bioguide": "M000312",
+  "displayName": "James P. McGovern",
   "lastName": "McGovern",
-  "middleName": "P.",
-  "officialWebsiteUrl": "https://mcgovern.house.gov/",
+  "sortName": "mcgovern james p",
+  "knownAs": [
+    "Jim"
+  ],
+  "chamber": "house",
+  "state": "MA",
+  "party": "D",
   "partyHistory": [
     {
-      "partyAbbreviation": "D",
-      "partyName": "Democratic",
-      "startYear": 1997
-    }
-  ],
-  "previousNames": [
-    {
-      "directOrderName": "James P. McGovern",
-      "endDate": "2024-02-27T13:20:52Z",
-      "firstName": "JAMES",
-      "invertedOrderName": "McGovern, James P.",
-      "lastName": "MCGOVERN",
-      "middleName": "P.",
-      "startDate": "1997-01-03T05:00:00Z"
+      "party": "D",
+      "start": "1997-01-07",
+      "end": "1999-01-03"
     },
     {
-      "directOrderName": "James P. McGovern",
-      "endDate": "2024-06-03T03:59:59Z",
-      "firstName": "James",
-      "honorificName": "Mr.",
-      "invertedOrderName": "McGovern, James P.",
-      "lastName": "McGovern",
-      "middleName": "P.",
-      "startDate": "2024-02-27T13:20:53Z"
+      "party": "D",
+      "start": "1999-01-06",
+      "end": "2003-01-03"
     },
     {
-      "directOrderName": "James P. McGovern",
-      "firstName": "James",
-      "honorificName": "Mr.",
-      "invertedOrderName": "McGovern, James P.",
-      "lastName": "McGovern",
-      "middleName": "P.",
-      "startDate": "2024-06-03T04:00:00Z"
+      "party": "D",
+      "start": "2003-01-07",
+      "end": "2009-01-03"
+    },
+    {
+      "party": "D",
+      "start": "2009-01-06",
+      "end": "2011-01-03"
+    },
+    {
+      "party": "D",
+      "start": "2011-01-05",
+      "end": "2015-01-03"
+    },
+    {
+      "party": "D",
+      "start": "2015-01-06"
     }
   ],
-  "sponsoredLegislation": {
-    "count": 434,
-    "url": "https://api.congress.gov/v3/member/M000312/sponsored-legislation"
+  "current": true,
+  "portrait": {
+    "file": "portraits/M000312.jpg",
+    "sourceUrl": "https://www.congress.gov/img/member/117_rp_ma_2_mcgovern_james_200.jpg",
+    "attribution": "Congressional Pictorial Directory"
   },
-  "state": "Massachusetts",
-  "terms": [
+  "sources": [
     {
-      "chamber": "House of Representatives",
-      "congress": 105,
-      "district": 3,
-      "endYear": 1999,
-      "memberType": "Representative",
-      "startYear": 1997,
-      "stateCode": "MA",
-      "stateName": "Massachusetts"
+      "url": "https://raw.githubusercontent.com/unitedstates/congress-legislators/main/legislators-historical.yaml",
+      "retrieved": "2026-12-14T02:22:17.006Z",
+      "sha256": "1f0363d15fe61482002cc34bfeec629d5bfda6e1cf51ed911b0dfeeb2e6e7170"
     },
     {
-      "chamber": "House of Representatives",
-      "congress": 106,
-      "district": 3,
-      "endYear": 2001,
-      "memberType": "Representative",
-      "startYear": 1999,
-      "stateCode": "MA",
-      "stateName": "Massachusetts"
+      "url": "https://raw.githubusercontent.com/unitedstates/congress-legislators/main/legislators-current.yaml",
+      "retrieved": "2026-12-14T02:22:16.533Z",
+      "sha256": "1758d2f9070b812a31430b92f5bf7f1f4ee67781a9200a65332af40cfebfc06e"
     },
     {
-      "chamber": "House of Representatives",
-      "congress": 107,
-      "district": 3,
-      "endYear": 2003,
-      "memberType": "Representative",
-      "startYear": 2001,
-      "stateCode": "MA",
-      "stateName": "Massachusetts"
+      "url": "https://raw.githubusercontent.com/unitedstates/congress-legislators/main/legislators-social-media.yaml",
+      "retrieved": "2026-12-14T02:22:16.496Z",
+      "sha256": "b469a0f3641099f473f08c2c505aa2dc7307fa16064924893c56cc10c4829bb6"
     },
     {
-      "chamber": "House of Representatives",
-      "congress": 108,
-      "district": 3,
-      "endYear": 2005,
-      "memberType": "Representative",
-      "startYear": 2003,
-      "stateCode": "MA",
-      "stateName": "Massachusetts"
-    },
-    {
-      "chamber": "House of Representatives",
-      "congress": 109,
-      "district": 3,
-      "endYear": 2007,
-      "memberType": "Representative",
-      "startYear": 2005,
-      "stateCode": "MA",
-      "stateName": "Massachusetts"
-    },
-    {
-      "chamber": "House of Representatives",
-      "congress": 110,
-      "district": 3,
-      "endYear": 2009,
-      "memberType": "Representative",
-      "startYear": 2007,
-      "stateCode": "MA",
-      "stateName": "Massachusetts"
-    },
-    {
-      "chamber": "House of Representatives",
-      "congress": 111,
-      "district": 3,
-      "endYear": 2011,
-      "memberType": "Representative",
-      "startYear": 2009,
-      "stateCode": "MA",
-      "stateName": "Massachusetts"
-    },
-    {
-      "chamber": "House of Representatives",
-      "congress": 112,
-      "district": 3,
-      "endYear": 2013,
-      "memberType": "Representative",
-      "startYear": 2011,
-      "stateCode": "MA",
-      "stateName": "Massachusetts"
-    },
-    {
-      "chamber": "House of Representatives",
-      "congress": 113,
-      "district": 2,
-      "endYear": 2015,
-      "memberType": "Representative",
-      "startYear": 2013,
-      "stateCode": "MA",
-      "stateName": "Massachusetts"
-    },
-    {
-      "chamber": "House of Representatives",
-      "congress": 114,
-      "district": 2,
-      "endYear": 2017,
-      "memberType": "Representative",
-      "startYear": 2015,
-      "stateCode": "MA",
-      "stateName": "Massachusetts"
-    },
-    {
-      "chamber": "House of Representatives",
-      "congress": 115,
-      "district": 2,
-      "endYear": 2019,
-      "memberType": "Representative",
-      "startYear": 2017,
-      "stateCode": "MA",
-      "stateName": "Massachusetts"
-    },
-    {
-      "chamber": "House of Representatives",
-      "congress": 116,
-      "district": 2,
-      "endYear": 2021,
-      "memberType": "Representative",
-      "startYear": 2019,
-      "stateCode": "MA",
-      "stateName": "Massachusetts"
-    },
-    {
-      "chamber": "House of Representatives",
-      "congress": 117,
-      "district": 2,
-      "endYear": 2023,
-      "memberType": "Representative",
-      "startYear": 2021,
-      "stateCode": "MA",
-      "stateName": "Massachusetts"
-    },
-    {
-      "chamber": "House of Representatives",
-      "congress": 118,
-      "district": 2,
-      "endYear": 2025,
-      "memberType": "Representative",
-      "startYear": 2023,
-      "stateCode": "MA",
-      "stateName": "Massachusetts"
-    },
-    {
-      "chamber": "House of Representatives",
-      "congress": 119,
-      "district": 2,
-      "memberType": "Representative",
-      "startYear": 2025,
-      "stateCode": "MA",
-      "stateName": "Massachusetts"
+      "url": "https://api.congress.gov/v3/member/M000312?format=json",
+      "retrieved": "2026-12-13T15:33:09.934Z",
+      "sha256": "a1d6ee81f0a1d1ea1aa181ffcb723dffa1e56b59321fdfafc22a6a3edcc4e5a9"
     }
   ],
-  "updateDate": "2025-09-24T07:40:13Z",
-  "id": {
-    "bioguide": "M000312",
+  "firstName": "James",
+  "district": 2,
+  "officialWebsiteUrl": "https://mcgovern.house.gov/",
+  "ids": {
     "thomas": "01504",
     "govtrack": 400263,
     "opensecrets": "N00000179",
     "votesmart": 552,
-    "fec": [
-      "H4MA03022"
-    ],
+    "fec": "H4MA03022",
     "cspan": 45976,
     "wikipedia": "Jim McGovern (American politician)",
     "house_history": 17711,
@@ -236,38 +85,12 @@
     "wikidata": "Q1337459",
     "google_entity_id": "kg:/m/028vn7",
     "ballotpedia": "Jim McGovern (Massachusetts)",
-    "pictorial": 13076,
+    "pictorial": 13076
+  },
+  "social": {
     "twitter": "RepMcGovern",
     "facebook": "RepJimMcGovern",
     "youtube": "repjimmcgovern",
-    "youtube_id": "UCpiUqp2ZF64tXqgR_EQo27g",
-    "twitter_id": 242426145,
-    "instagram": "repmcgovern",
-    "bluesky": "repmcgovern.bsky.social",
-    "medium": "RepMcGovern"
-  },
-  "name": {
-    "first": "James",
-    "middle": "P.",
-    "last": "McGovern",
-    "nickname": "Jim",
-    "official_full": "James P. McGovern"
-  },
-  "bio": {
-    "birthday": "1959-11-20",
-    "gender": "M"
-  },
-  "latest_term": {
-    "type": "rep",
-    "start": "2025-01-03",
-    "end": "2027-01-03",
-    "state": "MA",
-    "district": 2,
-    "party": "Democrat",
-    "url": "https://mcgovern.house.gov",
-    "rss_url": "http://mcgovern.house.gov/common/rss/?rss=15",
-    "address": "370 Cannon House Office Building Washington DC 20515-2102",
-    "office": "370 Cannon House Office Building",
-    "phone": "202-225-6101"
+    "instagram": "repmcgovern"
   }
 }

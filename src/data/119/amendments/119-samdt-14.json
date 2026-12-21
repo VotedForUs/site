@@ -1,0 +1,77 @@
+{
+  "id": "119-samdt-14",
+  "congress": 119,
+  "type": "samdt",
+  "number": 14,
+  "timeline": [
+    {
+      "actionDate": "2025-01-13",
+      "actor": null,
+      "text": "Senate amendment submitted",
+      "voteIds": []
+    },
+    {
+      "actionDate": "2025-01-15",
+      "actor": null,
+      "text": "Roll call votes on amendments in Senate: Amendment SA 14 agreed to in Senate by Yea-Nay Vote. 70 - 25. Record Vote Number: 3.",
+      "voteIds": [
+        "119-s-1-3"
+      ]
+    },
+    {
+      "actionDate": "2025-01-15",
+      "actor": null,
+      "text": "Senate amendment agreed to: Amendment SA 14 agreed to in Senate by Yea-Nay Vote. 70 - 25. Record Vote Number: 3.",
+      "voteIds": [
+        "119-s-1-3"
+      ]
+    },
+    {
+      "actionDate": "2025-01-15",
+      "actor": null,
+      "text": "Senate amendment proposed (on the floor): Amendment SA 14 proposed by Senator Cornyn to Amendment SA 8.",
+      "voteIds": []
+    },
+    {
+      "actionDate": "2025-01-15",
+      "actor": "Senate",
+      "text": "Amendment SA 14 proposed by Senator Cornyn to Amendment SA 8. (consideration: CR S180-181) To expand the list of criminal offenses that subject inadmissible aliens to mandatory detention.",
+      "voteIds": []
+    },
+    {
+      "actionDate": "2025-01-15",
+      "actor": "Senate",
+      "text": "Amendment SA 14 agreed to in Senate by Yea-Nay Vote. 70 - 25. Record Vote Number: 3.",
+      "voteIds": [
+        "119-s-1-3"
+      ]
+    }
+  ],
+  "voteIds": [
+    "119-s-1-3"
+  ],
+  "updateDate": "2026-03-12T15:01:59Z",
+  "sources": [
+    {
+      "url": "https://api.congress.gov/v3/amendment/119/samdt/14?format=json",
+      "retrieved": "2026-12-12T02:08:51.317Z",
+      "sha256": "2e2c8a5b7a99c4ca4472f8d797d5744b2d495d3c56253bc1a287a7e42d850d87"
+    },
+    {
+      "url": "https://api.congress.gov/v3/amendment/119/samdt/14/actions?format=json&limit=250&offset=0",
+      "retrieved": "2026-12-12T02:08:50.773Z",
+      "sha256": "e23ad4347eda0f66c85f20f26ee54c3bf66517edbf53fca620147b5fac552eb4"
+    }
+  ],
+  "chamber": "senate",
+  "purpose": "To expand the list of criminal offenses that subject inadmissible aliens to mandatory detention.",
+  "sponsor": "C001056",
+  "amends": {
+    "type": "amendment",
+    "id": "119-samdt-8"
+  },
+  "latestAction": {
+    "actionDate": "2025-01-15",
+    "text": "Amendment SA 14 agreed to in Senate by Yea-Nay Vote. 70 - 25. Record Vote Number: 3."
+  }
+}

@@ -1,96 +1,53 @@
 {
-  "addressInformation": {
-    "city": "Washington",
-    "district": "DC",
-    "officeAddress": "1717 Longworth House Office Building",
-    "phoneNumber": "(202) 225-2371",
-    "zipCode": 20515
-  },
-  "bioguideId": "B001315",
-  "birthYear": "1977",
-  "cosponsoredLegislation": {
-    "count": 872,
-    "url": "https://api.congress.gov/v3/member/B001315/cosponsored-legislation"
-  },
-  "currentMember": true,
-  "depiction": {
-    "attribution": "Image courtesy of the Member",
-    "imageUrl": "/images/legislators/B001315.jpg"
-  },
-  "directOrderName": "Nikki Budzinski",
-  "district": 13,
-  "firstName": "Nikki",
-  "honorificName": "Ms.",
-  "invertedOrderName": "Budzinski, Nikki",
+  "bioguide": "B001315",
+  "displayName": "Nikki Budzinski",
   "lastName": "Budzinski",
-  "officialWebsiteUrl": "https://budzinski.house.gov",
+  "sortName": "budzinski nicole nikki jai",
+  "knownAs": [
+    "Nicole (Nikki)"
+  ],
+  "chamber": "house",
+  "state": "IL",
+  "party": "D",
   "partyHistory": [
     {
-      "partyAbbreviation": "D",
-      "partyName": "Democratic",
-      "startYear": 2023
+      "party": "D",
+      "start": "2023-01-03"
     }
   ],
-  "previousNames": [
-    {
-      "directOrderName": "Nikki Budzinski",
-      "endDate": "2024-06-03T03:59:59Z",
-      "firstName": "Nikki",
-      "honorificName": "Ms.",
-      "invertedOrderName": "Budzinski, Nikki",
-      "lastName": "Budzinski",
-      "startDate": "2023-01-03T17:00:00Z"
-    },
-    {
-      "directOrderName": "Nikki Budzinski",
-      "endDate": "2025-01-17T04:59:59Z",
-      "firstName": "Nikki",
-      "honorificName": "Ms.",
-      "invertedOrderName": "Budzinski, Nikki",
-      "lastName": "Budzinski",
-      "startDate": "2024-06-03T04:00:00Z"
-    },
-    {
-      "directOrderName": "Nikki Budzinski",
-      "firstName": "Nikki",
-      "honorificName": "Ms.",
-      "invertedOrderName": "Budzinski, Nikki",
-      "lastName": "Budzinski",
-      "startDate": "2025-01-17T05:00:00Z"
-    }
-  ],
-  "sponsoredLegislation": {
-    "count": 33,
-    "url": "https://api.congress.gov/v3/member/B001315/sponsored-legislation"
+  "current": true,
+  "portrait": {
+    "file": "portraits/B001315.jpg",
+    "sourceUrl": "https://www.congress.gov/img/member/b001315_200.jpg",
+    "attribution": "Image courtesy of the Member"
   },
-  "state": "Illinois",
-  "terms": [
+  "sources": [
     {
-      "chamber": "House of Representatives",
-      "congress": 118,
-      "district": 13,
-      "endYear": 2025,
-      "memberType": "Representative",
-      "startYear": 2023,
-      "stateCode": "IL",
-      "stateName": "Illinois"
+      "url": "https://raw.githubusercontent.com/unitedstates/congress-legislators/main/legislators-historical.yaml",
+      "retrieved": "2026-12-14T02:22:17.006Z",
+      "sha256": "1f0363d15fe61482002cc34bfeec629d5bfda6e1cf51ed911b0dfeeb2e6e7170"
     },
     {
-      "chamber": "House of Representatives",
-      "congress": 119,
-      "district": 13,
-      "memberType": "Representative",
-      "startYear": 2025,
-      "stateCode": "IL",
-      "stateName": "Illinois"
+      "url": "https://raw.githubusercontent.com/unitedstates/congress-legislators/main/legislators-current.yaml",
+      "retrieved": "2026-12-14T02:22:16.533Z",
+      "sha256": "1758d2f9070b812a31430b92f5bf7f1f4ee67781a9200a65332af40cfebfc06e"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/unitedstates/congress-legislators/main/legislators-social-media.yaml",
+      "retrieved": "2026-12-14T02:22:16.496Z",
+      "sha256": "b469a0f3641099f473f08c2c505aa2dc7307fa16064924893c56cc10c4829bb6"
+    },
+    {
+      "url": "https://api.congress.gov/v3/member/B001315?format=json",
+      "retrieved": "2026-12-13T15:29:30.142Z",
+      "sha256": "79f7ff93af9c6e225914d938bf88eba857779c74bd99fec58bdf94554358b650"
     }
   ],
-  "updateDate": "2025-09-24T07:40:18Z",
-  "id": {
-    "bioguide": "B001315",
-    "fec": [
-      "H2IL13153"
-    ],
+  "firstName": "Nicole (Nikki)",
+  "district": 13,
+  "officialWebsiteUrl": "https://budzinski.house.gov",
+  "ids": {
+    "fec": "H2IL13153",
     "govtrack": 456901,
     "opensecrets": "N00049102",
     "wikidata": "Q111342337",
@@ -98,33 +55,11 @@
     "votesmart": 204328,
     "pictorial": 13045,
     "google_entity_id": "kg:/g/11rxhx_k14",
-    "ballotpedia": "Nikki Budzinski",
+    "ballotpedia": "Nikki Budzinski"
+  },
+  "social": {
     "twitter": "RepNikkiB",
-    "twitter_id": 1603476713995911200,
     "facebook": "RepNikkiBudzinski",
-    "instagram": "repnikki",
-    "youtube_id": "UCp0Ykb-qUGx3ekTH9MIEK-w"
-  },
-  "name": {
-    "first": "Nicole (Nikki)",
-    "middle": "Jai",
-    "last": "Budzinski",
-    "official_full": "Nikki Budzinski"
-  },
-  "bio": {
-    "gender": "F",
-    "birthday": "1977-03-11"
-  },
-  "latest_term": {
-    "type": "rep",
-    "start": "2025-01-03",
-    "end": "2027-01-03",
-    "state": "IL",
-    "district": 13,
-    "party": "Democrat",
-    "url": "https://budzinski.house.gov",
-    "address": "1717 Longworth House Office Building Washington DC 20515-1313",
-    "office": "1717 Longworth House Office Building",
-    "phone": "202-225-2371"
+    "instagram": "repnikki"
   }
 }

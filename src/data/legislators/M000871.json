@@ -1,97 +1,51 @@
 {
-  "addressInformation": {
-    "city": "Washington",
-    "district": "DC",
-    "officeAddress": "344 Cannon House Office Building",
-    "phoneNumber": "(202) 225-2715",
-    "zipCode": 20515
-  },
-  "bioguideId": "M000871",
-  "birthYear": "1976",
-  "cosponsoredLegislation": {
-    "count": 1103,
-    "url": "https://api.congress.gov/v3/member/M000871/cosponsored-legislation"
-  },
-  "currentMember": true,
-  "depiction": {
-    "attribution": "Image courtesy of the Member",
-    "imageUrl": "/images/legislators/M000871.jpg"
-  },
-  "directOrderName": "Tracey Mann",
-  "district": 1,
-  "firstName": "Tracey",
-  "honorificName": "Mr.",
-  "invertedOrderName": "Mann, Tracey",
+  "bioguide": "M000871",
+  "displayName": "Tracey Mann",
   "lastName": "Mann",
-  "officialWebsiteUrl": "https://mann.house.gov",
+  "sortName": "mann tracey robert",
+  "knownAs": [],
+  "chamber": "house",
+  "state": "KS",
+  "party": "R",
   "partyHistory": [
     {
-      "partyAbbreviation": "R",
-      "partyName": "Republican",
-      "startYear": 2021
+      "party": "R",
+      "start": "2021-01-03"
     }
   ],
-  "previousNames": [
-    {
-      "directOrderName": "Tracey Mann",
-      "endDate": "2024-06-03T03:59:59Z",
-      "firstName": "Tracey",
-      "honorificName": "Mr.",
-      "invertedOrderName": "Mann, Tracey",
-      "lastName": "Mann",
-      "startDate": "2021-01-03T17:00:00Z"
-    },
-    {
-      "directOrderName": "Tracey Mann",
-      "firstName": "Tracey",
-      "honorificName": "Mr.",
-      "invertedOrderName": "Mann, Tracey",
-      "lastName": "Mann",
-      "startDate": "2024-06-03T04:00:00Z"
-    }
-  ],
-  "sponsoredLegislation": {
-    "count": 69,
-    "url": "https://api.congress.gov/v3/member/M000871/sponsored-legislation"
+  "current": true,
+  "portrait": {
+    "file": "portraits/M000871.jpg",
+    "sourceUrl": "https://www.congress.gov/img/member/m000871_200.jpg",
+    "attribution": "Image courtesy of the Member"
   },
-  "state": "Kansas",
-  "terms": [
+  "sources": [
     {
-      "chamber": "House of Representatives",
-      "congress": 117,
-      "district": 1,
-      "endYear": 2023,
-      "memberType": "Representative",
-      "startYear": 2021,
-      "stateCode": "KS",
-      "stateName": "Kansas"
+      "url": "https://raw.githubusercontent.com/unitedstates/congress-legislators/main/legislators-historical.yaml",
+      "retrieved": "2026-12-14T02:22:17.006Z",
+      "sha256": "1f0363d15fe61482002cc34bfeec629d5bfda6e1cf51ed911b0dfeeb2e6e7170"
     },
     {
-      "chamber": "House of Representatives",
-      "congress": 118,
-      "district": 1,
-      "endYear": 2025,
-      "memberType": "Representative",
-      "startYear": 2023,
-      "stateCode": "KS",
-      "stateName": "Kansas"
+      "url": "https://raw.githubusercontent.com/unitedstates/congress-legislators/main/legislators-current.yaml",
+      "retrieved": "2026-12-14T02:22:16.533Z",
+      "sha256": "1758d2f9070b812a31430b92f5bf7f1f4ee67781a9200a65332af40cfebfc06e"
     },
     {
-      "chamber": "House of Representatives",
-      "congress": 119,
-      "district": 1,
-      "memberType": "Representative",
-      "startYear": 2025,
-      "stateCode": "KS",
-      "stateName": "Kansas"
+      "url": "https://raw.githubusercontent.com/unitedstates/congress-legislators/main/legislators-social-media.yaml",
+      "retrieved": "2026-12-14T02:22:16.496Z",
+      "sha256": "b469a0f3641099f473f08c2c505aa2dc7307fa16064924893c56cc10c4829bb6"
+    },
+    {
+      "url": "https://api.congress.gov/v3/member/M000871?format=json",
+      "retrieved": "2026-12-13T15:33:12.937Z",
+      "sha256": "4a20b79a4e62112e114ef55ec2ec25d877d7de16d8fb5b0430ead40d92a8e047"
     }
   ],
-  "updateDate": "2025-09-24T07:40:16Z",
-  "id": {
-    "bioguide": "M000871",
-    "fec": [
-      "H0KS01123"
-    ],
+  "firstName": "Tracey",
+  "district": 1,
+  "officialWebsiteUrl": "https://mann.house.gov",
+  "ids": {
+    "fec": "H0KS01123",
     "opensecrets": "N00030743",
     "govtrack": 456823,
     "wikidata": "Q48767554",
@@ -99,32 +53,11 @@
     "google_entity_id": "kg:/g/11hcbb5b38",
     "pictorial": 13059,
     "votesmart": 125007,
-    "ballotpedia": "Tracey Mann",
+    "ballotpedia": "Tracey Mann"
+  },
+  "social": {
     "twitter": "RepMann",
-    "twitter_id": 1345825008887722000,
     "facebook": "Congressman-Tracey-Mann-105522931489227",
     "instagram": "reptraceymann"
-  },
-  "name": {
-    "first": "Tracey",
-    "middle": "Robert",
-    "last": "Mann",
-    "official_full": "Tracey Mann"
-  },
-  "bio": {
-    "gender": "M",
-    "birthday": "1976-12-17"
-  },
-  "latest_term": {
-    "type": "rep",
-    "start": "2025-01-03",
-    "end": "2027-01-03",
-    "state": "KS",
-    "district": 1,
-    "party": "Republican",
-    "url": "https://mann.house.gov",
-    "address": "344 Cannon House Office Building Washington DC 20515-1601",
-    "office": "344 Cannon House Office Building",
-    "phone": "202-225-2715"
   }
 }

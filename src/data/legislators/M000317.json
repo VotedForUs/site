@@ -1,115 +1,51 @@
 {
-  "addressInformation": {
-    "city": "Washington",
-    "district": "DC",
-    "officeAddress": "1124 Longworth House Office Building",
-    "phoneNumber": "(202) 225-3371",
-    "zipCode": 20515
-  },
-  "bioguideId": "M000317",
-  "birthYear": "1980",
-  "cosponsoredLegislation": {
-    "count": 1085,
-    "url": "https://api.congress.gov/v3/member/M000317/cosponsored-legislation"
-  },
-  "currentMember": true,
-  "depiction": {
-    "attribution": "Image courtesy of the Member",
-    "imageUrl": "/images/legislators/M000317.jpg"
-  },
-  "directOrderName": "Nicole Malliotakis",
-  "district": 11,
-  "firstName": "Nicole",
-  "honorificName": "Ms.",
-  "invertedOrderName": "Malliotakis, Nicole",
+  "bioguide": "M000317",
+  "displayName": "Nicole Malliotakis",
   "lastName": "Malliotakis",
-  "officialWebsiteUrl": "https://malliotakis.house.gov",
+  "sortName": "malliotakis nicole",
+  "knownAs": [],
+  "chamber": "house",
+  "state": "NY",
+  "party": "R",
   "partyHistory": [
     {
-      "partyAbbreviation": "R",
-      "partyName": "Republican",
-      "startYear": 2021
+      "party": "R",
+      "start": "2021-01-03"
     }
   ],
-  "previousNames": [
-    {
-      "directOrderName": "Nicole Malliotakis",
-      "endDate": "2023-06-01T03:59:59Z",
-      "firstName": "Nicole",
-      "honorificName": "Ms.",
-      "invertedOrderName": "Malliotakis, Nicole",
-      "lastName": "Malliotakis",
-      "startDate": "2021-01-03T17:00:00Z"
-    },
-    {
-      "directOrderName": "Nicole Malliotakis",
-      "endDate": "2024-06-03T03:59:59Z",
-      "firstName": "Nicole",
-      "honorificName": "Ms.",
-      "invertedOrderName": "Malliotakis, Nicole",
-      "lastName": "Malliotakis",
-      "startDate": "2023-06-01T04:00:00Z"
-    },
-    {
-      "directOrderName": "Nicole Malliotakis",
-      "endDate": "2025-01-17T04:59:59Z",
-      "firstName": "Nicole",
-      "honorificName": "Ms.",
-      "invertedOrderName": "Malliotakis, Nicole",
-      "lastName": "Malliotakis",
-      "startDate": "2024-06-03T04:00:00Z"
-    },
-    {
-      "directOrderName": "Nicole Malliotakis",
-      "firstName": "Nicole",
-      "honorificName": "Ms.",
-      "invertedOrderName": "Malliotakis, Nicole",
-      "lastName": "Malliotakis",
-      "startDate": "2025-01-17T05:00:00Z"
-    }
-  ],
-  "sponsoredLegislation": {
-    "count": 131,
-    "url": "https://api.congress.gov/v3/member/M000317/sponsored-legislation"
+  "current": true,
+  "portrait": {
+    "file": "portraits/M000317.jpg",
+    "sourceUrl": "https://www.congress.gov/img/member/m000317_200.jpg",
+    "attribution": "Image courtesy of the Member"
   },
-  "state": "New York",
-  "terms": [
+  "sources": [
     {
-      "chamber": "House of Representatives",
-      "congress": 117,
-      "district": 11,
-      "endYear": 2023,
-      "memberType": "Representative",
-      "startYear": 2021,
-      "stateCode": "NY",
-      "stateName": "New York"
+      "url": "https://raw.githubusercontent.com/unitedstates/congress-legislators/main/legislators-historical.yaml",
+      "retrieved": "2026-12-14T02:22:17.006Z",
+      "sha256": "1f0363d15fe61482002cc34bfeec629d5bfda6e1cf51ed911b0dfeeb2e6e7170"
     },
     {
-      "chamber": "House of Representatives",
-      "congress": 118,
-      "district": 11,
-      "endYear": 2025,
-      "memberType": "Representative",
-      "startYear": 2023,
-      "stateCode": "NY",
-      "stateName": "New York"
+      "url": "https://raw.githubusercontent.com/unitedstates/congress-legislators/main/legislators-current.yaml",
+      "retrieved": "2026-12-14T02:22:16.533Z",
+      "sha256": "1758d2f9070b812a31430b92f5bf7f1f4ee67781a9200a65332af40cfebfc06e"
     },
     {
-      "chamber": "House of Representatives",
-      "congress": 119,
-      "district": 11,
-      "memberType": "Representative",
-      "startYear": 2025,
-      "stateCode": "NY",
-      "stateName": "New York"
+      "url": "https://raw.githubusercontent.com/unitedstates/congress-legislators/main/legislators-social-media.yaml",
+      "retrieved": "2026-12-14T02:22:16.496Z",
+      "sha256": "b469a0f3641099f473f08c2c505aa2dc7307fa16064924893c56cc10c4829bb6"
+    },
+    {
+      "url": "https://api.congress.gov/v3/member/M000317?format=json",
+      "retrieved": "2026-12-13T15:33:10.693Z",
+      "sha256": "505bfa09d9c3afd51a166ea49ac8759558f0aa4997c3a7b523ffc68204875834"
     }
   ],
-  "updateDate": "2025-09-24T07:40:16Z",
-  "id": {
-    "bioguide": "M000317",
-    "fec": [
-      "H0NY11078"
-    ],
+  "firstName": "Nicole",
+  "district": 11,
+  "officialWebsiteUrl": "https://malliotakis.house.gov",
+  "ids": {
+    "fec": "H0NY11078",
     "opensecrets": "N00044040",
     "govtrack": 456837,
     "wikidata": "Q7030112",
@@ -117,30 +53,10 @@
     "google_entity_id": "kg:/m/0g5817m",
     "pictorial": 13179,
     "votesmart": 127929,
-    "ballotpedia": "Nicole Malliotakis",
+    "ballotpedia": "Nicole Malliotakis"
+  },
+  "social": {
     "twitter": "RepNicole",
-    "twitter_id": 1344750588026900500,
     "facebook": "RepNicole"
-  },
-  "name": {
-    "first": "Nicole",
-    "last": "Malliotakis",
-    "official_full": "Nicole Malliotakis"
-  },
-  "bio": {
-    "gender": "F",
-    "birthday": "1980-11-11"
-  },
-  "latest_term": {
-    "type": "rep",
-    "start": "2025-01-03",
-    "end": "2027-01-03",
-    "state": "NY",
-    "district": 11,
-    "party": "Republican",
-    "url": "https://malliotakis.house.gov",
-    "address": "1124 Longworth House Office Building Washington DC 20515-3211",
-    "office": "1124 Longworth House Office Building",
-    "phone": "202-225-3371"
   }
 }

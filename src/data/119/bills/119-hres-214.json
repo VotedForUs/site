@@ -1,0 +1,85 @@
+{
+  "id": "119-hres-214",
+  "congress": 119,
+  "type": "hres",
+  "number": 214,
+  "title": "Electing Members to certain standing committees of the House of Representatives.",
+  "titles": [
+    {
+      "title": "Electing Members to certain standing committees of the House of Representatives.",
+      "titleType": "Display Title"
+    },
+    {
+      "title": "Electing Members to certain standing committees of the House of Representatives.",
+      "titleType": "Official Title from EH (Engrossed in House) bill text",
+      "chamberName": "House",
+      "billTextVersionCode": "EH"
+    },
+    {
+      "title": "Electing Members to certain standing committees of the House of Representatives.",
+      "titleType": "Official Title as Introduced"
+    }
+  ],
+  "crsSummaries": [],
+  "relatedBills": [],
+  "laws": [],
+  "status": "inProgress",
+  "timeline": [
+    {
+      "actionDate": "2025-03-11",
+      "actor": "House",
+      "text": "On agreeing to the resolution Agreed to without objection. (text: CR H1127)",
+      "voteIds": [
+        "119-h-20250311-hres214-uc"
+      ],
+      "actionTime": "17:56:27"
+    },
+    {
+      "actionDate": "2025-03-11",
+      "actor": "House",
+      "text": "Motion to reconsider laid on the table Agreed to without objection.",
+      "voteIds": [],
+      "actionTime": "17:56:30"
+    }
+  ],
+  "finalVotes": {},
+  "voteIds": [
+    "119-h-20250311-hres214-uc"
+  ],
+  "sources": [
+    {
+      "url": "https://api.congress.gov/v3/bill/119/hres/214?format=json",
+      "retrieved": "2026-12-14T02:50:44.543Z",
+      "sha256": "d58b3706c603534cecbe3d65f1b003d90e7066deb8f9b68a19add1dbfc19dcfa"
+    },
+    {
+      "url": "https://api.congress.gov/v3/bill/119/hres/214/actions?format=json&limit=250&offset=0",
+      "retrieved": "2026-12-14T02:50:43.606Z",
+      "sha256": "d5603293f4c47000ff9902ff072e44ad1e0517307bc5d74bd7ea4aeb689f8e5f"
+    },
+    {
+      "url": "https://api.congress.gov/v3/bill/119/hres/214/titles?format=json&limit=250",
+      "retrieved": "2026-12-14T02:50:45.037Z",
+      "sha256": "614c920270781cefbdcc34b9e8074c39786199abc953f9f7d6be1be93c507709"
+    },
+    {
+      "url": "https://api.congress.gov/v3/bill/119/hres/214/summaries?format=json&limit=250&offset=0",
+      "retrieved": "2026-12-14T02:50:45.719Z",
+      "sha256": "72e01ff5cec37b908392f82c19f91e8b2d84c9d273a5c8b3bd7fc0fe95625a79"
+    },
+    {
+      "url": "https://api.congress.gov/v3/bill/119/hres/214/relatedbills?format=json&limit=250&offset=0",
+      "retrieved": "2026-12-14T02:50:46.867Z",
+      "sha256": "f596d42a19044cf8dc1fd40b36fedc6cf93d84a7d80cfc650cfe8254496c294f"
+    }
+  ],
+  "introducedDate": "2025-03-11",
+  "originChamber": "house",
+  "sponsor": "A000371",
+  "policyArea": "Congress",
+  "latestAction": {
+    "actionDate": "2025-03-11",
+    "text": "Motion to reconsider laid on the table Agreed to without objection."
+  },
+  "updateDate": "2026-07-11T21:24:28Z"
+}

@@ -1,113 +1,51 @@
 {
-  "addressInformation": {
-    "city": "Washington",
-    "district": "DC",
-    "officeAddress": "717 Hart Senate Office Building  Washington, DC 20510",
-    "phoneNumber": "(202) 224-3643",
-    "zipCode": 20510
-  },
-  "bioguideId": "W000790",
-  "birthYear": "1969",
-  "cosponsoredLegislation": {
-    "count": 1211,
-    "url": "https://api.congress.gov/v3/member/W000790/cosponsored-legislation"
-  },
-  "currentMember": true,
-  "depiction": {
-    "attribution": "<a href=\"http://www.senate.gov/artandhistory/history/common/generic/Photo_Collection_of_the_Senate_Historical_Office.htm\">Courtesy U.S. Senate Historical Office</a>",
-    "imageUrl": "/images/legislators/W000790.jpg"
-  },
-  "directOrderName": "Raphael G. Warnock",
-  "firstName": "Raphael",
-  "honorificName": "Mr.",
-  "invertedOrderName": "Warnock, Raphael G.",
+  "bioguide": "W000790",
+  "displayName": "Raphael G. Warnock",
   "lastName": "Warnock",
-  "officialWebsiteUrl": "https://www.warnock.senate.gov",
+  "sortName": "warnock raphael gamaliel",
+  "knownAs": [],
+  "chamber": "senate",
+  "state": "GA",
+  "party": "D",
   "partyHistory": [
     {
-      "partyAbbreviation": "D",
-      "partyName": "Democratic",
-      "startYear": 2021
+      "party": "D",
+      "start": "2021-01-20"
     }
   ],
-  "previousNames": [
-    {
-      "directOrderName": "Raphael G. Warnock",
-      "endDate": "2023-01-04T07:34:59Z",
-      "firstName": "Raphael",
-      "honorificName": "Mr.",
-      "invertedOrderName": "Warnock, Raphael G.",
-      "lastName": "Warnock",
-      "middleName": "G.",
-      "startDate": "2021-01-20T17:00:00Z"
-    },
-    {
-      "directOrderName": "Raphael G. Warnock",
-      "endDate": "2023-04-20T06:34:59Z",
-      "firstName": "Raphael",
-      "honorificName": "Mr.",
-      "invertedOrderName": "Warnock, Raphael G.",
-      "lastName": "Warnock",
-      "startDate": "2023-01-04T07:35:00Z"
-    },
-    {
-      "directOrderName": "Raphael G. Warnock",
-      "endDate": "2025-02-26T09:44:59Z",
-      "firstName": "Raphael",
-      "honorificName": "Mr.",
-      "invertedOrderName": "Warnock, Raphael G.",
-      "lastName": "Warnock",
-      "startDate": "2023-04-20T06:35:00Z"
-    },
-    {
-      "directOrderName": "Raphael G. Warnock",
-      "firstName": "Raphael",
-      "honorificName": "Mr.",
-      "invertedOrderName": "Warnock, Raphael G.",
-      "lastName": "Warnock",
-      "startDate": "2025-02-26T09:45:00Z"
-    }
-  ],
-  "sponsoredLegislation": {
-    "count": 229,
-    "url": "https://api.congress.gov/v3/member/W000790/sponsored-legislation"
+  "current": true,
+  "portrait": {
+    "file": "portraits/W000790.jpg",
+    "sourceUrl": "https://www.congress.gov/img/member/w000790_200.jpg",
+    "attribution": "<a href=\"http://www.senate.gov/artandhistory/history/common/generic/Photo_Collection_of_the_Senate_Historical_Office.htm\">Courtesy U.S. Senate Historical Office</a>"
   },
-  "state": "Georgia",
-  "terms": [
+  "sources": [
     {
-      "chamber": "Senate",
-      "congress": 117,
-      "endYear": 2023,
-      "memberType": "Senator",
-      "startYear": 2021,
-      "stateCode": "GA",
-      "stateName": "Georgia"
+      "url": "https://raw.githubusercontent.com/unitedstates/congress-legislators/main/legislators-historical.yaml",
+      "retrieved": "2026-12-14T02:22:17.006Z",
+      "sha256": "1f0363d15fe61482002cc34bfeec629d5bfda6e1cf51ed911b0dfeeb2e6e7170"
     },
     {
-      "chamber": "Senate",
-      "congress": 118,
-      "endYear": 2025,
-      "memberType": "Senator",
-      "startYear": 2023,
-      "stateCode": "GA",
-      "stateName": "Georgia"
+      "url": "https://raw.githubusercontent.com/unitedstates/congress-legislators/main/legislators-current.yaml",
+      "retrieved": "2026-12-14T02:22:16.533Z",
+      "sha256": "1758d2f9070b812a31430b92f5bf7f1f4ee67781a9200a65332af40cfebfc06e"
     },
     {
-      "chamber": "Senate",
-      "congress": 119,
-      "memberType": "Senator",
-      "startYear": 2025,
-      "stateCode": "GA",
-      "stateName": "Georgia"
+      "url": "https://raw.githubusercontent.com/unitedstates/congress-legislators/main/legislators-social-media.yaml",
+      "retrieved": "2026-12-14T02:22:16.496Z",
+      "sha256": "b469a0f3641099f473f08c2c505aa2dc7307fa16064924893c56cc10c4829bb6"
+    },
+    {
+      "url": "https://api.congress.gov/v3/member/W000790?format=json",
+      "retrieved": "2026-12-13T15:35:54.314Z",
+      "sha256": "ba209aa64ca25f573c3139878907f90f1cdd8bdcdfeab483d8c0e6b7e817068d"
     }
   ],
-  "updateDate": "2026-03-08T10:32:58Z",
-  "id": {
-    "bioguide": "W000790",
-    "lis": "S415",
-    "fec": [
-      "S0GA00559"
-    ],
+  "firstName": "Raphael",
+  "lis": "S415",
+  "officialWebsiteUrl": "https://www.warnock.senate.gov",
+  "ids": {
+    "fec": "S0GA00559",
     "opensecrets": "N00046489",
     "govtrack": 456858,
     "wikipedia": "Raphael Warnock",
@@ -115,55 +53,11 @@
     "ballotpedia": "Raphael Warnock",
     "votesmart": 189794,
     "google_entity_id": "kg:/g/11b5lw9q73",
-    "pictorial": 13377,
+    "pictorial": 13377
+  },
+  "social": {
     "twitter": "SenatorWarnock",
-    "twitter_id": 1352287997853622300,
     "facebook": "SenatorWarnock",
-    "youtube": "senatorwarnock",
-    "bluesky": "warnock.senate.gov"
-  },
-  "name": {
-    "first": "Raphael",
-    "middle": "Gamaliel",
-    "last": "Warnock",
-    "official_full": "Raphael G. Warnock"
-  },
-  "bio": {
-    "gender": "M",
-    "birthday": "1969-07-23"
-  },
-  "latest_term": {
-    "type": "sen",
-    "start": "2023-01-03",
-    "end": "2029-01-03",
-    "state": "GA",
-    "class": 3,
-    "state_rank": "junior",
-    "party": "Democrat",
-    "url": "https://www.warnock.senate.gov",
-    "contact_form": "https://www.warnock.senate.gov/contact/",
-    "address": "717 Hart Senate Office Building Washington DC 20510",
-    "office": "717 Hart Senate Office Building",
-    "phone": "202-224-3643",
-    "fax": "202-228-0724"
-  },
-  "lis_member_id": "S415",
-  "committees": [
-    {
-      "name": "Special Committee on Aging",
-      "code": "SPAG00"
-    },
-    {
-      "name": "Committee on Finance",
-      "code": "SSFI00"
-    },
-    {
-      "name": "Committee on Agriculture, Nutrition, and Forestry",
-      "code": "SSAF00"
-    },
-    {
-      "name": "Committee on Banking, Housing, and Urban Affairs",
-      "code": "SSBK00"
-    }
-  ]
+    "youtube": "senatorwarnock"
+  }
 }

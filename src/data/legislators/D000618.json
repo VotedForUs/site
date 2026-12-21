@@ -1,182 +1,73 @@
 {
-  "addressInformation": {
-    "city": "Washington",
-    "district": "DC",
-    "officeAddress": "320 Hart Senate Office Building  Washington, DC 20510",
-    "phoneNumber": "(202) 224-2651",
-    "zipCode": 20515
-  },
-  "bioguideId": "D000618",
-  "birthYear": "1962",
-  "cosponsoredLegislation": {
-    "count": 2458,
-    "url": "https://api.congress.gov/v3/member/D000618/cosponsored-legislation"
-  },
-  "currentMember": true,
-  "depiction": {
-    "attribution": "<a href=\"http://www.senate.gov/artandhistory/history/common/generic/Photo_Collection_of_the_Senate_Historical_Office.htm\">Courtesy U.S. Senate Historical Office</a>",
-    "imageUrl": "/images/legislators/D000618.jpg"
-  },
-  "directOrderName": "Steve Daines",
-  "firstName": "Steve",
-  "honorificName": "Mr.",
-  "invertedOrderName": "Daines, Steve",
+  "bioguide": "D000618",
+  "displayName": "Steve Daines",
   "lastName": "Daines",
-  "officialWebsiteUrl": "https://www.daines.senate.gov",
+  "sortName": "daines steve",
+  "knownAs": [],
+  "chamber": "senate",
+  "state": "MT",
+  "party": "R",
   "partyHistory": [
     {
-      "partyAbbreviation": "R",
-      "partyName": "Republican",
-      "startYear": 2013
-    }
-  ],
-  "previousNames": [
+      "party": "R",
+      "start": "2013-01-03",
+      "end": "2015-01-03"
+    },
     {
-      "directOrderName": "Steve Daines",
-      "firstName": "Steve",
-      "honorificName": "Mr.",
-      "invertedOrderName": "Daines, Steve",
-      "lastName": "Daines",
-      "startDate": "2013-01-03T05:00:00Z"
+      "party": "R",
+      "start": "2015-01-06"
     }
   ],
-  "sponsoredLegislation": {
-    "count": 624,
-    "url": "https://api.congress.gov/v3/member/D000618/sponsored-legislation"
+  "current": true,
+  "portrait": {
+    "file": "portraits/D000618.jpg",
+    "sourceUrl": "https://www.congress.gov/img/member/d000618_200.jpg",
+    "attribution": "<a href=\"http://www.senate.gov/artandhistory/history/common/generic/Photo_Collection_of_the_Senate_Historical_Office.htm\">Courtesy U.S. Senate Historical Office</a>"
   },
-  "state": "Montana",
-  "terms": [
+  "sources": [
     {
-      "chamber": "House of Representatives",
-      "congress": 113,
-      "endYear": 2015,
-      "memberType": "Representative",
-      "startYear": 2013,
-      "stateCode": "MT",
-      "stateName": "Montana"
+      "url": "https://raw.githubusercontent.com/unitedstates/congress-legislators/main/legislators-historical.yaml",
+      "retrieved": "2026-12-14T02:22:17.006Z",
+      "sha256": "1f0363d15fe61482002cc34bfeec629d5bfda6e1cf51ed911b0dfeeb2e6e7170"
     },
     {
-      "chamber": "Senate",
-      "congress": 114,
-      "endYear": 2017,
-      "memberType": "Senator",
-      "startYear": 2015,
-      "stateCode": "MT",
-      "stateName": "Montana"
+      "url": "https://raw.githubusercontent.com/unitedstates/congress-legislators/main/legislators-current.yaml",
+      "retrieved": "2026-12-14T02:22:16.533Z",
+      "sha256": "1758d2f9070b812a31430b92f5bf7f1f4ee67781a9200a65332af40cfebfc06e"
     },
     {
-      "chamber": "Senate",
-      "congress": 115,
-      "endYear": 2019,
-      "memberType": "Senator",
-      "startYear": 2017,
-      "stateCode": "MT",
-      "stateName": "Montana"
+      "url": "https://raw.githubusercontent.com/unitedstates/congress-legislators/main/legislators-social-media.yaml",
+      "retrieved": "2026-12-14T02:22:16.496Z",
+      "sha256": "b469a0f3641099f473f08c2c505aa2dc7307fa16064924893c56cc10c4829bb6"
     },
     {
-      "chamber": "Senate",
-      "congress": 116,
-      "endYear": 2021,
-      "memberType": "Senator",
-      "startYear": 2019,
-      "stateCode": "MT",
-      "stateName": "Montana"
-    },
-    {
-      "chamber": "Senate",
-      "congress": 117,
-      "endYear": 2023,
-      "memberType": "Senator",
-      "startYear": 2021,
-      "stateCode": "MT",
-      "stateName": "Montana"
-    },
-    {
-      "chamber": "Senate",
-      "congress": 118,
-      "endYear": 2025,
-      "memberType": "Senator",
-      "startYear": 2023,
-      "stateCode": "MT",
-      "stateName": "Montana"
-    },
-    {
-      "chamber": "Senate",
-      "congress": 119,
-      "memberType": "Senator",
-      "startYear": 2025,
-      "stateCode": "MT",
-      "stateName": "Montana"
+      "url": "https://api.congress.gov/v3/member/D000618?format=json",
+      "retrieved": "2026-12-13T15:30:33.087Z",
+      "sha256": "dcaaa63adc29a24916027aa1e1e6fbf8595534175680f99509c622c17fe7333c"
     }
   ],
-  "updateDate": "2026-03-08T10:31:04Z",
-  "id": {
+  "firstName": "Steve",
+  "lis": "S375",
+  "officialWebsiteUrl": "https://www.daines.senate.gov",
+  "ids": {
     "govtrack": 412549,
-    "bioguide": "D000618",
     "thomas": "02138",
     "cspan": 1034037,
     "votesmart": 135720,
     "wikipedia": "Steve Daines",
-    "fec": [
-      "H2MT01060",
-      "S2MT00096"
-    ],
+    "fec": "H2MT01060,S2MT00096",
     "opensecrets": "N00033054",
     "ballotpedia": "Steve Daines",
     "maplight": 1773,
     "icpsr": 21338,
-    "lis": "S375",
     "wikidata": "Q3200900",
     "google_entity_id": "kg:/m/03qlc5t",
-    "pictorial": 13401,
+    "pictorial": 13401
+  },
+  "social": {
     "twitter": "SteveDaines",
     "facebook": "SteveDainesMT",
     "youtube": "SteveDainesMT",
-    "youtube_id": "UC-ny-W5mEUGytiyMdXbQ20Q",
-    "instagram": "stevedaines",
-    "instagram_id": 371125857,
-    "twitter_id": 11651202
-  },
-  "name": {
-    "first": "Steve",
-    "last": "Daines",
-    "official_full": "Steve Daines"
-  },
-  "bio": {
-    "gender": "M",
-    "birthday": "1962-08-20"
-  },
-  "latest_term": {
-    "type": "sen",
-    "start": "2021-01-03",
-    "end": "2027-01-03",
-    "state": "MT",
-    "class": 2,
-    "state_rank": "senior",
-    "party": "Republican",
-    "url": "https://www.daines.senate.gov",
-    "contact_form": "https://www.daines.senate.gov/connect/email-steve",
-    "address": "320 Hart Senate Office Building Washington DC 20510",
-    "office": "320 Hart Senate Office Building",
-    "phone": "202-224-2651"
-  },
-  "lis_member_id": "S375",
-  "committees": [
-    {
-      "name": "Committee on Finance",
-      "code": "SSFI00"
-    },
-    {
-      "name": "Committee on Energy and Natural Resources",
-      "code": "SSEG00"
-    },
-    {
-      "name": "Committee on Foreign Relations",
-      "code": "SSFR00"
-    },
-    {
-      "name": "Committee on Indian Affairs",
-      "code": "SLIA00"
-    }
-  ]
+    "instagram": "stevedaines"
+  }
 }

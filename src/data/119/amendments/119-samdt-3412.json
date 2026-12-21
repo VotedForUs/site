@@ -1,0 +1,72 @@
+{
+  "id": "119-samdt-3412",
+  "congress": 119,
+  "type": "samdt",
+  "number": 3412,
+  "timeline": [
+    {
+      "actionDate": "2025-07-31",
+      "actor": null,
+      "text": "Senate amendment submitted",
+      "voteIds": []
+    },
+    {
+      "actionDate": "2025-08-01",
+      "actor": null,
+      "text": "Roll call votes on amendments in Senate: Notwithstanding the passage of H.R. 3944, as amended, amendment SA 3412 agreed to in Senate by Yea-Nay Vote. 81 - 15. Record Vote Number: 481.",
+      "voteIds": [
+        "119-s-1-481"
+      ]
+    },
+    {
+      "actionDate": "2025-08-01",
+      "actor": null,
+      "text": "Senate amendment agreed to: Notwithstanding the passage of H.R. 3944, as amended, amendment SA 3412 agreed to in Senate by Yea-Nay Vote. 81 - 15. Record Vote Number: 481.",
+      "voteIds": [
+        "119-s-1-481"
+      ]
+    },
+    {
+      "actionDate": "2025-08-01",
+      "actor": null,
+      "text": "Senate amendment proposed (on the floor): Amendment SA 3412 proposed by Senator Mullin to Amendment SA 3411.",
+      "voteIds": []
+    },
+    {
+      "actionDate": "2025-08-01",
+      "actor": "Senate",
+      "text": "Amendment SA 3412 proposed by Senator Mullin to Amendment SA 3411. (consideration: CR S5199) To improve the bill.",
+      "voteIds": []
+    },
+    {
+      "actionDate": "2025-08-01",
+      "actor": "Senate",
+      "text": "Notwithstanding the passage of H.R. 3944, as amended, amendment SA 3412 agreed to in Senate by Yea-Nay Vote. 81 - 15. Record Vote Number: 481.",
+      "voteIds": [
+        "119-s-1-481"
+      ]
+    }
+  ],
+  "voteIds": [
+    "119-s-1-481"
+  ],
+  "updateDate": "2026-03-12T15:08:02Z",
+  "sources": [
+    {
+      "url": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/hr/BILLSTATUS-119hr3944.xml",
+      "retrieved": "2026-12-14T02:24:09.184Z",
+      "sha256": "6dc0efbd098a978c0739ff086b8c66f1144516e6f070fec24455fc38974a9fce"
+    }
+  ],
+  "chamber": "senate",
+  "purpose": "To improve the bill.",
+  "sponsor": "M001190",
+  "amends": {
+    "type": "amendment",
+    "id": "119-samdt-3411"
+  },
+  "latestAction": {
+    "actionDate": "2025-08-01",
+    "text": "Notwithstanding the passage of H.R. 3944, as amended, amendment SA 3412 agreed to in Senate by Yea-Nay Vote. 81 - 15. Record Vote Number: 481."
+  }
+}

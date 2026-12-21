@@ -1,0 +1,155 @@
+{
+  "id": "119-s-5239",
+  "congress": 119,
+  "type": "s",
+  "number": 5239,
+  "title": "American Glove Act of 2026",
+  "titles": [
+    {
+      "title": "American Glove Act of 2026",
+      "titleType": "Display Title"
+    },
+    {
+      "title": "American Glove Act of 2026",
+      "titleType": "Short Title(s) as Passed Senate",
+      "chamberName": "Senate",
+      "billTextVersionCode": "ES"
+    },
+    {
+      "title": "American Glove Act of 2026",
+      "titleType": "Short Title(s) as Reported to Senate",
+      "chamberName": "Senate",
+      "billTextVersionCode": "RS"
+    },
+    {
+      "title": "American Glove Act of 2026",
+      "titleType": "Short Title(s) as Introduced",
+      "billTextVersionCode": "IS"
+    },
+    {
+      "title": "A bill to ensure that nitrile glove procurements comply with the requirements of the Make PPE in America Act, and for other purposes.",
+      "titleType": "Official Title as Introduced",
+      "billTextVersionCode": "IS"
+    }
+  ],
+  "crsSummaries": [],
+  "relatedBills": [
+    {
+      "id": "119-hr-10650",
+      "relationships": [
+        {
+          "identifiedBy": "CRS",
+          "type": "Related bill"
+        }
+      ]
+    }
+  ],
+  "laws": [],
+  "status": "inProgress",
+  "timeline": [
+    {
+      "actionDate": "2026-08-04",
+      "actor": null,
+      "text": "Introduced in Senate",
+      "voteIds": []
+    },
+    {
+      "actionDate": "2026-08-04",
+      "actor": "Senate",
+      "text": "Read twice and referred to the Committee on Homeland Security and Governmental Affairs.",
+      "voteIds": []
+    },
+    {
+      "actionDate": "2026-12-01",
+      "actor": "Senate",
+      "text": "Committee on Homeland Security and Governmental Affairs. Ordered to be reported without amendment favorably.",
+      "voteIds": []
+    },
+    {
+      "actionDate": "2026-12-01",
+      "actor": "Senate",
+      "text": "Committee on Homeland Security and Governmental Affairs. Reported by Senator Paul without amendment. Without written report.",
+      "voteIds": []
+    },
+    {
+      "actionDate": "2026-12-01",
+      "actor": "Senate",
+      "text": "Placed on Senate Legislative Calendar under General Orders. Calendar No. 743.",
+      "voteIds": []
+    },
+    {
+      "actionDate": "2026-12-10",
+      "actor": "Senate",
+      "text": "Measure laid before Senate by unanimous consent. (consideration: CR S6140)",
+      "voteIds": []
+    },
+    {
+      "actionDate": "2026-12-10",
+      "actor": "Senate",
+      "text": "Passed Senate with an amendment by Unanimous Consent. (text of amendment in the nature of a substitute: CR S6327-6328)",
+      "voteIds": [
+        "119-s-20261210-s5239-uc"
+      ]
+    },
+    {
+      "actionDate": "2026-12-10",
+      "actor": "Senate",
+      "text": "Message on Senate action sent to the House.",
+      "voteIds": []
+    },
+    {
+      "actionDate": "2026-12-10",
+      "actor": "House",
+      "text": "Received in the House.",
+      "voteIds": [],
+      "actionTime": "19:46:17"
+    },
+    {
+      "actionDate": "2026-12-10",
+      "actor": "House",
+      "text": "Held at the desk.",
+      "voteIds": [],
+      "actionTime": "19:46:18"
+    }
+  ],
+  "finalVotes": {},
+  "voteIds": [
+    "119-s-20261210-s5239-uc"
+  ],
+  "sources": [
+    {
+      "url": "https://api.congress.gov/v3/bill/119/s/5239?format=json",
+      "retrieved": "2026-12-14T03:01:09.233Z",
+      "sha256": "0314a4f7cc617a09ecfb98339891536b175c18ab16a4a3f9a6ba860072c293ac"
+    },
+    {
+      "url": "https://api.congress.gov/v3/bill/119/s/5239/actions?format=json&limit=250&offset=0",
+      "retrieved": "2026-12-14T03:01:08.484Z",
+      "sha256": "b7caa1a3ff01aeaeda2611631d4f272b14e76dc3355f65d4d35b663a5fc559ef"
+    },
+    {
+      "url": "https://api.congress.gov/v3/bill/119/s/5239/titles?format=json&limit=250",
+      "retrieved": "2026-12-14T03:01:13.439Z",
+      "sha256": "edc1f15bc4fabfd870821621623553ea5c7e6782a6d8ce2978e25c9313d32ee2"
+    },
+    {
+      "url": "https://api.congress.gov/v3/bill/119/s/5239/summaries?format=json&limit=250&offset=0",
+      "retrieved": "2026-12-14T03:01:13.467Z",
+      "sha256": "2d248a31c4b834a040f16e1e8f3f98a382cc823883a2c9d07056f3a73c29a1a8"
+    },
+    {
+      "url": "https://api.congress.gov/v3/bill/119/s/5239/relatedbills?format=json&limit=250&offset=0",
+      "retrieved": "2026-12-14T03:01:14.213Z",
+      "sha256": "88e3ceb510d73658bcda7f26286551ca959901cfd4c214421bc7ff33bc9b0114"
+    }
+  ],
+  "introducedDate": "2026-08-04",
+  "originChamber": "senate",
+  "sponsor": "M001242",
+  "policyArea": "Government Operations and Politics",
+  "latestAction": {
+    "actionDate": "2026-12-10",
+    "text": "Held at the desk."
+  },
+  "updateDate": "2026-12-12T12:08:35Z"
+}

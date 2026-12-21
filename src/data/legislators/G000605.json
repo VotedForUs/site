@@ -1,116 +1,61 @@
 {
-  "addressInformation": {
-    "city": "Washington",
-    "district": "DC",
-    "officeAddress": "1230 Longworth House Office Building",
-    "phoneNumber": "(202) 225-1947",
-    "zipCode": 20515
-  },
-  "bioguideId": "G000605",
-  "birthYear": "1977",
-  "cosponsoredLegislation": {
-    "count": 130,
-    "url": "https://api.congress.gov/v3/member/G000605/cosponsored-legislation"
-  },
-  "currentMember": true,
-  "depiction": {
-    "attribution": "Image courtesy of the Member",
-    "imageUrl": "/images/legislators/G000605.jpg"
-  },
-  "directOrderName": "Adam Gray",
-  "district": 13,
-  "firstName": "Adam",
-  "honorificName": "Mr.",
-  "invertedOrderName": "Gray, Adam",
+  "bioguide": "G000605",
+  "displayName": "Adam Gray",
   "lastName": "Gray",
-  "officialWebsiteUrl": "https://gray.house.gov/",
+  "sortName": "gray adam channing",
+  "knownAs": [],
+  "chamber": "house",
+  "state": "CA",
+  "party": "D",
   "partyHistory": [
     {
-      "partyAbbreviation": "D",
-      "partyName": "Democratic",
-      "startYear": 2025
+      "party": "D",
+      "start": "2025-01-03"
     }
   ],
-  "previousNames": [
-    {
-      "directOrderName": "Adam Gray",
-      "endDate": "2025-01-17T04:59:59Z",
-      "firstName": "Adam",
-      "honorificName": "Mr.",
-      "invertedOrderName": "Gray, Adam",
-      "lastName": "Gray",
-      "startDate": "2025-01-10T17:36:19Z"
-    },
-    {
-      "directOrderName": "Adam Gray",
-      "firstName": "Adam",
-      "honorificName": "Mr.",
-      "invertedOrderName": "Gray, Adam",
-      "lastName": "Gray",
-      "startDate": "2025-01-17T05:00:00Z"
-    },
-    {
-      "directOrderName": "Adam Gray",
-      "endDate": "2025-01-10T17:36:18Z",
-      "firstName": "Adam",
-      "honorificName": "Mr.",
-      "invertedOrderName": "Gray, Adam",
-      "lastName": "Gray",
-      "startDate": "2025-01-03T17:00:00Z"
-    }
-  ],
-  "sponsoredLegislation": {
-    "count": 7,
-    "url": "https://api.congress.gov/v3/member/G000605/sponsored-legislation"
+  "current": true,
+  "portrait": {
+    "file": "portraits/G000605.jpg",
+    "sourceUrl": "https://www.congress.gov/img/member/67742a160b34857ecc9090bf_200.jpg",
+    "attribution": "Image courtesy of the Member"
   },
-  "state": "California",
-  "terms": [
+  "sources": [
     {
-      "chamber": "House of Representatives",
-      "congress": 119,
-      "district": 13,
-      "memberType": "Representative",
-      "startYear": 2025,
-      "stateCode": "CA",
-      "stateName": "California"
+      "url": "https://raw.githubusercontent.com/unitedstates/congress-legislators/main/legislators-historical.yaml",
+      "retrieved": "2026-12-14T02:22:17.006Z",
+      "sha256": "1f0363d15fe61482002cc34bfeec629d5bfda6e1cf51ed911b0dfeeb2e6e7170"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/unitedstates/congress-legislators/main/legislators-current.yaml",
+      "retrieved": "2026-12-14T02:22:16.533Z",
+      "sha256": "1758d2f9070b812a31430b92f5bf7f1f4ee67781a9200a65332af40cfebfc06e"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/unitedstates/congress-legislators/main/legislators-social-media.yaml",
+      "retrieved": "2026-12-14T02:22:16.496Z",
+      "sha256": "b469a0f3641099f473f08c2c505aa2dc7307fa16064924893c56cc10c4829bb6"
+    },
+    {
+      "url": "https://api.congress.gov/v3/member/G000605?format=json",
+      "retrieved": "2026-12-13T15:31:47.068Z",
+      "sha256": "e5833caaffa2fb1c873c1d63e4a38e30cbd5e4374d43d2af5967b05089eb178d"
     }
   ],
-  "updateDate": "2025-09-24T07:40:12Z",
-  "id": {
-    "bioguide": "G000605",
-    "fec": [
-      "H2CA13115"
-    ],
+  "firstName": "Adam",
+  "district": 13,
+  "officialWebsiteUrl": "https://gray.house.gov/",
+  "ids": {
+    "fec": "H2CA13115",
     "govtrack": 456975,
     "opensecrets": "N00050061",
     "wikipedia": "Adam Gray",
     "wikidata": "Q3000097",
     "votesmart": 138552,
-    "ballotpedia": "Adam Gray",
+    "ballotpedia": "Adam Gray"
+  },
+  "social": {
     "twitter": "RepAdamGrayCA",
     "facebook": "repadamgrayca",
     "instagram": "repadamgrayca"
-  },
-  "name": {
-    "first": "Adam",
-    "middle": "Channing",
-    "last": "Gray",
-    "official_full": "Adam Gray"
-  },
-  "bio": {
-    "gender": "M",
-    "birthday": "1977-09-23"
-  },
-  "latest_term": {
-    "type": "rep",
-    "start": "2025-01-03",
-    "end": "2027-01-03",
-    "state": "CA",
-    "district": 13,
-    "party": "Democrat",
-    "address": "1230 Longworth House Office Building Washington DC 20515-0513",
-    "office": "1230 Longworth House Office Building",
-    "phone": "202-225-1947",
-    "url": "https://gray.house.gov"
   }
 }

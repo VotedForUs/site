@@ -1,0 +1,77 @@
+{
+  "id": "119-samdt-2585",
+  "congress": 119,
+  "type": "samdt",
+  "number": 2585,
+  "timeline": [
+    {
+      "actionDate": "2025-06-29",
+      "actor": null,
+      "text": "Senate amendment submitted",
+      "voteIds": []
+    },
+    {
+      "actionDate": "2025-07-01",
+      "actor": null,
+      "text": "Roll call votes on amendments in Senate: Amendment SA 2585 not agreed to in Senate by Yea-Nay Vote. 50 - 50. Record Vote Number: 368.",
+      "voteIds": [
+        "119-s-1-368"
+      ]
+    },
+    {
+      "actionDate": "2025-07-01",
+      "actor": null,
+      "text": "Senate amendment not agreed to: Amendment SA 2585 not agreed to in Senate by Yea-Nay Vote. 50 - 50. Record Vote Number: 368.",
+      "voteIds": [
+        "119-s-1-368"
+      ]
+    },
+    {
+      "actionDate": "2025-07-01",
+      "actor": null,
+      "text": "Senate amendment proposed (on the floor): Amendment SA 2585 proposed by Senator Van Hollen to Amendment SA 2360.",
+      "voteIds": []
+    },
+    {
+      "actionDate": "2025-07-01",
+      "actor": "Senate",
+      "text": "Amendment SA 2585 proposed by Senator Van Hollen to Amendment SA 2360. (consideration: CR S4071-4072) To strike the appropriations for the Office of Management and Budget.",
+      "voteIds": []
+    },
+    {
+      "actionDate": "2025-07-01",
+      "actor": "Senate",
+      "text": "Amendment SA 2585 not agreed to in Senate by Yea-Nay Vote. 50 - 50. Record Vote Number: 368.",
+      "voteIds": [
+        "119-s-1-368"
+      ]
+    }
+  ],
+  "voteIds": [
+    "119-s-1-368"
+  ],
+  "updateDate": "2026-03-12T15:06:51Z",
+  "sources": [
+    {
+      "url": "https://api.congress.gov/v3/amendment/119/samdt/2585?format=json",
+      "retrieved": "2026-12-14T03:05:10.750Z",
+      "sha256": "4d922312c713e9e91066d5f8850d1a01be7c0144cbb1e2272c997ea1845ba1ba"
+    },
+    {
+      "url": "https://api.congress.gov/v3/amendment/119/samdt/2585/actions?format=json&limit=250&offset=0",
+      "retrieved": "2026-12-14T03:05:10.359Z",
+      "sha256": "0a102c1e71822312e150d661334c900ab78068041dc93516126e3d53e24529e1"
+    }
+  ],
+  "chamber": "senate",
+  "purpose": "To strike the appropriations for the Office of Management and Budget.",
+  "sponsor": "V000128",
+  "amends": {
+    "type": "amendment",
+    "id": "119-samdt-2360"
+  },
+  "latestAction": {
+    "actionDate": "2025-07-01",
+    "text": "Amendment SA 2585 not agreed to in Senate by Yea-Nay Vote. 50 - 50. Record Vote Number: 368."
+  }
+}

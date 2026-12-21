@@ -1,185 +1,72 @@
 {
-  "addressInformation": {
-    "city": "Washington",
-    "district": "DC",
-    "officeAddress": "1011 Longworth House Office Building",
-    "phoneNumber": "(202) 225-4404",
-    "zipCode": 20515
-  },
-  "bioguideId": "S001195",
-  "birthYear": "1980",
-  "cosponsoredLegislation": {
-    "count": 1080,
-    "url": "https://api.congress.gov/v3/member/S001195/cosponsored-legislation"
-  },
-  "currentMember": true,
-  "depiction": {
-    "attribution": "Image courtesy of the Member",
-    "imageUrl": "/images/legislators/S001195.jpg"
-  },
-  "directOrderName": "Jason Smith",
-  "district": 8,
-  "firstName": "Jason",
-  "honorificName": "Mr.",
-  "invertedOrderName": "Smith, Jason",
+  "bioguide": "S001195",
+  "displayName": "Jason Smith",
   "lastName": "Smith",
-  "officialWebsiteUrl": "https://jasonsmith.house.gov",
+  "sortName": "smith jason t",
+  "knownAs": [],
+  "chamber": "house",
+  "state": "MO",
+  "party": "R",
   "partyHistory": [
     {
-      "partyAbbreviation": "R",
-      "partyName": "Republican",
-      "startYear": 2013
-    }
-  ],
-  "previousNames": [
-    {
-      "directOrderName": "Jason Smith",
-      "endDate": "2023-06-01T03:59:59Z",
-      "firstName": "Jason",
-      "honorificName": "Mr.",
-      "invertedOrderName": "Smith, Jason",
-      "lastName": "Smith",
-      "startDate": "2013-06-04T00:00:00Z"
+      "party": "R",
+      "start": "2013-06-04",
+      "end": "2015-01-03"
     },
     {
-      "directOrderName": "Jason Smith",
-      "endDate": "2024-06-03T03:59:59Z",
-      "firstName": "Jason",
-      "honorificName": "Mr.",
-      "invertedOrderName": "Smith, Jason",
-      "lastName": "Smith",
-      "startDate": "2023-06-01T04:00:00Z"
-    },
-    {
-      "directOrderName": "Jason Smith",
-      "firstName": "Jason",
-      "honorificName": "Mr.",
-      "invertedOrderName": "Smith, Jason",
-      "lastName": "Smith",
-      "startDate": "2024-06-03T04:00:00Z"
+      "party": "R",
+      "start": "2015-01-06"
     }
   ],
-  "sponsoredLegislation": {
-    "count": 123,
-    "url": "https://api.congress.gov/v3/member/S001195/sponsored-legislation"
+  "current": true,
+  "portrait": {
+    "file": "portraits/S001195.jpg",
+    "sourceUrl": "https://www.congress.gov/img/member/s001195_200.jpg",
+    "attribution": "Image courtesy of the Member"
   },
-  "state": "Missouri",
-  "terms": [
+  "sources": [
     {
-      "chamber": "House of Representatives",
-      "congress": 113,
-      "district": 8,
-      "endYear": 2015,
-      "memberType": "Representative",
-      "startYear": 2013,
-      "stateCode": "MO",
-      "stateName": "Missouri"
+      "url": "https://raw.githubusercontent.com/unitedstates/congress-legislators/main/legislators-historical.yaml",
+      "retrieved": "2026-12-14T02:22:17.006Z",
+      "sha256": "1f0363d15fe61482002cc34bfeec629d5bfda6e1cf51ed911b0dfeeb2e6e7170"
     },
     {
-      "chamber": "House of Representatives",
-      "congress": 114,
-      "district": 8,
-      "endYear": 2017,
-      "memberType": "Representative",
-      "startYear": 2015,
-      "stateCode": "MO",
-      "stateName": "Missouri"
+      "url": "https://raw.githubusercontent.com/unitedstates/congress-legislators/main/legislators-current.yaml",
+      "retrieved": "2026-12-14T02:22:16.533Z",
+      "sha256": "1758d2f9070b812a31430b92f5bf7f1f4ee67781a9200a65332af40cfebfc06e"
     },
     {
-      "chamber": "House of Representatives",
-      "congress": 115,
-      "district": 8,
-      "endYear": 2019,
-      "memberType": "Representative",
-      "startYear": 2017,
-      "stateCode": "MO",
-      "stateName": "Missouri"
+      "url": "https://raw.githubusercontent.com/unitedstates/congress-legislators/main/legislators-social-media.yaml",
+      "retrieved": "2026-12-14T02:22:16.496Z",
+      "sha256": "b469a0f3641099f473f08c2c505aa2dc7307fa16064924893c56cc10c4829bb6"
     },
     {
-      "chamber": "House of Representatives",
-      "congress": 116,
-      "district": 8,
-      "endYear": 2021,
-      "memberType": "Representative",
-      "startYear": 2019,
-      "stateCode": "MO",
-      "stateName": "Missouri"
-    },
-    {
-      "chamber": "House of Representatives",
-      "congress": 117,
-      "district": 8,
-      "endYear": 2023,
-      "memberType": "Representative",
-      "startYear": 2021,
-      "stateCode": "MO",
-      "stateName": "Missouri"
-    },
-    {
-      "chamber": "House of Representatives",
-      "congress": 118,
-      "district": 8,
-      "endYear": 2025,
-      "memberType": "Representative",
-      "startYear": 2023,
-      "stateCode": "MO",
-      "stateName": "Missouri"
-    },
-    {
-      "chamber": "House of Representatives",
-      "congress": 119,
-      "district": 8,
-      "memberType": "Representative",
-      "startYear": 2025,
-      "stateCode": "MO",
-      "stateName": "Missouri"
+      "url": "https://api.congress.gov/v3/member/S001195?format=json",
+      "retrieved": "2026-12-13T15:35:01.774Z",
+      "sha256": "a1d46607171abb01cf574273ee475d140a5b1566be19a44ae7fc186399ed38b3"
     }
   ],
-  "updateDate": "2025-09-24T07:40:14Z",
-  "id": {
-    "bioguide": "S001195",
+  "firstName": "Jason",
+  "district": 8,
+  "officialWebsiteUrl": "https://jasonsmith.house.gov",
+  "ids": {
     "thomas": "02191",
     "govtrack": 412596,
     "wikipedia": "Jason Smith (American politician)",
     "votesmart": 59318,
     "maplight": 2047,
     "opensecrets": "N00035282",
-    "fec": [
-      "H4MO08162"
-    ],
+    "fec": "H4MO08162",
     "ballotpedia": "Jason Smith (Missouri representative)",
     "cspan": 71083,
     "icpsr": 21373,
     "wikidata": "Q6163589",
     "google_entity_id": "kg:/m/0g9yj_2",
-    "pictorial": 13122,
+    "pictorial": 13122
+  },
+  "social": {
     "twitter": "RepJasonSmith",
     "facebook": "repjasonsmith",
-    "youtube": "RepJasonSmith",
-    "youtube_id": "UCzj9-27Lr4gcqopmZAobXXg",
-    "twitter_id": 1623308912
-  },
-  "name": {
-    "first": "Jason",
-    "middle": "T.",
-    "last": "Smith",
-    "official_full": "Jason Smith"
-  },
-  "bio": {
-    "birthday": "1980-06-16",
-    "gender": "M"
-  },
-  "latest_term": {
-    "type": "rep",
-    "start": "2025-01-03",
-    "end": "2027-01-03",
-    "state": "MO",
-    "district": 8,
-    "party": "Republican",
-    "url": "https://jasonsmith.house.gov",
-    "rss_url": "http://jasonsmith.house.gov/rss.xml",
-    "address": "1011 Longworth House Office Building Washington DC 20515-2508",
-    "office": "1011 Longworth House Office Building",
-    "phone": "202-225-4404"
+    "youtube": "RepJasonSmith"
   }
 }

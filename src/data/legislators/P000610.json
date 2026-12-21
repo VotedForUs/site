@@ -1,133 +1,51 @@
 {
-  "addressInformation": {
-    "city": "Washington",
-    "district": "DC",
-    "officeAddress": "2059 Rayburn House Office Building",
-    "phoneNumber": "(202) 225-1790",
-    "zipCode": 20510
-  },
-  "bioguideId": "P000610",
-  "birthYear": "1966",
-  "cosponsoredLegislation": {
-    "count": 1013,
-    "url": "https://api.congress.gov/v3/member/P000610/cosponsored-legislation"
-  },
-  "currentMember": true,
-  "depiction": {
-    "attribution": "Congressional Pictorial Directory",
-    "imageUrl": "/images/legislators/P000610.jpg"
-  },
-  "directOrderName": "Stacey E. Plaskett",
-  "firstName": "Stacey",
-  "honorificName": "Ms.",
-  "invertedOrderName": "Plaskett, Stacey E.",
+  "bioguide": "P000610",
+  "displayName": "Stacey E. Plaskett",
   "lastName": "Plaskett",
-  "middleName": "E.",
-  "officialWebsiteUrl": "https://plaskett.house.gov/",
+  "sortName": "plaskett stacey e",
+  "knownAs": [],
+  "chamber": "house",
+  "state": "VI",
+  "party": "D",
   "partyHistory": [
     {
-      "partyAbbreviation": "D",
-      "partyName": "Democratic",
-      "startYear": 2015
+      "party": "D",
+      "start": "2015-01-06"
     }
   ],
-  "previousNames": [
-    {
-      "directOrderName": "Stacey E. Plaskett",
-      "endDate": "2023-06-01T03:59:59Z",
-      "firstName": "Stacey",
-      "honorificName": "Ms.",
-      "invertedOrderName": "Plaskett, Stacey E.",
-      "lastName": "Plaskett",
-      "middleName": "E.",
-      "startDate": "2015-01-06T05:00:00Z"
-    },
-    {
-      "directOrderName": "Stacey E. Plaskett",
-      "endDate": "2024-06-03T03:59:59Z",
-      "firstName": "Stacey",
-      "honorificName": "Ms.",
-      "invertedOrderName": "Plaskett, Stacey E.",
-      "lastName": "Plaskett",
-      "middleName": "E.",
-      "startDate": "2023-06-01T04:00:00Z"
-    },
-    {
-      "directOrderName": "Stacey E. Plaskett",
-      "firstName": "Stacey",
-      "honorificName": "Ms.",
-      "invertedOrderName": "Plaskett, Stacey E.",
-      "lastName": "Plaskett",
-      "middleName": "E.",
-      "startDate": "2024-06-03T04:00:00Z"
-    }
-  ],
-  "sponsoredLegislation": {
-    "count": 134,
-    "url": "https://api.congress.gov/v3/member/P000610/sponsored-legislation"
+  "current": true,
+  "portrait": {
+    "file": "portraits/P000610.jpg",
+    "sourceUrl": "https://www.congress.gov/img/member/116_dg_vi_plaskett_stacey_200.jpg",
+    "attribution": "Congressional Pictorial Directory"
   },
-  "state": "Virgin Islands",
-  "terms": [
+  "sources": [
     {
-      "chamber": "House of Representatives",
-      "congress": 114,
-      "endYear": 2017,
-      "memberType": "Delegate",
-      "startYear": 2015,
-      "stateCode": "VI",
-      "stateName": "Virgin Islands"
+      "url": "https://raw.githubusercontent.com/unitedstates/congress-legislators/main/legislators-historical.yaml",
+      "retrieved": "2026-12-14T02:22:17.006Z",
+      "sha256": "1f0363d15fe61482002cc34bfeec629d5bfda6e1cf51ed911b0dfeeb2e6e7170"
     },
     {
-      "chamber": "House of Representatives",
-      "congress": 115,
-      "endYear": 2019,
-      "memberType": "Delegate",
-      "startYear": 2017,
-      "stateCode": "VI",
-      "stateName": "Virgin Islands"
+      "url": "https://raw.githubusercontent.com/unitedstates/congress-legislators/main/legislators-current.yaml",
+      "retrieved": "2026-12-14T02:22:16.533Z",
+      "sha256": "1758d2f9070b812a31430b92f5bf7f1f4ee67781a9200a65332af40cfebfc06e"
     },
     {
-      "chamber": "House of Representatives",
-      "congress": 116,
-      "endYear": 2021,
-      "memberType": "Delegate",
-      "startYear": 2019,
-      "stateCode": "VI",
-      "stateName": "Virgin Islands"
+      "url": "https://raw.githubusercontent.com/unitedstates/congress-legislators/main/legislators-social-media.yaml",
+      "retrieved": "2026-12-14T02:22:16.496Z",
+      "sha256": "b469a0f3641099f473f08c2c505aa2dc7307fa16064924893c56cc10c4829bb6"
     },
     {
-      "chamber": "House of Representatives",
-      "congress": 117,
-      "endYear": 2023,
-      "memberType": "Delegate",
-      "startYear": 2021,
-      "stateCode": "VI",
-      "stateName": "Virgin Islands"
-    },
-    {
-      "chamber": "House of Representatives",
-      "congress": 118,
-      "endYear": 2025,
-      "memberType": "Delegate",
-      "startYear": 2023,
-      "stateCode": "VI",
-      "stateName": "Virgin Islands"
-    },
-    {
-      "chamber": "House of Representatives",
-      "congress": 119,
-      "memberType": "Delegate",
-      "startYear": 2025,
-      "stateCode": "VI",
-      "stateName": "Virgin Islands"
+      "url": "https://api.congress.gov/v3/member/P000610?format=json",
+      "retrieved": "2026-12-13T15:34:18.992Z",
+      "sha256": "68597681aea1c4108273716b510c07d025a280a16286b9ca44e31ff0df6a2df1"
     }
   ],
-  "updateDate": "2025-09-24T07:40:14Z",
-  "id": {
-    "bioguide": "P000610",
-    "fec": [
-      "H2VI00082"
-    ],
+  "firstName": "Stacey",
+  "district": 0,
+  "officialWebsiteUrl": "https://plaskett.house.gov/",
+  "ids": {
+    "fec": "H2VI00082",
     "govtrack": 412659,
     "opensecrets": "N00035000",
     "thomas": "02274",
@@ -139,33 +57,11 @@
     "cspan": 79090,
     "votesmart": 155929,
     "pictorial": 13310,
-    "ballotpedia": "Stacey Plaskett",
+    "ballotpedia": "Stacey Plaskett"
+  },
+  "social": {
     "twitter": "StaceyPlaskett",
     "facebook": "repstaceyplaskett",
-    "twitter_id": 2724095695,
-    "youtube_id": "UC3V7biFZHDFHDFZy6cCSZUA",
     "instagram": "stacey_plaskett"
-  },
-  "name": {
-    "first": "Stacey",
-    "middle": "E.",
-    "last": "Plaskett",
-    "official_full": "Stacey E. Plaskett"
-  },
-  "bio": {
-    "gender": "F",
-    "birthday": "1966-05-13"
-  },
-  "latest_term": {
-    "type": "rep",
-    "start": "2025-01-03",
-    "end": "2027-01-03",
-    "state": "VI",
-    "district": 0,
-    "party": "Democrat",
-    "url": "https://plaskett.house.gov",
-    "address": "2059 Rayburn House Office Building Washington DC 20515-5500",
-    "office": "2059 Rayburn House Office Building",
-    "phone": "202-225-1790"
   }
 }

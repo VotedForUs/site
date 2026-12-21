@@ -1,0 +1,190 @@
+{
+  "id": "119-s-1591",
+  "congress": 119,
+  "type": "s",
+  "number": 1591,
+  "title": "ARCA Act of 2025",
+  "titles": [
+    {
+      "title": "ARCA Act of 2025",
+      "titleType": "Display Title"
+    },
+    {
+      "title": "ARCA Act of 2025",
+      "titleType": "Short Title(s) as Passed Senate",
+      "chamberName": "Senate",
+      "billTextVersionCode": "ES"
+    },
+    {
+      "title": "Acquisition Reform and Cost Assessment Act of 2025",
+      "titleType": "Short Title(s) as Passed Senate",
+      "chamberName": "Senate",
+      "billTextVersionCode": "ES"
+    },
+    {
+      "title": "ARCA Act of 2025",
+      "titleType": "Short Title(s) as Reported to Senate",
+      "chamberName": "Senate",
+      "billTextVersionCode": "RS"
+    },
+    {
+      "title": "Acquisition Reform and Cost Assessment Act of 2025",
+      "titleType": "Short Title(s) as Reported to Senate",
+      "chamberName": "Senate",
+      "billTextVersionCode": "RS"
+    },
+    {
+      "title": "ARCA Act of 2025",
+      "titleType": "Short Title(s) as Introduced",
+      "billTextVersionCode": "IS"
+    },
+    {
+      "title": "Acquisition Reform and Cost Assessment Act of 2025",
+      "titleType": "Short Title(s) as Introduced",
+      "billTextVersionCode": "IS"
+    },
+    {
+      "title": "A bill to amend title 38, United States Code, to reorganize the acquisition structure of the Department of Veterans Affairs and to establish the Director of Cost Assessment and Program Evaluation in the Department, and for other purposes.",
+      "titleType": "Official Title as Introduced",
+      "billTextVersionCode": "IS"
+    }
+  ],
+  "crsSummaries": [],
+  "relatedBills": [
+    {
+      "id": "119-hr-6833",
+      "relationships": [
+        {
+          "identifiedBy": "CRS",
+          "type": "Related bill"
+        }
+      ]
+    },
+    {
+      "id": "119-hr-9237",
+      "relationships": [
+        {
+          "identifiedBy": "CRS",
+          "type": "Related bill"
+        }
+      ]
+    },
+    {
+      "id": "119-s-4744",
+      "relationships": [
+        {
+          "identifiedBy": "CRS",
+          "type": "Related bill"
+        }
+      ]
+    }
+  ],
+  "laws": [],
+  "status": "inProgress",
+  "timeline": [
+    {
+      "actionDate": "2025-05-05",
+      "actor": null,
+      "text": "Introduced in Senate",
+      "voteIds": []
+    },
+    {
+      "actionDate": "2025-05-05",
+      "actor": "Senate",
+      "text": "Read twice and referred to the Committee on Veterans' Affairs.",
+      "voteIds": []
+    },
+    {
+      "actionDate": "2025-05-21",
+      "actor": "Senate",
+      "text": "Committee on Veterans' Affairs. Hearings held. Hearings printed: S.Hrg. 119-86.",
+      "voteIds": []
+    },
+    {
+      "actionDate": "2025-07-30",
+      "actor": "Senate",
+      "text": "Committee on Veterans' Affairs. Ordered to be reported with an amendment in the nature of a substitute favorably.",
+      "voteIds": []
+    },
+    {
+      "actionDate": "2025-12-02",
+      "actor": "Senate",
+      "text": "Committee on Veterans' Affairs. Reported by Senator Moran with an amendment in the nature of a substitute. With written report No. 119-97.",
+      "voteIds": []
+    },
+    {
+      "actionDate": "2025-12-02",
+      "actor": "Senate",
+      "text": "Placed on Senate Legislative Calendar under General Orders. Calendar No. 277.",
+      "voteIds": []
+    },
+    {
+      "actionDate": "2025-12-11",
+      "actor": "Senate",
+      "text": "Passed Senate with an amendment by Unanimous Consent. (consideration: CR S8694-8696; text of amendment in the nature of a substitute: CR S8694-8696)",
+      "voteIds": [
+        "119-s-20251211-s1591-uc"
+      ]
+    },
+    {
+      "actionDate": "2025-12-15",
+      "actor": "Senate",
+      "text": "Message on Senate action sent to the House.",
+      "voteIds": []
+    },
+    {
+      "actionDate": "2025-12-15",
+      "actor": "House",
+      "text": "Received in the House.",
+      "voteIds": [],
+      "actionTime": "16:06:16"
+    },
+    {
+      "actionDate": "2025-12-15",
+      "actor": "House",
+      "text": "Held at the desk.",
+      "voteIds": [],
+      "actionTime": "16:19:13"
+    }
+  ],
+  "finalVotes": {},
+  "voteIds": [
+    "119-s-20251211-s1591-uc"
+  ],
+  "sources": [
+    {
+      "url": "https://api.congress.gov/v3/bill/119/s/1591?format=json",
+      "retrieved": "2026-12-14T02:55:56.206Z",
+      "sha256": "e4149f9c0860f64432cd878c42249f7a535cceec359a86ca9e5575f63a9b50ad"
+    },
+    {
+      "url": "https://api.congress.gov/v3/bill/119/s/1591/actions?format=json&limit=250&offset=0",
+      "retrieved": "2026-12-14T02:55:55.473Z",
+      "sha256": "e1e72735ddc15aa7fc9acdb7c61b7edebba35fe9e5f6df407945d3509cec6bbe"
+    },
+    {
+      "url": "https://api.congress.gov/v3/bill/119/s/1591/titles?format=json&limit=250",
+      "retrieved": "2026-12-14T02:55:56.844Z",
+      "sha256": "cc50159ea5c88174ecd3991925e7d3fe7345d7d9dad70af4c182654fbe17dc7b"
+    },
+    {
+      "url": "https://api.congress.gov/v3/bill/119/s/1591/summaries?format=json&limit=250&offset=0",
+      "retrieved": "2026-12-14T02:55:57.469Z",
+      "sha256": "e0d887232f891c8323d83e8f9f4739576771bae825ce8ff172dcc97f84bf3d8d"
+    },
+    {
+      "url": "https://api.congress.gov/v3/bill/119/s/1591/relatedbills?format=json&limit=250&offset=0",
+      "retrieved": "2026-12-14T02:55:58.264Z",
+      "sha256": "1bcdea771fa3984bfbe1a47522189e7f9d59cda7b82b38e35bbb0c28e24c5810"
+    }
+  ],
+  "introducedDate": "2025-05-05",
+  "originChamber": "senate",
+  "sponsor": "M000934",
+  "policyArea": "Armed Forces and National Security",
+  "latestAction": {
+    "actionDate": "2025-12-15",
+    "text": "Held at the desk."
+  },
+  "updateDate": "2026-07-08T16:39:38Z"
+}

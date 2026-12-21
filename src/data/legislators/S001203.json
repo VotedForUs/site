@@ -1,105 +1,53 @@
 {
-  "addressInformation": {
-    "city": "Washington",
-    "district": "DC",
-    "officeAddress": "720 Hart Senate Office Building  Washington, DC 20510",
-    "phoneNumber": "(202) 224-5641",
-    "zipCode": 20510
-  },
-  "bioguideId": "S001203",
-  "birthYear": "1958",
-  "cosponsoredLegislation": {
-    "count": 2737,
-    "url": "https://api.congress.gov/v3/member/S001203/cosponsored-legislation"
-  },
-  "currentMember": true,
-  "depiction": {
-    "attribution": "<a href=\"http://www.senate.gov/artandhistory/history/common/generic/Photo_Collection_of_the_Senate_Historical_Office.htm\">Courtesy U.S. Senate Historical Office</a>",
-    "imageUrl": "/images/legislators/S001203.jpg"
-  },
-  "directOrderName": "Tina Smith",
-  "firstName": "Tina",
-  "honorificName": "Ms.",
-  "invertedOrderName": "Smith, Tina",
+  "bioguide": "S001203",
+  "displayName": "Tina Smith",
   "lastName": "Smith",
-  "officialWebsiteUrl": "https://www.smith.senate.gov",
+  "sortName": "smith tina flint",
+  "knownAs": [],
+  "chamber": "senate",
+  "state": "MN",
+  "party": "D",
   "partyHistory": [
     {
-      "partyAbbreviation": "D",
-      "partyName": "Democratic",
-      "startYear": 2018
+      "party": "D",
+      "start": "2018-01-03"
     }
   ],
-  "previousNames": [
-    {
-      "directOrderName": "Tina Smith",
-      "firstName": "Tina",
-      "honorificName": "Ms.",
-      "invertedOrderName": "Smith, Tina",
-      "lastName": "Smith",
-      "startDate": "2018-01-03T00:00:00Z"
-    }
-  ],
-  "sponsoredLegislation": {
-    "count": 331,
-    "url": "https://api.congress.gov/v3/member/S001203/sponsored-legislation"
+  "current": true,
+  "portrait": {
+    "file": "portraits/S001203.jpg",
+    "sourceUrl": "https://www.congress.gov/img/member/s001203_200.jpg",
+    "attribution": "<a href=\"http://www.senate.gov/artandhistory/history/common/generic/Photo_Collection_of_the_Senate_Historical_Office.htm\">Courtesy U.S. Senate Historical Office</a>"
   },
-  "state": "Minnesota",
-  "terms": [
+  "sources": [
     {
-      "chamber": "Senate",
-      "congress": 115,
-      "endYear": 2019,
-      "memberType": "Senator",
-      "startYear": 2018,
-      "stateCode": "MN",
-      "stateName": "Minnesota"
+      "url": "https://raw.githubusercontent.com/unitedstates/congress-legislators/main/legislators-historical.yaml",
+      "retrieved": "2026-12-14T02:22:17.006Z",
+      "sha256": "1f0363d15fe61482002cc34bfeec629d5bfda6e1cf51ed911b0dfeeb2e6e7170"
     },
     {
-      "chamber": "Senate",
-      "congress": 116,
-      "endYear": 2021,
-      "memberType": "Senator",
-      "startYear": 2019,
-      "stateCode": "MN",
-      "stateName": "Minnesota"
+      "url": "https://raw.githubusercontent.com/unitedstates/congress-legislators/main/legislators-current.yaml",
+      "retrieved": "2026-12-14T02:22:16.533Z",
+      "sha256": "1758d2f9070b812a31430b92f5bf7f1f4ee67781a9200a65332af40cfebfc06e"
     },
     {
-      "chamber": "Senate",
-      "congress": 117,
-      "endYear": 2023,
-      "memberType": "Senator",
-      "startYear": 2021,
-      "stateCode": "MN",
-      "stateName": "Minnesota"
+      "url": "https://raw.githubusercontent.com/unitedstates/congress-legislators/main/legislators-social-media.yaml",
+      "retrieved": "2026-12-14T02:22:16.496Z",
+      "sha256": "b469a0f3641099f473f08c2c505aa2dc7307fa16064924893c56cc10c4829bb6"
     },
     {
-      "chamber": "Senate",
-      "congress": 118,
-      "endYear": 2025,
-      "memberType": "Senator",
-      "startYear": 2023,
-      "stateCode": "MN",
-      "stateName": "Minnesota"
-    },
-    {
-      "chamber": "Senate",
-      "congress": 119,
-      "memberType": "Senator",
-      "startYear": 2025,
-      "stateCode": "MN",
-      "stateName": "Minnesota"
+      "url": "https://api.congress.gov/v3/member/S001203?format=json",
+      "retrieved": "2026-12-13T15:35:06.278Z",
+      "sha256": "485fe9bb79c057fabfea29bd89a9b62b67af9edc51eae25318908c982395d18c"
     }
   ],
-  "updateDate": "2026-03-08T10:32:46Z",
-  "id": {
-    "bioguide": "S001203",
-    "lis": "S394",
+  "firstName": "Tina",
+  "lis": "S394",
+  "officialWebsiteUrl": "https://www.smith.senate.gov",
+  "ids": {
     "govtrack": 412742,
     "votesmart": 152968,
-    "fec": [
-      "S8MN00578"
-    ],
+    "fec": "S8MN00578",
     "cspan": 111313,
     "icpsr": 41706,
     "wikipedia": "Tina Smith",
@@ -108,54 +56,11 @@
     "google_entity_id": "kg:/m/0127xvy3",
     "maplight": 2253,
     "opensecrets": "N00042353",
-    "pictorial": 13389,
+    "pictorial": 13389
+  },
+  "social": {
     "twitter": "SenTinaSmith",
-    "twitter_id": 941000686275387400,
     "facebook": "USSenTinaSmith",
-    "instagram": "senatortinasmith",
-    "bluesky": "smith.senate.gov"
-  },
-  "name": {
-    "first": "Tina",
-    "middle": "Flint",
-    "last": "Smith",
-    "official_full": "Tina Smith"
-  },
-  "bio": {
-    "birthday": "1958-03-04",
-    "gender": "F"
-  },
-  "latest_term": {
-    "type": "sen",
-    "start": "2021-01-03",
-    "end": "2027-01-03",
-    "state": "MN",
-    "class": 2,
-    "state_rank": "junior",
-    "party": "Democrat",
-    "url": "https://www.smith.senate.gov",
-    "contact_form": "https://www.smith.senate.gov/share-your-opinion/",
-    "address": "720 Hart Senate Office Building Washington DC 20510",
-    "office": "720 Hart Senate Office Building",
-    "phone": "202-224-5641"
-  },
-  "lis_member_id": "S394",
-  "committees": [
-    {
-      "name": "Committee on Finance",
-      "code": "SSFI00"
-    },
-    {
-      "name": "Committee on Agriculture, Nutrition, and Forestry",
-      "code": "SSAF00"
-    },
-    {
-      "name": "Committee on Banking, Housing, and Urban Affairs",
-      "code": "SSBK00"
-    },
-    {
-      "name": "Committee on Indian Affairs",
-      "code": "SLIA00"
-    }
-  ]
+    "instagram": "senatortinasmith"
+  }
 }
