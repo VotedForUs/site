@@ -7,12 +7,17 @@
  * - **Order.** Moves the members into the chosen view's order, so reading and
  *   Tab order follow the columns on screen. The elements are moved, never
  *   rebuilt: their microdata, and focus inside them, stay as they are.
- * - **Filters.** One state, or only the reader's members, by `hidden`. CSS
- *   could do the state filter alone, but only with a rule per state, and those
- *   56 rules were two thirds of the page's style time.
+ * - **Filters, set by the page.** The page has one state control and one
+ *   "only my members" control for every vote on it, and sets them here as the
+ *   `state` and `only-mine` attributes. Members outside them are `hidden`.
+ *   With a state chosen, "By state" would be one group, so CSS stops offering
+ *   it and, if it was showing, this switches to "By vote" — and back when the
+ *   state is cleared. (CSS could filter by state alone, but only with a rule
+ *   per state; those 56 rules were two thirds of the page's style time.)
  * - **Memory.** Remembers the view; marks the reader's members (pinned, or
  *   from their saved state) with `data-mine`.
- * - **Announcing.** One status message per change, never one per member.
+ * - **Announcing.** One status message per change of view, never one per
+ *   member. Filters are the page's to announce: it changes every vote at once.
  *
  * Sort keys are read from the markup itself — the bioguide id and surname
  * from the member's microdata and link, party, state and cast from the three
@@ -59,16 +64,22 @@ export class VfuVoteEvent extends HTMLElement {
   #states: HTMLElement | null = null;
   #flat: HTMLElement | null = null;
   #status: HTMLElement | null = null;
-  #select: HTMLSelectElement | null = null;
-  #onlyMine: HTMLInputElement | null = null;
   #view: VoteEventView = 'state';
+  /** "By vote" was chosen for the reader because a state was; undo it when the state goes. */
+  #stateMovedView = false;
+
+  static observedAttributes = ['state', 'only-mine'];
+
+  /** The state the page chose, or ''. */
+  get state(): string { return this.getAttribute('state') ?? ''; }
+
+  /** Only the reader's members, as the page chose. */
+  get onlyMine(): boolean { return this.hasAttribute('only-mine'); }
 
   connectedCallback() {
     this.#states = this.querySelector('.ve-states');
     this.#flat = this.querySelector('.ve-flat');
     this.#status = this.querySelector('[data-ve-status]');
-    this.#select = this.querySelector('.ve-filter select');
-    this.#onlyMine = this.querySelector('.ve-filter input[type="checkbox"]');
     if (!this.#states || !this.#flat) return;
     this.#members = [...this.#states.querySelectorAll<HTMLElement>('.ve-members > li')].map(readMember);
 
@@ -85,7 +96,7 @@ export class VfuVoteEvent extends HTMLElement {
     const radio = radios.find((r) => r.value === start);
     if (radio) radio.checked = true;
     this.#apply(start, false);
-    this.#filter(false);
+    this.#onFilters();
 
     this.addEventListener('change', this.#onChange);
   }
@@ -94,8 +105,31 @@ export class VfuVoteEvent extends HTMLElement {
     this.removeEventListener('change', this.#onChange);
   }
 
+  attributeChangedCallback() {
+    if (this.#members.length) this.#onFilters();
+  }
+
   /** The view now shown. */
   get view(): VoteEventView { return this.#view; }
+
+  /** Check a view's radio and show it, without remembering it as the reader's choice. */
+  #show(view: VoteEventView) {
+    const radio = this.querySelector<HTMLInputElement>(`.ve-views input[value="${view}"]`);
+    if (radio) radio.checked = true;
+    this.#apply(view, false);
+  }
+
+  /** The page changed a filter: hide who it leaves out, and leave "By state" if one state is left. */
+  #onFilters() {
+    if (this.state && this.#view === 'state') {
+      this.#show('cast');
+      this.#stateMovedView = true;
+    } else if (!this.state && this.#stateMovedView) {
+      this.#show('state');
+      this.#stateMovedView = false;
+    }
+    this.#filter();
+  }
 
   /** Put the members in a view's order. Grouped-by-state is the HTML's own order. */
   #apply(view: VoteEventView, announce = true) {
@@ -128,9 +162,9 @@ export class VfuVoteEvent extends HTMLElement {
   }
 
   /** Hide every member outside the chosen state, or not the reader's; and any state left empty. */
-  #filter(announce = true) {
-    const state = this.#select?.value ?? '';
-    const onlyMine = Boolean(this.#onlyMine?.checked);
+  #filter() {
+    const state = this.state;
+    const onlyMine = this.onlyMine;
     const shown = new Set<HTMLElement>();
     for (const m of this.#members) {
       const show = (!state || m.key.s === state) && (!onlyMine || m.el.hasAttribute('data-mine'));
@@ -138,25 +172,23 @@ export class VfuVoteEvent extends HTMLElement {
       if (show) shown.add(m.state);
     }
     for (const li of this.#states!.children as HTMLCollectionOf<HTMLElement>) li.hidden = !shown.has(li);
-    if (announce) this.#say();
   }
 
   /** One message for the change just made: what is shown, and how many. */
   #say() {
     if (!this.#status) return;
     const shown = this.#members.filter((m) => !m.el.hidden).length;
-    const where = this.#select?.value ? `, ${this.#select.selectedOptions[0]?.textContent}` : '';
-    const whose = this.#onlyMine?.checked ? ', my members only' : '';
+    const where = this.state ? `, ${this.state}` : '';
+    const whose = this.onlyMine ? ', my members only' : '';
     this.#status.textContent = `${VOTE_EVENT_VIEW_LABELS[this.#view]}${where}${whose}: ${shown} of ${this.#members.length} members`;
   }
 
   #onChange = (event: Event) => {
     const target = event.target as HTMLElement;
-    if (target instanceof HTMLInputElement && target.type === 'radio' && target.closest('.ve-views')) {
-      if (target.checked) this.#apply(target.value as VoteEventView);
-      return;
+    if (target instanceof HTMLInputElement && target.type === 'radio' && target.closest('.ve-views') && target.checked) {
+      this.#stateMovedView = false;
+      this.#apply(target.value as VoteEventView);
     }
-    if (target.closest('.ve-filter')) this.#filter();
   };
 }
 
