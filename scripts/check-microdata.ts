@@ -5,7 +5,7 @@
  *
  * ```bash
  * npm run build:smoke                    # something to check
- * npm run test:microdata                 # offline (downloads schema.org's vocabulary once)
+ * npm run test:microdata                 # offline
  * npm run microdata:remote               # the same pages, by validator.schema.org
  * npm run test:microdata -- dist/votes/119-s-1-3/index.html
  * npm run test:microdata -- http://localhost:4321/votes/119-s-1-3
@@ -16,7 +16,7 @@
 import * as fs from 'node:fs';
 import * as path from 'node:path';
 import { fileURLToPath } from 'node:url';
-import { checkPage, loadVocabulary, type PageReport } from './microdata/check.js';
+import { checkPage, type PageReport } from './microdata/check.js';
 import { checkPageRemotely } from './microdata/remote.js';
 
 const REPO_ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
@@ -77,16 +77,15 @@ export function formatReport(page: string, { types, problems }: PageReport): str
  */
 export async function checkMicrodata(
   pages: string[],
-  options: { remote?: boolean; distDir?: string; cacheDir?: string; log?: (line: string) => void } = {},
+  options: { remote?: boolean; distDir?: string; log?: (line: string) => void } = {},
 ): Promise<boolean> {
   const distDir = options.distDir ?? path.join(REPO_ROOT, 'dist');
   const log = options.log ?? console.log;
   const targets = pages.length ? pages : samplePages(distDir);
-  const vocabulary = options.remote ? null : await loadVocabulary(options.cacheDir ?? path.join(REPO_ROOT, '.cache'));
   let passed = true;
   for (const page of targets) {
     const { html, url } = await readPage(page, distDir);
-    const report = options.remote ? await checkPageRemotely(html) : await checkPage(html, url, vocabulary);
+    const report = options.remote ? await checkPageRemotely(html) : checkPage(html, url);
     // A vote's page is nothing without its votes; a bill or member page may have no microdata yet.
     if (/\/votes\/[^/]+\/?$/.test(new URL(url).pathname) && !report.types.VoteAction) {
       report.problems.push({ severity: 'error', message: 'A vote page has no VoteAction', count: 1 });
