@@ -24,7 +24,7 @@ Static Astro site for **[VotedFor.Us](https://votedfor.us)**: present congressio
   - `@votedforus:registry=https://npm.pkg.github.com`
   - `@scottnath:registry=https://npm.pkg.github.com`
 - **Never** install `@votedforus/votes` via `file:` / `link:` — registry only (`npm.pkg.github.com`).
-- Direct deps: `@votedforus/votes`. Dev: `@scottnath/devx`, `typescript`, `@drop-in/graffiti`, `puppeteer`, `@types/node`.
+- Direct deps: `@votedforus/votes`. Dev: `@scottnath/devx`, `typescript`, `@drop-in/graffiti`, `puppeteer`, `parse5`, `@types/node`, `@types/react` (the Storybook panel).
 - Astro / Storybook / Chromatic / Zod / tsx arrive **transitively** via `@scottnath/devx`. `typescript` is listed directly: devx does not pass it on.
 
 ## Domain rules (must respect)
@@ -243,6 +243,14 @@ Astro, Storybook and their kin move when `@scottnath/devx` moves; bump devx rath
 - `astro.config.mjs` bundles `@storybook-astro/framework` into the `prerender` Vite environment. `storybook build` needs it; remove it once the framework sets it itself.
 - **Chromatic** (`chromatic.yml`, `CHROMATIC_PROJECT_TOKEN`) builds the static Storybook on every push, snapshots each story and runs its play function. It is the only place the static Storybook is published; PR previews carry the site alone.
 
+### Microdata panel
+
+`.storybook/addons/microdata/` is a local addon: a **Microdata** panel showing the items in a story's HTML, redrawn as the story changes, with problems beside the property they are on.
+
+- It is for writing microdata, not testing it. Its problems must never fail a story: do not report them to Storybook's test results or assert on them in a play function.
+- `preview.ts` runs in every story's page, so it does nothing until the panel asks. Keep it that way; Chromatic and the static build load it too.
+- Keep it general: rules about votes go in `scripts/microdata/check.ts`.
+
 ## Testing conventions
 
 - Native **Node.js test runner** (devx's `runNodeTests`, configured in `test.config.js`) + `node:assert` + `tsx` — not Jest/Mocha.
@@ -254,9 +262,9 @@ Astro, Storybook and their kin move when `@scottnath/devx` moves; bump devx rath
 
 `npm run test:microdata` needs built pages (`npm run build:smoke`) or a running server (`-- http://localhost:4321/votes/119-s-1-3`). It exits 1 on errors, 2 if it could not run.
 
-- `scripts/microdata/read.ts` reads the page by the HTML standard's rules and hands it to two npm validators as JSON-LD. Do not point either validator at the HTML: both ignore `itemref` and misread `<link>` and `<time>`.
-- `scripts/microdata/check.ts` holds the site's own rules: a `VoteAction` names its member, their position and what it was on, once per member, and no value is empty.
-- schema.org's vocabulary is pinned (`SCHEMA_ORG_VERSION`), downloaded once into `.cache/`, then read from disk.
+- `scripts/microdata/read.ts` reads microdata by the HTML standard's rules. `validate.ts` checks it against schema.org's vocabulary and knows nothing about votes. Both run in Node and in the browser, and the Storybook panel uses them too.
+- `scripts/microdata/check.ts` adds the site's own rules, for pages only: a `VoteAction` names its member, their position and what it was on, once per member.
+- `scripts/microdata/vocabulary.json` is generated from schema.org's published release and committed. Do not edit it: `npm run microdata:vocabulary -- 30.0`.
 - `npm run microdata:remote` posts the pages to an endpoint validator.schema.org does not document. Run it by hand; nothing automatic may depend on it.
 - Neither is part of `verify`: vote and member pages do not pass yet.
 - Google's Rich Results Test has no API and no rich result for votes. Use it on a PR preview when adding a type it supports, such as breadcrumbs.

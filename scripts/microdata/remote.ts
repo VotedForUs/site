@@ -5,7 +5,7 @@
  * API and may change or refuse without notice, so nothing automatic depends on
  * it: it is for running by hand (`npm run microdata:remote`).
  */
-import type { PageReport, Problem } from './check.js';
+import { countProblems, type PageReport } from './check.js';
 
 const ENDPOINT = 'https://validator.schema.org/validate';
 
@@ -30,16 +30,12 @@ export function parseRemoteReply(body: string): PageReport {
   if (!Array.isArray(reply?.errors) || !Array.isArray(reply.tripleGroups)) {
     throw new RemoteFormatError(`${ENDPOINT} replied in a form this script does not know`);
   }
-  const problems = new Map<string, Problem>();
-  for (const { errorType, args, ownerToSeverity } of reply.errors) {
-    const message = `${errorType}: ${Array.isArray(args) ? args.join(', ') : ''}`;
-    const severity = Object.values(ownerToSeverity ?? {}).includes('WARNING') ? 'warning' : 'error';
-    const known = problems.get(message);
-    if (known) known.count++;
-    else problems.set(message, { severity, message, count: 1 });
-  }
+  const problems = reply.errors.map(({ errorType, args, ownerToSeverity }) => ({
+    message: `${errorType}: ${Array.isArray(args) ? args.join(', ') : ''}`,
+    severity: Object.values(ownerToSeverity ?? {}).includes('WARNING') ? ('warning' as const) : ('error' as const),
+  }));
   const types = Object.fromEntries(reply.tripleGroups.map((g) => [String(g.type), g.nodes?.length ?? 0]));
-  return { types, problems: [...problems.values()] };
+  return { types, problems: countProblems(problems) };
 }
 
 /**

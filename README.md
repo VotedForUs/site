@@ -208,7 +208,8 @@ All data is validated against Zod schemas at build time, ensuring type safety ac
 | `npm run build:smoke` | Limited build for checks |
 | `npm run test:microdata` | Check the microdata on built pages, or on files or URLs given after `--` |
 | `npm run microdata:remote` | The same check, by validator.schema.org |
-| `npm run storybook` | Storybook on port 6006 |
+| `npm run microdata:vocabulary -- 30.0` | Move those checks to another schema.org release |
+| `npm run storybook` | Storybook on port 6006; its Microdata panel shows the microdata in each story |
 | `npm run build-storybook` / `npm run check:storybook` | Static Storybook, and the check that every story pre-rendered |
 | `npm run verify` | Everything CI runs; run before pushing |
 | `npm run deps:check` | List outdated dependencies |
