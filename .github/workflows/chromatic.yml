@@ -38,7 +38,14 @@ jobs:
           NODE_AUTH_TOKEN: ${{ secrets.PERSONAL_TOKEN }}
           PUPPETEER_SKIP_DOWNLOAD: 'true'
 
+      # TurboSnap (on in the Chromatic project) snapshots only stories whose
+      # dependencies changed, traced through Storybook's build. Astro stories
+      # are rendered on the server, so what an .astro component imports
+      # (render functions, CSS, utils) is not in that trace: a change to it
+      # alone looks like no change, and the build is skipped. Any change under
+      # src/ snapshots every story.
       - name: Run Chromatic
         uses: chromaui/action@latest
         with:
           projectToken: ${{ secrets.CHROMATIC_PROJECT_TOKEN }}
+          externals: src/**
