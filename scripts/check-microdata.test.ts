@@ -109,6 +109,14 @@ describe('checkPage', () => {
 describe('siteProblems', () => {
   const problemsIn = (html: string) => siteProblems(readMicrodata(html, URL_));
 
+  it('wants only a subject from a chamber’s vote, whose members’ votes are its result', () => {
+    const chamber = (inner: string) => problemsIn(
+      `<div itemscope itemtype="https://schema.org/VoteAction"><span itemprop="agent" itemscope itemtype="https://schema.org/GovernmentOrganization"><span itemprop="name">House</span></span>${inner}</div>`);
+    assert.deepEqual(chamber('<link itemprop="object" href="https://votedfor.us/bills/119-hr-1">'), []);
+    assert.deepEqual(chamber(''), ["A chamber's VoteAction does not say what the vote was on (object)"]);
+    assert.deepEqual(chamber('<p itemprop="object" itemscope itemtype="https://schema.org/Legislation"><span itemprop="legislationIdentifier">H.R. 1</span></p>'), []);
+  });
+
   it('wants a member, a position and a subject', () => {
     assert.equal(problemsIn('<p itemscope itemtype="https://schema.org/VoteAction"></p>').length, 3);
   });
