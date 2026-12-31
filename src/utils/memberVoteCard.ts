@@ -7,9 +7,10 @@
  * member's identity has to be written too — on a member's page it is already
  * in the markup, on a roll it changes with every row.
  */
-import { buildLegislatorVoteDisplay } from './legislatorVoteDisplay.js';
+import { buildLegislatorVoteDisplay, memberOffice, memberSeat } from './legislatorVoteDisplay.js';
 import type { VotedCardProps } from '../types/votedCard.js';
 import {
+  billPath,
   memberBillPath,
   memberVotePath,
   stubsCover,
@@ -34,6 +35,10 @@ type CastInput = {
   chamber: 'sen' | 'rep';
   state: string;
   district?: number;
+  /** When the vote was held (ISO date or date-time): the chamber's vote's startTime. */
+  voteDate?: string;
+  /** The bill as its label reads ("H.R. 2616"): Legislation's legislationIdentifier. */
+  billIdentifier?: string;
   shareOrigin: string;
   /** What stubs the build wrote — `SHARE_STUB_SCOPE` from `src/shareConfig.ts`. */
   shareStubScope?: string;
@@ -61,6 +66,28 @@ export type VoteCardIdentity = {
   memberSubtitle: string;
   party: string;
   imageUrl: string | null;
+  /** schema.org jobTitle: the office ("U.S. Senator"). */
+  jobTitle: string;
+  /** schema.org workLocation: the seat ("AL-4", "VT"). */
+  seat: string;
+};
+
+/**
+ * The card's microdata about the vote and the bill, which changes whenever
+ * the card is refilled for another vote. Absent values remove their element:
+ * the card never carries an empty or a previous vote's value.
+ */
+export type VoteCardMicrodata = {
+  /** itemid of the chamber's VoteAction: the vote page's full URL. */
+  voteItemId: string;
+  /** "House" or "Senate": the chamber's vote's agent. */
+  chamberName: string;
+  voteDate?: string;
+  /** itemid of the Legislation: the bill page's full URL. */
+  billItemId: string;
+  /** Legislation url, under the deployment base. */
+  billUrl: string;
+  billIdentifier?: string;
 };
 
 /** Values written into the dialog shell and {@link VotedCard} slots. */
@@ -78,6 +105,7 @@ export type MemberVoteCardFields = {
   nextHref: string | null;
   closeHref: string;
   identity?: VoteCardIdentity;
+  microdata?: VoteCardMicrodata;
 };
 
 /** The parts of the card that do not depend on where it is open. */
@@ -108,8 +136,43 @@ function castFields(input: CastInput) {
         stubs: stubsCover(input.shareStubScope ?? '', input.billId),
         base: input.base ?? '/',
       }),
+      microdata: voteMicrodata({
+        origin: input.shareOrigin,
+        base: input.base ?? '/',
+        voteId: input.voteId,
+        billId: input.billId,
+        chamber: input.chamber,
+        voteDate: input.voteDate,
+        billIdentifier: input.billIdentifier,
+      }),
     },
   };
+}
+
+/** The vote's and bill's microdata for one card. */
+function voteMicrodata(input: {
+  origin: string;
+  base: string;
+  voteId: string;
+  billId: string;
+  chamber: 'sen' | 'rep';
+  voteDate?: string;
+  billIdentifier?: string;
+}): VoteCardMicrodata {
+  const origin = input.origin.replace(/\/$/, '');
+  return {
+    voteItemId: input.voteId ? origin + votePath(input.voteId, '/') : '',
+    chamberName: input.chamber === 'sen' ? 'Senate' : 'House',
+    voteDate: input.voteDate,
+    billItemId: input.billId ? origin + billPath(input.billId, '/') : '',
+    billUrl: input.billId ? billPath(input.billId, input.base) : '',
+    billIdentifier: input.billIdentifier,
+  };
+}
+
+/** The member's office and seat, as the card's Person names them. */
+function personMicrodata(chamber: 'sen' | 'rep', state: string, district?: number) {
+  return { jobTitle: memberOffice(chamber), seat: memberSeat(state, chamber === 'rep' ? district : undefined) };
 }
 
 /**
@@ -149,6 +212,7 @@ export function rollVoteCardFields(input: RollVoteCardInput): MemberVoteCardFiel
       memberSubtitle: display.memberSubtitle,
       party: input.party,
       imageUrl: input.imageUrl,
+      ...personMicrodata(input.chamber, input.state, input.district),
     },
   };
 }
@@ -161,9 +225,9 @@ export function rollVoteCardFields(input: RollVoteCardInput): MemberVoteCardFiel
  * @param props - One cast's card props, as `toVotedCardProps` builds them
  * @returns Fields for {@link applyVoteCard}
  */
-export function cardFieldsFromProps(props: VotedCardProps): MemberVoteCardFields {
+export function cardFieldsFromProps(props: VotedCardProps, origin = ''): MemberVoteCardFields {
   return {
-    voteId: '',
+    voteId: props.voteId ?? '',
     voteVerb: props.voteVerb,
     emoji: props.emoji,
     actionLabel: props.actionLabel,
@@ -181,7 +245,17 @@ export function cardFieldsFromProps(props: VotedCardProps): MemberVoteCardFields
       memberSubtitle: props.memberSubtitle,
       party: props.party,
       imageUrl: props.imageUrl || null,
+      ...personMicrodata(props.chamber, props.state, props.district),
     },
+    microdata: voteMicrodata({
+      origin,
+      base: '/',
+      voteId: props.voteId ?? '',
+      billId: props.billId ?? '',
+      chamber: props.chamber,
+      voteDate: props.voteDate,
+      billIdentifier: props.legislationIdentifier || undefined,
+    }),
   };
 }
 
@@ -208,6 +282,7 @@ export function applyVoteCard(root: ParentNode, fields: MemberVoteCardFields): v
   setMeta(root, '[data-field="action-option"]', fields.schemaActionOption);
   setMeta(root, '[data-field="description"]', fields.schemaDescription);
   if (fields.identity) applyIdentity(root, fields.identity);
+  if (fields.microdata) applyMicrodata(root, fields.microdata, fields);
 
   const share = root.querySelector<HTMLInputElement>('[data-share]');
   if (share) share.value = fields.shareUrl;
@@ -239,7 +314,8 @@ function applyIdentity(root: ParentNode, identity: VoteCardIdentity): void {
   setText(root, '[data-field="subtitle"]', identity.memberSubtitle);
   setText(root, '[data-field="party"]', identity.party);
   setMeta(root, '[data-field="identifier"]', identity.bioguideId);
-  setMeta(root, '[data-field="job-title"]', identity.memberSubtitle);
+  setMeta(root, '[data-field="job-title"]', identity.jobTitle);
+  setMeta(root, '[data-field="seat"]', identity.seat);
   root.querySelector('[data-field="same-as"]')
     ?.setAttribute('href', `https://bioguide.congress.gov/search/bio/${identity.bioguideId}`);
 
@@ -279,6 +355,62 @@ function setText(root: ParentNode, selector: string, value: string): void {
 function setMeta(root: ParentNode, selector: string, value: string): void {
   const el = root.querySelector(selector);
   if (el) el.setAttribute('content', value);
+}
+
+/**
+ * Write the vote's and the bill's microdata, so a refilled card describes the
+ * vote it now shows. Each optional value adds or removes its element.
+ *
+ * @param root - Search root
+ * @param md - The vote and bill
+ * @param fields - The card's other fields (the vote id, the bill's title)
+ */
+function applyMicrodata(root: ParentNode, md: VoteCardMicrodata, fields: MemberVoteCardFields): void {
+  const vote = root.querySelector<HTMLElement>('[data-field="vote"]');
+  const bill = root.querySelector<HTMLElement>('[data-field="bill"]');
+  if (vote) {
+    setItemId(vote, md.voteItemId);
+    setValue(vote, 'vote-id', 'meta', 'identifier', fields.voteId);
+    setMeta(vote, '[data-field="chamber"]', md.chamberName);
+    setValue(vote, 'vote-date', 'meta', 'startTime', md.voteDate);
+  }
+  if (bill) {
+    setItemId(bill, md.billItemId);
+    setMeta(bill, '[data-field="bill-name"]', fields.billTitle);
+    setValue(bill, 'bill-identifier', 'meta', 'legislationIdentifier', md.billIdentifier);
+    setValue(bill, 'bill-url', 'link', 'url', md.billUrl);
+  }
+}
+
+/** Set an item's itemid, or drop it when there is none. */
+function setItemId(el: HTMLElement, id: string): void {
+  if (id) el.setAttribute('itemid', id);
+  else el.removeAttribute('itemid');
+}
+
+/**
+ * Give an item one property element holding `value`, created when missing and
+ * removed when there is no value: microdata never carries an empty value.
+ *
+ * @param scope - The item element
+ * @param field - Its `data-field`
+ * @param tag - `meta` (content) or `link` (href)
+ * @param itemprop - The property name
+ * @param value - The value, or nothing
+ */
+function setValue(scope: HTMLElement, field: string, tag: 'meta' | 'link', itemprop: string, value: string | undefined): void {
+  let el = scope.querySelector<HTMLElement>(`:scope > [data-field="${field}"]`);
+  if (!value) {
+    el?.remove();
+    return;
+  }
+  if (!el) {
+    el = document.createElement(tag);
+    el.setAttribute('itemprop', itemprop);
+    el.dataset.field = field;
+    scope.prepend(el);
+  }
+  el.setAttribute(tag === 'link' ? 'href' : 'content', value);
 }
 
 /**

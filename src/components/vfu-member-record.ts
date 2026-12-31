@@ -234,6 +234,7 @@ export class VfuMemberRecord extends HTMLElement {
     if (index < 0 || !this.#card) return;
     const { vote, cast } = this.#billVotes[index];
     const billTitle = this.#selectedBill.querySelector('.row-title')?.textContent?.trim() ?? '';
+    const billIdentifier = this.#selectedBill.querySelector('.row-id')?.textContent?.trim() || undefined;
     const fields = memberVoteCardFields({
       voteId,
       billId: vote.b,
@@ -242,6 +243,8 @@ export class VfuMemberRecord extends HTMLElement {
       recordType: vote.k,
       voteTitle: vote.q,
       billTitle,
+      billIdentifier,
+      voteDate: vote.d,
       nameTitle: this.nameTitle,
       party: this.party,
       stateName: this.stateName,

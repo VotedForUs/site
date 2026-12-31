@@ -12,7 +12,7 @@
  */
 import type { VoteRollRow } from '../utils/voteRollSortOrders';
 import { addVoteRollSortOrders } from '../utils/voteRollSortOrders';
-import { voteCardPath, votePath } from '../utils/voteLinks.js';
+import { billPath, voteCardPath, votePath } from '../utils/voteLinks.js';
 import { buildLegislatorVoteDisplay } from '../utils/legislatorVoteDisplay.js';
 import { stateNameFromCode } from '../utils/stateNames.js';
 import { SHARE_STUB_SCOPE } from '../shareConfig.js';
@@ -49,6 +49,10 @@ interface Props {
   chamber?: 'sen' | 'rep';
   /** The vote's `kind`; makes a consent vote's card name its kind. */
   recordType?: string;
+  /** When the vote was held: the card's microdata startTime. */
+  voteDate?: string;
+  /** The bill's label ("H.R. 2616"): the card's microdata legislationIdentifier. */
+  billIdentifier?: string;
 }
 
 const {
@@ -65,6 +69,8 @@ const {
   billTitle = '',
   chamber = 'rep',
   recordType,
+  voteDate,
+  billIdentifier,
 } = Astro.props;
 
 const withOrders = addVoteRollSortOrders(rows);
@@ -94,6 +100,8 @@ const shell = buildLegislatorVoteDisplay({
   bill-title={billTitle}
   chamber={chamber}
   record-type={recordType}
+  vote-date={voteDate}
+  bill-identifier={billIdentifier}
   base={base}
   share-origin={seoConfig.baseURL}
   share-stub-scope={SHARE_STUB_SCOPE}
@@ -162,9 +170,13 @@ const shell = buildLegislatorVoteDisplay({
         imageUrl: first.imageUrl ?? '',
         voteCast: first.vote,
         voteTitle,
-        legislationIdentifier: '',
+        legislationIdentifier: billIdentifier ?? '',
         legislationType: '',
         billTitle,
+        voteId,
+        billId,
+        voteDate,
+        billUrl: billPath(billId, base),
         displayName: shell.displayName,
         memberSubtitle: shell.memberSubtitle,
         voteVerb: shell.voteVerb,

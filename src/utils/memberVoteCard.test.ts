@@ -91,7 +91,31 @@ describe('rollVoteCardFields', () => {
       memberSubtitle: 'Democrat, Maryland Senator',
       party: 'Democrat',
       imageUrl: '/images/legislators/A000382.jpg',
+      jobTitle: 'U.S. Senator',
+      seat: 'MD',
     });
+  });
+
+  it('names the vote and the bill its microdata is about, so a refilled card is not left on the last one', () => {
+    assert.deepEqual(rollVoteCardFields({ ...input, voteDate: '2025-01-09', billIdentifier: 'S. 1' }).microdata, {
+      voteItemId: 'https://votedfor.us/votes/119-s-1-3',
+      chamberName: 'Senate',
+      voteDate: '2025-01-09',
+      billItemId: `https://votedfor.us/bills/${input.billId}`,
+      billUrl: `/bills/${input.billId}`,
+      billIdentifier: 'S. 1',
+    });
+    // Nothing known, nothing claimed: no date, no label.
+    const bare = rollVoteCardFields(input).microdata!;
+    assert.equal(bare.voteDate, undefined);
+    assert.equal(bare.billIdentifier, undefined);
+  });
+
+  it('names a representative’s seat by district, and an at-large seat by its state', () => {
+    const rep = { ...input, chamber: 'rep' as const, state: 'NY', district: 12 };
+    assert.deepEqual([rollVoteCardFields(rep).identity?.jobTitle, rollVoteCardFields(rep).identity?.seat], ['U.S. Representative', 'NY-12']);
+    assert.equal(rollVoteCardFields({ ...rep, state: 'VT', district: 0 }).identity?.seat, 'VT at large');
+    assert.equal(rollVoteCardFields(rep).microdata?.chamberName, 'House');
   });
 
   it('shares the stub where one was built for the vote’s bill, or for every cast', () => {
@@ -146,6 +170,7 @@ describe('cardFieldsFromProps', () => {
       bioguideId: 'S000033', displayName: 'Sen. Bernard Sanders',
       memberSubtitle: 'Independent, Vermont Senator', party: 'Independent',
       imageUrl: '/images/legislators/S000033.jpg',
+      jobTitle: 'U.S. Senator', seat: 'VT',
     });
   });
 

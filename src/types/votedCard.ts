@@ -44,6 +44,10 @@ export type VotedCardProps = {
   voteDate?: string;
   /** Bill page URL for Legislation.url. */
   billUrl?: string;
+  /** The vote this cast was on (`119-h-2-184`): the itemid of the chamber's VoteAction. */
+  voteId?: string;
+  /** The bill the vote is on (`119-hr-2616`): the itemid of its Legislation. */
+  billId?: string;
   /**
    * schema.org `actionOption` — the position (Yea / Nay / …).
    * Consent votes are Yea; the visible `actionLabel` may still name the kind.

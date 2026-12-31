@@ -233,6 +233,8 @@ export function toVotedCardProps(view: LegislatorVoteView): VotedCardProps {
       ? view.display.actionLabel
       : view.vote.title,
     billUrl: billPath(view.ids.billId),
+    voteId: view.ids.voteId,
+    billId: view.ids.billId,
   };
 }
 

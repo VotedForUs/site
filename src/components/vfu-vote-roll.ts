@@ -122,6 +122,8 @@ export class VfuVoteRoll extends HTMLElement {
       recordType: this.getAttribute('record-type') ?? undefined,
       voteTitle: this.getAttribute('vote-title') ?? '',
       billTitle: this.getAttribute('bill-title') ?? '',
+      billIdentifier: this.getAttribute('bill-identifier') || undefined,
+      voteDate: this.getAttribute('vote-date') || undefined,
       nameTitle: row.dataset.nameTitle ?? row.dataset.name ?? '',
       party: row.dataset.party ?? '',
       stateName: stateNameFromCode(state),

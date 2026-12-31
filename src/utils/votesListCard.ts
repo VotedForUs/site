@@ -29,6 +29,8 @@ export type ListVoteCardInput = {
   entry: PanelEntry;
   /** The bill's display title; the bill id when it has not loaded. */
   billTitle: string;
+  /** The bill's label ("H.R. 2616"), once the bills have loaded. */
+  billIdentifier?: string;
   /** Members either side in the order the panel lists them. */
   prev?: string | null;
   next?: string | null;
@@ -56,6 +58,8 @@ export function listVoteCardFields(input: ListVoteCardInput): MemberVoteCardFiel
     recordType: row.k,
     voteTitle: row.q,
     billTitle: input.billTitle,
+    billIdentifier: input.billIdentifier,
+    voteDate: row.t ?? row.d,
     nameTitle: `${listMemberTitle(row, entry)} ${entry.full}`,
     party: partyName(entry.p),
     stateName: stateNameFromCode(entry.s),

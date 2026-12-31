@@ -103,7 +103,7 @@ if (!isDefault) {
   window.vfuShowCast = async (bioguideId) => {
     const card = byMember.get(bioguideId);
     if (!card) return false;
-    applyVoteCard(document.body, cardFieldsFromProps(card));
+    applyVoteCard(document.body, cardFieldsFromProps(card, window.location.origin));
     // The portrait decides nothing about layout, but it has to be painted.
     const image = document.querySelector<HTMLImageElement>('[data-field="image"]');
     if (image && !image.hidden && image.getAttribute('src')) await image.decode();
