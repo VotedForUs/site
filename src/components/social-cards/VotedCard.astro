@@ -1,7 +1,27 @@
 ---
 import type { VotedCardProps } from '../../types/votedCard';
 import { withBaseUrl } from '../../utils/withBaseUrl';
+import { memberOffice, memberSeat } from '../../utils/legislatorVoteDisplay';
+import { billPath, votePath } from '../../utils/voteLinks';
+import { seoConfig } from '../../../utils/seoConfig';
 import SiteName from '../SiteName.astro';
+
+/*
+ * The card is one member's vote, in the same schema.org shape as each member
+ * inside a vote's VoteEvent: a VoteAction whose agent is the member and whose
+ * object is the chamber's vote — itself a VoteAction, on the Legislation.
+ *
+ *   member's vote   VoteAction: agent, actionOption, description, actionStatus
+ *   the member      Person: name, identifier, sameAs, image, jobTitle (office),
+ *                   affiliation (party), workLocation (seat)
+ *   the vote        VoteAction (itemid = its page): identifier, name (the
+ *                   question), agent (the chamber), startTime, object
+ *   the bill        Legislation (itemid = its page): name, legislationIdentifier, url
+ *
+ * Every value the dialog can change has a data-field, and applyVoteCard
+ * (utils/memberVoteCard.ts) rewrites all of them: a card refilled for another
+ * vote or member must not keep the first one's microdata.
+ */
 
 export type Props = VotedCardProps;
 
@@ -10,7 +30,6 @@ const {
   imageUrl,
   voteTitle,
   legislationIdentifier,
-  legislationType,
   billTitle,
   displayName,
   memberSubtitle,
@@ -22,12 +41,19 @@ const {
   billUrl,
   schemaActionOption,
   schemaDescription,
+  chamber,
+  state,
+  district,
+  voteId,
+  billId,
 } = Astro.props;
 
 const imageSrc = withBaseUrl(imageUrl, import.meta.env.BASE_URL);
 const position = schemaActionOption ?? actionLabel;
 const description = schemaDescription ?? voteTitle;
-const jobTitle = memberSubtitle;
+const origin = seoConfig.baseURL;
+const voteItemId = voteId ? origin + votePath(voteId, '/') : undefined;
+const billItemId = billId ? origin + billPath(billId, '/') : undefined;
 ---
 
 <article
@@ -64,12 +90,15 @@ const jobTitle = memberSubtitle;
             <p class="legislator-line"><span itemprop="name" data-field="display-name">{displayName}</span></p>
             <p class="legislator-meta" data-field="subtitle">{memberSubtitle}</p>
             {bioguideId && <meta itemprop="identifier" data-field="identifier" content={bioguideId} />}
-            <meta itemprop="jobTitle" data-field="job-title" content={jobTitle} />
+            <meta itemprop="jobTitle" data-field="job-title" content={memberOffice(chamber)} />
             {bioguideId && (
               <link itemprop="sameAs" data-field="same-as" href={`https://bioguide.congress.gov/search/bio/${bioguideId}`} />
             )}
             <span hidden itemprop="affiliation" itemscope itemtype="https://schema.org/Organization">
               <span itemprop="name" data-field="party">{party}</span>
+            </span>
+            <span hidden itemprop="workLocation" itemscope itemtype="https://schema.org/AdministrativeArea">
+              <meta itemprop="name" data-field="seat" content={memberSeat(state, chamber === 'rep' ? district : undefined)} />
             </span>
           </div>
         </div>
@@ -78,22 +107,35 @@ const jobTitle = memberSubtitle;
       <p class="vote-verb" data-field="vote-verb">{voteVerb}</p>
       <p class="vote-cast"><span class="cast-emoji" data-field="emoji" aria-hidden="true" hidden={!emoji}>{emoji}</span><strong data-field="action-label">{actionLabel}</strong></p>
       <meta itemprop="actionOption" data-field="action-option" content={position} />
-      <meta itemprop="actionStatus" content="CompletedAction" />
+      <link itemprop="actionStatus" href="https://schema.org/CompletedActionStatus" />
       <meta itemprop="description" data-field="description" content={description} />
-      {voteDate && <meta itemprop="startTime" content={voteDate} />}
-      <p class="vote-question" itemprop="name" data-field="vote-title">{voteTitle}</p>
-      <p
-        id="bill-name-ref"
-        class="bill-title"
-        data-field="bill-title"
-        style={`--title-chars: ${billTitle.length}`}
-      >{billTitle}</p>
-      <span hidden itemprop="object" itemscope itemtype="https://schema.org/Legislation">
-        <span itemprop="name">{billTitle}</span>
-        <span itemprop="legislationIdentifier">{legislationIdentifier}</span>
-        <span itemprop="legislationType">{legislationType}</span>
-        {billUrl && <link itemprop="url" href={billUrl} />}
-      </span>
+      {/* The vote the member cast this on. display: contents keeps the card's layout. */}
+      <div
+        class="vote-on"
+        itemprop="object"
+        itemscope
+        itemtype="https://schema.org/VoteAction"
+        itemid={voteItemId}
+        data-field="vote"
+      >
+        {voteId && <meta itemprop="identifier" data-field="vote-id" content={voteId} />}
+        <span hidden itemprop="agent" itemscope itemtype="https://schema.org/GovernmentOrganization">
+          <meta itemprop="name" data-field="chamber" content={chamber === 'sen' ? 'Senate' : 'House'} />
+        </span>
+        {voteDate && <meta itemprop="startTime" data-field="vote-date" content={voteDate} />}
+        <p class="vote-question" itemprop="name" data-field="vote-title">{voteTitle}</p>
+        <p
+          id="bill-name-ref"
+          class="bill-title"
+          data-field="bill-title"
+          style={`--title-chars: ${billTitle.length}`}
+        >{billTitle}</p>
+        <span hidden itemprop="object" itemscope itemtype="https://schema.org/Legislation" itemid={billItemId} data-field="bill">
+          <meta itemprop="name" data-field="bill-name" content={billTitle} />
+          <meta itemprop="legislationIdentifier" data-field="bill-identifier" content={legislationIdentifier} />
+          {billUrl && <link itemprop="url" data-field="bill-url" href={billUrl} />}
+        </span>
+      </div>
     </section>
   </div>
 
@@ -134,6 +176,10 @@ const jobTitle = memberSubtitle;
     align-self: center;
     min-height: 0;
     width: 100%;
+  }
+
+  .vote-on {
+    display: contents;
   }
 
   .vote-action {

@@ -68,6 +68,28 @@ export function formatMemberSubtitle(
 }
 
 /**
+ * A member's office, as schema.org `jobTitle` names it.
+ *
+ * @param chamber - `sen` or `rep`
+ * @returns "U.S. Senator" or "U.S. Representative"
+ */
+export function memberOffice(chamber: 'sen' | 'rep'): string {
+  return chamber === 'sen' ? 'U.S. Senator' : 'U.S. Representative';
+}
+
+/**
+ * The seat a member holds, as schema.org `workLocation` names it.
+ *
+ * @param state - Two-letter state or territory
+ * @param district - House district; 0 is an at-large seat; none for a senator
+ * @returns "AL-4", "VT at large", or a senator's "VT"
+ */
+export function memberSeat(state: string, district?: number): string {
+  if (district) return `${state}-${district}`;
+  return district === 0 ? `${state} at large` : state;
+}
+
+/**
  * Label above the vote cast line.
  *
  * @param proc - Procedural kind, or null for a recorded vote.

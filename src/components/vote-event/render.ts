@@ -22,6 +22,7 @@ import type { BillRow } from '../../utils/finderMatch/index.js';
 import type { VoteListRow } from '../../utils/votesList.js';
 import { chamberLabel, dayLabel, partyState, resultLabel, timeLabel, type PanelEntry } from '../../utils/votesListView.js';
 import { partyName } from '../../utils/partyName.js';
+import { memberOffice, memberSeat } from '../../utils/legislatorVoteDisplay.js';
 import { SCHEMA } from './microdata.js';
 import { VOTE_EVENT_VIEWS, VOTE_EVENT_VIEW_LABELS, parties, stateGroups, tally, type VoteEventView } from './model.js';
 
@@ -45,10 +46,6 @@ const KIND_NAMES = { voice: 'voice vote', 'unanimous-consent': 'unanimous consen
 /** Cast labels as the tally reads them. */
 const CAST_LABEL: Record<string, string> = { 'Not Voting': 'Not voting' };
 
-/** The seat a member holds: "AL-4", "VT at large", or a senator's "VT". */
-function seat(e: PanelEntry): string {
-  return e.d ? `${e.s}-${e.d}` : e.d === 0 ? `${e.s} at large` : e.s;
-}
 
 /**
  * One member's vote. Their name is the one link, so the one Tab stop: it opens
@@ -70,7 +67,7 @@ function renderMember(model: VoteEventModel, id: string, ref: string, e: PanelEn
       `<meta itemprop="identifier" content="${esc(e.b)}">` +
       `<meta itemprop="name" content="${esc(e.full)}">` +
       `<span hidden itemprop="affiliation" itemscope itemtype="${SCHEMA.organization}"><meta itemprop="name" content="${esc(partyName(e.p))}"></span>` +
-      `<span hidden itemprop="workLocation" itemscope itemtype="${SCHEMA.administrativeArea}"><meta itemprop="name" content="${esc(seat(e))}"></span>` +
+      `<span hidden itemprop="workLocation" itemscope itemtype="${SCHEMA.administrativeArea}"><meta itemprop="name" content="${esc(memberSeat(e.s, e.d))}"></span>` +
       `<a href="${esc(voteCardPath(model.row.i, e.b, model.base ?? '/'))}">${esc(e.last)} <span>${esc(ps)}</span></a>` +
     `</span> ` +
     `<data itemprop="actionOption" value="${esc(e.cast)}">${esc(CAST_LABEL[e.cast] ?? e.cast)}</data>` +
@@ -129,7 +126,7 @@ export function renderVoteEvent(model: VoteEventModel): string {
   // each member's vote is on this vote (`object`, by its itemid), at this
   // time, and every member holds the same office. Plain values only.
   const shared = `<div hidden id="${ids.ref}"><link itemprop="object" href="${esc(voteUrl)}"><meta itemprop="startTime" content="${esc(when)}"></div>` +
-    `<div hidden id="${id}-job"><meta itemprop="jobTitle" content="${row.c === 'senate' ? 'U.S. Senator' : 'U.S. Representative'}"></div>`;
+    `<div hidden id="${id}-job"><meta itemprop="jobTitle" content="${memberOffice(row.c === 'senate' ? 'sen' : 'rep')}"></div>`;
 
   // The vote is the article itself: its question, outcome, counts and the
   // members' votes are all inside it, so none of its results comes by itemref.

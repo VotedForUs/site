@@ -388,7 +388,12 @@ export class VfuVotesList extends HTMLElement {
     const row = await this.#rowFor(id);
     if (!entry || !row) return; // not on this vote
     let billTitle = row.b;
-    try { billTitle = (await this.#billMap()).get(row.b)?.h ?? row.b; } catch { /* the id will do */ }
+    let billIdentifier: string | undefined;
+    try {
+      const bill = (await this.#billMap()).get(row.b);
+      billTitle = bill?.h ?? row.b;
+      billIdentifier = bill?.t;
+    } catch { /* the id will do */ }
     if (this.#openId !== id) return; // the vote closed meanwhile
 
     const order = this.#shownOrder();
@@ -397,6 +402,7 @@ export class VfuVotesList extends HTMLElement {
       row,
       entry,
       billTitle,
+      billIdentifier,
       prev: at > 0 ? order[at - 1] : null,
       next: at >= 0 && at < order.length - 1 ? order[at + 1] : null,
       hrefFor: (member) => this.#listHref(member),

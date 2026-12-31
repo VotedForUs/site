@@ -11,6 +11,7 @@ import EditorialVoteActionLink from '../../components/EditorialVoteActionLink.as
 import Sources from '../../components/Sources.astro';
 import VoteRoll from '../../components/VoteRoll.astro';
 import { builtVotes } from '../../buildConfig';
+import { formatLegislationIdentifier } from '../../utils/billLegislationFormat.js';
 import { getBestBillTitle } from '../../utils/billTitle.js';
 import { formatDate } from '../../utils/formatDate';
 import { localHeadshot } from '../../utils/headshot.js';
@@ -84,6 +85,8 @@ const pageTitle = `${heading} - ${billTitle}`;
     billTitle={billTitle}
     chamber={vote.chamber === 'senate' ? 'sen' : 'rep'}
     recordType={vote.kind}
+    voteDate={vote.date}
+    billIdentifier={bill ? formatLegislationIdentifier(bill.type, String(bill.number)) : undefined}
   />
 
   <Sources sources={vote.sources} />
