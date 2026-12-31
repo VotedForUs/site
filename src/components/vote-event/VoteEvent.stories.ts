@@ -38,17 +38,15 @@ async function expectMicrodata(root: HTMLElement, args: Args) {
   const [event] = events;
   const votes = items.filter((i) => i.type.includes(SCHEMA.voteAction));
   await expect(votes).toHaveLength(args.entries.length);
-  const ids = new Set<string>();
-  for (const vote of votes) {
-    await expect(vote.type).toEqual([SCHEMA.voteAction]);
-    const [agent] = itemsOf(vote, 'agent');
-    ids.add(textOf(agent, 'identifier'));
-    await expect(textOf(itemsOf(agent, 'affiliation')[0], 'name')).toMatch(/^(Democrat|Republican|Independent)/);
-    await expect(textOf(vote, 'actionOption')).toMatch(/^(Yea|Nay|Present|Not Voting)$/);
-    await expect(textOf(vote, 'object')).toBe(event.id);
-    await expect(textOf(vote, 'startTime')).not.toBe('');
-  }
-  await expect(ids.size).toBe(args.entries.length);
+  // One assertion per rule, not per member: a House vote has 431, and a step
+  // each made the story too slow for Chromatic to render.
+  const agents = votes.map((vote) => itemsOf(vote, 'agent')[0]);
+  await expect(votes.filter((v) => v.type.join() !== SCHEMA.voteAction)).toEqual([]);
+  await expect(new Set(agents.map((a) => textOf(a, 'identifier'))).size).toBe(args.entries.length);
+  await expect(agents.map((a) => textOf(itemsOf(a, 'affiliation')[0], 'name'))
+    .filter((name) => !/^(Democrat|Republican|Independent)/.test(name))).toEqual([]);
+  await expect(votes.map((v) => textOf(v, 'actionOption')).filter((o) => !/^(Yea|Nay|Present|Not Voting)$/.test(o))).toEqual([]);
+  await expect(votes.filter((v) => textOf(v, 'object') !== event.id || textOf(v, 'startTime') === '')).toEqual([]);
 }
 
 /** Members in DOM order are in the view's order, and each has one stop. */
@@ -64,7 +62,8 @@ async function expectOrder(root: HTMLElement, view: VoteEventView) {
   }));
   // By state is the HTML's own order; the other views are sorted by the element.
   if (view !== 'state') await expect(keys.map((k) => k.b)).toEqual([...keys].sort(compareForView(view)).map((k) => k.b));
-  for (const m of members) await expect(m.querySelectorAll('a, button, input, select, [tabindex]')).toHaveLength(1);
+  const stops = members.map((m) => m.querySelectorAll('a, button, input, select, [tabindex]').length);
+  await expect(stops.filter((n) => n !== 1)).toEqual([]);
 }
 
 const meta = preview.meta({
@@ -133,7 +132,7 @@ export const PageChoseAState = meta.story({
     await expect(canvas.queryByRole('radio', { name: 'By state' })).toBeNull();
     const shown = shownMembers(canvasElement);
     await expect(shown.length).toBeGreaterThan(0);
-    for (const m of shown) await expect(m.dataset.s).toBe('CA');
+    await expect(shown.filter((m) => m.dataset.s !== 'CA')).toEqual([]);
   },
 });
 
