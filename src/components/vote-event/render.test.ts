@@ -35,7 +35,7 @@ describe('renderVoteEvent', () => {
   it('is the chamber’s VoteAction, with every member’s VoteAction in its result list, once', () => {
     assert.equal(count(html, `itemtype="${SCHEMA.voteAction}"`), entries.length + 1);
     assert.equal(count(html, `itemprop="itemListElement" itemscope itemtype="${SCHEMA.voteAction}"`), entries.length);
-    assert.match(html, /<div class="ve-roll" id="ve-119-h-1-40-roll" itemprop="result" itemscope itemtype="https:\/\/schema.org\/ItemList"><meta itemprop="numberOfItems" content="5">/);
+    assert.match(html, /<div class="ve-roll" itemprop="result" itemscope itemtype="https:\/\/schema.org\/ItemList"><meta itemprop="numberOfItems" content="5">/);
     assert.doesNotMatch(html, /europa\.eu|schema\.org\/Event/);
     for (const e of entries) assert.equal(count(html, `<meta itemprop="identifier" content="${e.b}">`), 1, e.b);
   });
@@ -49,13 +49,20 @@ describe('renderVoteEvent', () => {
     assert.doesNotMatch(html, /http:\/\/data\.europa\.eu[^"]*consists_of|data-label|data-cast-col|data-party-col|data-b=|data-last=/);
   });
 
-  it('writes each party once, and every member names theirs', () => {
-    assert.equal(count(html, `itemprop="affiliation"`), 2);
-    assert.match(html, /<span id="ve-119-h-1-40-party-R" itemprop="affiliation" itemscope itemtype="https:\/\/schema.org\/Organization"><meta itemprop="name" content="Republican"><\/span>/);
-    assert.equal(count(html, `itemtype="${SCHEMA.person}" itemref="ve-119-h-1-40-party-R ve-119-h-1-40-job"`), 3);
-    assert.equal(count(html, `itemtype="${SCHEMA.person}" itemref="ve-119-h-1-40-party-D ve-119-h-1-40-job"`), 2);
+  it('gives every member their own party: no itemref ever names an item', () => {
+    assert.equal(count(html, `itemprop="affiliation"`), entries.length);
+    assert.match(html, /<span hidden itemprop="affiliation" itemscope itemtype="https:\/\/schema.org\/Organization"><meta itemprop="name" content="Republican"><\/span>/);
+    // Parsers take an element as one item: shared by itemref, it reaches the
+    // first member only. Every itemref must name plain values.
+    const refs = new Set([...html.matchAll(/itemref="([^"]+)"/g)].flatMap((m) => m[1].split(' ')));
+    assert.deepEqual([...refs].sort(), ['ve-119-h-1-40-job', 've-119-h-1-40-ref']);
+    for (const ref of refs) {
+      const start = html.indexOf(`id="${ref}"`);
+      const block = html.slice(html.lastIndexOf('<', start), html.indexOf('</div>', start));
+      assert.doesNotMatch(block, /itemscope/, ref);
+    }
     assert.equal(count(html, 'itemprop="jobTitle"'), 1);
-    assert.match(html, /<meta hidden id="ve-119-h-1-40-job" itemprop="jobTitle" content="U.S. Representative">/);
+    assert.match(html, /<div hidden id="ve-119-h-1-40-job"><meta itemprop="jobTitle" content="U.S. Representative"><\/div>/);
   });
 
   it('gives each member exactly one link, so one Tab stop', () => {
@@ -68,8 +75,10 @@ describe('renderVoteEvent', () => {
     assert.equal(count(html, 'id="ve-119-h-1-40-ref"'), 1);
     assert.equal(count(html, 'itemref="ve-119-h-1-40-ref"'), entries.length);
     assert.match(html, /<div hidden id="ve-119-h-1-40-ref"><link itemprop="object" href="https:\/\/votedfor.us\/votes\/119-h-1-40"><meta itemprop="startTime" content="2025-02-12T20:05:00Z"><\/div>/);
-    // A member's object is the chamber's vote itself, by its itemid.
-    assert.match(html, /<header class="ve-head" itemscope itemtype="https:\/\/schema.org\/VoteAction" itemid="https:\/\/votedfor.us\/votes\/119-h-1-40" itemref="ve-119-h-1-40-tally ve-119-h-1-40-roll">/);
+    // A member's object is the chamber's vote itself, by its itemid; the vote
+    // is the article, with every result inside it and nothing by itemref.
+    assert.match(html, /^<article class="vote-event" id="ve-119-h-1-40" aria-labelledby="ve-119-h-1-40-name" itemscope itemtype="https:\/\/schema.org\/VoteAction" itemid="https:\/\/votedfor.us\/votes\/119-h-1-40">/);
+    assert.match(html, /<\/article><div hidden id="ve-119-h-1-40-ref">/);
   });
 
   it('says who voted, on what, when, and that it is done', () => {

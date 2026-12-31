@@ -50,23 +50,26 @@ function seat(e: PanelEntry): string {
   return e.d ? `${e.s}-${e.d}` : e.d === 0 ? `${e.s} at large` : e.s;
 }
 
-/** The id of a party's shared Organization item on this vote. */
-const partyRef = (id: string, party: string) => `${id}-party-${party.replace(/[^A-Za-z]/g, '') || 'none'}`;
-
 /**
  * One member's vote. Their name is the one link, so the one Tab stop: it opens
- * their card on this vote. Anything every member would repeat is written once
- * and named by `itemref`: the vote itself (`object`) and its time on the
- * VoteAction, and the party (`affiliation`) on the Person.
+ * their card on this vote.
+ *
+ * Plain values every member shares — the vote itself (`object`), its time, and
+ * the office (`jobTitle`) — are written once and named by `itemref`. An item
+ * never is: parsers treat an element as one item, so an item shared by
+ * itemref (a party, once) reaches the first member only (extruct, for one,
+ * gives every member after the first no party). Each member carries their own
+ * affiliation.
  */
 function renderMember(model: VoteEventModel, id: string, ref: string, e: PanelEntry): string {
   // District 0 is an at-large seat: the state alone names it.
   const ps = e.d ? `${partyState(e)}-${e.d}` : partyState(e);
   const kind = model.row.k ? KIND_NAMES[model.row.k] : '';
   return `<li itemprop="itemListElement" itemscope itemtype="${SCHEMA.voteAction}" itemref="${ref}" data-p="${esc(e.p)}" data-s="${esc(e.s)}" data-cast="${esc(e.cast)}">` +
-    `<span itemprop="agent" itemscope itemtype="${SCHEMA.person}" itemref="${partyRef(id, e.p)} ${id}-job">` +
+    `<span itemprop="agent" itemscope itemtype="${SCHEMA.person}" itemref="${id}-job">` +
       `<meta itemprop="identifier" content="${esc(e.b)}">` +
       `<meta itemprop="name" content="${esc(e.full)}">` +
+      `<span hidden itemprop="affiliation" itemscope itemtype="${SCHEMA.organization}"><meta itemprop="name" content="${esc(partyName(e.p))}"></span>` +
       `<span hidden itemprop="workLocation" itemscope itemtype="${SCHEMA.administrativeArea}"><meta itemprop="name" content="${esc(seat(e))}"></span>` +
       `<a href="${esc(voteCardPath(model.row.i, e.b, model.base ?? '/'))}">${esc(e.last)} <span>${esc(ps)}</span></a>` +
     `</span> ` +
@@ -97,15 +100,14 @@ export function renderVoteEvent(model: VoteEventModel): string {
   const origin = model.origin ?? '';
   const view = model.view ?? 'state';
   const id = `ve-${row.i.replace(/[^a-z0-9-]/gi, '-')}`;
-  const ids = { name: `${id}-name`, tally: `${id}-tally`, roll: `${id}-roll`, ref: `${id}-ref` };
+  const ids = { name: `${id}-name`, ref: `${id}-ref` };
   const when = row.t ?? row.d;
   const time = timeLabel(row.t);
   const result = resultLabel(row.s);
   const voteUrl = origin + votePath(row.i, '/');
   const billUrl = origin + billPath(row.b, '/');
 
-  const head = `<header class="ve-head" itemscope itemtype="${SCHEMA.voteAction}" itemid="${esc(voteUrl)}"` +
-      ` itemref="${entries.length ? `${ids.tally} ${ids.roll}` : ids.tally}">` +
+  const head = `<header class="ve-head">` +
     `<meta itemprop="identifier" content="${esc(row.i)}">` +
     `<link itemprop="actionStatus" href="${SCHEMA.completed}">` +
     `<p class="ve-meta">` +
@@ -123,16 +125,20 @@ export function renderVoteEvent(model: VoteEventModel): string {
     (model.voteLink === false ? '' : `<p class="ve-links"><a itemprop="url" href="${esc(votePath(row.i, base))}">Full vote page</a></p>`) +
   `</header>`;
 
-  // Outside the vote, named by every member's itemref: each member's vote is
-  // on this vote (`object`, by its itemid), at this time, and every member
-  // holds the same office.
+  // After the vote, outside its itemscope, named by every member's itemref:
+  // each member's vote is on this vote (`object`, by its itemid), at this
+  // time, and every member holds the same office. Plain values only.
   const shared = `<div hidden id="${ids.ref}"><link itemprop="object" href="${esc(voteUrl)}"><meta itemprop="startTime" content="${esc(when)}"></div>` +
-    `<meta hidden id="${id}-job" itemprop="jobTitle" content="${row.c === 'senate' ? 'U.S. Senator' : 'U.S. Representative'}">`;
+    `<div hidden id="${id}-job"><meta itemprop="jobTitle" content="${row.c === 'senate' ? 'U.S. Senator' : 'U.S. Representative'}"></div>`;
+
+  // The vote is the article itself: its question, outcome, counts and the
+  // members' votes are all inside it, so none of its results comes by itemref.
+  const open = `<article class="vote-event" id="${id}" aria-labelledby="${ids.name}" itemscope itemtype="${SCHEMA.voteAction}" itemid="${esc(voteUrl)}">`;
 
   // Each count is one of the vote's results: a PropertyValue, with the cast as
   // its propertyID so code need not match the label.
   const counts = tally(row, entries);
-  const tallyHtml = `<dl class="ve-tally" id="${ids.tally}">` + counts.map(({ cast, n }) =>
+  const tallyHtml = `<dl class="ve-tally">` + counts.map(({ cast, n }) =>
     `<div data-cast="${esc(cast)}"${n ? '' : ' data-empty'} itemprop="result" itemscope itemtype="${SCHEMA.propertyValue}">` +
       `<dt itemprop="name">${esc(CAST_LABEL[cast] ?? cast)}</dt>` +
       `<dd><data itemprop="value" value="${n}">${n}</data><meta itemprop="propertyID" content="${esc(cast)}"></dd>` +
@@ -140,18 +146,13 @@ export function renderVoteEvent(model: VoteEventModel): string {
 
   if (!entries.length) {
     const what = row.k ? KIND_NAMES[row.k] : 'this vote';
-    return `<article class="vote-event" id="${id}" aria-labelledby="${ids.name}">` +
-      head + (row.y ? tallyHtml : `<dl class="ve-tally" id="${ids.tally}"></dl>`) +
+    return open +
+      head + (row.y ? tallyHtml : `<dl class="ve-tally"></dl>`) +
       `<p class="ve-note">${result ? `${esc(result)} by ${what}. ` : ''}No member-by-member record is kept for ${what}.</p>` +
     `</article>`;
   }
 
-  const partyList = parties(entries);
-  // One Organization per party, outside every item; each Person names theirs with itemref.
-  const affiliations = `<div hidden>` + partyList.map(({ party }) =>
-    `<span id="${partyRef(id, party)}" itemprop="affiliation" itemscope itemtype="${SCHEMA.organization}"><meta itemprop="name" content="${esc(partyName(party))}"></span>`,
-  ).join('') + `</div>`;
-  const partyHtml = `<dl class="ve-parties">` + partyList.map(({ party, n }) =>
+  const partyHtml = `<dl class="ve-parties">` + parties(entries).map(({ party, n }) =>
     `<div data-p="${esc(party)}"><dt>${esc(partyHeading(party))}</dt><dd>${n}</dd></div>`,
   ).join('') + `</dl>`;
 
@@ -166,7 +167,7 @@ export function renderVoteEvent(model: VoteEventModel): string {
 
   // The members' votes are the vote's last result: one list, in either of its
   // two <ol>s, wherever the element has moved them.
-  const roll = `<div class="ve-roll" id="${ids.roll}" itemprop="result" itemscope itemtype="${SCHEMA.itemList}">` +
+  const roll = `<div class="ve-roll" itemprop="result" itemscope itemtype="${SCHEMA.itemList}">` +
     `<meta itemprop="numberOfItems" content="${entries.length}">` +
     `<ol class="ve-list ve-states">` + groups.map((g) =>
       `<li data-s="${esc(g.state)}">` +
@@ -178,9 +179,9 @@ export function renderVoteEvent(model: VoteEventModel): string {
     `<ol class="ve-list ve-flat" hidden></ol>` +
   `</div>`;
 
-  return `<article class="vote-event" id="${id}" aria-labelledby="${ids.name}">` +
-    head + shared + affiliations + consentNote(row) + tallyHtml + partyHtml + controls +
+  return open +
+    head + consentNote(row) + tallyHtml + partyHtml + controls +
     `<p class="visually-hidden" role="status" data-ve-status></p>` +
     roll +
-  `</article>`;
+  `</article>` + shared;
 }
