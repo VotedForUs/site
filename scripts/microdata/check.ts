@@ -21,8 +21,9 @@ export function countProblems(problems: Array<Omit<Problem, 'count'>>): Problem[
 }
 
 /**
- * The site's own rules, which no vocabulary knows: a vote names a member, their position and what it
- * was on, once per member.
+ * The site's own rules, which no vocabulary knows: a member's vote names the member, their position and
+ * what it was on, once per member. A chamber's vote (a VoteAction whose agent is an organization, whose
+ * members' votes are its result) has no one position to give: it must say what it was on.
  *
  * @param items - The page's top-level items
  */
@@ -33,12 +34,17 @@ export function siteProblems(items: MicrodataItem[]): string[] {
     if (typeName(item) !== 'VoteAction') continue;
     const { agent = [], actionOption = [], object = [] } = item.properties;
     const member = agent.find(isItem);
+    const on = object[0];
+    // legislationIdentifier is schema.org's identifier for a Legislation (a sub-property of identifier).
+    const named = (it: MicrodataItem) => Boolean(it.properties.name || it.properties.identifier || it.properties.legislationIdentifier);
+    const saysWhat = object.length > 0 && !(isItem(on) && !named(on));
+    if (member && /Organization$/.test(typeName(member))) {
+      if (!saysWhat) problems.push("A chamber's VoteAction does not say what the vote was on (object)");
+      continue;
+    }
     if (!member?.properties.name) problems.push('A VoteAction does not name its member (agent, with a name)');
     if (!actionOption.length) problems.push("A VoteAction does not give the member's position (actionOption)");
-    const on = object[0];
-    if (!object.length || (isItem(on) && !on.properties.name && !on.properties.identifier)) {
-      problems.push('A VoteAction does not say what the vote was on (object)');
-    }
+    if (!saysWhat) problems.push('A VoteAction does not say what the vote was on (object)');
     const memberId = member?.properties.identifier?.[0];
     const voteId = isItem(on) ? on.id : on;
     if (memberId && voteId) {

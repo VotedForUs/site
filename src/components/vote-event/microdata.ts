@@ -1,43 +1,38 @@
 /**
  * The vocabulary one vote's HTML is written in, and a reader for it.
  *
- * No single vocabulary covers a recorded vote in a legislature, so the markup
- * uses schema.org types (what search engines and validators read) and borrows
- * properties from the European Parliament's ELI-DL ontology where schema.org
- * has none. Microdata allows any absolute URL as a property name, so a
- * borrowed property needs no prefix or context.
+ * schema.org only. The vote is the chamber's own VoteAction, and everything
+ * it produced is a `result` of it:
  *
- *   the vote          schema.org Event, additionalType ELI-DL Vote
- *   its counts        ELI-DL number_of_votes_favor / _against
- *   what it was on    schema.org Legislation (about)
- *   each member's     schema.org VoteAction: agent (Person), actionOption, and
- *   vote              object = the Event, by its itemid
+ *   the vote          VoteAction: agent = the chamber (GovernmentOrganization),
+ *                     object = the Legislation, name = the question, startTime,
+ *                     actionStatus = CompletedActionStatus
+ *   its outcome       result: a Thing named "Passed", "Rejected", …
+ *   its counts        result: a PropertyValue per cast (name, value, propertyID)
+ *   who voted how     result: an ItemList whose itemListElement is each
+ *                     member's VoteAction — agent (Person: identifier, name,
+ *                     jobTitle, affiliation, workLocation), actionOption, and
+ *                     object = the chamber's vote, by its itemid
  *
- * ELI-DL is used only where schema.org has nothing — the counts, and saying
- * this Event is a vote — and only once per vote, never per member. The link
- * from a member's vote to the vote is schema.org's own `object`, pointing at
- * the Event's itemid, not ELI-DL's consists_of from the Event down: the
- * member's vote then needs no property on it at all, and that property's
- * 70-character IRI was on every one of 435 members.
+ * A member's `object` is the vote, not the bill, so a member has one vote per
+ * vote even where a page shows several votes on one bill.
  *
  * Every IRI is here, so a change of vocabulary is a change to this file.
  */
 
-const ELI_DL = 'http://data.europa.eu/eli/eli-draft-legislation-ontology#';
+const SCHEMA_ORG = 'https://schema.org/';
 
 export const SCHEMA = {
-  event: 'https://schema.org/Event',
-  voteAction: 'https://schema.org/VoteAction',
-  person: 'https://schema.org/Person',
-  legislation: 'https://schema.org/Legislation',
-  organization: 'https://schema.org/Organization',
-  governmentOrganization: 'https://schema.org/GovernmentOrganization',
-} as const;
-
-export const ELI = {
-  vote: `${ELI_DL}Vote`,
-  favor: `${ELI_DL}number_of_votes_favor`,
-  against: `${ELI_DL}number_of_votes_against`,
+  voteAction: `${SCHEMA_ORG}VoteAction`,
+  person: `${SCHEMA_ORG}Person`,
+  legislation: `${SCHEMA_ORG}Legislation`,
+  organization: `${SCHEMA_ORG}Organization`,
+  governmentOrganization: `${SCHEMA_ORG}GovernmentOrganization`,
+  administrativeArea: `${SCHEMA_ORG}AdministrativeArea`,
+  itemList: `${SCHEMA_ORG}ItemList`,
+  propertyValue: `${SCHEMA_ORG}PropertyValue`,
+  thing: `${SCHEMA_ORG}Thing`,
+  completed: `${SCHEMA_ORG}CompletedActionStatus`,
 } as const;
 
 /** A microdata item: its types, id, and properties (a value is text or a nested item). */

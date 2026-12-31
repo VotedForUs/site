@@ -3,8 +3,9 @@
  * replacing the panel components under "Votes/Panel".
  *
  * Every story checks the same contract in the browser: the microdata reads
- * back as one Event and one VoteAction per member whose object is that Event,
- * and the members sit in the order the view shows them, so Tab and a screen
+ * back as one item, the chamber's VoteAction, whose results are the outcome,
+ * the counts and a list of one VoteAction per member pointing back at it; and
+ * the members sit in the order the view shows them, so Tab and a screen
  * reader follow the screen.
  */
 import preview from '../../../.storybook/preview';
@@ -33,20 +34,27 @@ async function ready(root: HTMLElement) {
 /** The vote's microdata, read the way a crawler would. */
 async function expectMicrodata(root: HTMLElement, args: Args) {
   const items = topLevelItems(root);
-  const events = items.filter((i) => i.type.includes(SCHEMA.event));
-  await expect(events).toHaveLength(1);
-  const [event] = events;
-  const votes = items.filter((i) => i.type.includes(SCHEMA.voteAction));
+  await expect(items.map((i) => i.type)).toEqual([[SCHEMA.voteAction]]);
+  const [vote] = items;
+  await expect(textOf(itemsOf(vote, 'agent')[0], 'name')).toMatch(/^(House|Senate)$/);
+  await expect(itemsOf(vote, 'object')[0]?.type).toEqual([SCHEMA.legislation]);
+  const results = itemsOf(vote, 'result');
+  await expect(results.filter((r) => r.type.includes(SCHEMA.propertyValue)).map((r) => textOf(r, 'propertyID')))
+    .toEqual(expect.arrayContaining(['Yea']));
+  const lists = results.filter((r) => r.type.includes(SCHEMA.itemList));
+  await expect(lists).toHaveLength(1);
+  const votes = itemsOf(lists[0], 'itemListElement');
   await expect(votes).toHaveLength(args.entries.length);
   // One assertion per rule, not per member: a House vote has 431, and a step
   // each made the story too slow for Chromatic to render.
-  const agents = votes.map((vote) => itemsOf(vote, 'agent')[0]);
+  const agents = votes.map((v) => itemsOf(v, 'agent')[0]);
   await expect(votes.filter((v) => v.type.join() !== SCHEMA.voteAction)).toEqual([]);
   await expect(new Set(agents.map((a) => textOf(a, 'identifier'))).size).toBe(args.entries.length);
   await expect(agents.map((a) => textOf(itemsOf(a, 'affiliation')[0], 'name'))
     .filter((name) => !/^(Democrat|Republican|Independent)/.test(name))).toEqual([]);
+  await expect(agents.filter((a) => !textOf(a, 'jobTitle') || !textOf(itemsOf(a, 'workLocation')[0], 'name'))).toEqual([]);
   await expect(votes.map((v) => textOf(v, 'actionOption')).filter((o) => !/^(Yea|Nay|Present|Not Voting)$/.test(o))).toEqual([]);
-  await expect(votes.filter((v) => textOf(v, 'object') !== event.id || textOf(v, 'startTime') === '')).toEqual([]);
+  await expect(votes.filter((v) => textOf(v, 'object') !== vote.id || textOf(v, 'startTime') === '')).toEqual([]);
 }
 
 /** Members in DOM order are in the view's order, and each has one stop. */
