@@ -1,120 +1,62 @@
 {
-  "addressInformation": {
-    "city": "Washington",
-    "district": "DC",
-    "officeAddress": "1404 Longworth House Office Building",
-    "phoneNumber": "(202) 225-3531",
-    "zipCode": 20515
-  },
-  "bioguideId": "M001225",
-  "birthYear": "1970",
-  "cosponsoredLegislation": {
-    "count": 1010,
-    "url": "https://api.congress.gov/v3/member/M001225/cosponsored-legislation"
-  },
-  "currentMember": true,
-  "depiction": {
-    "attribution": "Image courtesy of the Member",
-    "imageUrl": "/images/legislators/M001225.jpg"
-  },
-  "directOrderName": "Kevin Mullin",
-  "district": 15,
-  "firstName": "Kevin",
-  "honorificName": "Mr.",
-  "invertedOrderName": "Mullin, Kevin",
+  "bioguide": "M001225",
+  "displayName": "Kevin Mullin",
   "lastName": "Mullin",
-  "officialWebsiteUrl": "https://kevinmullin.house.gov",
+  "sortName": "mullin kevin",
+  "knownAs": [],
+  "chamber": "house",
+  "state": "CA",
+  "party": "D",
   "partyHistory": [
     {
-      "partyAbbreviation": "D",
-      "partyName": "Democratic",
-      "startYear": 2023
+      "party": "D",
+      "start": "2023-01-03"
     }
   ],
-  "previousNames": [
-    {
-      "directOrderName": "Kevin Mullin",
-      "endDate": "2024-06-03T03:59:59Z",
-      "firstName": "Kevin",
-      "honorificName": "Mr.",
-      "invertedOrderName": "Mullin, Kevin",
-      "lastName": "Mullin",
-      "startDate": "2023-01-03T17:00:00Z"
-    },
-    {
-      "directOrderName": "Kevin Mullin",
-      "firstName": "Kevin",
-      "honorificName": "Mr.",
-      "invertedOrderName": "Mullin, Kevin",
-      "lastName": "Mullin",
-      "startDate": "2024-06-03T04:00:00Z"
-    }
-  ],
-  "sponsoredLegislation": {
-    "count": 34,
-    "url": "https://api.congress.gov/v3/member/M001225/sponsored-legislation"
+  "current": true,
+  "portrait": {
+    "file": "portraits/M001225.jpg",
+    "sourceUrl": "https://www.congress.gov/img/member/m001225_200.jpg",
+    "attribution": "Image courtesy of the Member"
   },
-  "state": "California",
-  "terms": [
+  "sources": [
     {
-      "chamber": "House of Representatives",
-      "congress": 118,
-      "district": 15,
-      "endYear": 2025,
-      "memberType": "Representative",
-      "startYear": 2023,
-      "stateCode": "CA",
-      "stateName": "California"
+      "url": "https://raw.githubusercontent.com/unitedstates/congress-legislators/main/legislators-historical.yaml",
+      "retrieved": "2026-12-14T02:22:17.006Z",
+      "sha256": "1f0363d15fe61482002cc34bfeec629d5bfda6e1cf51ed911b0dfeeb2e6e7170"
     },
     {
-      "chamber": "House of Representatives",
-      "congress": 119,
-      "district": 15,
-      "memberType": "Representative",
-      "startYear": 2025,
-      "stateCode": "CA",
-      "stateName": "California"
+      "url": "https://raw.githubusercontent.com/unitedstates/congress-legislators/main/legislators-current.yaml",
+      "retrieved": "2026-12-14T02:22:16.533Z",
+      "sha256": "1758d2f9070b812a31430b92f5bf7f1f4ee67781a9200a65332af40cfebfc06e"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/unitedstates/congress-legislators/main/legislators-social-media.yaml",
+      "retrieved": "2026-12-14T02:22:16.496Z",
+      "sha256": "b469a0f3641099f473f08c2c505aa2dc7307fa16064924893c56cc10c4829bb6"
+    },
+    {
+      "url": "https://api.congress.gov/v3/member/M001225?format=json",
+      "retrieved": "2026-12-13T15:33:41.461Z",
+      "sha256": "a23c63580311013096a385183e4e81bb0b39b8fb394a476d22b207f5c9cf660e"
     }
   ],
-  "updateDate": "2025-09-24T07:40:17Z",
-  "id": {
-    "bioguide": "M001225",
-    "fec": [
-      "H2CA14162"
-    ],
+  "firstName": "Kevin",
+  "district": 15,
+  "officialWebsiteUrl": "https://kevinmullin.house.gov",
+  "ids": {
+    "fec": "H2CA14162",
     "govtrack": 456883,
     "opensecrets": "N00049438",
     "wikidata": "Q6397046",
     "wikipedia": "Kevin Mullin",
     "votesmart": 105586,
     "pictorial": 12929,
-    "ballotpedia": "Kevin Mullin (California)",
+    "ballotpedia": "Kevin Mullin (California)"
+  },
+  "social": {
     "twitter": "RepKevinMullin",
-    "twitter_id": 1610411994888409000,
     "facebook": "CongressmanKevinMullin",
-    "instagram": "repkevinmullin",
-    "youtube_id": "UCAenuXjUZagZyD4HQL7_2ZA",
-    "bluesky": "kevinmullin.house.gov"
-  },
-  "name": {
-    "first": "Kevin",
-    "last": "Mullin",
-    "official_full": "Kevin Mullin"
-  },
-  "bio": {
-    "gender": "M",
-    "birthday": "1970-06-15"
-  },
-  "latest_term": {
-    "type": "rep",
-    "start": "2025-01-03",
-    "end": "2027-01-03",
-    "state": "CA",
-    "district": 15,
-    "party": "Democrat",
-    "url": "https://kevinmullin.house.gov",
-    "address": "1404 Longworth House Office Building Washington DC 20515-0515",
-    "office": "1404 Longworth House Office Building",
-    "phone": "202-225-3531"
+    "instagram": "repkevinmullin"
   }
 }

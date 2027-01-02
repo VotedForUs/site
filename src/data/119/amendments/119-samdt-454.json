@@ -1,0 +1,81 @@
+{
+  "id": "119-samdt-454",
+  "congress": 119,
+  "type": "samdt",
+  "number": 454,
+  "timeline": [
+    {
+      "actionDate": "2025-02-20",
+      "actor": null,
+      "text": "Roll call votes on amendments in Senate: Motion to waive all applicable budgetary discipline with respect to amendment SA 454 rejected in Senate by Yea-Nay Vote. 47 - 52. Record Vote Number: 62.",
+      "voteIds": [
+        "119-s-1-62"
+      ]
+    },
+    {
+      "actionDate": "2025-02-20",
+      "actor": null,
+      "text": "Senate amendment submitted",
+      "voteIds": []
+    },
+    {
+      "actionDate": "2025-02-20",
+      "actor": null,
+      "text": "Senate amendment proposed (on the floor): Amendment SA 454 proposed by Senator Schumer.",
+      "voteIds": []
+    },
+    {
+      "actionDate": "2025-02-20",
+      "actor": "Senate",
+      "text": "Amendment SA 454 proposed by Senator Schumer. (consideration: CR S1099-1100) To prevent unwarranted tax cuts for the ultra-rich.",
+      "voteIds": []
+    },
+    {
+      "actionDate": "2025-02-20",
+      "actor": "Senate",
+      "text": "Point of order that the amendment violates section 305(b)(2) of the CBA raised in Senate with respect to amendment SA 454.",
+      "voteIds": []
+    },
+    {
+      "actionDate": "2025-02-20",
+      "actor": "Senate",
+      "text": "Motion to waive all applicable budgetary discipline with respect to amendment SA 454 rejected in Senate by Yea-Nay Vote. 47 - 52. Record Vote Number: 62.",
+      "voteIds": [
+        "119-s-1-62"
+      ]
+    },
+    {
+      "actionDate": "2025-02-20",
+      "actor": "Senate",
+      "text": "Amendment SA 454 ruled out of order by the chair.",
+      "voteIds": []
+    }
+  ],
+  "voteIds": [
+    "119-s-1-62"
+  ],
+  "updateDate": "2026-03-12T15:02:47Z",
+  "sources": [
+    {
+      "url": "https://api.congress.gov/v3/amendment/119/samdt/454?format=json",
+      "retrieved": "2026-12-14T03:06:14.968Z",
+      "sha256": "1b9d70f19a306c74a1aa6d65e8b87e53b1cb62d977c61dd62d41d80b9049e250"
+    },
+    {
+      "url": "https://api.congress.gov/v3/amendment/119/samdt/454/actions?format=json&limit=250&offset=0",
+      "retrieved": "2026-12-14T03:06:14.259Z",
+      "sha256": "7f8e5c82213705acb248a96da4fc9891a37365c319358cf31587cfac5146ae6d"
+    }
+  ],
+  "chamber": "senate",
+  "purpose": "To prevent unwarranted tax cuts for the ultra-rich.",
+  "sponsor": "S000148",
+  "amends": {
+    "type": "bill",
+    "id": "119-sconres-7"
+  },
+  "latestAction": {
+    "actionDate": "2025-02-20",
+    "text": "Amendment SA 454 ruled out of order by the chair."
+  }
+}

@@ -1,220 +1,76 @@
 {
-  "addressInformation": {
-    "city": "Washington",
-    "district": "DC",
-    "officeAddress": "211 Russell Senate Office Building  Washington, DC 20510",
-    "phoneNumber": "(202) 224-5972",
-    "zipCode": 20515
-  },
-  "bioguideId": "G000359",
-  "birthYear": "1955",
-  "cosponsoredLegislation": {
-    "count": 3609,
-    "url": "https://api.congress.gov/v3/member/G000359/cosponsored-legislation"
-  },
-  "currentMember": true,
-  "depiction": {
-    "attribution": "<a href=\"http://www.senate.gov/artandhistory/history/common/generic/Photo_Collection_of_the_Senate_Historical_Office.htm\">Courtesy U.S. Senate Historical Office</a>",
-    "imageUrl": "/images/legislators/G000359.jpg"
-  },
-  "directOrderName": "Lindsey Graham",
-  "firstName": "Lindsey",
-  "honorificName": "Mr.",
-  "invertedOrderName": "Graham, Lindsey",
+  "bioguide": "G000359",
+  "displayName": "Lindsey Graham",
   "lastName": "Graham",
-  "officialWebsiteUrl": "https://www.lgraham.senate.gov/",
+  "sortName": "graham lindsey o",
+  "knownAs": [],
+  "chamber": "senate",
+  "state": "SC",
+  "party": "R",
   "partyHistory": [
     {
-      "partyAbbreviation": "R",
-      "partyName": "Republican",
-      "startYear": 1995
-    }
-  ],
-  "previousNames": [
-    {
-      "directOrderName": "Lindsey Graham",
-      "firstName": "Lindsey",
-      "honorificName": "Mr.",
-      "invertedOrderName": "Graham, Lindsey",
-      "lastName": "Graham",
-      "startDate": "2023-04-01T06:35:00Z"
+      "party": "R",
+      "start": "1995-01-04",
+      "end": "1997-01-03"
     },
     {
-      "directOrderName": "Lindsey Graham",
-      "endDate": "2023-04-01T06:34:59Z",
-      "firstName": "Lindsey",
-      "honorificName": "Mr.",
-      "invertedOrderName": "Graham, Lindsey",
-      "lastName": "Graham",
-      "startDate": "1995-01-03T05:00:00Z"
+      "party": "R",
+      "start": "1997-01-07",
+      "end": "1999-01-03"
+    },
+    {
+      "party": "R",
+      "start": "1999-01-06",
+      "end": "2003-01-03"
+    },
+    {
+      "party": "R",
+      "start": "2003-01-07",
+      "end": "2009-01-03"
+    },
+    {
+      "party": "R",
+      "start": "2009-01-06",
+      "end": "2015-01-03"
+    },
+    {
+      "party": "R",
+      "start": "2015-01-06",
+      "end": "2026-07-11"
     }
   ],
-  "sponsoredLegislation": {
-    "count": 757,
-    "url": "https://api.congress.gov/v3/member/G000359/sponsored-legislation"
+  "current": false,
+  "portrait": {
+    "file": "portraits/G000359.jpg",
+    "sourceUrl": "https://www.congress.gov/img/member/29c09ee2f48f20442f562980da6579ba_200.jpg",
+    "attribution": "<a href=\"http://www.senate.gov/artandhistory/history/common/generic/Photo_Collection_of_the_Senate_Historical_Office.htm\">Courtesy U.S. Senate Historical Office</a>"
   },
-  "state": "South Carolina",
-  "terms": [
+  "sources": [
     {
-      "chamber": "House of Representatives",
-      "congress": 104,
-      "district": 3,
-      "endYear": 1997,
-      "memberType": "Representative",
-      "startYear": 1995,
-      "stateCode": "SC",
-      "stateName": "South Carolina"
+      "url": "https://raw.githubusercontent.com/unitedstates/congress-legislators/main/legislators-historical.yaml",
+      "retrieved": "2026-12-14T02:22:17.006Z",
+      "sha256": "1f0363d15fe61482002cc34bfeec629d5bfda6e1cf51ed911b0dfeeb2e6e7170"
     },
     {
-      "chamber": "House of Representatives",
-      "congress": 105,
-      "district": 3,
-      "endYear": 1999,
-      "memberType": "Representative",
-      "startYear": 1997,
-      "stateCode": "SC",
-      "stateName": "South Carolina"
+      "url": "https://raw.githubusercontent.com/unitedstates/congress-legislators/main/legislators-current.yaml",
+      "retrieved": "2026-12-14T02:22:16.533Z",
+      "sha256": "1758d2f9070b812a31430b92f5bf7f1f4ee67781a9200a65332af40cfebfc06e"
     },
     {
-      "chamber": "House of Representatives",
-      "congress": 106,
-      "district": 3,
-      "endYear": 2001,
-      "memberType": "Representative",
-      "startYear": 1999,
-      "stateCode": "SC",
-      "stateName": "South Carolina"
-    },
-    {
-      "chamber": "House of Representatives",
-      "congress": 107,
-      "district": 3,
-      "endYear": 2003,
-      "memberType": "Representative",
-      "startYear": 2001,
-      "stateCode": "SC",
-      "stateName": "South Carolina"
-    },
-    {
-      "chamber": "Senate",
-      "congress": 108,
-      "endYear": 2005,
-      "memberType": "Senator",
-      "startYear": 2003,
-      "stateCode": "SC",
-      "stateName": "South Carolina"
-    },
-    {
-      "chamber": "Senate",
-      "congress": 109,
-      "endYear": 2007,
-      "memberType": "Senator",
-      "startYear": 2005,
-      "stateCode": "SC",
-      "stateName": "South Carolina"
-    },
-    {
-      "chamber": "Senate",
-      "congress": 110,
-      "endYear": 2009,
-      "memberType": "Senator",
-      "startYear": 2007,
-      "stateCode": "SC",
-      "stateName": "South Carolina"
-    },
-    {
-      "chamber": "Senate",
-      "congress": 111,
-      "endYear": 2011,
-      "memberType": "Senator",
-      "startYear": 2009,
-      "stateCode": "SC",
-      "stateName": "South Carolina"
-    },
-    {
-      "chamber": "Senate",
-      "congress": 112,
-      "endYear": 2013,
-      "memberType": "Senator",
-      "startYear": 2011,
-      "stateCode": "SC",
-      "stateName": "South Carolina"
-    },
-    {
-      "chamber": "Senate",
-      "congress": 113,
-      "endYear": 2015,
-      "memberType": "Senator",
-      "startYear": 2013,
-      "stateCode": "SC",
-      "stateName": "South Carolina"
-    },
-    {
-      "chamber": "Senate",
-      "congress": 114,
-      "endYear": 2017,
-      "memberType": "Senator",
-      "startYear": 2015,
-      "stateCode": "SC",
-      "stateName": "South Carolina"
-    },
-    {
-      "chamber": "Senate",
-      "congress": 115,
-      "endYear": 2019,
-      "memberType": "Senator",
-      "startYear": 2017,
-      "stateCode": "SC",
-      "stateName": "South Carolina"
-    },
-    {
-      "chamber": "Senate",
-      "congress": 116,
-      "endYear": 2021,
-      "memberType": "Senator",
-      "startYear": 2019,
-      "stateCode": "SC",
-      "stateName": "South Carolina"
-    },
-    {
-      "chamber": "Senate",
-      "congress": 117,
-      "endYear": 2023,
-      "memberType": "Senator",
-      "startYear": 2021,
-      "stateCode": "SC",
-      "stateName": "South Carolina"
-    },
-    {
-      "chamber": "Senate",
-      "congress": 118,
-      "endYear": 2025,
-      "memberType": "Senator",
-      "startYear": 2023,
-      "stateCode": "SC",
-      "stateName": "South Carolina"
-    },
-    {
-      "chamber": "Senate",
-      "congress": 119,
-      "memberType": "Senator",
-      "startYear": 2025,
-      "stateCode": "SC",
-      "stateName": "South Carolina"
+      "url": "https://api.congress.gov/v3/member/G000359?format=json",
+      "retrieved": "2026-12-13T15:31:19.939Z",
+      "sha256": "76131e3942c4410b72ed1c95d28d87576cf5eedb4c853845b0707280ce187790"
     }
   ],
-  "updateDate": "2026-03-08T10:31:17Z",
-  "id": {
-    "bioguide": "G000359",
+  "firstName": "Lindsey",
+  "lis": "S293",
+  "officialWebsiteUrl": "https://www.lgraham.senate.gov/public",
+  "ids": {
     "thomas": "00452",
-    "lis": "S293",
     "govtrack": 300047,
     "opensecrets": "N00009975",
     "votesmart": 21992,
-    "fec": [
-      "S0SC00149",
-      "H4SC03087"
-    ],
+    "fec": "S0SC00149,H4SC03087",
     "cspan": 36782,
     "wikipedia": "Lindsey Graham",
     "house_history": 14015,
@@ -224,31 +80,5 @@
     "wikidata": "Q22212",
     "google_entity_id": "kg:/m/01_pdg",
     "pictorial": 13440
-  },
-  "name": {
-    "first": "Lindsey",
-    "middle": "O.",
-    "last": "Graham",
-    "official_full": "Lindsey Graham"
-  },
-  "bio": {
-    "birthday": "1955-07-09",
-    "gender": "M"
-  },
-  "latest_term": {
-    "type": "sen",
-    "start": "2021-01-03",
-    "end": "2026-07-11",
-    "state": "SC",
-    "class": 2,
-    "state_rank": "senior",
-    "party": "Republican",
-    "url": "https://www.lgraham.senate.gov/public",
-    "rss_url": "http://www.lgraham.senate.gov/public/index.cfm?FuseAction=Rss.Feed",
-    "contact_form": "https://www.lgraham.senate.gov/public/index.cfm/e-mail-senator-graham",
-    "address": "211 Russell Senate Office Building Washington DC 20510",
-    "office": "211 Russell Senate Office Building",
-    "phone": "202-224-5972"
-  },
-  "lis_member_id": "S293"
+  }
 }

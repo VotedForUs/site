@@ -1,0 +1,77 @@
+{
+  "id": "119-hamdt-258",
+  "congress": 119,
+  "type": "hamdt",
+  "number": 258,
+  "timeline": [
+    {
+      "actionDate": "2026-07-22",
+      "actor": null,
+      "text": "House Amendment Offered",
+      "voteIds": [],
+      "actionTime": "11:22:11"
+    },
+    {
+      "actionDate": "2026-07-22",
+      "actor": null,
+      "text": "Amendment (A017) offered by Mr. Self. (consideration: CR H5030-5034, H5153-5154; text: CR H5030-5033)",
+      "voteIds": [],
+      "actionTime": "11:22:11"
+    },
+    {
+      "actionDate": "2026-07-22",
+      "actor": null,
+      "text": "Roll call votes on amendments in House",
+      "voteIds": [
+        "119-h-2-273"
+      ],
+      "actionTime": "16:11:54"
+    },
+    {
+      "actionDate": "2026-07-22",
+      "actor": null,
+      "text": "House amendment agreed to: On agreeing to the Self amendment (A017) Agreed to by recorded vote: 221 - 210 (Roll no. 273).",
+      "voteIds": [
+        "119-h-2-273"
+      ],
+      "actionTime": "16:11:54"
+    },
+    {
+      "actionDate": "2026-07-22",
+      "actor": null,
+      "text": "On agreeing to the Self amendment (A017) Agreed to by recorded vote: 221 - 210 (Roll no. 273).",
+      "voteIds": [
+        "119-h-2-273"
+      ],
+      "actionTime": "16:11:54"
+    }
+  ],
+  "voteIds": [
+    "119-h-2-273"
+  ],
+  "updateDate": "2026-09-01T08:09:18Z",
+  "sources": [
+    {
+      "url": "https://api.congress.gov/v3/amendment/119/hamdt/258?format=json",
+      "retrieved": "2026-12-14T02:25:47.633Z",
+      "sha256": "f965ce94063170058bf2554f43728d3f68be47f34133265b46ccf22a387f8754"
+    },
+    {
+      "url": "https://api.congress.gov/v3/amendment/119/hamdt/258/actions?format=json&limit=250&offset=0",
+      "retrieved": "2026-12-14T02:25:47.280Z",
+      "sha256": "8dee0f3511532705a8cf8c3b3ee4f8e156d2bd15edf4a327a02c7f078ba065bc"
+    }
+  ],
+  "chamber": "house",
+  "purpose": "Amendment codifies protections and responsibilities for chaplains and subjects such protections to prosecution under the Uniform Code of Military Justice.",
+  "description": "An amendment numbered 28 printed in Part A of House Report 119-755 to codify protections and responsibilities for chaplains and subject such protections to prosecution under the Uniform Code of Military Justice.",
+  "sponsor": "S001224",
+  "amends": {
+    "type": "bill",
+    "id": "119-hr-8800"
+  },
+  "latestAction": {
+    "actionDate": "2026-07-22",
+    "text": "On agreeing to the Self amendment (A017) Agreed to by recorded vote: 221 - 210 (Roll no. 273)."
+  }
+}

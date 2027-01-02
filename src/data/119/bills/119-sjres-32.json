@@ -1,0 +1,108 @@
+{
+  "id": "119-sjres-32",
+  "congress": 119,
+  "type": "sjres",
+  "number": 32,
+  "title": "A joint resolution providing for congressional disapproval of the proposed foreign military sale to the Government of Israel of certain defense articles and services.",
+  "titles": [
+    {
+      "title": "A joint resolution providing for congressional disapproval of the proposed foreign military sale to the Government of Israel of certain defense articles and services.",
+      "titleType": "Official Title as Introduced",
+      "billTextVersionCode": "IS"
+    },
+    {
+      "title": "A joint resolution providing for congressional disapproval of the proposed foreign military sale to the Government of Israel of certain defense articles and services.",
+      "titleType": "Display Title"
+    }
+  ],
+  "crsSummaries": [
+    {
+      "actionDate": "2025-03-10",
+      "actionDesc": "Introduced in Senate",
+      "text": "<p>This joint resolution prohibits a proposed foreign military sale of certain defense articles and services to Israel.</p>",
+      "updateDate": "2025-05-21T19:40:13Z",
+      "versionCode": "00"
+    }
+  ],
+  "relatedBills": [
+    {
+      "id": "119-hjres-84",
+      "relationships": [
+        {
+          "identifiedBy": "CRS",
+          "type": "Related bill"
+        }
+      ]
+    }
+  ],
+  "laws": [],
+  "status": "rejected",
+  "timeline": [
+    {
+      "actionDate": "2025-03-10",
+      "actor": null,
+      "text": "Introduced in Senate",
+      "voteIds": []
+    },
+    {
+      "actionDate": "2025-03-10",
+      "actor": "Senate",
+      "text": "Read twice and referred to the Committee on Foreign Relations.",
+      "voteIds": []
+    },
+    {
+      "actionDate": "2026-04-15",
+      "actor": "Senate",
+      "text": "Motion to discharge Senate Committee on Foreign Relations made. (Pursuant to the Arms Export Control Act of 1976).",
+      "voteIds": []
+    },
+    {
+      "actionDate": "2026-04-15",
+      "actor": "Senate",
+      "text": "Motion to discharge Senate Committee on Foreign Relations rejected by Yea-Nay Vote. 40 - 59. Record Vote Number: 80. (consideration: CR S1764-1779)",
+      "voteIds": [
+        "119-s-2-80"
+      ]
+    }
+  ],
+  "finalVotes": {},
+  "voteIds": [
+    "119-s-2-80"
+  ],
+  "sources": [
+    {
+      "url": "https://api.congress.gov/v3/bill/119/sjres/32?format=json",
+      "retrieved": "2026-12-14T03:07:09.478Z",
+      "sha256": "390c540878c9aa026b2a5ecbcfd6aba5ceebd8bdfd89c746914c5b86cb26db27"
+    },
+    {
+      "url": "https://api.congress.gov/v3/bill/119/sjres/32/actions?format=json&limit=250&offset=0",
+      "retrieved": "2026-12-14T03:07:08.734Z",
+      "sha256": "1fce64353cd0bb825781ab79e8b3501a6dfb2bfcce93d573a15d2ac2b620da1d"
+    },
+    {
+      "url": "https://api.congress.gov/v3/bill/119/sjres/32/titles?format=json&limit=250",
+      "retrieved": "2026-12-14T03:07:10.417Z",
+      "sha256": "2f4bf55cae4e075edbd99c319929c64a914874f71382816b95c78dc4c2ce4d77"
+    },
+    {
+      "url": "https://api.congress.gov/v3/bill/119/sjres/32/summaries?format=json&limit=250&offset=0",
+      "retrieved": "2026-12-14T03:07:10.982Z",
+      "sha256": "fb148c244bc93c9642eb52025a0aa1ddc091859af6aa039a297e8a46b58bcc4b"
+    },
+    {
+      "url": "https://api.congress.gov/v3/bill/119/sjres/32/relatedbills?format=json&limit=250&offset=0",
+      "retrieved": "2026-12-14T03:07:11.909Z",
+      "sha256": "c0c4ae6ecaacc23eb8f497c6c4aca741d1d79da777c66695c157822d41db6d97"
+    }
+  ],
+  "introducedDate": "2025-03-10",
+  "originChamber": "senate",
+  "sponsor": "S000033",
+  "policyArea": "International Affairs",
+  "latestAction": {
+    "actionDate": "2026-04-15",
+    "text": "Motion to discharge Senate Committee on Foreign Relations rejected by Yea-Nay Vote. 40 - 59. Record Vote Number: 80. (consideration: CR S1764-1779)"
+  },
+  "updateDate": "2026-04-16T15:21:20Z"
+}

@@ -1,120 +1,51 @@
 {
-  "addressInformation": {
-    "city": "Washington",
-    "district": "DC",
-    "officeAddress": "2303 Rayburn House Office Building",
-    "phoneNumber": "(202) 225-5037",
-    "zipCode": 20515
-  },
-  "bioguideId": "B001307",
-  "birthYear": "1945",
-  "cosponsoredLegislation": {
-    "count": 1032,
-    "url": "https://api.congress.gov/v3/member/B001307/cosponsored-legislation"
-  },
-  "currentMember": true,
-  "depiction": {
-    "attribution": "Image courtesy of the Member",
-    "imageUrl": "/images/legislators/B001307.jpg"
-  },
-  "directOrderName": "James R. Baird",
-  "district": 4,
-  "firstName": "James",
-  "honorificName": "Mr.",
-  "invertedOrderName": "Baird, James R.",
+  "bioguide": "B001307",
+  "displayName": "James R. Baird",
   "lastName": "Baird",
-  "middleName": "R.",
-  "officialWebsiteUrl": "https://baird.house.gov/",
+  "sortName": "baird james r",
+  "knownAs": [],
+  "chamber": "house",
+  "state": "IN",
+  "party": "R",
   "partyHistory": [
     {
-      "partyAbbreviation": "R",
-      "partyName": "Republican",
-      "startYear": 2019
+      "party": "R",
+      "start": "2019-01-03"
     }
   ],
-  "previousNames": [
-    {
-      "directOrderName": "James R. Baird",
-      "endDate": "2024-06-03T03:59:59Z",
-      "firstName": "James",
-      "honorificName": "Mr.",
-      "invertedOrderName": "Baird, James R.",
-      "lastName": "Baird",
-      "middleName": "R.",
-      "startDate": "2023-06-01T04:00:00Z"
-    },
-    {
-      "directOrderName": "James R. Baird",
-      "endDate": "2023-06-01T03:59:59Z",
-      "firstName": "James",
-      "honorificName": "Mr.",
-      "invertedOrderName": "Baird, James R.",
-      "lastName": "Baird",
-      "middleName": "R.",
-      "startDate": "2019-01-03T05:00:00Z"
-    },
-    {
-      "directOrderName": "James R. Baird",
-      "firstName": "James",
-      "honorificName": "Mr.",
-      "invertedOrderName": "Baird, James R.",
-      "lastName": "Baird",
-      "middleName": "R.",
-      "startDate": "2024-06-03T04:00:00Z"
-    }
-  ],
-  "sponsoredLegislation": {
-    "count": 39,
-    "url": "https://api.congress.gov/v3/member/B001307/sponsored-legislation"
+  "current": true,
+  "portrait": {
+    "file": "portraits/B001307.jpg",
+    "sourceUrl": "https://www.congress.gov/img/member/6a3aa8877d3b72f27fb69f15_200.jpg",
+    "attribution": "Image courtesy of the Member"
   },
-  "state": "Indiana",
-  "terms": [
+  "sources": [
     {
-      "chamber": "House of Representatives",
-      "congress": 116,
-      "district": 4,
-      "endYear": 2021,
-      "memberType": "Representative",
-      "startYear": 2019,
-      "stateCode": "IN",
-      "stateName": "Indiana"
+      "url": "https://raw.githubusercontent.com/unitedstates/congress-legislators/main/legislators-historical.yaml",
+      "retrieved": "2026-12-14T02:22:17.006Z",
+      "sha256": "1f0363d15fe61482002cc34bfeec629d5bfda6e1cf51ed911b0dfeeb2e6e7170"
     },
     {
-      "chamber": "House of Representatives",
-      "congress": 117,
-      "district": 4,
-      "endYear": 2023,
-      "memberType": "Representative",
-      "startYear": 2021,
-      "stateCode": "IN",
-      "stateName": "Indiana"
+      "url": "https://raw.githubusercontent.com/unitedstates/congress-legislators/main/legislators-current.yaml",
+      "retrieved": "2026-12-14T02:22:16.533Z",
+      "sha256": "1758d2f9070b812a31430b92f5bf7f1f4ee67781a9200a65332af40cfebfc06e"
     },
     {
-      "chamber": "House of Representatives",
-      "congress": 118,
-      "district": 4,
-      "endYear": 2025,
-      "memberType": "Representative",
-      "startYear": 2023,
-      "stateCode": "IN",
-      "stateName": "Indiana"
+      "url": "https://raw.githubusercontent.com/unitedstates/congress-legislators/main/legislators-social-media.yaml",
+      "retrieved": "2026-12-14T02:22:16.496Z",
+      "sha256": "b469a0f3641099f473f08c2c505aa2dc7307fa16064924893c56cc10c4829bb6"
     },
     {
-      "chamber": "House of Representatives",
-      "congress": 119,
-      "district": 4,
-      "memberType": "Representative",
-      "startYear": 2025,
-      "stateCode": "IN",
-      "stateName": "Indiana"
+      "url": "https://api.congress.gov/v3/member/B001307?format=json",
+      "retrieved": "2026-12-13T15:29:27.337Z",
+      "sha256": "d689bb0c47434e041e150aa0f7af2453be15db235ccac91171d145e2b9391d6c"
     }
   ],
-  "updateDate": "2025-09-24T07:40:15Z",
-  "id": {
-    "bioguide": "B001307",
-    "fec": [
-      "H8IN04199"
-    ],
+  "firstName": "James",
+  "district": 4,
+  "officialWebsiteUrl": "https://baird.house.gov/",
+  "ids": {
+    "fec": "H8IN04199",
     "govtrack": 412777,
     "opensecrets": "N00041954",
     "wikipedia": "Jim Baird (politician)",
@@ -123,32 +54,10 @@
     "icpsr": 21903,
     "ballotpedia": "James Baird",
     "google_entity_id": "kg:/g/11gfd5wndr",
-    "pictorial": 13053,
+    "pictorial": 13053
+  },
+  "social": {
     "twitter": "RepJimBaird",
-    "twitter_id": 1086316494450032600,
-    "facebook": "RepJimBaird",
-    "youtube_id": "UCAe6fGhotC9J9tR_QONYzFA"
-  },
-  "name": {
-    "first": "James",
-    "middle": "R.",
-    "last": "Baird",
-    "official_full": "James R. Baird"
-  },
-  "bio": {
-    "gender": "M",
-    "birthday": "1945-06-04"
-  },
-  "latest_term": {
-    "type": "rep",
-    "start": "2025-01-03",
-    "end": "2027-01-03",
-    "state": "IN",
-    "district": 4,
-    "party": "Republican",
-    "url": "https://baird.house.gov",
-    "address": "2303 Rayburn House Office Building Washington DC 20515-1404",
-    "office": "2303 Rayburn House Office Building",
-    "phone": "202-225-5037"
+    "facebook": "RepJimBaird"
   }
 }

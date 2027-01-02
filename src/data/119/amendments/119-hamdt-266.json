@@ -1,0 +1,77 @@
+{
+  "id": "119-hamdt-266",
+  "congress": 119,
+  "type": "hamdt",
+  "number": 266,
+  "timeline": [
+    {
+      "actionDate": "2026-07-22",
+      "actor": null,
+      "text": "House Amendment Offered",
+      "voteIds": [],
+      "actionTime": "12:17:23"
+    },
+    {
+      "actionDate": "2026-07-22",
+      "actor": null,
+      "text": "Amendment (A025) offered by Mr. Grothman. (consideration: CR H5123-5125, H5155-5156; text: CR H5123-5124)",
+      "voteIds": [],
+      "actionTime": "12:17:23"
+    },
+    {
+      "actionDate": "2026-07-22",
+      "actor": null,
+      "text": "Roll call votes on amendments in House",
+      "voteIds": [
+        "119-h-2-276"
+      ],
+      "actionTime": "16:23:08"
+    },
+    {
+      "actionDate": "2026-07-22",
+      "actor": null,
+      "text": "House amendment not agreed to: On agreeing to the Grothman amendment (A025) Failed by recorded vote: 175 - 254 (Roll no. 276).",
+      "voteIds": [
+        "119-h-2-276"
+      ],
+      "actionTime": "16:23:08"
+    },
+    {
+      "actionDate": "2026-07-22",
+      "actor": null,
+      "text": "On agreeing to the Grothman amendment (A025) Failed by recorded vote: 175 - 254 (Roll no. 276).",
+      "voteIds": [
+        "119-h-2-276"
+      ],
+      "actionTime": "16:23:08"
+    }
+  ],
+  "voteIds": [
+    "119-h-2-276"
+  ],
+  "updateDate": "2026-08-07T08:09:29Z",
+  "sources": [
+    {
+      "url": "https://api.congress.gov/v3/amendment/119/hamdt/266?format=json",
+      "retrieved": "2026-12-14T02:25:52.132Z",
+      "sha256": "2096644321e368b21b10cb01009bf8417ff0840b12095ca0ca893ecd0e2de945"
+    },
+    {
+      "url": "https://api.congress.gov/v3/amendment/119/hamdt/266/actions?format=json&limit=250&offset=0",
+      "retrieved": "2026-12-14T02:25:51.851Z",
+      "sha256": "17d256044ae50772bdc44c611eef8c6a983d5e08dace95799d5288ee6c173185"
+    }
+  ],
+  "chamber": "house",
+  "purpose": "Amendment sought to require the Secretary of Defense to submit a report detailing options for reducing the number of civilians employed by the Department of Defense by 200,000.",
+  "description": "An amendment numbered 316 printed in Part A of House Report 119-755 to require the Secretary of Defense to submit a report detailing options for reducing the number of civilians employed by the Department of Defense by 200,000.",
+  "sponsor": "G000576",
+  "amends": {
+    "type": "bill",
+    "id": "119-hr-8800"
+  },
+  "latestAction": {
+    "actionDate": "2026-07-22",
+    "text": "On agreeing to the Grothman amendment (A025) Failed by recorded vote: 175 - 254 (Roll no. 276)."
+  }
+}

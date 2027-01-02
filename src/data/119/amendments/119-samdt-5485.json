@@ -1,0 +1,76 @@
+{
+  "id": "119-samdt-5485",
+  "congress": 119,
+  "type": "samdt",
+  "number": 5485,
+  "timeline": [
+    {
+      "actionDate": "2026-06-03",
+      "actor": null,
+      "text": "Senate amendment submitted",
+      "voteIds": []
+    },
+    {
+      "actionDate": "2026-06-04",
+      "actor": null,
+      "text": "Senate amendment proposed (on the floor): Amendment SA 5485 proposed by Senator Baldwin to Amendment SA 5453.",
+      "voteIds": []
+    },
+    {
+      "actionDate": "2026-06-04",
+      "actor": null,
+      "text": "Roll call votes on amendments in Senate: Motion to waive all budgetary discipline with respect to amendment SA 5485, not having achieved 60 votes in the affirmative, rejected in Senate by Yea-Nay Vote. 46 - 53. Record Vote Number: 149.",
+      "voteIds": [
+        "119-s-2-149"
+      ]
+    },
+    {
+      "actionDate": "2026-06-04",
+      "actor": "Senate",
+      "text": "Amendment SA 5485 proposed by Senator Baldwin to Amendment SA 5453. To redirect funding for U.S. Immigration and Customs Enforcement to the Child Care and Development Block Grant program.",
+      "voteIds": []
+    },
+    {
+      "actionDate": "2026-06-04",
+      "actor": "Senate",
+      "text": "Point of order that the amendment violates section 313(b)(1)(c) of the CBA raised in Senate with respect to amendment SA 5485.",
+      "voteIds": []
+    },
+    {
+      "actionDate": "2026-06-04",
+      "actor": "Senate",
+      "text": "Motion to waive all budgetary discipline with respect to amendment SA 5485, not having achieved 60 votes in the affirmative, rejected in Senate by Yea-Nay Vote. 46 - 53. Record Vote Number: 149.",
+      "voteIds": [
+        "119-s-2-149"
+      ]
+    },
+    {
+      "actionDate": "2026-06-04",
+      "actor": "Senate",
+      "text": "Amendment SA 5485 ruled out of order by the chair.",
+      "voteIds": []
+    }
+  ],
+  "voteIds": [
+    "119-s-2-149"
+  ],
+  "updateDate": "2026-10-08T19:53:24Z",
+  "sources": [
+    {
+      "url": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/s/BILLSTATUS-119s2.xml",
+      "retrieved": "2026-12-14T02:24:35.422Z",
+      "sha256": "320224873910017695464be7c47fdc7313467e35b9ccc41d587cdf7222a72750"
+    }
+  ],
+  "chamber": "senate",
+  "purpose": "To redirect funding for U.S. Immigration and Customs Enforcement to the Child Care and Development Block Grant program.",
+  "sponsor": "B001230",
+  "amends": {
+    "type": "amendment",
+    "id": "119-samdt-5453"
+  },
+  "latestAction": {
+    "actionDate": "2026-06-04",
+    "text": "Amendment SA 5485 ruled out of order by the chair."
+  }
+}

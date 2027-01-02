@@ -1,137 +1,64 @@
 {
-  "addressInformation": {
-    "city": "Washington",
-    "district": "DC",
-    "officeAddress": "122 Cannon House Office Building",
-    "phoneNumber": "(202) 225-3826",
-    "zipCode": 20515
-  },
-  "bioguideId": "L000598",
-  "birthYear": "1978",
-  "cosponsoredLegislation": {
-    "count": 587,
-    "url": "https://api.congress.gov/v3/member/L000598/cosponsored-legislation"
-  },
-  "currentMember": true,
-  "depiction": {
-    "attribution": "Image courtesy of the Member",
-    "imageUrl": "/images/legislators/L000598.jpg"
-  },
-  "directOrderName": "Nick LaLota",
-  "district": 1,
-  "firstName": "Nick",
-  "honorificName": "Mr.",
-  "invertedOrderName": "LaLota, Nick",
+  "bioguide": "L000598",
+  "displayName": "Nick LaLota",
   "lastName": "LaLota",
-  "nickName": "Nick",
-  "officialWebsiteUrl": "https://lalota.house.gov",
+  "sortName": "lalota nicolas joseph",
+  "knownAs": [
+    "Nicolas"
+  ],
+  "chamber": "house",
+  "state": "NY",
+  "party": "R",
   "partyHistory": [
     {
-      "partyAbbreviation": "R",
-      "partyName": "Republican",
-      "startYear": 2023
+      "party": "R",
+      "start": "2023-01-03"
     }
   ],
-  "previousNames": [
-    {
-      "directOrderName": "Nick LaLota",
-      "endDate": "2024-06-03T03:59:59Z",
-      "firstName": "Nick",
-      "honorificName": "Mr.",
-      "invertedOrderName": "LaLota, Nick",
-      "lastName": "LaLota",
-      "startDate": "2024-02-27T13:20:56Z"
-    },
-    {
-      "directOrderName": "Nick LaLota",
-      "endDate": "2024-02-27T13:20:55Z",
-      "firstName": "Nick",
-      "invertedOrderName": "LaLota, Nick",
-      "lastName": "LaLota",
-      "startDate": "2023-01-03T17:00:00Z"
-    },
-    {
-      "directOrderName": "Nick LaLota",
-      "endDate": "2025-01-17T04:59:59Z",
-      "firstName": "Nick",
-      "honorificName": "Mr.",
-      "invertedOrderName": "LaLota, Nick",
-      "lastName": "LaLota",
-      "startDate": "2024-06-03T04:00:00Z"
-    },
-    {
-      "directOrderName": "Nick LaLota",
-      "firstName": "Nick",
-      "honorificName": "Mr.",
-      "invertedOrderName": "LaLota, Nick",
-      "lastName": "LaLota",
-      "startDate": "2025-01-17T05:00:00Z"
-    }
-  ],
-  "sponsoredLegislation": {
-    "count": 59,
-    "url": "https://api.congress.gov/v3/member/L000598/sponsored-legislation"
+  "current": true,
+  "portrait": {
+    "file": "portraits/L000598.jpg",
+    "sourceUrl": "https://www.congress.gov/img/member/l000598_200.jpg",
+    "attribution": "Image courtesy of the Member"
   },
-  "state": "New York",
-  "terms": [
+  "sources": [
     {
-      "chamber": "House of Representatives",
-      "congress": 118,
-      "district": 1,
-      "endYear": 2025,
-      "memberType": "Representative",
-      "startYear": 2023,
-      "stateCode": "NY",
-      "stateName": "New York"
+      "url": "https://raw.githubusercontent.com/unitedstates/congress-legislators/main/legislators-historical.yaml",
+      "retrieved": "2026-12-14T02:22:17.006Z",
+      "sha256": "1f0363d15fe61482002cc34bfeec629d5bfda6e1cf51ed911b0dfeeb2e6e7170"
     },
     {
-      "chamber": "House of Representatives",
-      "congress": 119,
-      "district": 1,
-      "memberType": "Representative",
-      "startYear": 2025,
-      "stateCode": "NY",
-      "stateName": "New York"
+      "url": "https://raw.githubusercontent.com/unitedstates/congress-legislators/main/legislators-current.yaml",
+      "retrieved": "2026-12-14T02:22:16.533Z",
+      "sha256": "1758d2f9070b812a31430b92f5bf7f1f4ee67781a9200a65332af40cfebfc06e"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/unitedstates/congress-legislators/main/legislators-social-media.yaml",
+      "retrieved": "2026-12-14T02:22:16.496Z",
+      "sha256": "b469a0f3641099f473f08c2c505aa2dc7307fa16064924893c56cc10c4829bb6"
+    },
+    {
+      "url": "https://api.congress.gov/v3/member/L000598?format=json",
+      "retrieved": "2026-12-13T15:33:02.432Z",
+      "sha256": "2a99e7515808e93146f616e44dca3d4a271c28c3a2735aa30fef4ea8df22c372"
     }
   ],
-  "updateDate": "2025-09-24T07:40:18Z",
-  "id": {
-    "bioguide": "L000598",
-    "fec": [
-      "H2NY01190"
-    ],
+  "firstName": "Nicolas",
+  "district": 1,
+  "officialWebsiteUrl": "https://lalota.house.gov",
+  "ids": {
+    "fec": "H2NY01190",
     "govtrack": 456920,
     "opensecrets": "N00050419",
     "wikidata": "Q115168182",
     "wikipedia": "Nick LaLota",
     "votesmart": 191957,
     "pictorial": 13169,
-    "ballotpedia": "Nicholas J. LaLota",
+    "ballotpedia": "Nicholas J. LaLota"
+  },
+  "social": {
     "twitter": "RepLaLota",
-    "twitter_id": 1588581125177442300,
     "facebook": "replalota",
     "instagram": "replalota"
-  },
-  "name": {
-    "first": "Nicolas",
-    "middle": "Joseph",
-    "last": "LaLota",
-    "official_full": "Nick LaLota"
-  },
-  "bio": {
-    "gender": "M",
-    "birthday": "1978-06-23"
-  },
-  "latest_term": {
-    "type": "rep",
-    "start": "2025-01-03",
-    "end": "2027-01-03",
-    "state": "NY",
-    "district": 1,
-    "party": "Republican",
-    "url": "https://lalota.house.gov",
-    "address": "122 Cannon House Office Building Washington DC 20515-3201",
-    "office": "122 Cannon House Office Building",
-    "phone": "202-225-3826"
   }
 }

@@ -1,0 +1,80 @@
+{
+  "id": "119-samdt-2446",
+  "congress": 119,
+  "type": "samdt",
+  "number": 2446,
+  "timeline": [
+    {
+      "actionDate": "2025-06-29",
+      "actor": null,
+      "text": "Senate amendment submitted",
+      "voteIds": []
+    },
+    {
+      "actionDate": "2025-06-30",
+      "actor": null,
+      "text": "Roll call votes on amendments in Senate: Motion to waive section 313(b)(1)(D) of the Congressional Budget Act with respect to amendment SA 2446, not having achieved 60 votes in the affirmative, rejected in Senate by Yea-Nay Vote. 47 - 53. Record Vote Number: 343.",
+      "voteIds": [
+        "119-s-1-343"
+      ]
+    },
+    {
+      "actionDate": "2025-06-30",
+      "actor": null,
+      "text": "Senate amendment proposed (on the floor): Amendment SA 2446 proposed by Senator Merkley to Amendment SA 2360.",
+      "voteIds": []
+    },
+    {
+      "actionDate": "2025-06-30",
+      "actor": "Senate",
+      "text": "Amendment SA 2446 proposed by Senator Merkley to Amendment SA 2360. (consideration: CR S4049-4050)",
+      "voteIds": []
+    },
+    {
+      "actionDate": "2025-06-30",
+      "actor": "Senate",
+      "text": "Point of order that the amendment violates section 313(b)(1)(d) of the Congressional Budget Act raised in Senate with respect to amendment SA 2446.",
+      "voteIds": []
+    },
+    {
+      "actionDate": "2025-06-30",
+      "actor": "Senate",
+      "text": "Motion to waive section 313(b)(1)(D) of the Congressional Budget Act with respect to amendment SA 2446, not having achieved 60 votes in the affirmative, rejected in Senate by Yea-Nay Vote. 47 - 53. Record Vote Number: 343.",
+      "voteIds": [
+        "119-s-1-343"
+      ]
+    },
+    {
+      "actionDate": "2025-06-30",
+      "actor": "Senate",
+      "text": "Amendment SA 2446 ruled out of order by the chair.",
+      "voteIds": []
+    }
+  ],
+  "voteIds": [
+    "119-s-1-343"
+  ],
+  "updateDate": "2025-06-29T20:56:53Z",
+  "sources": [
+    {
+      "url": "https://api.congress.gov/v3/amendment/119/samdt/2446?format=json",
+      "retrieved": "2026-12-14T03:05:08.069Z",
+      "sha256": "c70767cccf2ba285424b8899c8f802dea1ff8ad656fdcfecb1ea120d1f261a4f"
+    },
+    {
+      "url": "https://api.congress.gov/v3/amendment/119/samdt/2446/actions?format=json&limit=250&offset=0",
+      "retrieved": "2026-12-14T03:05:07.328Z",
+      "sha256": "56074840ebd9baff7f194d836a429d80ec3e44e3e8c499ef47fc550b4ebf744a"
+    }
+  ],
+  "chamber": "senate",
+  "sponsor": "M001176",
+  "amends": {
+    "type": "amendment",
+    "id": "119-samdt-2360"
+  },
+  "latestAction": {
+    "actionDate": "2025-06-30",
+    "text": "Amendment SA 2446 ruled out of order by the chair."
+  }
+}

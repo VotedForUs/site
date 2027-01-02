@@ -1,181 +1,70 @@
 {
-  "addressInformation": {
-    "city": "Washington",
-    "district": "DC",
-    "officeAddress": "2081 Rayburn House Office Building",
-    "phoneNumber": "(202) 225-3341",
-    "zipCode": 20515
-  },
-  "bioguideId": "C001059",
-  "birthYear": "1952",
-  "cosponsoredLegislation": {
-    "count": 3894,
-    "url": "https://api.congress.gov/v3/member/C001059/cosponsored-legislation"
-  },
-  "currentMember": true,
-  "depiction": {
-    "attribution": "Image courtesy of the Member",
-    "imageUrl": "/images/legislators/C001059.jpg"
-  },
-  "directOrderName": "Jim Costa",
-  "district": 21,
-  "firstName": "Jim",
-  "honorificName": "Mr.",
-  "invertedOrderName": "Costa, Jim",
+  "bioguide": "C001059",
+  "displayName": "Jim Costa",
   "lastName": "Costa",
-  "officialWebsiteUrl": "https://costa.house.gov/",
+  "sortName": "costa jim",
+  "knownAs": [],
+  "chamber": "house",
+  "state": "CA",
+  "party": "D",
   "partyHistory": [
     {
-      "partyAbbreviation": "D",
-      "partyName": "Democratic",
-      "startYear": 2005
-    }
-  ],
-  "previousNames": [
-    {
-      "directOrderName": "Jim Costa",
-      "endDate": "2024-06-03T03:59:59Z",
-      "firstName": "Jim",
-      "honorificName": "Mr.",
-      "invertedOrderName": "Costa, Jim",
-      "lastName": "Costa",
-      "startDate": "2005-01-03T05:00:00Z"
+      "party": "D",
+      "start": "2005-01-04",
+      "end": "2009-01-03"
     },
     {
-      "directOrderName": "Jim Costa",
-      "firstName": "Jim",
-      "honorificName": "Mr.",
-      "invertedOrderName": "Costa, Jim",
-      "lastName": "Costa",
-      "startDate": "2024-06-03T04:00:00Z"
+      "party": "D",
+      "start": "2009-01-06",
+      "end": "2011-01-03"
+    },
+    {
+      "party": "D",
+      "start": "2011-01-05",
+      "end": "2015-01-03"
+    },
+    {
+      "party": "D",
+      "start": "2015-01-06"
     }
   ],
-  "sponsoredLegislation": {
-    "count": 185,
-    "url": "https://api.congress.gov/v3/member/C001059/sponsored-legislation"
+  "current": true,
+  "portrait": {
+    "file": "portraits/C001059.jpg",
+    "sourceUrl": "https://www.congress.gov/img/member/6973c909ded7781a35cc1fd7_200.jpg",
+    "attribution": "Image courtesy of the Member"
   },
-  "state": "California",
-  "terms": [
+  "sources": [
     {
-      "chamber": "House of Representatives",
-      "congress": 109,
-      "district": 20,
-      "endYear": 2007,
-      "memberType": "Representative",
-      "startYear": 2005,
-      "stateCode": "CA",
-      "stateName": "California"
+      "url": "https://raw.githubusercontent.com/unitedstates/congress-legislators/main/legislators-historical.yaml",
+      "retrieved": "2026-12-14T02:22:17.006Z",
+      "sha256": "1f0363d15fe61482002cc34bfeec629d5bfda6e1cf51ed911b0dfeeb2e6e7170"
     },
     {
-      "chamber": "House of Representatives",
-      "congress": 110,
-      "district": 20,
-      "endYear": 2009,
-      "memberType": "Representative",
-      "startYear": 2007,
-      "stateCode": "CA",
-      "stateName": "California"
+      "url": "https://raw.githubusercontent.com/unitedstates/congress-legislators/main/legislators-current.yaml",
+      "retrieved": "2026-12-14T02:22:16.533Z",
+      "sha256": "1758d2f9070b812a31430b92f5bf7f1f4ee67781a9200a65332af40cfebfc06e"
     },
     {
-      "chamber": "House of Representatives",
-      "congress": 111,
-      "district": 20,
-      "endYear": 2011,
-      "memberType": "Representative",
-      "startYear": 2009,
-      "stateCode": "CA",
-      "stateName": "California"
+      "url": "https://raw.githubusercontent.com/unitedstates/congress-legislators/main/legislators-social-media.yaml",
+      "retrieved": "2026-12-14T02:22:16.496Z",
+      "sha256": "b469a0f3641099f473f08c2c505aa2dc7307fa16064924893c56cc10c4829bb6"
     },
     {
-      "chamber": "House of Representatives",
-      "congress": 112,
-      "district": 20,
-      "endYear": 2013,
-      "memberType": "Representative",
-      "startYear": 2011,
-      "stateCode": "CA",
-      "stateName": "California"
-    },
-    {
-      "chamber": "House of Representatives",
-      "congress": 113,
-      "district": 16,
-      "endYear": 2015,
-      "memberType": "Representative",
-      "startYear": 2013,
-      "stateCode": "CA",
-      "stateName": "California"
-    },
-    {
-      "chamber": "House of Representatives",
-      "congress": 114,
-      "district": 16,
-      "endYear": 2017,
-      "memberType": "Representative",
-      "startYear": 2015,
-      "stateCode": "CA",
-      "stateName": "California"
-    },
-    {
-      "chamber": "House of Representatives",
-      "congress": 115,
-      "district": 16,
-      "endYear": 2019,
-      "memberType": "Representative",
-      "startYear": 2017,
-      "stateCode": "CA",
-      "stateName": "California"
-    },
-    {
-      "chamber": "House of Representatives",
-      "congress": 116,
-      "district": 16,
-      "endYear": 2021,
-      "memberType": "Representative",
-      "startYear": 2019,
-      "stateCode": "CA",
-      "stateName": "California"
-    },
-    {
-      "chamber": "House of Representatives",
-      "congress": 117,
-      "district": 16,
-      "endYear": 2023,
-      "memberType": "Representative",
-      "startYear": 2021,
-      "stateCode": "CA",
-      "stateName": "California"
-    },
-    {
-      "chamber": "House of Representatives",
-      "congress": 118,
-      "district": 21,
-      "endYear": 2025,
-      "memberType": "Representative",
-      "startYear": 2023,
-      "stateCode": "CA",
-      "stateName": "California"
-    },
-    {
-      "chamber": "House of Representatives",
-      "congress": 119,
-      "district": 21,
-      "memberType": "Representative",
-      "startYear": 2025,
-      "stateCode": "CA",
-      "stateName": "California"
+      "url": "https://api.congress.gov/v3/member/C001059?format=json",
+      "retrieved": "2026-12-13T15:29:48.156Z",
+      "sha256": "3a00fde09f877f003eb537fa59699c81dc6ba1825c22754f32af2f3fd9fbeb1d"
     }
   ],
-  "updateDate": "2026-01-23T19:43:13Z",
-  "id": {
-    "bioguide": "C001059",
+  "firstName": "Jim",
+  "district": 21,
+  "officialWebsiteUrl": "https://costa.house.gov/",
+  "ids": {
     "thomas": "01774",
     "govtrack": 400618,
     "opensecrets": "N00026341",
     "votesmart": 3577,
-    "fec": [
-      "H4CA20082"
-    ],
+    "fec": "H4CA20082",
     "cspan": 19599,
     "house_history": 11782,
     "wikipedia": "Jim Costa",
@@ -184,34 +73,11 @@
     "wikidata": "Q675869",
     "google_entity_id": "kg:/m/04chm2",
     "ballotpedia": "Jim Costa",
-    "pictorial": 12935,
+    "pictorial": 12935
+  },
+  "social": {
     "twitter": "RepJimCosta",
     "facebook": "RepJimCosta",
-    "youtube": "RepJimCostaCA20",
-    "youtube_id": "UCVgXX23eJEai6GiBOKO6dvA",
-    "twitter_id": 245451804,
-    "bluesky": "repjimcosta.bsky.social"
-  },
-  "name": {
-    "first": "Jim",
-    "last": "Costa",
-    "official_full": "Jim Costa"
-  },
-  "bio": {
-    "birthday": "1952-04-13",
-    "gender": "M"
-  },
-  "latest_term": {
-    "type": "rep",
-    "start": "2025-01-03",
-    "end": "2027-01-03",
-    "state": "CA",
-    "district": 21,
-    "party": "Democrat",
-    "url": "https://costa.house.gov",
-    "rss_url": "http://costa.house.gov/index.php?format=feed&amp;type=rss",
-    "address": "2081 Rayburn House Office Building Washington DC 20515-0521",
-    "office": "2081 Rayburn House Office Building",
-    "phone": "202-225-3341"
+    "youtube": "RepJimCostaCA20"
   }
 }

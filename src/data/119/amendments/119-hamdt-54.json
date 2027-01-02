@@ -1,0 +1,77 @@
+{
+  "id": "119-hamdt-54",
+  "congress": 119,
+  "type": "hamdt",
+  "number": 54,
+  "timeline": [
+    {
+      "actionDate": "2025-07-17",
+      "actor": null,
+      "text": "House Amendment Offered",
+      "voteIds": [],
+      "actionTime": "13:38:12"
+    },
+    {
+      "actionDate": "2025-07-17",
+      "actor": null,
+      "text": "Amendment (A012) offered by Ms. Greene (GA). (consideration: CR H3440-3441, H3463-3464; text: CR H3440)",
+      "voteIds": [],
+      "actionTime": "13:38:12"
+    },
+    {
+      "actionDate": "2025-07-18",
+      "actor": null,
+      "text": "Roll call votes on amendments in House",
+      "voteIds": [
+        "119-h-1-206"
+      ],
+      "actionTime": "00:17:41"
+    },
+    {
+      "actionDate": "2025-07-18",
+      "actor": null,
+      "text": "House amendment not agreed to: On agreeing to the Greene (GA) amendment (A012) Failed by recorded vote: 104 - 326 (Roll no. 206).",
+      "voteIds": [
+        "119-h-1-206"
+      ],
+      "actionTime": "00:17:41"
+    },
+    {
+      "actionDate": "2025-07-18",
+      "actor": null,
+      "text": "On agreeing to the Greene (GA) amendment (A012) Failed by recorded vote: 104 - 326 (Roll no. 206).",
+      "voteIds": [
+        "119-h-1-206"
+      ],
+      "actionTime": "00:17:41"
+    }
+  ],
+  "voteIds": [
+    "119-h-1-206"
+  ],
+  "updateDate": "2025-07-23T16:59:04Z",
+  "sources": [
+    {
+      "url": "https://api.congress.gov/v3/amendment/119/hamdt/54?format=json",
+      "retrieved": "2026-12-14T02:25:58.404Z",
+      "sha256": "89fbbcaa8d62accdff756eb003eab9b820d94ae61bbb21708c726f1ba4f02a4c"
+    },
+    {
+      "url": "https://api.congress.gov/v3/amendment/119/hamdt/54/actions?format=json&limit=250&offset=0",
+      "retrieved": "2026-12-14T02:25:57.690Z",
+      "sha256": "144dcdebd2928a264828491e1d49a6d15b4f3bcd7884c288d52177e68d216dbc"
+    }
+  ],
+  "chamber": "house",
+  "purpose": "Amendment sought to strike funding for HIV prevention educational activities in foreign countries.",
+  "description": "An amendment numbered 113 printed in Part A of House Report 119-199 to strike funding for HIV prevention educational activities in foreign countries.",
+  "sponsor": "G000596",
+  "amends": {
+    "type": "bill",
+    "id": "119-hr-4016"
+  },
+  "latestAction": {
+    "actionDate": "2025-07-18",
+    "text": "On agreeing to the Greene (GA) amendment (A012) Failed by recorded vote: 104 - 326 (Roll no. 206)."
+  }
+}

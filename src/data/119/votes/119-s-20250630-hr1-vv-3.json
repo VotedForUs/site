@@ -1,0 +1,24 @@
+{
+  "id": "119-s-20250630-hr1-vv-3",
+  "congress": 119,
+  "chamber": "senate",
+  "kind": "voice",
+  "date": "2025-06-30",
+  "actionText": "Motion by Senator King to commit to Senate Committee on Finance with instructions rejected in Senate by Voice Vote.",
+  "outcome": "rejected",
+  "memberStatus": "noRecordedObjection",
+  "subjects": [
+    {
+      "type": "bill",
+      "id": "119-hr-1"
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://api.congress.gov/v3/bill/119/hr/1/actions?format=json&limit=250&offset=0",
+      "retrieved": "2026-12-14T02:28:10.182Z",
+      "sha256": "337485e5f0e6c13f825247e160e996d034d6acb8825072fe41ae0a540eb01bec"
+    }
+  ],
+  "revision": 1
+}

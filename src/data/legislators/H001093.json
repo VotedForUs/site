@@ -1,96 +1,51 @@
 {
-  "addressInformation": {
-    "city": "Washington",
-    "district": "DC",
-    "officeAddress": "342 Cannon House Office Building",
-    "phoneNumber": "(202) 225-5315",
-    "zipCode": 20515
-  },
-  "bioguideId": "H001093",
-  "birthYear": "1976",
-  "cosponsoredLegislation": {
-    "count": 439,
-    "url": "https://api.congress.gov/v3/member/H001093/cosponsored-legislation"
-  },
-  "currentMember": true,
-  "depiction": {
-    "attribution": "Image courtesy of the Member",
-    "imageUrl": "/images/legislators/H001093.jpg"
-  },
-  "directOrderName": "Erin Houchin",
-  "district": 9,
-  "firstName": "Erin",
-  "honorificName": "Mrs.",
-  "invertedOrderName": "Houchin, Erin",
+  "bioguide": "H001093",
+  "displayName": "Erin Houchin",
   "lastName": "Houchin",
-  "officialWebsiteUrl": "https://houchin.house.gov",
+  "sortName": "houchin erin suzanne",
+  "knownAs": [],
+  "chamber": "house",
+  "state": "IN",
+  "party": "R",
   "partyHistory": [
     {
-      "partyAbbreviation": "R",
-      "partyName": "Republican",
-      "startYear": 2023
+      "party": "R",
+      "start": "2023-01-03"
     }
   ],
-  "previousNames": [
-    {
-      "directOrderName": "Erin Houchin",
-      "endDate": "2024-06-03T03:59:59Z",
-      "firstName": "Erin",
-      "honorificName": "Mrs.",
-      "invertedOrderName": "Houchin, Erin",
-      "lastName": "Houchin",
-      "startDate": "2023-01-03T17:00:00Z"
-    },
-    {
-      "directOrderName": "Erin Houchin",
-      "endDate": "2025-01-17T04:59:59Z",
-      "firstName": "Erin",
-      "honorificName": "Mrs.",
-      "invertedOrderName": "Houchin, Erin",
-      "lastName": "Houchin",
-      "startDate": "2024-06-03T04:00:00Z"
-    },
-    {
-      "directOrderName": "Erin Houchin",
-      "firstName": "Erin",
-      "honorificName": "Mrs.",
-      "invertedOrderName": "Houchin, Erin",
-      "lastName": "Houchin",
-      "startDate": "2025-01-17T05:00:00Z"
-    }
-  ],
-  "sponsoredLegislation": {
-    "count": 59,
-    "url": "https://api.congress.gov/v3/member/H001093/sponsored-legislation"
+  "current": true,
+  "portrait": {
+    "file": "portraits/H001093.jpg",
+    "sourceUrl": "https://www.congress.gov/img/member/h001093_200.jpg",
+    "attribution": "Image courtesy of the Member"
   },
-  "state": "Indiana",
-  "terms": [
+  "sources": [
     {
-      "chamber": "House of Representatives",
-      "congress": 118,
-      "district": 9,
-      "endYear": 2025,
-      "memberType": "Representative",
-      "startYear": 2023,
-      "stateCode": "IN",
-      "stateName": "Indiana"
+      "url": "https://raw.githubusercontent.com/unitedstates/congress-legislators/main/legislators-historical.yaml",
+      "retrieved": "2026-12-14T02:22:17.006Z",
+      "sha256": "1f0363d15fe61482002cc34bfeec629d5bfda6e1cf51ed911b0dfeeb2e6e7170"
     },
     {
-      "chamber": "House of Representatives",
-      "congress": 119,
-      "district": 9,
-      "memberType": "Representative",
-      "startYear": 2025,
-      "stateCode": "IN",
-      "stateName": "Indiana"
+      "url": "https://raw.githubusercontent.com/unitedstates/congress-legislators/main/legislators-current.yaml",
+      "retrieved": "2026-12-14T02:22:16.533Z",
+      "sha256": "1758d2f9070b812a31430b92f5bf7f1f4ee67781a9200a65332af40cfebfc06e"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/unitedstates/congress-legislators/main/legislators-social-media.yaml",
+      "retrieved": "2026-12-14T02:22:16.496Z",
+      "sha256": "b469a0f3641099f473f08c2c505aa2dc7307fa16064924893c56cc10c4829bb6"
+    },
+    {
+      "url": "https://api.congress.gov/v3/member/H001093?format=json",
+      "retrieved": "2026-12-13T15:32:07.565Z",
+      "sha256": "5fd8df2c2a6c333aad12f43449da9ab3277c6fd740e1689352b894a7747fc490"
     }
   ],
-  "updateDate": "2025-09-24T07:40:18Z",
-  "id": {
-    "bioguide": "H001093",
-    "fec": [
-      "H6IN09143"
-    ],
+  "firstName": "Erin",
+  "district": 9,
+  "officialWebsiteUrl": "https://houchin.house.gov",
+  "ids": {
+    "fec": "H6IN09143",
     "govtrack": 456903,
     "opensecrets": "N00037427",
     "wikidata": "Q20676994",
@@ -98,32 +53,11 @@
     "google_entity_id": "kg:/g/11b81xpwnd",
     "votesmart": 149614,
     "pictorial": 13058,
-    "ballotpedia": "Erin Houchin",
+    "ballotpedia": "Erin Houchin"
+  },
+  "social": {
     "twitter": "RepHouchin",
-    "twitter_id": 1603694348725526500,
     "facebook": "RepHouchin",
     "instagram": "rephouchin"
-  },
-  "name": {
-    "first": "Erin",
-    "middle": "Suzanne",
-    "last": "Houchin",
-    "official_full": "Erin Houchin"
-  },
-  "bio": {
-    "gender": "F",
-    "birthday": "1976-09-24"
-  },
-  "latest_term": {
-    "type": "rep",
-    "start": "2025-01-03",
-    "end": "2027-01-03",
-    "state": "IN",
-    "district": 9,
-    "party": "Republican",
-    "url": "https://houchin.house.gov",
-    "address": "342 Cannon House Office Building Washington DC 20515-1409",
-    "office": "342 Cannon House Office Building",
-    "phone": "202-225-5315"
   }
 }

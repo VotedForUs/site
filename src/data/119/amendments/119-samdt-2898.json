@@ -1,0 +1,77 @@
+{
+  "id": "119-samdt-2898",
+  "congress": 119,
+  "type": "samdt",
+  "number": 2898,
+  "timeline": [
+    {
+      "actionDate": "2025-07-16",
+      "actor": null,
+      "text": "Senate amendment submitted",
+      "voteIds": []
+    },
+    {
+      "actionDate": "2025-07-17",
+      "actor": null,
+      "text": "Roll call votes on amendments in Senate: Amendment SA 2898 not agreed to in Senate by Yea-Nay Vote. 49 - 50. Record Vote Number: 407.",
+      "voteIds": [
+        "119-s-1-407"
+      ]
+    },
+    {
+      "actionDate": "2025-07-17",
+      "actor": null,
+      "text": "Senate amendment not agreed to: Amendment SA 2898 not agreed to in Senate by Yea-Nay Vote. 49 - 50. Record Vote Number: 407.",
+      "voteIds": [
+        "119-s-1-407"
+      ]
+    },
+    {
+      "actionDate": "2025-07-17",
+      "actor": null,
+      "text": "Senate amendment proposed (on the floor): Amendment SA 2898 proposed by Senator Shaheen to Amendment SA 2853.",
+      "voteIds": []
+    },
+    {
+      "actionDate": "2025-07-17",
+      "actor": "Senate",
+      "text": "Amendment SA 2898 proposed by Senator Shaheen to Amendment SA 2853. (consideration: CR S4410-4411) To reduce the amount rescinded from Assistance to Europe, Eurasia, and Central Asia.",
+      "voteIds": []
+    },
+    {
+      "actionDate": "2025-07-17",
+      "actor": "Senate",
+      "text": "Amendment SA 2898 not agreed to in Senate by Yea-Nay Vote. 49 - 50. Record Vote Number: 407.",
+      "voteIds": [
+        "119-s-1-407"
+      ]
+    }
+  ],
+  "voteIds": [
+    "119-s-1-407"
+  ],
+  "updateDate": "2025-07-23T20:34:40Z",
+  "sources": [
+    {
+      "url": "https://api.congress.gov/v3/amendment/119/samdt/2898?format=json",
+      "retrieved": "2026-12-14T03:05:53.944Z",
+      "sha256": "ea864f5bd625397d247dcb3fc024a91c20da0ca926d39ff2c2203fca4030f3d7"
+    },
+    {
+      "url": "https://api.congress.gov/v3/amendment/119/samdt/2898/actions?format=json&limit=250&offset=0",
+      "retrieved": "2026-12-14T03:05:53.199Z",
+      "sha256": "f423fe95916cd8e91b0009d8fdf881ee0d05582130218ef596d526a761ad1baf"
+    }
+  ],
+  "chamber": "senate",
+  "purpose": "To reduce the amount rescinded from Assistance for Europe, Eurasia and Central Asia.",
+  "sponsor": "S001181",
+  "amends": {
+    "type": "amendment",
+    "id": "119-samdt-2853"
+  },
+  "latestAction": {
+    "actionDate": "2025-07-17",
+    "text": "Amendment SA 2898 not agreed to in Senate by Yea-Nay Vote. 49 - 50. Record Vote Number: 407."
+  }
+}

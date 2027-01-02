@@ -1,158 +1,67 @@
 {
-  "addressInformation": {
-    "city": "Washington",
-    "district": "DC",
-    "officeAddress": "2331 Rayburn House Office Building",
-    "phoneNumber": "(202) 225-3601",
-    "zipCode": 20515
-  },
-  "bioguideId": "C001112",
-  "birthYear": "1964",
-  "cosponsoredLegislation": {
-    "count": 2762,
-    "url": "https://api.congress.gov/v3/member/C001112/cosponsored-legislation"
-  },
-  "currentMember": true,
-  "depiction": {
-    "attribution": "Congressional Pictorial Directory",
-    "imageUrl": "/images/legislators/C001112.jpg"
-  },
-  "directOrderName": "Salud O. Carbajal",
-  "district": 24,
-  "firstName": "Salud",
-  "honorificName": "Mr.",
-  "invertedOrderName": "Carbajal, Salud O.",
+  "bioguide": "C001112",
+  "displayName": "Salud O. Carbajal",
   "lastName": "Carbajal",
-  "middleName": "O.",
-  "officialWebsiteUrl": "https://carbajal.house.gov",
+  "sortName": "carbajal salud o",
+  "knownAs": [],
+  "chamber": "house",
+  "state": "CA",
+  "party": "D",
   "partyHistory": [
     {
-      "partyAbbreviation": "D",
-      "partyName": "Democratic",
-      "startYear": 2017
+      "party": "D",
+      "start": "2017-01-03"
     }
   ],
-  "previousNames": [
-    {
-      "directOrderName": "Salud O. Carbajal",
-      "endDate": "2024-06-03T03:59:59Z",
-      "firstName": "Salud",
-      "honorificName": "Mr.",
-      "invertedOrderName": "Carbajal, Salud O.",
-      "lastName": "Carbajal",
-      "middleName": "O.",
-      "startDate": "2017-01-03T05:00:00Z"
-    },
-    {
-      "directOrderName": "Salud O. Carbajal",
-      "firstName": "Salud",
-      "honorificName": "Mr.",
-      "invertedOrderName": "Carbajal, Salud O.",
-      "lastName": "Carbajal",
-      "middleName": "O.",
-      "startDate": "2024-06-03T04:00:00Z"
-    }
-  ],
-  "sponsoredLegislation": {
-    "count": 141,
-    "url": "https://api.congress.gov/v3/member/C001112/sponsored-legislation"
+  "current": true,
+  "portrait": {
+    "file": "portraits/C001112.jpg",
+    "sourceUrl": "https://www.congress.gov/img/member/115_rp_ca_24_carbajal_salud_200.jpg",
+    "attribution": "Congressional Pictorial Directory"
   },
-  "state": "California",
-  "terms": [
+  "sources": [
     {
-      "chamber": "House of Representatives",
-      "congress": 115,
-      "district": 24,
-      "endYear": 2019,
-      "memberType": "Representative",
-      "startYear": 2017,
-      "stateCode": "CA",
-      "stateName": "California"
+      "url": "https://raw.githubusercontent.com/unitedstates/congress-legislators/main/legislators-historical.yaml",
+      "retrieved": "2026-12-14T02:22:17.006Z",
+      "sha256": "1f0363d15fe61482002cc34bfeec629d5bfda6e1cf51ed911b0dfeeb2e6e7170"
     },
     {
-      "chamber": "House of Representatives",
-      "congress": 116,
-      "district": 24,
-      "endYear": 2021,
-      "memberType": "Representative",
-      "startYear": 2019,
-      "stateCode": "CA",
-      "stateName": "California"
+      "url": "https://raw.githubusercontent.com/unitedstates/congress-legislators/main/legislators-current.yaml",
+      "retrieved": "2026-12-14T02:22:16.533Z",
+      "sha256": "1758d2f9070b812a31430b92f5bf7f1f4ee67781a9200a65332af40cfebfc06e"
     },
     {
-      "chamber": "House of Representatives",
-      "congress": 117,
-      "district": 24,
-      "endYear": 2023,
-      "memberType": "Representative",
-      "startYear": 2021,
-      "stateCode": "CA",
-      "stateName": "California"
+      "url": "https://raw.githubusercontent.com/unitedstates/congress-legislators/main/legislators-social-media.yaml",
+      "retrieved": "2026-12-14T02:22:16.496Z",
+      "sha256": "b469a0f3641099f473f08c2c505aa2dc7307fa16064924893c56cc10c4829bb6"
     },
     {
-      "chamber": "House of Representatives",
-      "congress": 118,
-      "district": 24,
-      "endYear": 2025,
-      "memberType": "Representative",
-      "startYear": 2023,
-      "stateCode": "CA",
-      "stateName": "California"
-    },
-    {
-      "chamber": "House of Representatives",
-      "congress": 119,
-      "district": 24,
-      "memberType": "Representative",
-      "startYear": 2025,
-      "stateCode": "CA",
-      "stateName": "California"
+      "url": "https://api.congress.gov/v3/member/C001112?format=json",
+      "retrieved": "2026-12-13T15:30:04.337Z",
+      "sha256": "c46f09eb6cb1a0bdd0943665bd814cd125be729aba18cde7b675f4b7656bfe1d"
     }
   ],
-  "updateDate": "2025-09-24T07:40:15Z",
-  "id": {
-    "bioguide": "C001112",
+  "firstName": "Salud",
+  "district": 24,
+  "officialWebsiteUrl": "https://carbajal.house.gov",
+  "ids": {
     "govtrack": 412686,
     "wikipedia": "Salud Carbajal",
     "wikidata": "Q27805429",
     "votesmart": 81569,
-    "fec": [
-      "H6CA24303"
-    ],
+    "fec": "H6CA24303",
     "opensecrets": "N00037015",
     "maplight": 2198,
     "google_entity_id": "kg:/g/11cmh_7rjt",
     "cspan": 104728,
     "icpsr": 21709,
     "ballotpedia": "Salud Carbajal",
-    "pictorial": 12938,
-    "facebook": "repsaludcarbajal",
+    "pictorial": 12938
+  },
+  "social": {
     "twitter": "RepCarbajal",
-    "twitter_id": 816157667882373100,
-    "instagram": "repcarbajal",
+    "facebook": "repsaludcarbajal",
     "youtube": "repcarbajal",
-    "bluesky": "carbajal.house.gov"
-  },
-  "name": {
-    "first": "Salud",
-    "middle": "O.",
-    "last": "Carbajal",
-    "official_full": "Salud O. Carbajal"
-  },
-  "bio": {
-    "gender": "M",
-    "birthday": "1964-11-18"
-  },
-  "latest_term": {
-    "type": "rep",
-    "start": "2025-01-03",
-    "end": "2027-01-03",
-    "state": "CA",
-    "district": 24,
-    "party": "Democrat",
-    "url": "https://carbajal.house.gov",
-    "address": "2331 Rayburn House Office Building Washington DC 20515-0524",
-    "office": "2331 Rayburn House Office Building",
-    "phone": "202-225-3601"
+    "instagram": "repcarbajal"
   }
 }

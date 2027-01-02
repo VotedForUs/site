@@ -1,118 +1,62 @@
 {
-  "addressInformation": {
-    "city": "Washington",
-    "district": "DC",
-    "officeAddress": "1527 Longworth House Office Building",
-    "phoneNumber": "(202) 225-5401",
-    "zipCode": 20515
-  },
-  "bioguideId": "M001220",
-  "birthYear": "1979",
-  "cosponsoredLegislation": {
-    "count": 627,
-    "url": "https://api.congress.gov/v3/member/M001220/cosponsored-legislation"
-  },
-  "currentMember": true,
-  "depiction": {
-    "attribution": "Image courtesy of the Member",
-    "imageUrl": "/images/legislators/M001220.jpg"
-  },
-  "directOrderName": "Morgan McGarvey",
-  "district": 3,
-  "firstName": "Morgan",
-  "honorificName": "Mr.",
-  "invertedOrderName": "McGarvey, Morgan",
+  "bioguide": "M001220",
+  "displayName": "Morgan McGarvey",
   "lastName": "McGarvey",
-  "officialWebsiteUrl": "https://mcgarvey.house.gov",
+  "sortName": "mcgarvey morgan",
+  "knownAs": [],
+  "chamber": "house",
+  "state": "KY",
+  "party": "D",
   "partyHistory": [
     {
-      "partyAbbreviation": "D",
-      "partyName": "Democratic",
-      "startYear": 2023
+      "party": "D",
+      "start": "2023-01-03"
     }
   ],
-  "previousNames": [
-    {
-      "directOrderName": "Morgan McGarvey",
-      "endDate": "2024-06-03T03:59:59Z",
-      "firstName": "Morgan",
-      "honorificName": "Mr.",
-      "invertedOrderName": "McGarvey, Morgan",
-      "lastName": "McGarvey",
-      "startDate": "2023-01-03T17:00:00Z"
-    },
-    {
-      "directOrderName": "Morgan McGarvey",
-      "firstName": "Morgan",
-      "honorificName": "Mr.",
-      "invertedOrderName": "McGarvey, Morgan",
-      "lastName": "McGarvey",
-      "startDate": "2024-06-03T04:00:00Z"
-    }
-  ],
-  "sponsoredLegislation": {
-    "count": 41,
-    "url": "https://api.congress.gov/v3/member/M001220/sponsored-legislation"
+  "current": true,
+  "portrait": {
+    "file": "portraits/M001220.jpg",
+    "sourceUrl": "https://www.congress.gov/img/member/m001220_200.jpg",
+    "attribution": "Image courtesy of the Member"
   },
-  "state": "Kentucky",
-  "terms": [
+  "sources": [
     {
-      "chamber": "House of Representatives",
-      "congress": 118,
-      "district": 3,
-      "endYear": 2025,
-      "memberType": "Representative",
-      "startYear": 2023,
-      "stateCode": "KY",
-      "stateName": "Kentucky"
+      "url": "https://raw.githubusercontent.com/unitedstates/congress-legislators/main/legislators-historical.yaml",
+      "retrieved": "2026-12-14T02:22:17.006Z",
+      "sha256": "1f0363d15fe61482002cc34bfeec629d5bfda6e1cf51ed911b0dfeeb2e6e7170"
     },
     {
-      "chamber": "House of Representatives",
-      "congress": 119,
-      "district": 3,
-      "memberType": "Representative",
-      "startYear": 2025,
-      "stateCode": "KY",
-      "stateName": "Kentucky"
+      "url": "https://raw.githubusercontent.com/unitedstates/congress-legislators/main/legislators-current.yaml",
+      "retrieved": "2026-12-14T02:22:16.533Z",
+      "sha256": "1758d2f9070b812a31430b92f5bf7f1f4ee67781a9200a65332af40cfebfc06e"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/unitedstates/congress-legislators/main/legislators-social-media.yaml",
+      "retrieved": "2026-12-14T02:22:16.496Z",
+      "sha256": "b469a0f3641099f473f08c2c505aa2dc7307fa16064924893c56cc10c4829bb6"
+    },
+    {
+      "url": "https://api.congress.gov/v3/member/M001220?format=json",
+      "retrieved": "2026-12-13T15:33:38.457Z",
+      "sha256": "879babd9d04bcd5b7b0040576bb6d38815e3ace6ba9f853c71c5cc834c4a8320"
     }
   ],
-  "updateDate": "2025-09-24T07:40:18Z",
-  "id": {
-    "bioguide": "M001220",
-    "fec": [
-      "H2KY03206"
-    ],
+  "firstName": "Morgan",
+  "district": 3,
+  "officialWebsiteUrl": "https://mcgarvey.house.gov",
+  "ids": {
+    "fec": "H2KY03206",
     "govtrack": 456904,
     "opensecrets": "N00049295",
     "wikidata": "Q16732298",
     "wikipedia": "Morgan McGarvey",
     "votesmart": 139826,
     "pictorial": 13065,
-    "ballotpedia": "Morgan McGarvey",
+    "ballotpedia": "Morgan McGarvey"
+  },
+  "social": {
     "twitter": "RepMcGarvey",
-    "twitter_id": 1610300298303787000,
     "facebook": "RepMcGarvey",
     "instagram": "repmcgarvey"
-  },
-  "name": {
-    "first": "Morgan",
-    "last": "McGarvey",
-    "official_full": "Morgan McGarvey"
-  },
-  "bio": {
-    "gender": "M",
-    "birthday": "1979-12-23"
-  },
-  "latest_term": {
-    "type": "rep",
-    "start": "2025-01-03",
-    "end": "2027-01-03",
-    "state": "KY",
-    "district": 3,
-    "party": "Democrat",
-    "url": "https://mcgarvey.house.gov",
-    "address": "1527 Longworth House Office Building Washington DC 20515-1703",
-    "office": "1527 Longworth House Office Building",
-    "phone": "202-225-5401"
   }
 }

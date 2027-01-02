@@ -1,0 +1,119 @@
+{
+  "id": "119-hres-308",
+  "congress": 119,
+  "type": "hres",
+  "number": 308,
+  "title": "Dismissing the election contest relating to the office of Representative from the Fourteenth Congressional District of Florida.",
+  "titles": [
+    {
+      "title": "Dismissing the election contest relating to the office of Representative from the Fourteenth Congressional District of Florida.",
+      "titleType": "Display Title"
+    },
+    {
+      "title": "Dismissing the election contest relating to the office of Representative from the Fourteenth Congressional District of Florida.",
+      "titleType": "Official Title from EH (Engrossed in House) bill text",
+      "chamberName": "House",
+      "billTextVersionCode": "EH"
+    },
+    {
+      "title": "Dismissing the election contest relating to the office of Representative from the Fourteenth Congressional District of Florida.",
+      "titleType": "Official Title as Introduced"
+    }
+  ],
+  "crsSummaries": [
+    {
+      "actionDate": "2025-04-09",
+      "actionDesc": "Reported to House",
+      "text": "<p>This resolution&nbsp;dismisses (i.e., concludes) the election contest filed on November 17, 2024,&nbsp;relating to the office of Representative from the 14th Congressional District of Florida.</p><p>As background, the&nbsp;Federal Contested Election Act provides for the House of&nbsp;Representatives to resolve contested general elections.&nbsp;Generally, a contested election entails reexamining election conduct following the jurisdiction's certification of election results.</p>",
+      "updateDate": "2026-07-03T01:04:19Z",
+      "versionCode": "07"
+    }
+  ],
+  "relatedBills": [],
+  "laws": [],
+  "status": "inProgress",
+  "timeline": [
+    {
+      "actionDate": "2025-04-09",
+      "actor": "House",
+      "text": "The House Committee on House Administration reported an original measure, H. Rept. 119-51, by Mr. Steil.",
+      "voteIds": []
+    },
+    {
+      "actionDate": "2025-04-09",
+      "actor": "House",
+      "text": "Placed on the House Calendar, Calendar No. 16.",
+      "voteIds": []
+    },
+    {
+      "actionDate": "2025-12-09",
+      "actor": "House",
+      "text": "Considered by unanimous consent. (consideration: CR H5102)",
+      "voteIds": [],
+      "actionTime": "19:05:20"
+    },
+    {
+      "actionDate": "2025-12-09",
+      "actor": "House",
+      "text": "Mr. Steil asked unanimous consent to consider as introduced.",
+      "voteIds": [],
+      "actionTime": "19:05:20"
+    },
+    {
+      "actionDate": "2025-12-09",
+      "actor": "House",
+      "text": "On agreeing to the resolution Agreed to without objection. (text: CR H5102)",
+      "voteIds": [
+        "119-h-20251209-hres308-uc"
+      ],
+      "actionTime": "19:06:20"
+    },
+    {
+      "actionDate": "2025-12-09",
+      "actor": "House",
+      "text": "Motion to reconsider laid on the table Agreed to without objection.",
+      "voteIds": [],
+      "actionTime": "19:06:21"
+    }
+  ],
+  "finalVotes": {},
+  "voteIds": [
+    "119-h-20251209-hres308-uc"
+  ],
+  "sources": [
+    {
+      "url": "https://api.congress.gov/v3/bill/119/hres/308?format=json",
+      "retrieved": "2026-12-14T02:51:08.109Z",
+      "sha256": "bb578f34b57809b97e60a5d51a6d2bdd7a662f56166270582b366961d9bf34d1"
+    },
+    {
+      "url": "https://api.congress.gov/v3/bill/119/hres/308/actions?format=json&limit=250&offset=0",
+      "retrieved": "2026-12-14T02:51:07.359Z",
+      "sha256": "c7e6e3ace74844a114bbeb743f88ac7c4ed4187005c752797d2a674fe8d5b780"
+    },
+    {
+      "url": "https://api.congress.gov/v3/bill/119/hres/308/titles?format=json&limit=250",
+      "retrieved": "2026-12-14T02:51:09.048Z",
+      "sha256": "70fd07095cb91c64cf35048f490ed68e0e86e8908a3a18afba3b5ea363955fb1"
+    },
+    {
+      "url": "https://api.congress.gov/v3/bill/119/hres/308/summaries?format=json&limit=250&offset=0",
+      "retrieved": "2026-12-14T02:51:10.594Z",
+      "sha256": "4a96ebb05c0e251447b7ac9eab95a052af48f93d3a0f0a29d303d1db7161da11"
+    },
+    {
+      "url": "https://api.congress.gov/v3/bill/119/hres/308/relatedbills?format=json&limit=250&offset=0",
+      "retrieved": "2026-12-14T02:51:10.762Z",
+      "sha256": "d9e65144dbfb4d257100896ff9040fdd08279a67be052583cda937386172b928"
+    }
+  ],
+  "introducedDate": "2025-04-09",
+  "originChamber": "house",
+  "sponsor": "S001213",
+  "policyArea": "Congress",
+  "latestAction": {
+    "actionDate": "2025-12-09",
+    "text": "Motion to reconsider laid on the table Agreed to without objection."
+  },
+  "updateDate": "2026-07-11T21:09:28Z"
+}

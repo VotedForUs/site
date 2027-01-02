@@ -1,0 +1,200 @@
+/**
+ * One vote's roll, in every view, from one copy of the HTML (`render.ts`).
+ *
+ * The HTML is grouped by state. The other views are drawn here from the
+ * checked radio, with `:has()` on the vote's own element: the state groups
+ * step aside (display: contents) and each member is placed in its cast's or
+ * party's column of one grid. That is the whole view without script;
+ * `vfu-vote-event` then moves the members into the view's order, so reading
+ * and Tab order match the screen.
+ *
+ * A member is an `li[itemscope]` with no class: its link, the small
+ * party-state label inside the link, and its cast (`data`) are reached by
+ * element. Columns are named grid lines, one per cast or party that is on the
+ * vote, so a member needs no column number.
+ *
+ * Every rule here runs against ~435 members on a House vote. A rule per value
+ * (state, column number) multiplies that; the 56 per-state filter rules this
+ * file once had were two thirds of the page's style time.
+ *
+ * Filtering by state, or to the reader's members, belongs to the page — one
+ * control for every vote on it — which sets `state` and `only-mine` on each
+ * `vfu-vote-event`.
+ */
+.vote-event {
+  container-type: inline-size;
+  --ve-gap: var(--pad-s, 0.75rem);
+  display: grid;
+  gap: var(--ve-gap);
+}
+.vote-event [hidden] { display: none !important; }
+
+.ve-head > * { margin: 0; }
+.ve-meta,
+.ve-links { color: var(--fg-muted); font-size: 0.8125rem; }
+.ve-question { font-size: 1.125rem; }
+.ve-result { font-weight: 650; }
+.ve-about a { font-family: var(--font-mono); font-weight: 650; }
+.ve-note { color: var(--fg-muted); font-size: 0.875rem; margin: 0; }
+
+/* ── Tally and parties: summaries, and the column heads of the grid views ── */
+.ve-tally,
+.ve-parties {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--pad-xs, 0.5rem) var(--pad-m, 1rem);
+  margin: 0;
+}
+.ve-tally > div,
+.ve-parties > div { display: flex; gap: 0.35em; align-items: baseline; }
+.ve-tally dt,
+.ve-parties dt { font-weight: 650; }
+.ve-tally dd,
+.ve-parties dd { margin: 0; font-family: var(--font-mono); }
+.ve-tally [data-empty] { color: var(--fg-muted); }
+
+/* The parties strip heads only the view it labels. */
+.ve-parties { display: none; }
+
+/* ── Controls ── */
+.ve-controls {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: var(--pad-xs, 0.5rem) var(--pad-m, 1rem);
+}
+.ve-views {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--pad-xs, 0.5rem);
+  border: 0;
+  padding: 0;
+  margin: 0;
+}
+.ve-views legend {
+  float: left;
+  margin-inline-end: var(--pad-xs, 0.5rem);
+  font-weight: 650;
+}
+.ve-views label {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.3em;
+  cursor: pointer;
+}
+/* One state chosen on the page: by state would be a single group, so it is not offered. */
+vfu-vote-event[state]:not([state='']) .ve-views label:has([value='state']) { display: none; }
+
+/* ── The roll, by state (the HTML's own order) ── */
+.ve-roll ol { list-style: none; margin: 0; padding: 0; }
+.ve-states { display: grid; gap: var(--ve-gap); }
+.ve-states > li {
+  /* Off-screen delegations skip rendering until scrolled to. */
+  content-visibility: auto;
+  contain-intrinsic-size: auto 4rem;
+}
+.ve-states h4 { font-size: 0.875rem; margin: 0 0 0.25rem; }
+.ve-states h4 > span { font-weight: 400; color: var(--fg-muted); font-family: var(--font-mono); font-size: 0.75rem; }
+.ve-members {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.25rem var(--pad-s, 0.75rem);
+}
+
+li[itemscope] {
+  display: inline-flex;
+  /* center, not baseline: baseline drops the 24px link below its row and onto the next. */
+  align-items: center;
+  gap: 0.35em;
+  white-space: nowrap;
+}
+/* 24px tall at least: a target size WCAG 2.2 (2.5.8) accepts without spacing. */
+li[itemscope] a {
+  display: inline-block;
+  min-block-size: 24px;
+  line-height: 24px;
+  color: var(--fg);
+  text-decoration: none;
+}
+li[itemscope] a:hover,
+li[itemscope] a:focus-visible { text-decoration: underline; }
+li[itemscope] a > span { font-family: var(--font-mono); font-size: 0.6875rem; color: var(--fg-muted); }
+li[itemscope] > data {
+  font-family: var(--font-mono);
+  font-size: 0.625rem;
+  font-weight: 700;
+  padding: 0 3px;
+  border: 1px solid currentColor;
+  color: var(--fg-muted);
+}
+li[data-cast='Yea'] > data { color: var(--primary); }
+li[data-cast='Nay'] > data { color: var(--error); }
+
+/* A member the reader pinned, or from their saved state. */
+li[data-mine] a { font-weight: 700; }
+li[data-mine]::before { content: '★'; color: var(--fg-muted); }
+
+/* ── By vote, by party: one grid, a column per cast or party on this vote ── */
+/* A column exists only when some member has that cast or party: empty
+   custom properties drop out of the track list. */
+.vote-event:has(li[data-cast='Yea']) { --ve-yea: [Yea] minmax(0, 1fr); }
+.vote-event:has(li[data-cast='Nay']) { --ve-nay: [Nay] minmax(0, 1fr); }
+.vote-event:has(li[data-cast='Present']) { --ve-present: [Present] minmax(0, 1fr); }
+.vote-event:has(li[data-cast='Not Voting']) { --ve-nv: [NV] minmax(0, 1fr); }
+.vote-event:has(li[data-p='D']) { --ve-d: [D] minmax(0, 1fr); }
+.vote-event:has(li[data-p='R']) { --ve-r: [R] minmax(0, 1fr); }
+.vote-event:has(li[data-p='I']) { --ve-i: [I] minmax(0, 1fr); }
+
+.vote-event:has(.ve-views :is([value='cast'], [value='party']):checked) {
+  & .ve-list {
+    display: grid;
+    gap: 0.25rem var(--ve-gap);
+    /* dense: a member with a fixed column takes the first free row in it,
+       instead of the row after the last placed member, which leaves gaps. */
+    grid-auto-flow: row dense;
+    align-items: baseline;
+  }
+  & :is(.ve-states > li, .ve-members) { display: contents; }
+  & .ve-states h4 { display: none; }
+}
+.vote-event:has(.ve-views [value='cast']:checked) {
+  & :is(.ve-list, .ve-tally) {
+    display: grid;
+    gap: 0.25rem var(--ve-gap);
+    grid-template-columns: var(--ve-yea,) var(--ve-nay,) var(--ve-present,) var(--ve-nv,);
+  }
+  & .ve-tally [data-empty] { display: none; }
+  & li[itemscope] > data { display: none; }
+  & [data-cast='Yea'] { grid-column: Yea; }
+  & [data-cast='Nay'] { grid-column: Nay; }
+  & [data-cast='Present'] { grid-column: Present; }
+  & [data-cast='Not Voting'] { grid-column: NV; }
+}
+.vote-event:has(.ve-views [value='party']:checked) {
+  & :is(.ve-list, .ve-parties) {
+    display: grid;
+    gap: 0.25rem var(--ve-gap);
+    grid-template-columns: var(--ve-d,) var(--ve-r,) var(--ve-i,);
+  }
+  & [data-p='D'] { grid-column: D; }
+  & [data-p='R'] { grid-column: R; }
+  & [data-p='I'] { grid-column: I; }
+}
+
+/* Narrow: one column. The element marks where each group starts. */
+@container (width < 36rem) {
+  .vote-event:has(.ve-views :is([value='cast'], [value='party']):checked) {
+    & :is(.ve-list, .ve-tally, .ve-parties) { grid-template-columns: minmax(0, 1fr); }
+    & :is(.ve-list, .ve-tally, .ve-parties) > * { grid-column: 1; }
+    & .ve-list > [data-group-start] { flex-wrap: wrap; }
+    & .ve-list > [data-group-start]::before {
+      content: attr(data-group-start);
+      display: block;
+      width: 100%;
+      margin-block-start: var(--ve-gap);
+      font-weight: 650;
+    }
+    & .ve-tally { display: flex; }
+    & .ve-parties { display: none; }
+  }
+}

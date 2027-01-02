@@ -1,171 +1,65 @@
 {
-  "addressInformation": {
-    "city": "Washington",
-    "district": "DC",
-    "officeAddress": "2354 Rayburn House Office Building",
-    "phoneNumber": "(202) 225-6116",
-    "zipCode": 20515
-  },
-  "bioguideId": "P000597",
-  "birthYear": "1955",
-  "cosponsoredLegislation": {
-    "count": 4726,
-    "url": "https://api.congress.gov/v3/member/P000597/cosponsored-legislation"
-  },
-  "currentMember": true,
-  "depiction": {
-    "attribution": "Image courtesy of the Member",
-    "imageUrl": "/images/legislators/P000597.jpg"
-  },
-  "directOrderName": "Chellie Pingree",
-  "district": 1,
-  "firstName": "Chellie",
-  "honorificName": "Ms.",
-  "invertedOrderName": "Pingree, Chellie",
+  "bioguide": "P000597",
+  "displayName": "Chellie Pingree",
   "lastName": "Pingree",
-  "officialWebsiteUrl": "https://pingree.house.gov/",
+  "sortName": "pingree chellie",
+  "knownAs": [],
+  "chamber": "house",
+  "state": "ME",
+  "party": "D",
   "partyHistory": [
     {
-      "partyAbbreviation": "D",
-      "partyName": "Democratic",
-      "startYear": 2009
-    }
-  ],
-  "previousNames": [
-    {
-      "directOrderName": "Chellie Pingree",
-      "endDate": "2023-06-01T03:59:59Z",
-      "firstName": "Chellie",
-      "honorificName": "Ms.",
-      "invertedOrderName": "Pingree, Chellie",
-      "lastName": "Pingree",
-      "startDate": "2009-01-03T05:00:00Z"
+      "party": "D",
+      "start": "2009-01-06",
+      "end": "2011-01-03"
     },
     {
-      "directOrderName": "Chellie Pingree",
-      "endDate": "2024-06-03T03:59:59Z",
-      "firstName": "Chellie",
-      "honorificName": "Ms.",
-      "invertedOrderName": "Pingree, Chellie",
-      "lastName": "Pingree",
-      "startDate": "2023-06-01T04:00:00Z"
+      "party": "D",
+      "start": "2011-01-05",
+      "end": "2015-01-03"
     },
     {
-      "directOrderName": "Chellie Pingree",
-      "firstName": "Chellie",
-      "honorificName": "Ms.",
-      "invertedOrderName": "Pingree, Chellie",
-      "lastName": "Pingree",
-      "startDate": "2024-06-03T04:00:00Z"
+      "party": "D",
+      "start": "2015-01-06"
     }
   ],
-  "sponsoredLegislation": {
-    "count": 179,
-    "url": "https://api.congress.gov/v3/member/P000597/sponsored-legislation"
+  "current": true,
+  "portrait": {
+    "file": "portraits/P000597.jpg",
+    "sourceUrl": "https://www.congress.gov/img/member/p000597_200.jpg",
+    "attribution": "Image courtesy of the Member"
   },
-  "state": "Maine",
-  "terms": [
+  "sources": [
     {
-      "chamber": "House of Representatives",
-      "congress": 111,
-      "district": 1,
-      "endYear": 2011,
-      "memberType": "Representative",
-      "startYear": 2009,
-      "stateCode": "ME",
-      "stateName": "Maine"
+      "url": "https://raw.githubusercontent.com/unitedstates/congress-legislators/main/legislators-historical.yaml",
+      "retrieved": "2026-12-14T02:22:17.006Z",
+      "sha256": "1f0363d15fe61482002cc34bfeec629d5bfda6e1cf51ed911b0dfeeb2e6e7170"
     },
     {
-      "chamber": "House of Representatives",
-      "congress": 112,
-      "district": 1,
-      "endYear": 2013,
-      "memberType": "Representative",
-      "startYear": 2011,
-      "stateCode": "ME",
-      "stateName": "Maine"
+      "url": "https://raw.githubusercontent.com/unitedstates/congress-legislators/main/legislators-current.yaml",
+      "retrieved": "2026-12-14T02:22:16.533Z",
+      "sha256": "1758d2f9070b812a31430b92f5bf7f1f4ee67781a9200a65332af40cfebfc06e"
     },
     {
-      "chamber": "House of Representatives",
-      "congress": 113,
-      "district": 1,
-      "endYear": 2015,
-      "memberType": "Representative",
-      "startYear": 2013,
-      "stateCode": "ME",
-      "stateName": "Maine"
+      "url": "https://raw.githubusercontent.com/unitedstates/congress-legislators/main/legislators-social-media.yaml",
+      "retrieved": "2026-12-14T02:22:16.496Z",
+      "sha256": "b469a0f3641099f473f08c2c505aa2dc7307fa16064924893c56cc10c4829bb6"
     },
     {
-      "chamber": "House of Representatives",
-      "congress": 114,
-      "district": 1,
-      "endYear": 2017,
-      "memberType": "Representative",
-      "startYear": 2015,
-      "stateCode": "ME",
-      "stateName": "Maine"
-    },
-    {
-      "chamber": "House of Representatives",
-      "congress": 115,
-      "district": 1,
-      "endYear": 2019,
-      "memberType": "Representative",
-      "startYear": 2017,
-      "stateCode": "ME",
-      "stateName": "Maine"
-    },
-    {
-      "chamber": "House of Representatives",
-      "congress": 116,
-      "district": 1,
-      "endYear": 2021,
-      "memberType": "Representative",
-      "startYear": 2019,
-      "stateCode": "ME",
-      "stateName": "Maine"
-    },
-    {
-      "chamber": "House of Representatives",
-      "congress": 117,
-      "district": 1,
-      "endYear": 2023,
-      "memberType": "Representative",
-      "startYear": 2021,
-      "stateCode": "ME",
-      "stateName": "Maine"
-    },
-    {
-      "chamber": "House of Representatives",
-      "congress": 118,
-      "district": 1,
-      "endYear": 2025,
-      "memberType": "Representative",
-      "startYear": 2023,
-      "stateCode": "ME",
-      "stateName": "Maine"
-    },
-    {
-      "chamber": "House of Representatives",
-      "congress": 119,
-      "district": 1,
-      "memberType": "Representative",
-      "startYear": 2025,
-      "stateCode": "ME",
-      "stateName": "Maine"
+      "url": "https://api.congress.gov/v3/member/P000597?format=json",
+      "retrieved": "2026-12-13T15:34:14.490Z",
+      "sha256": "4ef7a35e943e82edad3fb1f9f7e71769cd70cf759faa4993097ba06db1cf109a"
     }
   ],
-  "updateDate": "2025-09-24T07:40:13Z",
-  "id": {
-    "bioguide": "P000597",
+  "firstName": "Chellie",
+  "district": 1,
+  "officialWebsiteUrl": "https://pingree.house.gov/",
+  "ids": {
     "thomas": "01927",
     "govtrack": 412307,
     "opensecrets": "N00013817",
     "votesmart": 6586,
-    "fec": [
-      "H8ME01120",
-      "S0ME00038"
-    ],
+    "fec": "H8ME01120,S0ME00038",
     "cspan": 1002167,
     "wikipedia": "Chellie Pingree",
     "house_history": 20032,
@@ -174,36 +68,12 @@
     "icpsr": 20920,
     "wikidata": "Q457243",
     "google_entity_id": "kg:/m/05gflq",
-    "pictorial": 13092,
+    "pictorial": 13092
+  },
+  "social": {
     "twitter": "ChelliePingree",
     "facebook": "91529332807",
     "youtube": "congresswomanpingree",
-    "youtube_id": "UCLKaWFM7I84WcreDRhhhkVg",
-    "twitter_id": 14984637,
-    "mastodon": "@chelliepingree@mastodon.social",
-    "instagram": "chelliepingree",
-    "bluesky": "pingree.house.gov"
-  },
-  "name": {
-    "first": "Chellie",
-    "last": "Pingree",
-    "official_full": "Chellie Pingree"
-  },
-  "bio": {
-    "birthday": "1955-04-02",
-    "gender": "F"
-  },
-  "latest_term": {
-    "type": "rep",
-    "start": "2025-01-03",
-    "end": "2027-01-03",
-    "state": "ME",
-    "district": 1,
-    "party": "Democrat",
-    "url": "https://pingree.house.gov",
-    "rss_url": "http://pingree.house.gov/index.php?format=feed&amp;type=rss",
-    "address": "2354 Rayburn House Office Building Washington DC 20515-1901",
-    "office": "2354 Rayburn House Office Building",
-    "phone": "202-225-6116"
+    "instagram": "chelliepingree"
   }
 }

@@ -1,0 +1,127 @@
+{
+  "id": "119-sres-908",
+  "congress": 119,
+  "type": "sres",
+  "number": 908,
+  "title": "A resolution supporting the designation of the week of September 21 through September 25, 2026, as \"National Hazing Awareness Week\".",
+  "titles": [
+    {
+      "title": "A resolution supporting the designation of the week of September 21 through September 25, 2026, as \"National Hazing Awareness Week\".",
+      "titleType": "Official Title as Introduced",
+      "billTextVersionCode": "IS"
+    },
+    {
+      "title": "A resolution supporting the designation of the week of September 21 through September 25, 2026, as \"National Hazing Awareness Week\".",
+      "titleType": "Display Title"
+    }
+  ],
+  "crsSummaries": [],
+  "relatedBills": [
+    {
+      "id": "118-hres-1497",
+      "relationships": [
+        {
+          "identifiedBy": "CRS",
+          "type": "Cross-Congress related bill"
+        }
+      ]
+    },
+    {
+      "id": "118-hres-717",
+      "relationships": [
+        {
+          "identifiedBy": "CRS",
+          "type": "Cross-Congress related bill"
+        }
+      ]
+    },
+    {
+      "id": "119-hres-1580",
+      "relationships": [
+        {
+          "identifiedBy": "CRS",
+          "type": "Identical bill"
+        }
+      ]
+    },
+    {
+      "id": "119-hres-760",
+      "relationships": [
+        {
+          "identifiedBy": "CRS",
+          "type": "Identical bill"
+        }
+      ]
+    }
+  ],
+  "laws": [],
+  "status": "inProgress",
+  "timeline": [
+    {
+      "actionDate": "2026-09-24",
+      "actor": null,
+      "text": "Submitted in Senate",
+      "voteIds": []
+    },
+    {
+      "actionDate": "2026-09-24",
+      "actor": "Senate",
+      "text": "Referred to the Committee on Health, Education, Labor, and Pensions. (text: CR S5010)",
+      "voteIds": []
+    },
+    {
+      "actionDate": "2026-11-17",
+      "actor": "Senate",
+      "text": "Senate Committee on Health, Education, Labor, and Pensions discharged by Unanimous Consent.",
+      "voteIds": []
+    },
+    {
+      "actionDate": "2026-11-17",
+      "actor": "Senate",
+      "text": "Resolution agreed to in Senate without amendment and with a preamble by Unanimous Consent. (consideration: CR S5727)",
+      "voteIds": [
+        "119-s-20261117-sres908-uc"
+      ]
+    }
+  ],
+  "finalVotes": {},
+  "voteIds": [
+    "119-s-20261117-sres908-uc"
+  ],
+  "sources": [
+    {
+      "url": "https://api.congress.gov/v3/bill/119/sres/908?format=json",
+      "retrieved": "2026-12-14T03:08:29.797Z",
+      "sha256": "003a5f952a4dfea2b06f834c7bc6956f816d931f3c1ced7bdcdf8e7fa6caac92"
+    },
+    {
+      "url": "https://api.congress.gov/v3/bill/119/sres/908/actions?format=json&limit=250&offset=0",
+      "retrieved": "2026-12-14T03:08:29.047Z",
+      "sha256": "c0cb57e47e6efd4f919955cc4e1b9f3f8a55d69bd3d76acc81cd5602a78db08b"
+    },
+    {
+      "url": "https://api.congress.gov/v3/bill/119/sres/908/titles?format=json&limit=250",
+      "retrieved": "2026-12-14T03:08:30.741Z",
+      "sha256": "666a231430dd47f1b7f4b421da3caf08b45cc00028a388f0932f3c6b57749389"
+    },
+    {
+      "url": "https://api.congress.gov/v3/bill/119/sres/908/summaries?format=json&limit=250&offset=0",
+      "retrieved": "2026-12-14T03:08:31.307Z",
+      "sha256": "bd83d34cecae62bbb53e232d2cb0ebe4104ebd55286e9361a63f23a7d3f85ff7"
+    },
+    {
+      "url": "https://api.congress.gov/v3/bill/119/sres/908/relatedbills?format=json&limit=250&offset=0",
+      "retrieved": "2026-12-14T03:08:32.277Z",
+      "sha256": "587c1eb43897ffc86be4f472a219dfdb00991fdc2ccf64214c63caffaa734851"
+    }
+  ],
+  "introducedDate": "2026-09-24",
+  "originChamber": "senate",
+  "sponsor": "K000367",
+  "policyArea": "Education",
+  "latestAction": {
+    "actionDate": "2026-11-17",
+    "text": "Resolution agreed to in Senate without amendment and with a preamble by Unanimous Consent. (consideration: CR S5727)"
+  },
+  "updateDate": "2026-11-18T15:03:39Z"
+}

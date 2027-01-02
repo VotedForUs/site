@@ -1,97 +1,51 @@
 {
-  "addressInformation": {
-    "city": "Washington",
-    "district": "DC",
-    "officeAddress": "1406 Longworth House Office Building",
-    "phoneNumber": "(202) 225-3801",
-    "zipCode": 20515
-  },
-  "bioguideId": "W000788",
-  "birthYear": "1978",
-  "cosponsoredLegislation": {
-    "count": 1896,
-    "url": "https://api.congress.gov/v3/member/W000788/cosponsored-legislation"
-  },
-  "currentMember": true,
-  "depiction": {
-    "attribution": "Image courtesy of the Member",
-    "imageUrl": "/images/legislators/W000788.jpg"
-  },
-  "directOrderName": "Nikema Williams",
-  "district": 5,
-  "firstName": "Nikema",
-  "honorificName": "Ms.",
-  "invertedOrderName": "Williams, Nikema",
+  "bioguide": "W000788",
+  "displayName": "Nikema Williams",
   "lastName": "Williams",
-  "officialWebsiteUrl": "https://nikemawilliams.house.gov",
+  "sortName": "williams nikema natassha",
+  "knownAs": [],
+  "chamber": "house",
+  "state": "GA",
+  "party": "D",
   "partyHistory": [
     {
-      "partyAbbreviation": "D",
-      "partyName": "Democratic",
-      "startYear": 2021
+      "party": "D",
+      "start": "2021-01-03"
     }
   ],
-  "previousNames": [
-    {
-      "directOrderName": "Nikema Williams",
-      "endDate": "2024-06-03T03:59:59Z",
-      "firstName": "Nikema",
-      "honorificName": "Ms.",
-      "invertedOrderName": "Williams, Nikema",
-      "lastName": "Williams",
-      "startDate": "2021-01-03T17:00:00Z"
-    },
-    {
-      "directOrderName": "Nikema Williams",
-      "firstName": "Nikema",
-      "honorificName": "Ms.",
-      "invertedOrderName": "Williams, Nikema",
-      "lastName": "Williams",
-      "startDate": "2024-06-03T04:00:00Z"
-    }
-  ],
-  "sponsoredLegislation": {
-    "count": 144,
-    "url": "https://api.congress.gov/v3/member/W000788/sponsored-legislation"
+  "current": true,
+  "portrait": {
+    "file": "portraits/W000788.jpg",
+    "sourceUrl": "https://www.congress.gov/img/member/w000788_200.jpg",
+    "attribution": "Image courtesy of the Member"
   },
-  "state": "Georgia",
-  "terms": [
+  "sources": [
     {
-      "chamber": "House of Representatives",
-      "congress": 117,
-      "district": 5,
-      "endYear": 2023,
-      "memberType": "Representative",
-      "startYear": 2021,
-      "stateCode": "GA",
-      "stateName": "Georgia"
+      "url": "https://raw.githubusercontent.com/unitedstates/congress-legislators/main/legislators-historical.yaml",
+      "retrieved": "2026-12-14T02:22:17.006Z",
+      "sha256": "1f0363d15fe61482002cc34bfeec629d5bfda6e1cf51ed911b0dfeeb2e6e7170"
     },
     {
-      "chamber": "House of Representatives",
-      "congress": 118,
-      "district": 5,
-      "endYear": 2025,
-      "memberType": "Representative",
-      "startYear": 2023,
-      "stateCode": "GA",
-      "stateName": "Georgia"
+      "url": "https://raw.githubusercontent.com/unitedstates/congress-legislators/main/legislators-current.yaml",
+      "retrieved": "2026-12-14T02:22:16.533Z",
+      "sha256": "1758d2f9070b812a31430b92f5bf7f1f4ee67781a9200a65332af40cfebfc06e"
     },
     {
-      "chamber": "House of Representatives",
-      "congress": 119,
-      "district": 5,
-      "memberType": "Representative",
-      "startYear": 2025,
-      "stateCode": "GA",
-      "stateName": "Georgia"
+      "url": "https://raw.githubusercontent.com/unitedstates/congress-legislators/main/legislators-social-media.yaml",
+      "retrieved": "2026-12-14T02:22:16.496Z",
+      "sha256": "b469a0f3641099f473f08c2c505aa2dc7307fa16064924893c56cc10c4829bb6"
+    },
+    {
+      "url": "https://api.congress.gov/v3/member/W000788?format=json",
+      "retrieved": "2026-12-13T15:35:53.566Z",
+      "sha256": "73867c88edd977dbca06bcc63d444552ffb5599316ca59446da1077fb42b0f40"
     }
   ],
-  "updateDate": "2025-09-24T07:40:16Z",
-  "id": {
-    "bioguide": "W000788",
-    "fec": [
-      "H0GA05301"
-    ],
+  "firstName": "Nikema",
+  "district": 5,
+  "officialWebsiteUrl": "https://nikemawilliams.house.gov",
+  "ids": {
+    "fec": "H0GA05301",
     "opensecrets": "N00047361",
     "govtrack": 456811,
     "wikidata": "Q56486570",
@@ -99,33 +53,11 @@
     "google_entity_id": "kg:/g/11fctqx0jy",
     "ballotpedia": "Nikema Williams",
     "pictorial": 13014,
-    "votesmart": 176751,
+    "votesmart": 176751
+  },
+  "social": {
     "twitter": "RepNikema",
-    "twitter_id": 1345461797361504300,
     "facebook": "RepNikemaWilliams",
-    "instagram": "repnikema",
-    "bluesky": "repnikema.bsky.social"
-  },
-  "name": {
-    "first": "Nikema",
-    "middle": "Natassha",
-    "last": "Williams",
-    "official_full": "Nikema Williams"
-  },
-  "bio": {
-    "gender": "F",
-    "birthday": "1978-07-30"
-  },
-  "latest_term": {
-    "type": "rep",
-    "start": "2025-01-03",
-    "end": "2027-01-03",
-    "state": "GA",
-    "district": 5,
-    "party": "Democrat",
-    "url": "https://nikemawilliams.house.gov",
-    "address": "1406 Longworth House Office Building Washington DC 20515-1005",
-    "office": "1406 Longworth House Office Building",
-    "phone": "202-225-3801"
+    "instagram": "repnikema"
   }
 }

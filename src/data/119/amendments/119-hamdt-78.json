@@ -1,0 +1,72 @@
+{
+  "id": "119-hamdt-78",
+  "congress": 119,
+  "type": "hamdt",
+  "number": 78,
+  "timeline": [
+    {
+      "actionDate": "2025-09-09",
+      "actor": null,
+      "text": "House Amendment Offered",
+      "voteIds": [],
+      "actionTime": "15:21:41"
+    },
+    {
+      "actionDate": "2025-09-09",
+      "actor": null,
+      "text": "Amendment (A002) offered by Mr. Smith (NJ). (consideration: CR H4120-4122; text: CR H4120)",
+      "voteIds": [],
+      "actionTime": "15:21:41"
+    },
+    {
+      "actionDate": "2025-09-10",
+      "actor": null,
+      "text": "House amendment not agreed to: On agreeing to the Smith (NJ) amendment (A002) Failed by recorded vote: 209 - 224 (Roll no. 250).",
+      "voteIds": [
+        "119-h-1-250"
+      ],
+      "actionTime": "17:08:09"
+    },
+    {
+      "actionDate": "2025-09-10",
+      "actor": null,
+      "text": "Roll call votes on amendments in House",
+      "voteIds": [
+        "119-h-1-250"
+      ],
+      "actionTime": "17:08:09"
+    },
+    {
+      "actionDate": "2025-09-10",
+      "actor": null,
+      "text": "On agreeing to the Smith (NJ) amendment (A002) Failed by recorded vote: 209 - 224 (Roll no. 250).",
+      "voteIds": [
+        "119-h-1-250"
+      ],
+      "actionTime": "17:08:09"
+    }
+  ],
+  "voteIds": [
+    "119-h-1-250"
+  ],
+  "updateDate": "2025-09-24T04:09:11Z",
+  "sources": [
+    {
+      "url": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/hr/BILLSTATUS-119hr3838.xml",
+      "retrieved": "2026-12-14T02:24:09.184Z",
+      "sha256": "a6197f13cd8b3c4d983de4af90da7724e5c722f27ac518629f087d38a3a17b99"
+    }
+  ],
+  "chamber": "house",
+  "purpose": "Amendment sought to require the Secretary of Defense to certify that offshore wind projects in the North Atlantic and Mid-Atlantic Planning Areas will not interfere with radar capabilities.",
+  "description": "An amendment numbered 7 printed in House Report 119-255 to require the Secretary of Defense to certify that offshore wind projects in the North Atlantic and Mid-Atlantic Planning Areas will not interfere with radar capabilities.",
+  "sponsor": "S000522",
+  "amends": {
+    "type": "bill",
+    "id": "119-hr-3838"
+  },
+  "latestAction": {
+    "actionDate": "2025-09-10",
+    "text": "On agreeing to the Smith (NJ) amendment (A002) Failed by recorded vote: 209 - 224 (Roll no. 250)."
+  }
+}

@@ -1,253 +1,85 @@
 {
-  "addressInformation": {
-    "city": "Washington",
-    "district": "DC",
-    "officeAddress": "2328 Rayburn House Office Building",
-    "phoneNumber": "(202) 225-8351",
-    "zipCode": 20515
-  },
-  "bioguideId": "S000185",
-  "birthYear": "1947",
-  "cosponsoredLegislation": {
-    "count": 4474,
-    "url": "https://api.congress.gov/v3/member/S000185/cosponsored-legislation"
-  },
-  "currentMember": true,
-  "depiction": {
-    "attribution": "Image courtesy of the Member",
-    "imageUrl": "/images/legislators/S000185.jpg"
-  },
-  "directOrderName": "Robert C. \"Bobby\" Scott",
-  "district": 3,
-  "firstName": "Robert",
-  "honorificName": "Mr.",
-  "invertedOrderName": "Scott, Robert C. \"Bobby\"",
+  "bioguide": "S000185",
+  "displayName": "Robert C. \"Bobby\" Scott",
   "lastName": "Scott",
-  "middleName": "C. \"Bobby\"",
-  "officialWebsiteUrl": "https://bobbyscott.house.gov",
+  "sortName": "scott robert c",
+  "knownAs": [],
+  "chamber": "house",
+  "state": "VA",
+  "party": "D",
   "partyHistory": [
     {
-      "partyAbbreviation": "D",
-      "partyName": "Democratic",
-      "startYear": 1993
-    }
-  ],
-  "previousNames": [
-    {
-      "directOrderName": "Robert C. \"Bobby\" Scott",
-      "endDate": "2024-02-27T13:20:59Z",
-      "firstName": "Robert",
-      "invertedOrderName": "Scott, Robert C. \"Bobby\"",
-      "lastName": "Scott",
-      "middleName": "C. \"Bobby\"",
-      "startDate": "1993-01-03T05:00:00Z"
+      "party": "D",
+      "start": "1993-01-05",
+      "end": "1997-01-03"
     },
     {
-      "directOrderName": "Robert C. \"Bobby\" Scott",
-      "endDate": "2024-06-03T03:59:59Z",
-      "firstName": "Robert",
-      "honorificName": "Mr.",
-      "invertedOrderName": "Scott, Robert C. \"Bobby\"",
-      "lastName": "Scott",
-      "middleName": "C. \"Bobby\"",
-      "startDate": "2024-02-27T13:21:00Z"
+      "party": "D",
+      "start": "1997-01-07",
+      "end": "1999-01-03"
     },
     {
-      "directOrderName": "Robert C. \"Bobby\" Scott",
-      "firstName": "Robert",
-      "honorificName": "Mr.",
-      "invertedOrderName": "Scott, Robert C. \"Bobby\"",
-      "lastName": "Scott",
-      "middleName": "C. \"Bobby\"",
-      "startDate": "2024-06-03T04:00:00Z"
+      "party": "D",
+      "start": "1999-01-06",
+      "end": "2003-01-03"
+    },
+    {
+      "party": "D",
+      "start": "2003-01-07",
+      "end": "2009-01-03"
+    },
+    {
+      "party": "D",
+      "start": "2009-01-06",
+      "end": "2011-01-03"
+    },
+    {
+      "party": "D",
+      "start": "2011-01-05",
+      "end": "2015-01-03"
+    },
+    {
+      "party": "D",
+      "start": "2015-01-06"
     }
   ],
-  "sponsoredLegislation": {
-    "count": 331,
-    "url": "https://api.congress.gov/v3/member/S000185/sponsored-legislation"
+  "current": true,
+  "portrait": {
+    "file": "portraits/S000185.jpg",
+    "sourceUrl": "https://www.congress.gov/img/member/s000185_200.jpg",
+    "attribution": "Image courtesy of the Member"
   },
-  "state": "Virginia",
-  "terms": [
+  "sources": [
     {
-      "chamber": "House of Representatives",
-      "congress": 103,
-      "district": 3,
-      "endYear": 1995,
-      "memberType": "Representative",
-      "startYear": 1993,
-      "stateCode": "VA",
-      "stateName": "Virginia"
+      "url": "https://raw.githubusercontent.com/unitedstates/congress-legislators/main/legislators-historical.yaml",
+      "retrieved": "2026-12-14T02:22:17.006Z",
+      "sha256": "1f0363d15fe61482002cc34bfeec629d5bfda6e1cf51ed911b0dfeeb2e6e7170"
     },
     {
-      "chamber": "House of Representatives",
-      "congress": 104,
-      "district": 3,
-      "endYear": 1997,
-      "memberType": "Representative",
-      "startYear": 1995,
-      "stateCode": "VA",
-      "stateName": "Virginia"
+      "url": "https://raw.githubusercontent.com/unitedstates/congress-legislators/main/legislators-current.yaml",
+      "retrieved": "2026-12-14T02:22:16.533Z",
+      "sha256": "1758d2f9070b812a31430b92f5bf7f1f4ee67781a9200a65332af40cfebfc06e"
     },
     {
-      "chamber": "House of Representatives",
-      "congress": 105,
-      "district": 3,
-      "endYear": 1999,
-      "memberType": "Representative",
-      "startYear": 1997,
-      "stateCode": "VA",
-      "stateName": "Virginia"
+      "url": "https://raw.githubusercontent.com/unitedstates/congress-legislators/main/legislators-social-media.yaml",
+      "retrieved": "2026-12-14T02:22:16.496Z",
+      "sha256": "b469a0f3641099f473f08c2c505aa2dc7307fa16064924893c56cc10c4829bb6"
     },
     {
-      "chamber": "House of Representatives",
-      "congress": 106,
-      "district": 3,
-      "endYear": 2001,
-      "memberType": "Representative",
-      "startYear": 1999,
-      "stateCode": "VA",
-      "stateName": "Virginia"
-    },
-    {
-      "chamber": "House of Representatives",
-      "congress": 107,
-      "district": 3,
-      "endYear": 2003,
-      "memberType": "Representative",
-      "startYear": 2001,
-      "stateCode": "VA",
-      "stateName": "Virginia"
-    },
-    {
-      "chamber": "House of Representatives",
-      "congress": 108,
-      "district": 3,
-      "endYear": 2005,
-      "memberType": "Representative",
-      "startYear": 2003,
-      "stateCode": "VA",
-      "stateName": "Virginia"
-    },
-    {
-      "chamber": "House of Representatives",
-      "congress": 109,
-      "district": 3,
-      "endYear": 2007,
-      "memberType": "Representative",
-      "startYear": 2005,
-      "stateCode": "VA",
-      "stateName": "Virginia"
-    },
-    {
-      "chamber": "House of Representatives",
-      "congress": 110,
-      "district": 3,
-      "endYear": 2009,
-      "memberType": "Representative",
-      "startYear": 2007,
-      "stateCode": "VA",
-      "stateName": "Virginia"
-    },
-    {
-      "chamber": "House of Representatives",
-      "congress": 111,
-      "district": 3,
-      "endYear": 2011,
-      "memberType": "Representative",
-      "startYear": 2009,
-      "stateCode": "VA",
-      "stateName": "Virginia"
-    },
-    {
-      "chamber": "House of Representatives",
-      "congress": 112,
-      "district": 3,
-      "endYear": 2013,
-      "memberType": "Representative",
-      "startYear": 2011,
-      "stateCode": "VA",
-      "stateName": "Virginia"
-    },
-    {
-      "chamber": "House of Representatives",
-      "congress": 113,
-      "district": 3,
-      "endYear": 2015,
-      "memberType": "Representative",
-      "startYear": 2013,
-      "stateCode": "VA",
-      "stateName": "Virginia"
-    },
-    {
-      "chamber": "House of Representatives",
-      "congress": 114,
-      "district": 3,
-      "endYear": 2017,
-      "memberType": "Representative",
-      "startYear": 2015,
-      "stateCode": "VA",
-      "stateName": "Virginia"
-    },
-    {
-      "chamber": "House of Representatives",
-      "congress": 115,
-      "district": 3,
-      "endYear": 2019,
-      "memberType": "Representative",
-      "startYear": 2017,
-      "stateCode": "VA",
-      "stateName": "Virginia"
-    },
-    {
-      "chamber": "House of Representatives",
-      "congress": 116,
-      "district": 3,
-      "endYear": 2021,
-      "memberType": "Representative",
-      "startYear": 2019,
-      "stateCode": "VA",
-      "stateName": "Virginia"
-    },
-    {
-      "chamber": "House of Representatives",
-      "congress": 117,
-      "district": 3,
-      "endYear": 2023,
-      "memberType": "Representative",
-      "startYear": 2021,
-      "stateCode": "VA",
-      "stateName": "Virginia"
-    },
-    {
-      "chamber": "House of Representatives",
-      "congress": 118,
-      "district": 3,
-      "endYear": 2025,
-      "memberType": "Representative",
-      "startYear": 2023,
-      "stateCode": "VA",
-      "stateName": "Virginia"
-    },
-    {
-      "chamber": "House of Representatives",
-      "congress": 119,
-      "district": 3,
-      "memberType": "Representative",
-      "startYear": 2025,
-      "stateCode": "VA",
-      "stateName": "Virginia"
+      "url": "https://api.congress.gov/v3/member/S000185?format=json",
+      "retrieved": "2026-12-13T15:34:44.511Z",
+      "sha256": "274c5426b1ced0c4ada2b7061c124e5b1a791bbda7e88bbb59e6ca6a8c571c27"
     }
   ],
-  "updateDate": "2025-09-24T07:40:12Z",
-  "id": {
-    "bioguide": "S000185",
+  "firstName": "Robert",
+  "district": 3,
+  "officialWebsiteUrl": "https://bobbyscott.house.gov",
+  "ids": {
     "thomas": "01037",
     "govtrack": 400364,
     "opensecrets": "N00002147",
     "votesmart": 27117,
-    "fec": [
-      "H6VA01117"
-    ],
+    "fec": "H6VA01117",
     "cspan": 25888,
     "wikipedia": "Bobby Scott (politician)",
     "ballotpedia": "Robert C. Scott",
@@ -256,38 +88,12 @@
     "house_history": 21368,
     "wikidata": "Q888668",
     "google_entity_id": "kg:/m/03twgl",
-    "pictorial": 13302,
+    "pictorial": 13302
+  },
+  "social": {
     "twitter": "BobbyScott",
     "facebook": "RepBobbyScott",
     "youtube": "repbobbyscott",
-    "youtube_id": "UCdNNcpw8arCsUp55JwK_QAA",
-    "instagram": "repbobbyscott",
-    "instagram_id": 1173348983,
-    "twitter_id": 161791703,
-    "flickr": "repbobbyscott"
-  },
-  "name": {
-    "first": "Robert",
-    "middle": "C.",
-    "last": "Scott",
-    "nickname": "Bobby",
-    "official_full": "Robert C. \"Bobby\" Scott"
-  },
-  "bio": {
-    "birthday": "1947-04-30",
-    "gender": "M"
-  },
-  "latest_term": {
-    "type": "rep",
-    "start": "2025-01-03",
-    "end": "2027-01-03",
-    "state": "VA",
-    "district": 3,
-    "party": "Democrat",
-    "url": "https://bobbyscott.house.gov",
-    "rss_url": "http://www.house.gov/index.php?format=feed&amp;type=rss",
-    "address": "2328 Rayburn House Office Building Washington DC 20515-4603",
-    "office": "2328 Rayburn House Office Building",
-    "phone": "202-225-8351"
+    "instagram": "repbobbyscott"
   }
 }

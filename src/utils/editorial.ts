@@ -5,21 +5,7 @@ import * as fs from 'fs';
 import * as path from 'path';
 import { fileURLToPath } from 'node:url';
 
-function resolveSiteSrcDir(): string {
-  const fromConfig = path.dirname(fileURLToPath(import.meta.url));
-  const candidates = [
-    path.join(fromConfig, '..'),
-    path.join(process.cwd(), 'packages', 'site', 'src'),
-    path.join(process.cwd(), 'src'),
-  ];
-  const marker = path.join('data', 'bills');
-  for (const dir of candidates) {
-    if (fs.existsSync(path.join(dir, marker))) return dir;
-  }
-  return path.join(fromConfig, '..');
-}
-
-const SITE_SRC_DIR = resolveSiteSrcDir();
+const SITE_SRC_DIR = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
 const VOTE_ACTIONS_DIR = () => path.join(SITE_SRC_DIR, 'content', 'editorial', 'vote-actions');
 
 /**

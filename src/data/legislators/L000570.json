@@ -1,158 +1,65 @@
 {
-  "addressInformation": {
-    "city": "Washington",
-    "district": "DC",
-    "officeAddress": "498 Russell Senate Office Building  Washington, DC 20510",
-    "phoneNumber": "(202) 224-6621",
-    "zipCode": 20515
-  },
-  "bioguideId": "L000570",
-  "birthYear": "1972",
-  "cosponsoredLegislation": {
-    "count": 3166,
-    "url": "https://api.congress.gov/v3/member/L000570/cosponsored-legislation"
-  },
-  "currentMember": true,
-  "depiction": {
-    "attribution": "Image courtesy of the Member",
-    "imageUrl": "/images/legislators/L000570.jpg"
-  },
-  "directOrderName": "Ben Ray Luján",
-  "firstName": "Ben",
-  "honorificName": "Mr.",
-  "invertedOrderName": "Luján, Ben Ray",
+  "bioguide": "L000570",
+  "displayName": "Ben Ray Luján",
   "lastName": "Luján",
-  "leadership": [
-    {
-      "congress": 116,
-      "type": "Assistant Democratic Leader"
-    }
-  ],
-  "middleName": "R.",
-  "officialWebsiteUrl": "https://www.lujan.senate.gov",
+  "sortName": "lujan ben ray",
+  "knownAs": [],
+  "chamber": "senate",
+  "state": "NM",
+  "party": "D",
   "partyHistory": [
     {
-      "partyAbbreviation": "D",
-      "partyName": "Democratic",
-      "startYear": 2009
-    }
-  ],
-  "previousNames": [
+      "party": "D",
+      "start": "2009-01-06",
+      "end": "2011-01-03"
+    },
     {
-      "directOrderName": "Ben Ray Luján",
-      "firstName": "Ben",
-      "honorificName": "Mr.",
-      "invertedOrderName": "Luján, Ben Ray",
-      "lastName": "Luján",
-      "middleName": "R.",
-      "startDate": "2009-01-03T17:00:00Z"
+      "party": "D",
+      "start": "2011-01-05",
+      "end": "2015-01-03"
+    },
+    {
+      "party": "D",
+      "start": "2015-01-06"
     }
   ],
-  "sponsoredLegislation": {
-    "count": 479,
-    "url": "https://api.congress.gov/v3/member/L000570/sponsored-legislation"
+  "current": true,
+  "portrait": {
+    "file": "portraits/L000570.jpg",
+    "sourceUrl": "https://www.congress.gov/img/member/444677102da26d1ab2e0365d4db904c5_200.jpg",
+    "attribution": "Image courtesy of the Member"
   },
-  "state": "New Mexico",
-  "terms": [
+  "sources": [
     {
-      "chamber": "House of Representatives",
-      "congress": 111,
-      "district": 3,
-      "endYear": 2011,
-      "memberType": "Representative",
-      "startYear": 2009,
-      "stateCode": "NM",
-      "stateName": "New Mexico"
+      "url": "https://raw.githubusercontent.com/unitedstates/congress-legislators/main/legislators-historical.yaml",
+      "retrieved": "2026-12-14T02:22:17.006Z",
+      "sha256": "1f0363d15fe61482002cc34bfeec629d5bfda6e1cf51ed911b0dfeeb2e6e7170"
     },
     {
-      "chamber": "House of Representatives",
-      "congress": 112,
-      "district": 3,
-      "endYear": 2013,
-      "memberType": "Representative",
-      "startYear": 2011,
-      "stateCode": "NM",
-      "stateName": "New Mexico"
+      "url": "https://raw.githubusercontent.com/unitedstates/congress-legislators/main/legislators-current.yaml",
+      "retrieved": "2026-12-14T02:22:16.533Z",
+      "sha256": "1758d2f9070b812a31430b92f5bf7f1f4ee67781a9200a65332af40cfebfc06e"
     },
     {
-      "chamber": "House of Representatives",
-      "congress": 113,
-      "district": 3,
-      "endYear": 2015,
-      "memberType": "Representative",
-      "startYear": 2013,
-      "stateCode": "NM",
-      "stateName": "New Mexico"
+      "url": "https://raw.githubusercontent.com/unitedstates/congress-legislators/main/legislators-social-media.yaml",
+      "retrieved": "2026-12-14T02:22:16.496Z",
+      "sha256": "b469a0f3641099f473f08c2c505aa2dc7307fa16064924893c56cc10c4829bb6"
     },
     {
-      "chamber": "House of Representatives",
-      "congress": 114,
-      "district": 3,
-      "endYear": 2017,
-      "memberType": "Representative",
-      "startYear": 2015,
-      "stateCode": "NM",
-      "stateName": "New Mexico"
-    },
-    {
-      "chamber": "House of Representatives",
-      "congress": 115,
-      "district": 3,
-      "endYear": 2019,
-      "memberType": "Representative",
-      "startYear": 2017,
-      "stateCode": "NM",
-      "stateName": "New Mexico"
-    },
-    {
-      "chamber": "House of Representatives",
-      "congress": 116,
-      "district": 3,
-      "endYear": 2021,
-      "memberType": "Representative",
-      "startYear": 2019,
-      "stateCode": "NM",
-      "stateName": "New Mexico"
-    },
-    {
-      "chamber": "Senate",
-      "congress": 117,
-      "endYear": 2023,
-      "memberType": "Senator",
-      "startYear": 2021,
-      "stateCode": "NM",
-      "stateName": "New Mexico"
-    },
-    {
-      "chamber": "Senate",
-      "congress": 118,
-      "endYear": 2025,
-      "memberType": "Senator",
-      "startYear": 2023,
-      "stateCode": "NM",
-      "stateName": "New Mexico"
-    },
-    {
-      "chamber": "Senate",
-      "congress": 119,
-      "memberType": "Senator",
-      "startYear": 2025,
-      "stateCode": "NM",
-      "stateName": "New Mexico"
+      "url": "https://api.congress.gov/v3/member/L000570?format=json",
+      "retrieved": "2026-12-13T15:32:52.676Z",
+      "sha256": "7014ec1fbceb308dd07fb5020d39bc86eb87545618175542d955adc17ade7dd2"
     }
   ],
-  "updateDate": "2026-03-08T10:31:50Z",
-  "id": {
-    "bioguide": "L000570",
+  "firstName": "Ben",
+  "lis": "S409",
+  "officialWebsiteUrl": "https://www.lujan.senate.gov",
+  "ids": {
     "thomas": "01939",
-    "lis": "S409",
     "govtrack": 412293,
     "opensecrets": "N00029562",
     "votesmart": 102842,
-    "fec": [
-      "H8NM03196",
-      "S0NM00058"
-    ],
+    "fec": "H8NM03196,S0NM00058",
     "cspan": 1031351,
     "wikipedia": "Ben Ray Luján",
     "house_history": 17317,
@@ -160,62 +67,11 @@
     "icpsr": 20932,
     "wikidata": "Q324256",
     "google_entity_id": "kg:/m/0412qzq",
-    "ballotpedia": "Ben Ray Luján",
+    "ballotpedia": "Ben Ray Luján"
+  },
+  "social": {
     "twitter": "SenatorLujan",
-    "twitter_id": 19318314,
     "facebook": "SenatorLujan",
-    "instagram": "senatorlujan",
-    "bluesky": "lujan.senate.gov"
-  },
-  "name": {
-    "first": "Ben",
-    "middle": "Ray",
-    "last": "Luján",
-    "official_full": "Ben Ray Luján"
-  },
-  "bio": {
-    "gender": "M",
-    "birthday": "1972-06-07"
-  },
-  "latest_term": {
-    "type": "sen",
-    "start": "2021-01-03",
-    "end": "2027-01-03",
-    "state": "NM",
-    "class": 2,
-    "state_rank": "junior",
-    "party": "Democrat",
-    "url": "https://www.lujan.senate.gov",
-    "contact_form": "https://www.lujan.senate.gov/contact/",
-    "address": "498 Russell Senate Office Building Washington DC 20510",
-    "office": "498 Russell Senate Office Building",
-    "phone": "202-224-6621"
-  },
-  "lis_member_id": "S409",
-  "committees": [
-    {
-      "name": "United States Senate Caucus on International Narcotics Control",
-      "code": "SCNC00"
-    },
-    {
-      "name": "Committee on Commerce, Science, and Transportation",
-      "code": "SSCM00"
-    },
-    {
-      "name": "Committee on Finance",
-      "code": "SSFI00"
-    },
-    {
-      "name": "Committee on the Budget",
-      "code": "SSBU00"
-    },
-    {
-      "name": "Committee on Agriculture, Nutrition, and Forestry",
-      "code": "SSAF00"
-    },
-    {
-      "name": "Committee on Indian Affairs",
-      "code": "SLIA00"
-    }
-  ]
+    "instagram": "senatorlujan"
+  }
 }

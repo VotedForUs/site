@@ -1,116 +1,51 @@
 {
-  "addressInformation": {
-    "city": "Washington",
-    "district": "DC",
-    "officeAddress": "250 Cannon House Office Building",
-    "phoneNumber": "(202) 225-3965",
-    "zipCode": 20515
-  },
-  "bioguideId": "O000172",
-  "birthYear": "1989",
-  "cosponsoredLegislation": {
-    "count": 1603,
-    "url": "https://api.congress.gov/v3/member/O000172/cosponsored-legislation"
-  },
-  "currentMember": true,
-  "depiction": {
-    "attribution": "Image courtesy of the Member",
-    "imageUrl": "/images/legislators/O000172.jpg"
-  },
-  "directOrderName": "Alexandria Ocasio-Cortez",
-  "district": 14,
-  "firstName": "Alexandria",
-  "honorificName": "Ms.",
-  "invertedOrderName": "Ocasio-Cortez, Alexandria",
+  "bioguide": "O000172",
+  "displayName": "Alexandria Ocasio-Cortez",
   "lastName": "Ocasio-Cortez",
-  "officialWebsiteUrl": "https://ocasio-cortez.house.gov/",
+  "sortName": "ocasio cortez alexandria",
+  "knownAs": [],
+  "chamber": "house",
+  "state": "NY",
+  "party": "D",
   "partyHistory": [
     {
-      "partyAbbreviation": "D",
-      "partyName": "Democratic",
-      "startYear": 2019
+      "party": "D",
+      "start": "2019-01-03"
     }
   ],
-  "previousNames": [
-    {
-      "directOrderName": "Alexandria Ocasio-Cortez",
-      "endDate": "2023-06-01T03:59:59Z",
-      "firstName": "Alexandria",
-      "honorificName": "Ms.",
-      "invertedOrderName": "Ocasio-Cortez, Alexandria",
-      "lastName": "Ocasio-Cortez",
-      "startDate": "2019-01-03T05:00:00Z"
-    },
-    {
-      "directOrderName": "Alexandria Ocasio-Cortez",
-      "endDate": "2024-06-03T03:59:59Z",
-      "firstName": "Alexandria",
-      "honorificName": "Ms.",
-      "invertedOrderName": "Ocasio-Cortez, Alexandria",
-      "lastName": "Ocasio-Cortez",
-      "startDate": "2023-06-01T04:00:00Z"
-    },
-    {
-      "directOrderName": "Alexandria Ocasio-Cortez",
-      "firstName": "Alexandria",
-      "honorificName": "Ms.",
-      "invertedOrderName": "Ocasio-Cortez, Alexandria",
-      "lastName": "Ocasio-Cortez",
-      "startDate": "2024-06-03T04:00:00Z"
-    }
-  ],
-  "sponsoredLegislation": {
-    "count": 71,
-    "url": "https://api.congress.gov/v3/member/O000172/sponsored-legislation"
+  "current": true,
+  "portrait": {
+    "file": "portraits/O000172.jpg",
+    "sourceUrl": "https://www.congress.gov/img/member/o000172_200.jpg",
+    "attribution": "Image courtesy of the Member"
   },
-  "state": "New York",
-  "terms": [
+  "sources": [
     {
-      "chamber": "House of Representatives",
-      "congress": 116,
-      "district": 14,
-      "endYear": 2021,
-      "memberType": "Representative",
-      "startYear": 2019,
-      "stateCode": "NY",
-      "stateName": "New York"
+      "url": "https://raw.githubusercontent.com/unitedstates/congress-legislators/main/legislators-historical.yaml",
+      "retrieved": "2026-12-14T02:22:17.006Z",
+      "sha256": "1f0363d15fe61482002cc34bfeec629d5bfda6e1cf51ed911b0dfeeb2e6e7170"
     },
     {
-      "chamber": "House of Representatives",
-      "congress": 117,
-      "district": 14,
-      "endYear": 2023,
-      "memberType": "Representative",
-      "startYear": 2021,
-      "stateCode": "NY",
-      "stateName": "New York"
+      "url": "https://raw.githubusercontent.com/unitedstates/congress-legislators/main/legislators-current.yaml",
+      "retrieved": "2026-12-14T02:22:16.533Z",
+      "sha256": "1758d2f9070b812a31430b92f5bf7f1f4ee67781a9200a65332af40cfebfc06e"
     },
     {
-      "chamber": "House of Representatives",
-      "congress": 118,
-      "district": 14,
-      "endYear": 2025,
-      "memberType": "Representative",
-      "startYear": 2023,
-      "stateCode": "NY",
-      "stateName": "New York"
+      "url": "https://raw.githubusercontent.com/unitedstates/congress-legislators/main/legislators-social-media.yaml",
+      "retrieved": "2026-12-14T02:22:16.496Z",
+      "sha256": "b469a0f3641099f473f08c2c505aa2dc7307fa16064924893c56cc10c4829bb6"
     },
     {
-      "chamber": "House of Representatives",
-      "congress": 119,
-      "district": 14,
-      "memberType": "Representative",
-      "startYear": 2025,
-      "stateCode": "NY",
-      "stateName": "New York"
+      "url": "https://api.congress.gov/v3/member/O000172?format=json",
+      "retrieved": "2026-12-13T15:34:06.230Z",
+      "sha256": "ab2a5de09431734c56c3fb1a76346b2e5fe85bfbd1003eb89b0f02b3a83a5c3a"
     }
   ],
-  "updateDate": "2025-09-24T07:40:15Z",
-  "id": {
-    "bioguide": "O000172",
-    "fec": [
-      "H8NY15148"
-    ],
+  "firstName": "Alexandria",
+  "district": 14,
+  "officialWebsiteUrl": "https://ocasio-cortez.house.gov/",
+  "ids": {
+    "fec": "H8NY15148",
     "govtrack": 412804,
     "wikipedia": "Alexandria Ocasio-Cortez",
     "wikidata": "Q55223040",
@@ -119,30 +54,10 @@
     "ballotpedia": "Alexandria Ocasio-Cortez",
     "icpsr": 21949,
     "google_entity_id": "kg:/g/11f6y3nqg6",
-    "pictorial": 13182,
+    "pictorial": 13182
+  },
+  "social": {
     "twitter": "RepAOC",
-    "twitter_id": 1079104563280527400,
     "facebook": "repaoc"
-  },
-  "name": {
-    "first": "Alexandria",
-    "last": "Ocasio-Cortez",
-    "official_full": "Alexandria Ocasio-Cortez"
-  },
-  "bio": {
-    "gender": "F",
-    "birthday": "1989-10-13"
-  },
-  "latest_term": {
-    "type": "rep",
-    "start": "2025-01-03",
-    "end": "2027-01-03",
-    "state": "NY",
-    "district": 14,
-    "party": "Democrat",
-    "url": "https://ocasio-cortez.house.gov",
-    "address": "250 Cannon House Office Building Washington DC 20515-3214",
-    "office": "250 Cannon House Office Building",
-    "phone": "202-225-3965"
   }
 }

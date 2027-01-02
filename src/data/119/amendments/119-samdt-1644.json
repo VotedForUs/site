@@ -1,0 +1,77 @@
+{
+  "id": "119-samdt-1644",
+  "congress": 119,
+  "type": "samdt",
+  "number": 1644,
+  "timeline": [
+    {
+      "actionDate": "2025-04-03",
+      "actor": null,
+      "text": "Senate amendment submitted",
+      "voteIds": []
+    },
+    {
+      "actionDate": "2025-04-05",
+      "actor": null,
+      "text": "Roll call votes on amendments in Senate: Amendment SA 1644 not agreed to in Senate by Yea-Nay Vote. 49 - 50. Record Vote Number: 183.",
+      "voteIds": [
+        "119-s-1-183"
+      ]
+    },
+    {
+      "actionDate": "2025-04-05",
+      "actor": null,
+      "text": "Senate amendment not agreed to: Amendment SA 1644 not agreed to in Senate by Yea-Nay Vote. 49 - 50. Record Vote Number: 183.",
+      "voteIds": [
+        "119-s-1-183"
+      ]
+    },
+    {
+      "actionDate": "2025-04-05",
+      "actor": null,
+      "text": "Senate amendment proposed (on the floor): Amendment SA 1644 proposed by Senator Kim to Amendment SA 1717.",
+      "voteIds": []
+    },
+    {
+      "actionDate": "2025-04-05",
+      "actor": "Senate",
+      "text": "Amendment SA 1644 proposed by Senator Kim to Amendment SA 1717. (consideration: CR S2354) To establish a deficit-neutral reserve fund to prevent increased barriers to American caregivers, including individuals caring for seniors, children, home care workers, and individuals engaged in the care economy.",
+      "voteIds": []
+    },
+    {
+      "actionDate": "2025-04-05",
+      "actor": "Senate",
+      "text": "Amendment SA 1644 not agreed to in Senate by Yea-Nay Vote. 49 - 50. Record Vote Number: 183.",
+      "voteIds": [
+        "119-s-1-183"
+      ]
+    }
+  ],
+  "voteIds": [
+    "119-s-1-183"
+  ],
+  "updateDate": "2025-04-05T04:47:23Z",
+  "sources": [
+    {
+      "url": "https://api.congress.gov/v3/amendment/119/samdt/1644?format=json",
+      "retrieved": "2026-12-14T03:04:27.316Z",
+      "sha256": "056ddb24b2c1c78ad9b924efa66b1ef46ef83f7eaa8f854858aeb234f68ec413"
+    },
+    {
+      "url": "https://api.congress.gov/v3/amendment/119/samdt/1644/actions?format=json&limit=250&offset=0",
+      "retrieved": "2026-12-14T03:04:26.531Z",
+      "sha256": "8e64b10d529e0ba13aa9a6bcb99f14a5be7d3c8d49d4bc15f52d86a9fedea0e5"
+    }
+  ],
+  "chamber": "senate",
+  "purpose": "To establish a deficit-neutral reserve fund to prevent increased barriers to American caregivers, including individuals caring for seniors, children, home care workers, and individuals engaged in the care economy.",
+  "sponsor": "K000394",
+  "amends": {
+    "type": "amendment",
+    "id": "119-samdt-1717"
+  },
+  "latestAction": {
+    "actionDate": "2025-04-05",
+    "text": "Amendment SA 1644 not agreed to in Senate by Yea-Nay Vote. 49 - 50. Record Vote Number: 183."
+  }
+}

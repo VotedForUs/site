@@ -1,174 +1,70 @@
 {
-  "addressInformation": {
-    "city": "Washington",
-    "district": "DC",
-    "officeAddress": "2058 Rayburn House Office Building",
-    "phoneNumber": "(202) 225-6231",
-    "zipCode": 20515
-  },
-  "bioguideId": "C001067",
-  "birthYear": "1964",
-  "cosponsoredLegislation": {
-    "count": 5829,
-    "url": "https://api.congress.gov/v3/member/C001067/cosponsored-legislation"
-  },
-  "currentMember": true,
-  "depiction": {
-    "attribution": "Image courtesy of the Member",
-    "imageUrl": "/images/legislators/C001067.jpg"
-  },
-  "directOrderName": "Yvette D. Clarke",
-  "district": 9,
-  "firstName": "Yvette",
-  "honorificName": "Ms.",
-  "invertedOrderName": "Clarke, Yvette D.",
+  "bioguide": "C001067",
+  "displayName": "Yvette D. Clarke",
   "lastName": "Clarke",
-  "middleName": "D.",
-  "officialWebsiteUrl": "https://clarke.house.gov/",
+  "sortName": "clarke yvette d",
+  "knownAs": [],
+  "chamber": "house",
+  "state": "NY",
+  "party": "D",
   "partyHistory": [
     {
-      "partyAbbreviation": "D",
-      "partyName": "Democratic",
-      "startYear": 2007
-    }
-  ],
-  "previousNames": [
-    {
-      "directOrderName": "Yvette D. Clarke",
-      "endDate": "2024-06-03T03:59:59Z",
-      "firstName": "Yvette",
-      "honorificName": "Ms.",
-      "invertedOrderName": "Clarke, Yvette D.",
-      "lastName": "Clarke",
-      "middleName": "D.",
-      "startDate": "2007-01-03T05:00:00Z"
+      "party": "D",
+      "start": "2007-01-04",
+      "end": "2009-01-03"
     },
     {
-      "directOrderName": "Yvette D. Clarke",
-      "firstName": "Yvette",
-      "honorificName": "Ms.",
-      "invertedOrderName": "Clarke, Yvette D.",
-      "lastName": "Clarke",
-      "middleName": "D.",
-      "startDate": "2024-06-03T04:00:00Z"
+      "party": "D",
+      "start": "2009-01-06",
+      "end": "2011-01-03"
+    },
+    {
+      "party": "D",
+      "start": "2011-01-05",
+      "end": "2015-01-03"
+    },
+    {
+      "party": "D",
+      "start": "2015-01-06"
     }
   ],
-  "sponsoredLegislation": {
-    "count": 198,
-    "url": "https://api.congress.gov/v3/member/C001067/sponsored-legislation"
+  "current": true,
+  "portrait": {
+    "file": "portraits/C001067.jpg",
+    "sourceUrl": "https://www.congress.gov/img/member/674dfc6b5c48ff736e6e1762_200.jpg",
+    "attribution": "Image courtesy of the Member"
   },
-  "state": "New York",
-  "terms": [
+  "sources": [
     {
-      "chamber": "House of Representatives",
-      "congress": 110,
-      "district": 11,
-      "endYear": 2009,
-      "memberType": "Representative",
-      "startYear": 2007,
-      "stateCode": "NY",
-      "stateName": "New York"
+      "url": "https://raw.githubusercontent.com/unitedstates/congress-legislators/main/legislators-historical.yaml",
+      "retrieved": "2026-12-14T02:22:17.006Z",
+      "sha256": "1f0363d15fe61482002cc34bfeec629d5bfda6e1cf51ed911b0dfeeb2e6e7170"
     },
     {
-      "chamber": "House of Representatives",
-      "congress": 111,
-      "district": 11,
-      "endYear": 2011,
-      "memberType": "Representative",
-      "startYear": 2009,
-      "stateCode": "NY",
-      "stateName": "New York"
+      "url": "https://raw.githubusercontent.com/unitedstates/congress-legislators/main/legislators-current.yaml",
+      "retrieved": "2026-12-14T02:22:16.533Z",
+      "sha256": "1758d2f9070b812a31430b92f5bf7f1f4ee67781a9200a65332af40cfebfc06e"
     },
     {
-      "chamber": "House of Representatives",
-      "congress": 112,
-      "district": 11,
-      "endYear": 2013,
-      "memberType": "Representative",
-      "startYear": 2011,
-      "stateCode": "NY",
-      "stateName": "New York"
+      "url": "https://raw.githubusercontent.com/unitedstates/congress-legislators/main/legislators-social-media.yaml",
+      "retrieved": "2026-12-14T02:22:16.496Z",
+      "sha256": "b469a0f3641099f473f08c2c505aa2dc7307fa16064924893c56cc10c4829bb6"
     },
     {
-      "chamber": "House of Representatives",
-      "congress": 113,
-      "district": 9,
-      "endYear": 2015,
-      "memberType": "Representative",
-      "startYear": 2013,
-      "stateCode": "NY",
-      "stateName": "New York"
-    },
-    {
-      "chamber": "House of Representatives",
-      "congress": 114,
-      "district": 9,
-      "endYear": 2017,
-      "memberType": "Representative",
-      "startYear": 2015,
-      "stateCode": "NY",
-      "stateName": "New York"
-    },
-    {
-      "chamber": "House of Representatives",
-      "congress": 115,
-      "district": 9,
-      "endYear": 2019,
-      "memberType": "Representative",
-      "startYear": 2017,
-      "stateCode": "NY",
-      "stateName": "New York"
-    },
-    {
-      "chamber": "House of Representatives",
-      "congress": 116,
-      "district": 9,
-      "endYear": 2021,
-      "memberType": "Representative",
-      "startYear": 2019,
-      "stateCode": "NY",
-      "stateName": "New York"
-    },
-    {
-      "chamber": "House of Representatives",
-      "congress": 117,
-      "district": 9,
-      "endYear": 2023,
-      "memberType": "Representative",
-      "startYear": 2021,
-      "stateCode": "NY",
-      "stateName": "New York"
-    },
-    {
-      "chamber": "House of Representatives",
-      "congress": 118,
-      "district": 9,
-      "endYear": 2025,
-      "memberType": "Representative",
-      "startYear": 2023,
-      "stateCode": "NY",
-      "stateName": "New York"
-    },
-    {
-      "chamber": "House of Representatives",
-      "congress": 119,
-      "district": 9,
-      "memberType": "Representative",
-      "startYear": 2025,
-      "stateCode": "NY",
-      "stateName": "New York"
+      "url": "https://api.congress.gov/v3/member/C001067?format=json",
+      "retrieved": "2026-12-13T15:29:51.160Z",
+      "sha256": "d8935ee3b823cec201829aedd7c860998e5dff9558a9348f9541d382f810baee"
     }
   ],
-  "updateDate": "2025-09-24T07:40:14Z",
-  "id": {
-    "bioguide": "C001067",
+  "firstName": "Yvette",
+  "district": 9,
+  "officialWebsiteUrl": "https://clarke.house.gov/",
+  "ids": {
     "thomas": "01864",
     "govtrack": 412221,
     "opensecrets": "N00026961",
     "votesmart": 44741,
-    "fec": [
-      "H4NY11138"
-    ],
+    "fec": "H4NY11138",
     "cspan": 1022875,
     "wikipedia": "Yvette Clarke",
     "house_history": 11798,
@@ -177,37 +73,12 @@
     "icpsr": 20733,
     "wikidata": "Q461679",
     "google_entity_id": "kg:/m/06h90t",
-    "pictorial": 13177,
+    "pictorial": 13177
+  },
+  "social": {
     "twitter": "RepYvetteClarke",
     "facebook": "repyvetteclarke",
     "youtube": "RepYvetteDClarke",
-    "youtube_id": "UCuz1ofl3ZqdkjRahPzTKGDQ",
-    "twitter_id": 240812994,
-    "instagram": "repyvetteclarke",
-    "bluesky": "repyvetteclarke.bsky.social",
-    "linkedin": "yvette-d-clarke-9b3aa810"
-  },
-  "name": {
-    "first": "Yvette",
-    "middle": "D.",
-    "last": "Clarke",
-    "official_full": "Yvette D. Clarke"
-  },
-  "bio": {
-    "birthday": "1964-11-21",
-    "gender": "F"
-  },
-  "latest_term": {
-    "type": "rep",
-    "start": "2025-01-03",
-    "end": "2027-01-03",
-    "state": "NY",
-    "district": 9,
-    "party": "Democrat",
-    "url": "https://clarke.house.gov",
-    "rss_url": "http://clarke.house.gov/news/rss.aspx",
-    "address": "2058 Rayburn House Office Building Washington DC 20515-3209",
-    "office": "2058 Rayburn House Office Building",
-    "phone": "202-225-6231"
+    "instagram": "repyvetteclarke"
   }
 }

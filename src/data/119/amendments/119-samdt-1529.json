@@ -1,0 +1,77 @@
+{
+  "id": "119-samdt-1529",
+  "congress": 119,
+  "type": "samdt",
+  "number": 1529,
+  "timeline": [
+    {
+      "actionDate": "2025-04-03",
+      "actor": null,
+      "text": "Senate amendment submitted",
+      "voteIds": []
+    },
+    {
+      "actionDate": "2025-04-05",
+      "actor": null,
+      "text": "Roll call votes on amendments in Senate: Amendment SA 1529 not agreed to in Senate by Yea-Nay Vote. 48 - 51. Record Vote Number: 187.",
+      "voteIds": [
+        "119-s-1-187"
+      ]
+    },
+    {
+      "actionDate": "2025-04-05",
+      "actor": null,
+      "text": "Senate amendment not agreed to: Amendment SA 1529 not agreed to in Senate by Yea-Nay Vote. 48 - 51. Record Vote Number: 187.",
+      "voteIds": [
+        "119-s-1-187"
+      ]
+    },
+    {
+      "actionDate": "2025-04-05",
+      "actor": null,
+      "text": "Senate amendment proposed (on the floor): Amendment SA 1529 proposed by Senator Markey to Amendment SA 1717.",
+      "voteIds": []
+    },
+    {
+      "actionDate": "2025-04-05",
+      "actor": "Senate",
+      "text": "Amendment SA 1529 proposed by Senator Markey to Amendment SA 1717. (consideration: CR S2357-2358) To preserve access to Social Security's phone service.",
+      "voteIds": []
+    },
+    {
+      "actionDate": "2025-04-05",
+      "actor": "Senate",
+      "text": "Amendment SA 1529 not agreed to in Senate by Yea-Nay Vote. 48 - 51. Record Vote Number: 187.",
+      "voteIds": [
+        "119-s-1-187"
+      ]
+    }
+  ],
+  "voteIds": [
+    "119-s-1-187"
+  ],
+  "updateDate": "2025-04-05T05:53:52Z",
+  "sources": [
+    {
+      "url": "https://api.congress.gov/v3/amendment/119/samdt/1529?format=json",
+      "retrieved": "2026-12-14T03:04:25.691Z",
+      "sha256": "5715a7c736ac2fa24f8a12536d81f2f6fda82e78a97ba904461e6d865f99c050"
+    },
+    {
+      "url": "https://api.congress.gov/v3/amendment/119/samdt/1529/actions?format=json&limit=250&offset=0",
+      "retrieved": "2026-12-14T03:04:25.124Z",
+      "sha256": "af8d385956d119dbfb7c403850fa0a717a74137641ba3968e0413050bc42edb8"
+    }
+  ],
+  "chamber": "senate",
+  "purpose": "To preserve access to Social Security's phone service.",
+  "sponsor": "M000133",
+  "amends": {
+    "type": "amendment",
+    "id": "119-samdt-1717"
+  },
+  "latestAction": {
+    "actionDate": "2025-04-05",
+    "text": "Amendment SA 1529 not agreed to in Senate by Yea-Nay Vote. 48 - 51. Record Vote Number: 187."
+  }
+}

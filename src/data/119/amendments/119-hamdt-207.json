@@ -1,0 +1,72 @@
+{
+  "id": "119-hamdt-207",
+  "congress": 119,
+  "type": "hamdt",
+  "number": 207,
+  "timeline": [
+    {
+      "actionDate": "2026-04-30",
+      "actor": null,
+      "text": "House Amendment Offered",
+      "voteIds": [],
+      "actionTime": "09:18:50"
+    },
+    {
+      "actionDate": "2026-04-30",
+      "actor": null,
+      "text": "Amendment (A029) offered by Mrs. Spartz. (consideration: CR H3299-3300; text: CR H3299)",
+      "voteIds": [],
+      "actionTime": "09:18:50"
+    },
+    {
+      "actionDate": "2026-04-30",
+      "actor": null,
+      "text": "House amendment agreed to: On agreeing to the Spartz amendment (A029) Agreed to by recorded vote: 215 - 213 (Roll no. 152).",
+      "voteIds": [
+        "119-h-2-152"
+      ],
+      "actionTime": "11:00:20"
+    },
+    {
+      "actionDate": "2026-04-30",
+      "actor": null,
+      "text": "Roll call votes on amendments in House",
+      "voteIds": [
+        "119-h-2-152"
+      ],
+      "actionTime": "11:00:20"
+    },
+    {
+      "actionDate": "2026-04-30",
+      "actor": null,
+      "text": "On agreeing to the Spartz amendment (A029) Agreed to by recorded vote: 215 - 213 (Roll no. 152). (consideration: CR H3309)",
+      "voteIds": [
+        "119-h-2-152"
+      ],
+      "actionTime": "11:00:20"
+    }
+  ],
+  "voteIds": [
+    "119-h-2-152"
+  ],
+  "updateDate": "2026-05-02T08:09:20Z",
+  "sources": [
+    {
+      "url": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/hr/BILLSTATUS-119hr7567.xml",
+      "retrieved": "2026-12-14T02:24:09.184Z",
+      "sha256": "2f8fca8d51a0cce544b6853e057ba7358a65e776d0bd44674ede74f1a7bb3895"
+    }
+  ],
+  "chamber": "house",
+  "purpose": "Amendment removes certain emissions standards on farm equipment.",
+  "description": "An amendment numbered 49 printed in Part B of House Report 119-628 to remove costly, overreaching emissions mandates on farm equipment that drives up expenses for farmers and consumers.",
+  "sponsor": "S000929",
+  "amends": {
+    "type": "bill",
+    "id": "119-hr-7567"
+  },
+  "latestAction": {
+    "actionDate": "2026-04-30",
+    "text": "On agreeing to the Spartz amendment (A029) Agreed to by recorded vote: 215 - 213 (Roll no. 152). (consideration: CR H3309)"
+  }
+}

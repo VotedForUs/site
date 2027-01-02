@@ -1,131 +1,62 @@
 {
-  "addressInformation": {
-    "city": "Washington",
-    "district": "DC",
-    "officeAddress": "1319 Longworth House Office Building",
-    "phoneNumber": "(202) 225-6131",
-    "zipCode": 20515
-  },
-  "bioguideId": "R000620",
-  "birthYear": "1974",
-  "cosponsoredLegislation": {
-    "count": 160,
-    "url": "https://api.congress.gov/v3/member/R000620/cosponsored-legislation"
-  },
-  "currentMember": true,
-  "depiction": {
-    "attribution": "Image courtesy of the Member",
-    "imageUrl": "/images/legislators/R000620.jpg"
-  },
-  "directOrderName": "Luz M. Rivas",
-  "district": 29,
-  "firstName": "Luz",
-  "honorificName": "Ms.",
-  "invertedOrderName": "Rivas, Luz M.",
+  "bioguide": "R000620",
+  "displayName": "Luz M. Rivas",
   "lastName": "Rivas",
-  "middleName": "M.",
-  "officialWebsiteUrl": "https://rivas.house.gov/",
+  "sortName": "rivas luz maria",
+  "knownAs": [],
+  "chamber": "house",
+  "state": "CA",
+  "party": "D",
   "partyHistory": [
     {
-      "partyAbbreviation": "D",
-      "partyName": "Democratic",
-      "startYear": 2025
+      "party": "D",
+      "start": "2025-01-03"
     }
   ],
-  "previousNames": [
-    {
-      "directOrderName": "Luz Rivas",
-      "endDate": "2025-01-10T17:36:18Z",
-      "firstName": "Luz",
-      "honorificName": "Ms.",
-      "invertedOrderName": "Rivas, Luz",
-      "lastName": "Rivas",
-      "middleName": "M.",
-      "startDate": "2025-01-03T17:00:00Z"
-    },
-    {
-      "directOrderName": "Luz Rivas",
-      "endDate": "2025-01-17T04:59:59Z",
-      "firstName": "Luz",
-      "honorificName": "Ms.",
-      "invertedOrderName": "Rivas, Luz",
-      "lastName": "Rivas",
-      "middleName": "M.",
-      "startDate": "2025-01-10T17:36:19Z"
-    },
-    {
-      "directOrderName": "Luz Rivas",
-      "endDate": "2025-04-28T13:04:14Z",
-      "firstName": "Luz",
-      "honorificName": "Ms.",
-      "invertedOrderName": "Rivas, Luz",
-      "lastName": "Rivas",
-      "middleName": "M.",
-      "startDate": "2025-01-17T05:00:00Z"
-    },
-    {
-      "directOrderName": "Luz M. Rivas",
-      "firstName": "Luz",
-      "honorificName": "Ms.",
-      "invertedOrderName": "Rivas, Luz M.",
-      "lastName": "Rivas",
-      "middleName": "M.",
-      "startDate": "2025-04-28T13:04:15Z"
-    }
-  ],
-  "sponsoredLegislation": {
-    "count": 10,
-    "url": "https://api.congress.gov/v3/member/R000620/sponsored-legislation"
+  "current": true,
+  "portrait": {
+    "file": "portraits/R000620.jpg",
+    "sourceUrl": "https://www.congress.gov/img/member/67745d860b34857ecc90916d_200.jpg",
+    "attribution": "Image courtesy of the Member"
   },
-  "state": "California",
-  "terms": [
+  "sources": [
     {
-      "chamber": "House of Representatives",
-      "congress": 119,
-      "district": 29,
-      "memberType": "Representative",
-      "startYear": 2025,
-      "stateCode": "CA",
-      "stateName": "California"
+      "url": "https://raw.githubusercontent.com/unitedstates/congress-legislators/main/legislators-historical.yaml",
+      "retrieved": "2026-12-14T02:22:17.006Z",
+      "sha256": "1f0363d15fe61482002cc34bfeec629d5bfda6e1cf51ed911b0dfeeb2e6e7170"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/unitedstates/congress-legislators/main/legislators-current.yaml",
+      "retrieved": "2026-12-14T02:22:16.533Z",
+      "sha256": "1758d2f9070b812a31430b92f5bf7f1f4ee67781a9200a65332af40cfebfc06e"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/unitedstates/congress-legislators/main/legislators-social-media.yaml",
+      "retrieved": "2026-12-14T02:22:16.496Z",
+      "sha256": "b469a0f3641099f473f08c2c505aa2dc7307fa16064924893c56cc10c4829bb6"
+    },
+    {
+      "url": "https://api.congress.gov/v3/member/R000620?format=json",
+      "retrieved": "2026-12-13T15:34:40.005Z",
+      "sha256": "7eef883c2aaa94f94b2418fcabb5aef78258950b7357c573609e588940894fca"
     }
   ],
-  "updateDate": "2025-09-24T07:40:12Z",
-  "id": {
-    "bioguide": "R000620",
-    "fec": [
-      "H4CA29141"
-    ],
+  "firstName": "Luz",
+  "district": 29,
+  "officialWebsiteUrl": "https://rivas.house.gov/",
+  "ids": {
+    "fec": "H4CA29141",
     "govtrack": 456978,
     "opensecrets": "N00054215",
     "wikipedia": "Luz Rivas",
     "wikidata": "Q54861699",
     "votesmart": 178070,
     "ballotpedia": "Luz Maria Rivas",
-    "google_entity_id": "kg:/g/11f66696qy",
+    "google_entity_id": "kg:/g/11f66696qy"
+  },
+  "social": {
     "twitter": "RepLuzRivas",
     "facebook": "congresswomanluzrivas",
     "instagram": "RepLuzRivas"
-  },
-  "name": {
-    "first": "Luz",
-    "middle": "Maria",
-    "last": "Rivas",
-    "official_full": "Luz M. Rivas"
-  },
-  "bio": {
-    "gender": "F",
-    "birthday": "1974-02-06"
-  },
-  "latest_term": {
-    "type": "rep",
-    "start": "2025-01-03",
-    "end": "2027-01-03",
-    "state": "CA",
-    "district": 29,
-    "party": "Democrat",
-    "address": "1319 Longworth House Office Building Washington DC 20515-0529",
-    "office": "1319 Longworth House Office Building",
-    "phone": "202-225-6131",
-    "url": "https://rivas.house.gov"
   }
 }

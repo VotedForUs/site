@@ -1,0 +1,77 @@
+{
+  "id": "119-hamdt-248",
+  "congress": 119,
+  "type": "hamdt",
+  "number": 248,
+  "timeline": [
+    {
+      "actionDate": "2026-07-21",
+      "actor": null,
+      "text": "House Amendment Offered",
+      "voteIds": [],
+      "actionTime": "18:07:09"
+    },
+    {
+      "actionDate": "2026-07-21",
+      "actor": null,
+      "text": "Amendment (A007) offered by Mr. Hunt. (consideration: CR H4991-4993, H5011-5012; text: CR H4991-4992)",
+      "voteIds": [],
+      "actionTime": "18:07:09"
+    },
+    {
+      "actionDate": "2026-07-21",
+      "actor": null,
+      "text": "House amendment agreed to: On agreeing to the Hunt amendment (A007) Agreed to by recorded vote: 215 - 214 (Roll no. 260).",
+      "voteIds": [
+        "119-h-2-260"
+      ],
+      "actionTime": "21:26:29"
+    },
+    {
+      "actionDate": "2026-07-21",
+      "actor": null,
+      "text": "Roll call votes on amendments in House",
+      "voteIds": [
+        "119-h-2-260"
+      ],
+      "actionTime": "21:26:29"
+    },
+    {
+      "actionDate": "2026-07-21",
+      "actor": null,
+      "text": "On agreeing to the Hunt amendment (A007) Agreed to by recorded vote: 215 - 214 (Roll no. 260).",
+      "voteIds": [
+        "119-h-2-260"
+      ],
+      "actionTime": "21:26:29"
+    }
+  ],
+  "voteIds": [
+    "119-h-2-260"
+  ],
+  "updateDate": "2026-07-23T16:33:59Z",
+  "sources": [
+    {
+      "url": "https://api.congress.gov/v3/amendment/119/hamdt/248?format=json",
+      "retrieved": "2026-12-14T02:25:26.753Z",
+      "sha256": "4f7130f80fa1be206453395f49b7c90cbb163c5899e94de8661c8bc0aae2b0cc"
+    },
+    {
+      "url": "https://api.congress.gov/v3/amendment/119/hamdt/248/actions?format=json&limit=250&offset=0",
+      "retrieved": "2026-12-14T02:25:25.968Z",
+      "sha256": "4409747e50328bbe49ca704819835ba5880a4bc5eba202d1aa29daa0651395ce"
+    }
+  ],
+  "chamber": "house",
+  "purpose": "Amendment modifies the bill to protect a critical component of California's defense fuel supply chain by ensuring the continued operation of the Santa Ynez Pipeline System, which transports domestically produced crude oil to refineries that supply Department of Defense installations.",
+  "description": "An amendment numbered 7 printed in Part A of House Report 119-755 to amend the NDAA to protect a critical component of California 's defense fuel supply chain by ensuring the continued operation of the Santa Ynez Pipeline System, which transports domestically produced crude oil to refineries that supply Department of Defense installations.",
+  "sponsor": "H001095",
+  "amends": {
+    "type": "bill",
+    "id": "119-hr-8800"
+  },
+  "latestAction": {
+    "actionDate": "2026-07-21",
+    "text": "On agreeing to the Hunt amendment (A007) Agreed to by recorded vote: 215 - 214 (Roll no. 260)."
+  }
+}

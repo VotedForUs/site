@@ -1,0 +1,72 @@
+{
+  "id": "119-hamdt-100",
+  "congress": 119,
+  "type": "hamdt",
+  "number": 100,
+  "timeline": [
+    {
+      "actionDate": "2025-09-10",
+      "actor": null,
+      "text": "House Amendment Offered",
+      "voteIds": [],
+      "actionTime": "15:15:48"
+    },
+    {
+      "actionDate": "2025-09-10",
+      "actor": null,
+      "text": "Amendment (A024) offered by Mr. Rose. (consideration: CR H4198–4200, H4225-4226; text: CR H4198-4199)",
+      "voteIds": [],
+      "actionTime": "15:15:48"
+    },
+    {
+      "actionDate": "2025-09-10",
+      "actor": null,
+      "text": "Roll call votes on amendments in House",
+      "voteIds": [
+        "119-h-1-260"
+      ],
+      "actionTime": "17:40:59"
+    },
+    {
+      "actionDate": "2025-09-10",
+      "actor": null,
+      "text": "House amendment agreed to: On agreeing to the Rose amendment (A024) Agreed to by recorded vote: 430 - 3 (Roll no. 260).",
+      "voteIds": [
+        "119-h-1-260"
+      ],
+      "actionTime": "17:40:59"
+    },
+    {
+      "actionDate": "2025-09-10",
+      "actor": null,
+      "text": "On agreeing to the Rose amendment (A024) Agreed to by recorded vote: 430 - 3 (Roll no. 260).",
+      "voteIds": [
+        "119-h-1-260"
+      ],
+      "actionTime": "17:40:59"
+    }
+  ],
+  "voteIds": [
+    "119-h-1-260"
+  ],
+  "updateDate": "2025-09-18T08:09:13Z",
+  "sources": [
+    {
+      "url": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/hr/BILLSTATUS-119hr3838.xml",
+      "retrieved": "2026-12-14T02:24:09.184Z",
+      "sha256": "a6197f13cd8b3c4d983de4af90da7724e5c722f27ac518629f087d38a3a17b99"
+    }
+  ],
+  "chamber": "house",
+  "purpose": "Amendment requires the Secretary of Defense to submit a report to the House and Senate Committees on Armed Services on the fraud scheme perpetrated by Janet Yamanaka Mello, a civilian employee of the Department of the Army who was indicted and pleaded guilty to stealing over $100 million in 4-H Military Partnership Grant program funds.",
+  "description": "An amendment numbered 253 printed in Part A of House Report 119-255 to require the Secretary of Defense to submit a report to the House and Senate Committees on Armed Services on the fraud scheme perpetrated by Janet Yamanaka Mello, a civilian employee of the Department of the Army who was indicted and pleaded guilty to stealing over $100 million in 4-H Military Partnership Grant program funds.",
+  "sponsor": "R000612",
+  "amends": {
+    "type": "bill",
+    "id": "119-hr-3838"
+  },
+  "latestAction": {
+    "actionDate": "2025-09-10",
+    "text": "On agreeing to the Rose amendment (A024) Agreed to by recorded vote: 430 - 3 (Roll no. 260)."
+  }
+}

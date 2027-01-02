@@ -1,161 +1,66 @@
 {
-  "addressInformation": {
-    "city": "Washington",
-    "district": "DC",
-    "officeAddress": "106 Cannon House Office Building",
-    "phoneNumber": "(202) 225-4465",
-    "zipCode": 20515
-  },
-  "bioguideId": "G000583",
-  "birthYear": "1975",
-  "cosponsoredLegislation": {
-    "count": 3091,
-    "url": "https://api.congress.gov/v3/member/G000583/cosponsored-legislation"
-  },
-  "currentMember": true,
-  "depiction": {
-    "attribution": "Congressional Pictorial Directory",
-    "imageUrl": "/images/legislators/G000583.jpg"
-  },
-  "directOrderName": "Josh Gottheimer",
-  "district": 5,
-  "firstName": "Josh",
-  "honorificName": "Mr.",
-  "invertedOrderName": "Gottheimer, Josh",
+  "bioguide": "G000583",
+  "displayName": "Josh Gottheimer",
   "lastName": "Gottheimer",
-  "officialWebsiteUrl": "https://gottheimer.house.gov",
+  "sortName": "gottheimer josh",
+  "knownAs": [],
+  "chamber": "house",
+  "state": "NJ",
+  "party": "D",
   "partyHistory": [
     {
-      "partyAbbreviation": "D",
-      "partyName": "Democratic",
-      "startYear": 2017
+      "party": "D",
+      "start": "2017-01-03"
     }
   ],
-  "previousNames": [
-    {
-      "directOrderName": "Josh Gottheimer",
-      "endDate": "2024-06-03T03:59:59Z",
-      "firstName": "Josh",
-      "honorificName": "Mr.",
-      "invertedOrderName": "Gottheimer, Josh",
-      "lastName": "Gottheimer",
-      "startDate": "2017-01-03T05:00:00Z"
-    },
-    {
-      "directOrderName": "Josh Gottheimer",
-      "endDate": "2025-01-17T04:59:59Z",
-      "firstName": "Josh",
-      "honorificName": "Mr.",
-      "invertedOrderName": "Gottheimer, Josh",
-      "lastName": "Gottheimer",
-      "startDate": "2024-06-03T04:00:00Z"
-    },
-    {
-      "directOrderName": "Josh Gottheimer",
-      "firstName": "Josh",
-      "honorificName": "Mr.",
-      "invertedOrderName": "Gottheimer, Josh",
-      "lastName": "Gottheimer",
-      "startDate": "2025-01-17T05:00:00Z"
-    }
-  ],
-  "sponsoredLegislation": {
-    "count": 190,
-    "url": "https://api.congress.gov/v3/member/G000583/sponsored-legislation"
+  "current": true,
+  "portrait": {
+    "file": "portraits/G000583.jpg",
+    "sourceUrl": "https://www.congress.gov/img/member/115_rp_nj_5_gottheimer_josh_200.jpg",
+    "attribution": "Congressional Pictorial Directory"
   },
-  "state": "New Jersey",
-  "terms": [
+  "sources": [
     {
-      "chamber": "House of Representatives",
-      "congress": 115,
-      "district": 5,
-      "endYear": 2019,
-      "memberType": "Representative",
-      "startYear": 2017,
-      "stateCode": "NJ",
-      "stateName": "New Jersey"
+      "url": "https://raw.githubusercontent.com/unitedstates/congress-legislators/main/legislators-historical.yaml",
+      "retrieved": "2026-12-14T02:22:17.006Z",
+      "sha256": "1f0363d15fe61482002cc34bfeec629d5bfda6e1cf51ed911b0dfeeb2e6e7170"
     },
     {
-      "chamber": "House of Representatives",
-      "congress": 116,
-      "district": 5,
-      "endYear": 2021,
-      "memberType": "Representative",
-      "startYear": 2019,
-      "stateCode": "NJ",
-      "stateName": "New Jersey"
+      "url": "https://raw.githubusercontent.com/unitedstates/congress-legislators/main/legislators-current.yaml",
+      "retrieved": "2026-12-14T02:22:16.533Z",
+      "sha256": "1758d2f9070b812a31430b92f5bf7f1f4ee67781a9200a65332af40cfebfc06e"
     },
     {
-      "chamber": "House of Representatives",
-      "congress": 117,
-      "district": 5,
-      "endYear": 2023,
-      "memberType": "Representative",
-      "startYear": 2021,
-      "stateCode": "NJ",
-      "stateName": "New Jersey"
+      "url": "https://raw.githubusercontent.com/unitedstates/congress-legislators/main/legislators-social-media.yaml",
+      "retrieved": "2026-12-14T02:22:16.496Z",
+      "sha256": "b469a0f3641099f473f08c2c505aa2dc7307fa16064924893c56cc10c4829bb6"
     },
     {
-      "chamber": "House of Representatives",
-      "congress": 118,
-      "district": 5,
-      "endYear": 2025,
-      "memberType": "Representative",
-      "startYear": 2023,
-      "stateCode": "NJ",
-      "stateName": "New Jersey"
-    },
-    {
-      "chamber": "House of Representatives",
-      "congress": 119,
-      "district": 5,
-      "memberType": "Representative",
-      "startYear": 2025,
-      "stateCode": "NJ",
-      "stateName": "New Jersey"
+      "url": "https://api.congress.gov/v3/member/G000583?format=json",
+      "retrieved": "2026-12-13T15:31:32.803Z",
+      "sha256": "711a3e8618bfb7550cdeead371ff8ead0d58d216e5d3b467e322e25f35683a39"
     }
   ],
-  "updateDate": "2025-09-24T07:40:15Z",
-  "id": {
-    "bioguide": "G000583",
+  "firstName": "Josh",
+  "district": 5,
+  "officialWebsiteUrl": "https://gottheimer.house.gov",
+  "ids": {
     "govtrack": 412714,
     "wikipedia": "Josh Gottheimer",
     "wikidata": "Q6288908",
     "votesmart": 169202,
-    "fec": [
-      "H6NJ05171"
-    ],
+    "fec": "H6NJ05171",
     "opensecrets": "N00036944",
     "maplight": 2226,
     "google_entity_id": "kg:/g/120x5twv",
     "cspan": 9275683,
     "icpsr": 21723,
     "ballotpedia": "Josh Gottheimer",
-    "pictorial": 13154,
-    "facebook": "RepJoshG",
+    "pictorial": 13154
+  },
+  "social": {
     "twitter": "RepJoshG",
-    "twitter_id": 815310506596692000,
+    "facebook": "RepJoshG",
     "instagram": "RepJoshG"
-  },
-  "name": {
-    "first": "Josh",
-    "last": "Gottheimer",
-    "official_full": "Josh Gottheimer"
-  },
-  "bio": {
-    "gender": "M",
-    "birthday": "1975-03-08"
-  },
-  "latest_term": {
-    "type": "rep",
-    "start": "2025-01-03",
-    "end": "2027-01-03",
-    "state": "NJ",
-    "district": 5,
-    "party": "Democrat",
-    "url": "https://gottheimer.house.gov",
-    "address": "106 Cannon House Office Building Washington DC 20515-3005",
-    "office": "106 Cannon House Office Building",
-    "phone": "202-225-4465"
   }
 }

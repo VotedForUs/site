@@ -1,223 +1,75 @@
 {
-  "addressInformation": {
-    "city": "Washington",
-    "district": "DC",
-    "officeAddress": "2408 Rayburn House Office Building",
-    "phoneNumber": "(202) 225-2111",
-    "zipCode": 20515
-  },
-  "bioguideId": "S001145",
-  "birthYear": "1944",
-  "cosponsoredLegislation": {
-    "count": 10225,
-    "url": "https://api.congress.gov/v3/member/S001145/cosponsored-legislation"
-  },
-  "currentMember": true,
-  "depiction": {
-    "attribution": "Congressional Pictorial Directory",
-    "imageUrl": "/images/legislators/S001145.jpg"
-  },
-  "directOrderName": "Janice D. Schakowsky",
-  "district": 9,
-  "firstName": "Janice",
-  "honorificName": "Ms.",
-  "invertedOrderName": "Schakowsky, Janice D.",
+  "bioguide": "S001145",
+  "displayName": "Janice D. Schakowsky",
   "lastName": "Schakowsky",
-  "middleName": "D.",
-  "officialWebsiteUrl": "https://schakowsky.house.gov",
+  "sortName": "schakowsky janice d",
+  "knownAs": [],
+  "chamber": "house",
+  "state": "IL",
+  "party": "D",
   "partyHistory": [
     {
-      "partyAbbreviation": "D",
-      "partyName": "Democratic",
-      "startYear": 1999
-    }
-  ],
-  "previousNames": [
-    {
-      "directOrderName": "Janice D. Schakowsky",
-      "endDate": "2024-02-27T13:20:51Z",
-      "firstName": "JANICE",
-      "invertedOrderName": "Schakowsky, Janice D.",
-      "lastName": "SCHAKOWSKY",
-      "middleName": "D.",
-      "startDate": "1999-01-06T05:00:00Z"
+      "party": "D",
+      "start": "1999-01-06",
+      "end": "2003-01-03"
     },
     {
-      "directOrderName": "Janice D. Schakowsky",
-      "endDate": "2024-06-03T03:59:59Z",
-      "firstName": "Janice",
-      "honorificName": "Ms.",
-      "invertedOrderName": "Schakowsky, Janice D.",
-      "lastName": "Schakowsky",
-      "middleName": "D.",
-      "startDate": "2024-02-27T13:20:52Z"
+      "party": "D",
+      "start": "2003-01-07",
+      "end": "2009-01-03"
     },
     {
-      "directOrderName": "Janice D. Schakowsky",
-      "firstName": "Janice",
-      "honorificName": "Ms.",
-      "invertedOrderName": "Schakowsky, Janice D.",
-      "lastName": "Schakowsky",
-      "middleName": "D.",
-      "startDate": "2024-06-03T04:00:00Z"
+      "party": "D",
+      "start": "2009-01-06",
+      "end": "2011-01-03"
+    },
+    {
+      "party": "D",
+      "start": "2011-01-05",
+      "end": "2015-01-03"
+    },
+    {
+      "party": "D",
+      "start": "2015-01-06"
     }
   ],
-  "sponsoredLegislation": {
-    "count": 452,
-    "url": "https://api.congress.gov/v3/member/S001145/sponsored-legislation"
+  "current": true,
+  "portrait": {
+    "file": "portraits/S001145.jpg",
+    "sourceUrl": "https://www.congress.gov/img/member/116_rp_il_9_schakowsky_janice_200.jpg",
+    "attribution": "Congressional Pictorial Directory"
   },
-  "state": "Illinois",
-  "terms": [
+  "sources": [
     {
-      "chamber": "House of Representatives",
-      "congress": 106,
-      "district": 9,
-      "endYear": 2001,
-      "memberType": "Representative",
-      "startYear": 1999,
-      "stateCode": "IL",
-      "stateName": "Illinois"
+      "url": "https://raw.githubusercontent.com/unitedstates/congress-legislators/main/legislators-historical.yaml",
+      "retrieved": "2026-12-14T02:22:17.006Z",
+      "sha256": "1f0363d15fe61482002cc34bfeec629d5bfda6e1cf51ed911b0dfeeb2e6e7170"
     },
     {
-      "chamber": "House of Representatives",
-      "congress": 107,
-      "district": 9,
-      "endYear": 2003,
-      "memberType": "Representative",
-      "startYear": 2001,
-      "stateCode": "IL",
-      "stateName": "Illinois"
+      "url": "https://raw.githubusercontent.com/unitedstates/congress-legislators/main/legislators-current.yaml",
+      "retrieved": "2026-12-14T02:22:16.533Z",
+      "sha256": "1758d2f9070b812a31430b92f5bf7f1f4ee67781a9200a65332af40cfebfc06e"
     },
     {
-      "chamber": "House of Representatives",
-      "congress": 108,
-      "district": 9,
-      "endYear": 2005,
-      "memberType": "Representative",
-      "startYear": 2003,
-      "stateCode": "IL",
-      "stateName": "Illinois"
+      "url": "https://raw.githubusercontent.com/unitedstates/congress-legislators/main/legislators-social-media.yaml",
+      "retrieved": "2026-12-14T02:22:16.496Z",
+      "sha256": "b469a0f3641099f473f08c2c505aa2dc7307fa16064924893c56cc10c4829bb6"
     },
     {
-      "chamber": "House of Representatives",
-      "congress": 109,
-      "district": 9,
-      "endYear": 2007,
-      "memberType": "Representative",
-      "startYear": 2005,
-      "stateCode": "IL",
-      "stateName": "Illinois"
-    },
-    {
-      "chamber": "House of Representatives",
-      "congress": 110,
-      "district": 9,
-      "endYear": 2009,
-      "memberType": "Representative",
-      "startYear": 2007,
-      "stateCode": "IL",
-      "stateName": "Illinois"
-    },
-    {
-      "chamber": "House of Representatives",
-      "congress": 111,
-      "district": 9,
-      "endYear": 2011,
-      "memberType": "Representative",
-      "startYear": 2009,
-      "stateCode": "IL",
-      "stateName": "Illinois"
-    },
-    {
-      "chamber": "House of Representatives",
-      "congress": 112,
-      "district": 9,
-      "endYear": 2013,
-      "memberType": "Representative",
-      "startYear": 2011,
-      "stateCode": "IL",
-      "stateName": "Illinois"
-    },
-    {
-      "chamber": "House of Representatives",
-      "congress": 113,
-      "district": 9,
-      "endYear": 2015,
-      "memberType": "Representative",
-      "startYear": 2013,
-      "stateCode": "IL",
-      "stateName": "Illinois"
-    },
-    {
-      "chamber": "House of Representatives",
-      "congress": 114,
-      "district": 9,
-      "endYear": 2017,
-      "memberType": "Representative",
-      "startYear": 2015,
-      "stateCode": "IL",
-      "stateName": "Illinois"
-    },
-    {
-      "chamber": "House of Representatives",
-      "congress": 115,
-      "district": 9,
-      "endYear": 2019,
-      "memberType": "Representative",
-      "startYear": 2017,
-      "stateCode": "IL",
-      "stateName": "Illinois"
-    },
-    {
-      "chamber": "House of Representatives",
-      "congress": 116,
-      "district": 9,
-      "endYear": 2021,
-      "memberType": "Representative",
-      "startYear": 2019,
-      "stateCode": "IL",
-      "stateName": "Illinois"
-    },
-    {
-      "chamber": "House of Representatives",
-      "congress": 117,
-      "district": 9,
-      "endYear": 2023,
-      "memberType": "Representative",
-      "startYear": 2021,
-      "stateCode": "IL",
-      "stateName": "Illinois"
-    },
-    {
-      "chamber": "House of Representatives",
-      "congress": 118,
-      "district": 9,
-      "endYear": 2025,
-      "memberType": "Representative",
-      "startYear": 2023,
-      "stateCode": "IL",
-      "stateName": "Illinois"
-    },
-    {
-      "chamber": "House of Representatives",
-      "congress": 119,
-      "district": 9,
-      "memberType": "Representative",
-      "startYear": 2025,
-      "stateCode": "IL",
-      "stateName": "Illinois"
+      "url": "https://api.congress.gov/v3/member/S001145?format=json",
+      "retrieved": "2026-12-13T15:34:49.014Z",
+      "sha256": "72becb92a1061d7cdbbfd2ab4442a7cc56e1c726272fe22e891d709f5e326cf5"
     }
   ],
-  "updateDate": "2025-09-24T07:40:12Z",
-  "id": {
-    "bioguide": "S001145",
+  "firstName": "Janice",
+  "district": 9,
+  "officialWebsiteUrl": "https://schakowsky.house.gov",
+  "ids": {
     "thomas": "01588",
     "govtrack": 400360,
     "opensecrets": "N00004724",
     "votesmart": 6387,
-    "fec": [
-      "H8IL09067"
-    ],
+    "fec": "H8IL09067",
     "cspan": 57874,
     "wikipedia": "Jan Schakowsky",
     "ballotpedia": "Jan Schakowsky",
@@ -226,37 +78,12 @@
     "house_history": 22550,
     "wikidata": "Q440885",
     "google_entity_id": "kg:/m/0256nw",
-    "pictorial": 13041,
+    "pictorial": 13041
+  },
+  "social": {
     "twitter": "JanSchakowsky",
     "facebook": "janschakowsky",
     "youtube": "repschakowsky",
-    "youtube_id": "UCuCHHPSENUEaaeH8n_CYDXQ",
-    "twitter_id": 24195214,
-    "instagram": "JanSchakowsky",
-    "flickr": "janschakowsky"
-  },
-  "name": {
-    "first": "Janice",
-    "middle": "D.",
-    "last": "Schakowsky",
-    "nickname": "Jan",
-    "official_full": "Janice D. Schakowsky"
-  },
-  "bio": {
-    "birthday": "1944-05-26",
-    "gender": "F"
-  },
-  "latest_term": {
-    "type": "rep",
-    "start": "2025-01-03",
-    "end": "2027-01-03",
-    "state": "IL",
-    "district": 9,
-    "party": "Democrat",
-    "url": "https://schakowsky.house.gov",
-    "rss_url": "http://schakowsky.house.gov/index.php?format=feed&amp;type=rss",
-    "address": "2408 Rayburn House Office Building Washington DC 20515-1309",
-    "office": "2408 Rayburn House Office Building",
-    "phone": "202-225-2111"
+    "instagram": "JanSchakowsky"
   }
 }

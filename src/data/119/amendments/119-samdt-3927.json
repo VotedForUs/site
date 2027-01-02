@@ -1,0 +1,77 @@
+{
+  "id": "119-samdt-3927",
+  "congress": 119,
+  "type": "samdt",
+  "number": 3927,
+  "timeline": [
+    {
+      "actionDate": "2025-10-08",
+      "actor": null,
+      "text": "Senate amendment submitted",
+      "voteIds": []
+    },
+    {
+      "actionDate": "2025-10-09",
+      "actor": null,
+      "text": "Roll call votes on amendments in Senate: Amendment SA 3927, under the order of 10/9/2025, not having achieved 60 votes in the affirmative, not agreed to in Senate by Yea-Nay Vote. 47 - 50. Record Vote Number: 569.",
+      "voteIds": [
+        "119-s-1-569"
+      ]
+    },
+    {
+      "actionDate": "2025-10-09",
+      "actor": null,
+      "text": "Senate amendment not agreed to: Amendment SA 3927, under the order of 10/9/2025, not having achieved 60 votes in the affirmative, not agreed to in Senate by Yea-Nay Vote. 47 - 50. Record Vote Number: 569.",
+      "voteIds": [
+        "119-s-1-569"
+      ]
+    },
+    {
+      "actionDate": "2025-10-09",
+      "actor": null,
+      "text": "Senate amendment proposed (on the floor): Amendment SA 3927 proposed by Senator Merkley to Amendment SA 3748.",
+      "voteIds": []
+    },
+    {
+      "actionDate": "2025-10-09",
+      "actor": "Senate",
+      "text": "Amendment SA 3927 proposed by Senator Merkley to Amendment SA 3748. (consideration: CR S7074)",
+      "voteIds": []
+    },
+    {
+      "actionDate": "2025-10-09",
+      "actor": "Senate",
+      "text": "Amendment SA 3927, under the order of 10/9/2025, not having achieved 60 votes in the affirmative, not agreed to in Senate by Yea-Nay Vote. 47 - 50. Record Vote Number: 569.",
+      "voteIds": [
+        "119-s-1-569"
+      ]
+    }
+  ],
+  "voteIds": [
+    "119-s-1-569"
+  ],
+  "updateDate": "2026-06-17T11:08:29Z",
+  "sources": [
+    {
+      "url": "https://api.congress.gov/v3/amendment/119/samdt/3927?format=json",
+      "retrieved": "2026-12-14T03:06:10.535Z",
+      "sha256": "7ad92c29b5e013c6a943006d88fdad4024a8f39362ea75d696003779382bd5f8"
+    },
+    {
+      "url": "https://api.congress.gov/v3/amendment/119/samdt/3927/actions?format=json&limit=250&offset=0",
+      "retrieved": "2026-12-14T03:06:09.868Z",
+      "sha256": "40534346bcb5d210018fab6f2a12df9e3663924dcd1a4355505746e6cef8ffb8"
+    }
+  ],
+  "chamber": "senate",
+  "purpose": "To limit the use of Federal law enforcement officers for crowd control, and for other purposes.",
+  "sponsor": "M001176",
+  "amends": {
+    "type": "amendment",
+    "id": "119-samdt-3748"
+  },
+  "latestAction": {
+    "actionDate": "2025-10-09",
+    "text": "Amendment SA 3927, under the order of 10/9/2025, not having achieved 60 votes in the affirmative, not agreed to in Senate by Yea-Nay Vote. 47 - 50. Record Vote Number: 569."
+  }
+}

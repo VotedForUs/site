@@ -1,0 +1,77 @@
+{
+  "id": "119-hamdt-257",
+  "congress": 119,
+  "type": "hamdt",
+  "number": 257,
+  "timeline": [
+    {
+      "actionDate": "2026-07-21",
+      "actor": null,
+      "text": "House Amendment Offered",
+      "voteIds": [],
+      "actionTime": "20:00:40"
+    },
+    {
+      "actionDate": "2026-07-21",
+      "actor": null,
+      "text": "Amendment (A016) offered by Mr. McDowell. (consideration: CR H5006-5007, H5017-5018; text: CR H5006)",
+      "voteIds": [],
+      "actionTime": "20:00:40"
+    },
+    {
+      "actionDate": "2026-07-21",
+      "actor": null,
+      "text": "Roll call votes on amendments in House",
+      "voteIds": [
+        "119-h-2-269"
+      ],
+      "actionTime": "21:52:45"
+    },
+    {
+      "actionDate": "2026-07-21",
+      "actor": null,
+      "text": "House amendment not agreed to: On agreeing to the McDowell amendment (A016) Failed by recorded vote: 214 - 216 (Roll no. 269).",
+      "voteIds": [
+        "119-h-2-269"
+      ],
+      "actionTime": "21:52:45"
+    },
+    {
+      "actionDate": "2026-07-21",
+      "actor": null,
+      "text": "On agreeing to the McDowell amendment (A016) Failed by recorded vote: 214 - 216 (Roll no. 269).",
+      "voteIds": [
+        "119-h-2-269"
+      ],
+      "actionTime": "21:52:45"
+    }
+  ],
+  "voteIds": [
+    "119-h-2-269"
+  ],
+  "updateDate": "2026-07-23T16:44:27Z",
+  "sources": [
+    {
+      "url": "https://api.congress.gov/v3/amendment/119/hamdt/257?format=json",
+      "retrieved": "2026-12-14T02:25:46.381Z",
+      "sha256": "db2a133d5026af00699c1ebb619ce26d8a136043f436fe664b8ab1687601f3b4"
+    },
+    {
+      "url": "https://api.congress.gov/v3/amendment/119/hamdt/257/actions?format=json&limit=250&offset=0",
+      "retrieved": "2026-12-14T02:25:45.684Z",
+      "sha256": "32c6ddf8c1b6aebfc477ef340069ffab9c4c5e91cd8baf83f1eb894d4a696ff7"
+    }
+  ],
+  "chamber": "house",
+  "purpose": "Amendment sought to authorize the Secretary of Defense to establish a school choice pilot program for members of the Armed Forces.",
+  "description": "An amendment numbered 26 printed in Part A of House Report 119-755 to authorize the Secretary of Defense to establish a school choice pilot program for members of the Armed Forces.",
+  "sponsor": "M001240",
+  "amends": {
+    "type": "bill",
+    "id": "119-hr-8800"
+  },
+  "latestAction": {
+    "actionDate": "2026-07-21",
+    "text": "On agreeing to the McDowell amendment (A016) Failed by recorded vote: 214 - 216 (Roll no. 269)."
+  }
+}

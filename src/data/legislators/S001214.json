@@ -1,110 +1,51 @@
 {
-  "addressInformation": {
-    "city": "Washington",
-    "district": "DC",
-    "officeAddress": "2457 Rayburn House Office Building",
-    "phoneNumber": "(202) 225-5792",
-    "zipCode": 20515
-  },
-  "bioguideId": "S001214",
-  "birthYear": "1978",
-  "cosponsoredLegislation": {
-    "count": 1605,
-    "url": "https://api.congress.gov/v3/member/S001214/cosponsored-legislation"
-  },
-  "currentMember": true,
-  "depiction": {
-    "attribution": "Image courtesy of the Member",
-    "imageUrl": "/images/legislators/S001214.jpg"
-  },
-  "directOrderName": "W. Gregory Steube",
-  "district": 17,
-  "firstName": "W.",
-  "honorificName": "Mr.",
-  "invertedOrderName": "Steube, W. Gregory",
+  "bioguide": "S001214",
+  "displayName": "W. Gregory Steube",
   "lastName": "Steube",
-  "middleName": "Gregory",
-  "officialWebsiteUrl": "https://steube.house.gov/",
+  "sortName": "steube w gregory",
+  "knownAs": [],
+  "chamber": "house",
+  "state": "FL",
+  "party": "R",
   "partyHistory": [
     {
-      "partyAbbreviation": "R",
-      "partyName": "Republican",
-      "startYear": 2019
+      "party": "R",
+      "start": "2019-01-03"
     }
   ],
-  "previousNames": [
-    {
-      "directOrderName": "W. Gregory Steube",
-      "endDate": "2024-06-03T03:59:59Z",
-      "firstName": "W.",
-      "honorificName": "Mr.",
-      "invertedOrderName": "Steube, W. Gregory",
-      "lastName": "Steube",
-      "middleName": "Gregory",
-      "startDate": "2019-01-03T05:00:00Z"
-    },
-    {
-      "directOrderName": "W. Gregory Steube",
-      "firstName": "W.",
-      "honorificName": "Mr.",
-      "invertedOrderName": "Steube, W. Gregory",
-      "lastName": "Steube",
-      "middleName": "Gregory",
-      "startDate": "2024-06-03T04:00:00Z"
-    }
-  ],
-  "sponsoredLegislation": {
-    "count": 258,
-    "url": "https://api.congress.gov/v3/member/S001214/sponsored-legislation"
+  "current": true,
+  "portrait": {
+    "file": "portraits/S001214.jpg",
+    "sourceUrl": "https://www.congress.gov/img/member/s001214_200.jpg",
+    "attribution": "Image courtesy of the Member"
   },
-  "state": "Florida",
-  "terms": [
+  "sources": [
     {
-      "chamber": "House of Representatives",
-      "congress": 116,
-      "district": 17,
-      "endYear": 2021,
-      "memberType": "Representative",
-      "startYear": 2019,
-      "stateCode": "FL",
-      "stateName": "Florida"
+      "url": "https://raw.githubusercontent.com/unitedstates/congress-legislators/main/legislators-historical.yaml",
+      "retrieved": "2026-12-14T02:22:17.006Z",
+      "sha256": "1f0363d15fe61482002cc34bfeec629d5bfda6e1cf51ed911b0dfeeb2e6e7170"
     },
     {
-      "chamber": "House of Representatives",
-      "congress": 117,
-      "district": 17,
-      "endYear": 2023,
-      "memberType": "Representative",
-      "startYear": 2021,
-      "stateCode": "FL",
-      "stateName": "Florida"
+      "url": "https://raw.githubusercontent.com/unitedstates/congress-legislators/main/legislators-current.yaml",
+      "retrieved": "2026-12-14T02:22:16.533Z",
+      "sha256": "1758d2f9070b812a31430b92f5bf7f1f4ee67781a9200a65332af40cfebfc06e"
     },
     {
-      "chamber": "House of Representatives",
-      "congress": 118,
-      "district": 17,
-      "endYear": 2025,
-      "memberType": "Representative",
-      "startYear": 2023,
-      "stateCode": "FL",
-      "stateName": "Florida"
+      "url": "https://raw.githubusercontent.com/unitedstates/congress-legislators/main/legislators-social-media.yaml",
+      "retrieved": "2026-12-14T02:22:16.496Z",
+      "sha256": "b469a0f3641099f473f08c2c505aa2dc7307fa16064924893c56cc10c4829bb6"
     },
     {
-      "chamber": "House of Representatives",
-      "congress": 119,
-      "district": 17,
-      "memberType": "Representative",
-      "startYear": 2025,
-      "stateCode": "FL",
-      "stateName": "Florida"
+      "url": "https://api.congress.gov/v3/member/S001214?format=json",
+      "retrieved": "2026-12-13T15:35:11.531Z",
+      "sha256": "02423ba42d66da6f95f8ae5b428e29fafab876c1a779022296bb51714c5ed549"
     }
   ],
-  "updateDate": "2025-09-24T07:40:15Z",
-  "id": {
-    "bioguide": "S001214",
-    "fec": [
-      "H8FL17053"
-    ],
+  "firstName": "W.",
+  "district": 17,
+  "officialWebsiteUrl": "https://steube.house.gov/",
+  "ids": {
+    "fec": "H8FL17053",
     "govtrack": 412766,
     "wikipedia": "Greg Steube",
     "wikidata": "Q5606295",
@@ -113,33 +54,12 @@
     "votesmart": 117248,
     "icpsr": 21971,
     "ballotpedia": "Greg Steube",
-    "pictorial": 12998,
+    "pictorial": 12998
+  },
+  "social": {
     "twitter": "RepGregSteube",
-    "twitter_id": 1083125649609506800,
     "facebook": "RepGregSteube",
-    "instagram": "repgregsteube",
-    "youtube": "RepGregSteube"
-  },
-  "name": {
-    "first": "W.",
-    "middle": "Gregory",
-    "last": "Steube",
-    "official_full": "W. Gregory Steube"
-  },
-  "bio": {
-    "gender": "M",
-    "birthday": "1978-05-19"
-  },
-  "latest_term": {
-    "type": "rep",
-    "start": "2025-01-03",
-    "end": "2027-01-03",
-    "state": "FL",
-    "district": 17,
-    "party": "Republican",
-    "url": "https://steube.house.gov",
-    "address": "2457 Rayburn House Office Building Washington DC 20515-0917",
-    "office": "2457 Rayburn House Office Building",
-    "phone": "202-225-5792"
+    "youtube": "RepGregSteube",
+    "instagram": "repgregsteube"
   }
 }

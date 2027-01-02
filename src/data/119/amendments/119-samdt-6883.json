@@ -1,0 +1,130 @@
+{
+  "id": "119-samdt-6883",
+  "congress": 119,
+  "type": "samdt",
+  "number": 6883,
+  "timeline": [
+    {
+      "actionDate": "2026-11-10",
+      "actor": null,
+      "text": "Senate amendment submitted",
+      "voteIds": []
+    },
+    {
+      "actionDate": "2026-11-10",
+      "actor": null,
+      "text": "Senate amendment proposed (on the floor): Amendment SA 6883 proposed by Senator Thune for Senator Capito.",
+      "voteIds": []
+    },
+    {
+      "actionDate": "2026-11-10",
+      "actor": "Senate",
+      "text": "Amendment SA 6883 proposed by Senator Thune for Senator Capito. In the nature of a substitute. (consideration: CR S5392)",
+      "voteIds": []
+    },
+    {
+      "actionDate": "2026-11-11",
+      "actor": "Senate",
+      "text": "Considered by Senate. (consideration: CR S5567)",
+      "voteIds": []
+    },
+    {
+      "actionDate": "2026-11-11",
+      "actor": "Senate",
+      "text": "Cloture motion on amendment SA 6883 presented in Senate. (CR S5568)",
+      "voteIds": []
+    },
+    {
+      "actionDate": "2026-11-16",
+      "actor": null,
+      "text": "Roll call votes on amendments in Senate: Cloture on amendment SA 6883 invoked in Senate by Yea-Nay Vote. 70 - 27. Record Vote Number: 264.",
+      "voteIds": [
+        "119-s-2-264"
+      ]
+    },
+    {
+      "actionDate": "2026-11-16",
+      "actor": "Senate",
+      "text": "Cloture on amendment SA 6883 invoked in Senate by Yea-Nay Vote. 70 - 27. Record Vote Number: 264. (CR S5679)",
+      "voteIds": [
+        "119-s-2-264"
+      ]
+    },
+    {
+      "actionDate": "2026-11-16",
+      "actor": "Senate",
+      "text": "Considered by Senate. (consideration: CR S5679)",
+      "voteIds": []
+    },
+    {
+      "actionDate": "2026-11-17",
+      "actor": "Senate",
+      "text": "Considered by Senate. (consideration: CR S5705)",
+      "voteIds": []
+    },
+    {
+      "actionDate": "2026-11-18",
+      "actor": null,
+      "text": "Roll call votes on amendments in Senate: Amendment SA 6883 agreed to in Senate by Yea-Nay Vote. 69 - 27. Record Vote Number: 267.",
+      "voteIds": [
+        "119-s-2-267"
+      ]
+    },
+    {
+      "actionDate": "2026-11-18",
+      "actor": null,
+      "text": "Senate amendment agreed to: Amendment SA 6883 agreed to in Senate by Yea-Nay Vote. 69 - 27. Record Vote Number: 267.",
+      "voteIds": [
+        "119-s-2-267"
+      ]
+    },
+    {
+      "actionDate": "2026-11-18",
+      "actor": "Senate",
+      "text": "Considered by Senate. (consideration: CR S5729, S5736)",
+      "voteIds": []
+    },
+    {
+      "actionDate": "2026-11-18",
+      "actor": "Senate",
+      "text": "Point of order that the amendment violates section 4106 of H.Con.Res.71, 115th Congress raised in Senate with respect to amendment SA 6883.",
+      "voteIds": []
+    },
+    {
+      "actionDate": "2026-11-18",
+      "actor": "Senate",
+      "text": "Amendment SA 6883 agreed to in Senate by Yea-Nay Vote. 69 - 27. Record Vote Number: 267.",
+      "voteIds": [
+        "119-s-2-267"
+      ]
+    }
+  ],
+  "voteIds": [
+    "119-s-2-264",
+    "119-s-2-267"
+  ],
+  "updateDate": "2026-11-28T17:27:55Z",
+  "sources": [
+    {
+      "url": "https://api.congress.gov/v3/amendment/119/samdt/6883?format=json",
+      "retrieved": "2026-12-14T03:06:23.700Z",
+      "sha256": "be92d15441c3f6972841f4473a1581dd7908f2eb25433d1edbf936b0a5d3e16c"
+    },
+    {
+      "url": "https://api.congress.gov/v3/amendment/119/samdt/6883/actions?format=json&limit=250&offset=0",
+      "retrieved": "2026-12-14T03:06:23.401Z",
+      "sha256": "e73cd9de74d329a34fd6fd497a501869a1c59d3bbaee38b9c4d9e5f06459f4a1"
+    }
+  ],
+  "chamber": "senate",
+  "purpose": "In the nature of a substitute.",
+  "sponsor": "C001047",
+  "amends": {
+    "type": "bill",
+    "id": "119-hr-2347"
+  },
+  "latestAction": {
+    "actionDate": "2026-11-18",
+    "text": "Amendment SA 6883 agreed to in Senate by Yea-Nay Vote. 69 - 27. Record Vote Number: 267."
+  }
+}

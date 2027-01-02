@@ -1,99 +1,51 @@
 {
-  "addressInformation": {
-    "city": "Washington",
-    "district": "DC",
-    "officeAddress": "143 Cannon House Office Building",
-    "phoneNumber": "(202) 225-3876",
-    "zipCode": 20515
-  },
-  "bioguideId": "M001222",
-  "birthYear": "1988",
-  "cosponsoredLegislation": {
-    "count": 412,
-    "url": "https://api.congress.gov/v3/member/M001222/cosponsored-legislation"
-  },
-  "currentMember": true,
-  "depiction": {
-    "attribution": "Image courtesy of the Member",
-    "imageUrl": "/images/legislators/M001222.jpg"
-  },
-  "directOrderName": "Max L. Miller",
-  "district": 7,
-  "firstName": "Max",
-  "honorificName": "Mr.",
-  "invertedOrderName": "Miller, Max L.",
+  "bioguide": "M001222",
+  "displayName": "Max L. Miller",
   "lastName": "Miller",
-  "middleName": "L.",
-  "officialWebsiteUrl": "https://maxmiller.house.gov",
+  "sortName": "miller max leonard",
+  "knownAs": [],
+  "chamber": "house",
+  "state": "OH",
+  "party": "R",
   "partyHistory": [
     {
-      "partyAbbreviation": "R",
-      "partyName": "Republican",
-      "startYear": 2023
+      "party": "R",
+      "start": "2023-01-03"
     }
   ],
-  "previousNames": [
-    {
-      "directOrderName": "Max L. Miller",
-      "endDate": "2024-06-03T03:59:59Z",
-      "firstName": "Max",
-      "honorificName": "Mr.",
-      "invertedOrderName": "Miller, Max L.",
-      "lastName": "Miller",
-      "middleName": "L.",
-      "startDate": "2024-02-27T13:20:57Z"
-    },
-    {
-      "directOrderName": "Max L. Miller",
-      "endDate": "2024-02-27T13:20:56Z",
-      "firstName": "Max",
-      "invertedOrderName": "Miller, Max L.",
-      "lastName": "Miller",
-      "middleName": "L.",
-      "startDate": "2023-01-03T17:00:00Z"
-    },
-    {
-      "directOrderName": "Max L. Miller",
-      "firstName": "Max",
-      "honorificName": "Mr.",
-      "invertedOrderName": "Miller, Max L.",
-      "lastName": "Miller",
-      "middleName": "L.",
-      "startDate": "2024-06-03T04:00:00Z"
-    }
-  ],
-  "sponsoredLegislation": {
-    "count": 39,
-    "url": "https://api.congress.gov/v3/member/M001222/sponsored-legislation"
+  "current": true,
+  "portrait": {
+    "file": "portraits/M001222.jpg",
+    "sourceUrl": "https://www.congress.gov/img/member/680908fb6c2e6631263de71f_200.jpg",
+    "attribution": "Image courtesy of the Member"
   },
-  "state": "Ohio",
-  "terms": [
+  "sources": [
     {
-      "chamber": "House of Representatives",
-      "congress": 118,
-      "district": 7,
-      "endYear": 2025,
-      "memberType": "Representative",
-      "startYear": 2023,
-      "stateCode": "OH",
-      "stateName": "Ohio"
+      "url": "https://raw.githubusercontent.com/unitedstates/congress-legislators/main/legislators-historical.yaml",
+      "retrieved": "2026-12-14T02:22:17.006Z",
+      "sha256": "1f0363d15fe61482002cc34bfeec629d5bfda6e1cf51ed911b0dfeeb2e6e7170"
     },
     {
-      "chamber": "House of Representatives",
-      "congress": 119,
-      "district": 7,
-      "memberType": "Representative",
-      "startYear": 2025,
-      "stateCode": "OH",
-      "stateName": "Ohio"
+      "url": "https://raw.githubusercontent.com/unitedstates/congress-legislators/main/legislators-current.yaml",
+      "retrieved": "2026-12-14T02:22:16.533Z",
+      "sha256": "1758d2f9070b812a31430b92f5bf7f1f4ee67781a9200a65332af40cfebfc06e"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/unitedstates/congress-legislators/main/legislators-social-media.yaml",
+      "retrieved": "2026-12-14T02:22:16.496Z",
+      "sha256": "b469a0f3641099f473f08c2c505aa2dc7307fa16064924893c56cc10c4829bb6"
+    },
+    {
+      "url": "https://api.congress.gov/v3/member/M001222?format=json",
+      "retrieved": "2026-12-13T15:33:39.209Z",
+      "sha256": "a671b810560a2d9a9775e9f20de000490f7e8cbda9750058acd05a0583e6d136"
     }
   ],
-  "updateDate": "2025-09-24T07:40:18Z",
-  "id": {
-    "bioguide": "M001222",
-    "fec": [
-      "H2OH16051"
-    ],
+  "firstName": "Max",
+  "district": 7,
+  "officialWebsiteUrl": "https://maxmiller.house.gov",
+  "ids": {
+    "fec": "H2OH16051",
     "govtrack": 456929,
     "opensecrets": "N00048277",
     "wikidata": "Q106522145",
@@ -101,32 +53,12 @@
     "votesmart": 206947,
     "pictorial": 13201,
     "google_entity_id": "kg:/g/11gtz3n8gr",
-    "ballotpedia": "Max Miller",
+    "ballotpedia": "Max Miller"
+  },
+  "social": {
     "twitter": "repmaxmiller",
     "facebook": "CongressmanMaxMiller",
-    "instagram": "repmaxmiller",
-    "youtube": "RepMaxMiller"
-  },
-  "name": {
-    "first": "Max",
-    "middle": "Leonard",
-    "last": "Miller",
-    "official_full": "Max L. Miller"
-  },
-  "bio": {
-    "gender": "M",
-    "birthday": "1988-11-13"
-  },
-  "latest_term": {
-    "type": "rep",
-    "start": "2025-01-03",
-    "end": "2027-01-03",
-    "state": "OH",
-    "district": 7,
-    "party": "Republican",
-    "url": "https://maxmiller.house.gov",
-    "address": "143 Cannon House Office Building Washington DC 20515-3507",
-    "office": "143 Cannon House Office Building",
-    "phone": "202-225-3876"
+    "youtube": "RepMaxMiller",
+    "instagram": "repmaxmiller"
   }
 }

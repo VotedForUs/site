@@ -1,107 +1,51 @@
 {
-  "addressInformation": {
-    "city": "Washington",
-    "district": "DC",
-    "officeAddress": "2443 Rayburn House Office Building",
-    "phoneNumber": "(202) 225-5431",
-    "zipCode": 20515
-  },
-  "bioguideId": "C001118",
-  "birthYear": "1972",
-  "cosponsoredLegislation": {
-    "count": 1043,
-    "url": "https://api.congress.gov/v3/member/C001118/cosponsored-legislation"
-  },
-  "currentMember": true,
-  "depiction": {
-    "attribution": "Image courtesy of the Member",
-    "imageUrl": "/images/legislators/C001118.jpg"
-  },
-  "directOrderName": "Ben Cline",
-  "district": 6,
-  "firstName": "Ben",
-  "honorificName": "Mr.",
-  "invertedOrderName": "Cline, Ben",
+  "bioguide": "C001118",
+  "displayName": "Ben Cline",
   "lastName": "Cline",
-  "officialWebsiteUrl": "https://cline.house.gov",
+  "sortName": "cline ben",
+  "knownAs": [],
+  "chamber": "house",
+  "state": "VA",
+  "party": "R",
   "partyHistory": [
     {
-      "partyAbbreviation": "R",
-      "partyName": "Republican",
-      "startYear": 2019
+      "party": "R",
+      "start": "2019-01-03"
     }
   ],
-  "previousNames": [
-    {
-      "directOrderName": "Ben Cline",
-      "endDate": "2024-06-03T03:59:59Z",
-      "firstName": "Ben",
-      "honorificName": "Mr.",
-      "invertedOrderName": "Cline, Ben",
-      "lastName": "Cline",
-      "startDate": "2019-01-03T05:00:00Z"
-    },
-    {
-      "directOrderName": "Ben Cline",
-      "firstName": "Ben",
-      "honorificName": "Mr.",
-      "invertedOrderName": "Cline, Ben",
-      "lastName": "Cline",
-      "startDate": "2024-06-03T04:00:00Z"
-    }
-  ],
-  "sponsoredLegislation": {
-    "count": 55,
-    "url": "https://api.congress.gov/v3/member/C001118/sponsored-legislation"
+  "current": true,
+  "portrait": {
+    "file": "portraits/C001118.jpg",
+    "sourceUrl": "https://www.congress.gov/img/member/69825a92eb30d32718993747_200.jpg",
+    "attribution": "Image courtesy of the Member"
   },
-  "state": "Virginia",
-  "terms": [
+  "sources": [
     {
-      "chamber": "House of Representatives",
-      "congress": 116,
-      "district": 6,
-      "endYear": 2021,
-      "memberType": "Representative",
-      "startYear": 2019,
-      "stateCode": "VA",
-      "stateName": "Virginia"
+      "url": "https://raw.githubusercontent.com/unitedstates/congress-legislators/main/legislators-historical.yaml",
+      "retrieved": "2026-12-14T02:22:17.006Z",
+      "sha256": "1f0363d15fe61482002cc34bfeec629d5bfda6e1cf51ed911b0dfeeb2e6e7170"
     },
     {
-      "chamber": "House of Representatives",
-      "congress": 117,
-      "district": 6,
-      "endYear": 2023,
-      "memberType": "Representative",
-      "startYear": 2021,
-      "stateCode": "VA",
-      "stateName": "Virginia"
+      "url": "https://raw.githubusercontent.com/unitedstates/congress-legislators/main/legislators-current.yaml",
+      "retrieved": "2026-12-14T02:22:16.533Z",
+      "sha256": "1758d2f9070b812a31430b92f5bf7f1f4ee67781a9200a65332af40cfebfc06e"
     },
     {
-      "chamber": "House of Representatives",
-      "congress": 118,
-      "district": 6,
-      "endYear": 2025,
-      "memberType": "Representative",
-      "startYear": 2023,
-      "stateCode": "VA",
-      "stateName": "Virginia"
+      "url": "https://raw.githubusercontent.com/unitedstates/congress-legislators/main/legislators-social-media.yaml",
+      "retrieved": "2026-12-14T02:22:16.496Z",
+      "sha256": "b469a0f3641099f473f08c2c505aa2dc7307fa16064924893c56cc10c4829bb6"
     },
     {
-      "chamber": "House of Representatives",
-      "congress": 119,
-      "district": 6,
-      "memberType": "Representative",
-      "startYear": 2025,
-      "stateCode": "VA",
-      "stateName": "Virginia"
+      "url": "https://api.congress.gov/v3/member/C001118?format=json",
+      "retrieved": "2026-12-13T15:30:09.606Z",
+      "sha256": "3a729712254cc747903f685f05c241e9fd2985758bc5892fbe5a574ee66c2c08"
     }
   ],
-  "updateDate": "2026-02-03T20:55:26Z",
-  "id": {
-    "bioguide": "C001118",
-    "fec": [
-      "H8VA06104"
-    ],
+  "firstName": "Ben",
+  "district": 6,
+  "officialWebsiteUrl": "https://cline.house.gov",
+  "ids": {
+    "fec": "H8VA06104",
     "govtrack": 412832,
     "opensecrets": "N00042296",
     "wikipedia": "Ben Cline",
@@ -110,32 +54,12 @@
     "votesmart": 50959,
     "icpsr": 21908,
     "ballotpedia": "Ben Cline",
-    "pictorial": 13304,
+    "pictorial": 13304
+  },
+  "social": {
     "twitter": "RepBenCline",
-    "twitter_id": 1072158357237174300,
     "facebook": "RepBenCline",
-    "instagram": "repbencline",
-    "youtube": "congressmanbencline8000"
-  },
-  "name": {
-    "first": "Ben",
-    "last": "Cline",
-    "official_full": "Ben Cline"
-  },
-  "bio": {
-    "gender": "M",
-    "birthday": "1972-02-29"
-  },
-  "latest_term": {
-    "type": "rep",
-    "start": "2025-01-03",
-    "end": "2027-01-03",
-    "state": "VA",
-    "district": 6,
-    "party": "Republican",
-    "url": "https://cline.house.gov",
-    "address": "2443 Rayburn House Office Building Washington DC 20515-4606",
-    "office": "2443 Rayburn House Office Building",
-    "phone": "202-225-5431"
+    "youtube": "congressmanbencline8000",
+    "instagram": "repbencline"
   }
 }

@@ -1,0 +1,92 @@
+{
+  "id": "119-hres-991",
+  "congress": 119,
+  "type": "hres",
+  "number": 991,
+  "title": "Requesting return of official papers on H.R. 1834.",
+  "titles": [
+    {
+      "title": "Requesting return of official papers on H.R. 1834.",
+      "titleType": "Display Title"
+    },
+    {
+      "title": "Requesting return of official papers on H.R. 1834.",
+      "titleType": "Official Title as Introduced"
+    }
+  ],
+  "crsSummaries": [],
+  "relatedBills": [],
+  "laws": [],
+  "status": "inProgress",
+  "timeline": [
+    {
+      "actionDate": "2026-01-13",
+      "actor": null,
+      "text": "Introduced in House",
+      "voteIds": []
+    },
+    {
+      "actionDate": "2026-01-13",
+      "actor": "House",
+      "text": "Considered as privileged matter. (consideration: CR H697-698)",
+      "voteIds": [],
+      "actionTime": "18:34:03"
+    },
+    {
+      "actionDate": "2026-01-13",
+      "actor": "House",
+      "text": "On agreeing to the resolution Agreed to without objection. (text: CR H697-698)",
+      "voteIds": [
+        "119-h-20260113-hres991-uc"
+      ],
+      "actionTime": "18:34:18"
+    },
+    {
+      "actionDate": "2026-01-13",
+      "actor": "House",
+      "text": "Motion to reconsider laid on the table Agreed to without objection.",
+      "voteIds": [],
+      "actionTime": "18:34:23"
+    }
+  ],
+  "finalVotes": {},
+  "voteIds": [
+    "119-h-20260113-hres991-uc"
+  ],
+  "sources": [
+    {
+      "url": "https://api.congress.gov/v3/bill/119/hres/991?format=json",
+      "retrieved": "2026-12-14T02:54:56.144Z",
+      "sha256": "3904bd21f0e15460dc100ebe26f4b9fa7a6830134bc43d10bfee5bf60e2f1ec9"
+    },
+    {
+      "url": "https://api.congress.gov/v3/bill/119/hres/991/actions?format=json&limit=250&offset=0",
+      "retrieved": "2026-12-14T02:54:55.669Z",
+      "sha256": "c6abe14f13b70645a85f488b6a6914579d9d5ce0ff6025ee0c0583c2c79868f8"
+    },
+    {
+      "url": "https://api.congress.gov/v3/bill/119/hres/991/titles?format=json&limit=250",
+      "retrieved": "2026-12-14T02:54:58.619Z",
+      "sha256": "b167e6a3805beafed55c8dcf99088213bd3b8465d8f84b42073b27daac78d5c3"
+    },
+    {
+      "url": "https://api.congress.gov/v3/bill/119/hres/991/summaries?format=json&limit=250&offset=0",
+      "retrieved": "2026-12-14T02:54:59.659Z",
+      "sha256": "ec0f41140cc29fa86323d7b23b9118a92bf286fff20af6ce55357f4f872ec6c1"
+    },
+    {
+      "url": "https://api.congress.gov/v3/bill/119/hres/991/relatedbills?format=json&limit=250&offset=0",
+      "retrieved": "2026-12-14T02:55:01.756Z",
+      "sha256": "74e760873009ce7889735e1cdbb34d28923c45ccc3b950fcf9914e3fcf5f2ef0"
+    }
+  ],
+  "introducedDate": "2026-01-13",
+  "originChamber": "house",
+  "sponsor": "L000598",
+  "policyArea": "Congress",
+  "latestAction": {
+    "actionDate": "2026-01-13",
+    "text": "Motion to reconsider laid on the table Agreed to without objection."
+  },
+  "updateDate": "2026-01-21T16:20:27Z"
+}

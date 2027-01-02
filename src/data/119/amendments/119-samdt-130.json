@@ -1,0 +1,81 @@
+{
+  "id": "119-samdt-130",
+  "congress": 119,
+  "type": "samdt",
+  "number": 130,
+  "timeline": [
+    {
+      "actionDate": "2025-02-19",
+      "actor": null,
+      "text": "Senate amendment submitted",
+      "voteIds": []
+    },
+    {
+      "actionDate": "2025-02-20",
+      "actor": null,
+      "text": "Roll call votes on amendments in Senate: Motion to waive all applicable budgetary discipline with respect to amendment SA 130 rejected in Senate by Yea-Nay Vote. 47 - 53. Record Vote Number: 65.",
+      "voteIds": [
+        "119-s-1-65"
+      ]
+    },
+    {
+      "actionDate": "2025-02-20",
+      "actor": null,
+      "text": "Senate amendment proposed (on the floor): Amendment SA 130 proposed by Senator Warner.",
+      "voteIds": []
+    },
+    {
+      "actionDate": "2025-02-20",
+      "actor": "Senate",
+      "text": "Amendment SA 130 proposed by Senator Warner. (consideration: CR S1101-1102) To create a point of order against any reconciliation bill that would not decrease the cost of housing for American families.",
+      "voteIds": []
+    },
+    {
+      "actionDate": "2025-02-20",
+      "actor": "Senate",
+      "text": "Point of order that the amendment violates section 305(b)(2) of the CBA raised in Senate with respect to amendment SA 130.",
+      "voteIds": []
+    },
+    {
+      "actionDate": "2025-02-20",
+      "actor": "Senate",
+      "text": "Motion to waive all applicable budgetary discipline with respect to amendment SA 130 rejected in Senate by Yea-Nay Vote. 47 - 53. Record Vote Number: 65.",
+      "voteIds": [
+        "119-s-1-65"
+      ]
+    },
+    {
+      "actionDate": "2025-02-20",
+      "actor": "Senate",
+      "text": "Amendment SA 130 ruled out of order by the chair.",
+      "voteIds": []
+    }
+  ],
+  "voteIds": [
+    "119-s-1-65"
+  ],
+  "updateDate": "2026-03-12T15:02:23Z",
+  "sources": [
+    {
+      "url": "https://api.congress.gov/v3/amendment/119/samdt/130?format=json",
+      "retrieved": "2026-12-14T03:04:20.785Z",
+      "sha256": "3a30c7b9bcb419ed3026ae92fad8ec61d90a439c1374aea8eb1b4b5258a3f5f7"
+    },
+    {
+      "url": "https://api.congress.gov/v3/amendment/119/samdt/130/actions?format=json&limit=250&offset=0",
+      "retrieved": "2026-12-14T03:04:19.377Z",
+      "sha256": "8240d52285ed3418e957b6068005966d190da1b54fefa1c4298fcf0ef61bdd00"
+    }
+  ],
+  "chamber": "senate",
+  "purpose": "To create a point of order against any reconciliation bill that would not decrease the cost of housing for American families.",
+  "sponsor": "W000805",
+  "amends": {
+    "type": "bill",
+    "id": "119-sconres-7"
+  },
+  "latestAction": {
+    "actionDate": "2025-02-20",
+    "text": "Amendment SA 130 ruled out of order by the chair."
+  }
+}

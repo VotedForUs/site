@@ -1,160 +1,63 @@
 {
-  "addressInformation": {
-    "city": "Washington",
-    "district": "DC",
-    "officeAddress": "404 Russell Senate Office Building  Washington, DC 20510",
-    "phoneNumber": "(202) 224-5721",
-    "zipCode": 20510
-  },
-  "bioguideId": "S001227",
-  "birthYear": "1975",
-  "cosponsoredLegislation": {
-    "count": 375,
-    "url": "https://api.congress.gov/v3/member/S001227/cosponsored-legislation"
-  },
-  "currentMember": true,
-  "depiction": {
-    "attribution": "Official U.S. Senate Photo",
-    "imageUrl": "/images/legislators/S001227.jpg"
-  },
-  "directOrderName": "Eric Schmitt",
-  "firstName": "Eric",
-  "honorificName": "Mr.",
-  "invertedOrderName": "Schmitt, Eric",
+  "bioguide": "S001227",
+  "displayName": "Eric Schmitt",
   "lastName": "Schmitt",
-  "middleName": "S.",
-  "officialWebsiteUrl": "https://www.schmitt.senate.gov/",
+  "sortName": "schmitt eric stephen",
+  "knownAs": [],
+  "chamber": "senate",
+  "state": "MO",
+  "party": "R",
   "partyHistory": [
     {
-      "partyAbbreviation": "R",
-      "partyName": "Republican",
-      "startYear": 2023
+      "party": "R",
+      "start": "2023-01-03"
     }
   ],
-  "previousNames": [
-    {
-      "directOrderName": "Eric Schmitt",
-      "endDate": "2023-01-04T07:34:59Z",
-      "firstName": "Eric",
-      "invertedOrderName": "Schmitt, Eric",
-      "lastName": "Schmitt",
-      "middleName": "Stephen",
-      "startDate": "2023-01-03T17:00:00Z"
-    },
-    {
-      "directOrderName": "Eric Schmitt",
-      "endDate": "2023-05-04T06:34:59Z",
-      "firstName": "Eric",
-      "honorificName": "Mr.",
-      "invertedOrderName": "Schmitt, Eric",
-      "lastName": "Schmitt",
-      "middleName": "S.",
-      "startDate": "2023-01-04T07:35:00Z"
-    },
-    {
-      "directOrderName": "Eric Schmitt",
-      "endDate": "2025-04-09T08:44:59Z",
-      "firstName": "Eric",
-      "honorificName": "Mr.",
-      "invertedOrderName": "Schmitt, Eric",
-      "lastName": "Schmitt",
-      "middleName": "S.",
-      "startDate": "2023-05-04T06:35:00Z"
-    },
-    {
-      "directOrderName": "Eric Schmitt",
-      "firstName": "Eric",
-      "honorificName": "Mr.",
-      "invertedOrderName": "Schmitt, Eric",
-      "lastName": "Schmitt",
-      "middleName": "S.",
-      "startDate": "2025-04-09T08:45:00Z"
-    }
-  ],
-  "sponsoredLegislation": {
-    "count": 106,
-    "url": "https://api.congress.gov/v3/member/S001227/sponsored-legislation"
+  "current": true,
+  "portrait": {
+    "file": "portraits/S001227.jpg",
+    "sourceUrl": "https://www.congress.gov/img/member/b66a0806e77f63e862391b15a0b1f753_200.jpg",
+    "attribution": "Official U.S. Senate Photo"
   },
-  "state": "Missouri",
-  "terms": [
+  "sources": [
     {
-      "chamber": "Senate",
-      "congress": 118,
-      "endYear": 2025,
-      "memberType": "Senator",
-      "startYear": 2023,
-      "stateCode": "MO",
-      "stateName": "Missouri"
+      "url": "https://raw.githubusercontent.com/unitedstates/congress-legislators/main/legislators-historical.yaml",
+      "retrieved": "2026-12-14T02:22:17.006Z",
+      "sha256": "1f0363d15fe61482002cc34bfeec629d5bfda6e1cf51ed911b0dfeeb2e6e7170"
     },
     {
-      "chamber": "Senate",
-      "congress": 119,
-      "memberType": "Senator",
-      "startYear": 2025,
-      "stateCode": "MO",
-      "stateName": "Missouri"
+      "url": "https://raw.githubusercontent.com/unitedstates/congress-legislators/main/legislators-current.yaml",
+      "retrieved": "2026-12-14T02:22:16.533Z",
+      "sha256": "1758d2f9070b812a31430b92f5bf7f1f4ee67781a9200a65332af40cfebfc06e"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/unitedstates/congress-legislators/main/legislators-social-media.yaml",
+      "retrieved": "2026-12-14T02:22:16.496Z",
+      "sha256": "b469a0f3641099f473f08c2c505aa2dc7307fa16064924893c56cc10c4829bb6"
+    },
+    {
+      "url": "https://api.congress.gov/v3/member/S001227?format=json",
+      "retrieved": "2026-12-13T15:35:19.789Z",
+      "sha256": "9675308371179c1167a3837276c949cb7c355244b609f734b34f45fdc63f9b60"
     }
   ],
-  "updateDate": "2026-03-08T10:32:35Z",
-  "id": {
-    "bioguide": "S001227",
-    "lis": "S420",
-    "fec": [
-      "S2MO00544"
-    ],
+  "firstName": "Eric",
+  "lis": "S420",
+  "officialWebsiteUrl": "https://www.schmitt.senate.gov/",
+  "ids": {
+    "fec": "S2MO00544",
     "govtrack": 456875,
     "opensecrets": "N00048414",
     "wikidata": "Q5387455",
     "wikipedia": "Eric Schmitt",
     "ballotpedia": "Eric Schmitt",
     "votesmart": 104474,
-    "pictorial": 13416,
+    "pictorial": 13416
+  },
+  "social": {
     "twitter": "SenEricSchmitt",
     "facebook": "116059838031776",
-    "instagram": "senericschmitt",
-    "youtube": "senericschmitt"
-  },
-  "name": {
-    "first": "Eric",
-    "middle": "Stephen",
-    "last": "Schmitt",
-    "official_full": "Eric Schmitt"
-  },
-  "bio": {
-    "gender": "M",
-    "birthday": "1975-06-20"
-  },
-  "latest_term": {
-    "type": "sen",
-    "start": "2023-01-03",
-    "end": "2029-01-03",
-    "state": "MO",
-    "class": 3,
-    "state_rank": "junior",
-    "party": "Republican",
-    "url": "https://www.schmitt.senate.gov",
-    "contact_form": "https://www.schmitt.senate.gov/contact/",
-    "address": "404 Russell Senate Office Building Washington DC 20510",
-    "office": "404 Russell Senate Office Building",
-    "phone": "202-224-5721"
-  },
-  "lis_member_id": "S420",
-  "committees": [
-    {
-      "name": "Committee on Commerce, Science, and Transportation",
-      "code": "SSCM00"
-    },
-    {
-      "name": "Committee on Armed Services",
-      "code": "SSAS00"
-    },
-    {
-      "name": "Committee on the Judiciary",
-      "code": "SSJU00"
-    },
-    {
-      "name": "Joint Economic Committee",
-      "code": "JSEC00"
-    }
-  ]
+    "youtube": "senericschmitt",
+    "instagram": "senericschmitt"
+  }
 }

@@ -1,0 +1,72 @@
+{
+  "id": "119-hamdt-94",
+  "congress": 119,
+  "type": "hamdt",
+  "number": 94,
+  "timeline": [
+    {
+      "actionDate": "2025-09-10",
+      "actor": null,
+      "text": "House Amendment Offered",
+      "voteIds": [],
+      "actionTime": "14:08:45"
+    },
+    {
+      "actionDate": "2025-09-10",
+      "actor": null,
+      "text": "Amendment (A018) offered by Ms. Greene (GA). (consideration: CR H4190-4191, H4223; text: CR H4190)",
+      "voteIds": [],
+      "actionTime": "14:08:45"
+    },
+    {
+      "actionDate": "2025-09-10",
+      "actor": null,
+      "text": "Roll call votes on amendments in House",
+      "voteIds": [
+        "119-h-1-256"
+      ],
+      "actionTime": "17:28:52"
+    },
+    {
+      "actionDate": "2025-09-10",
+      "actor": null,
+      "text": "House amendment not agreed to: On agreeing to the Greene (GA) amendment (A018) Failed by recorded vote: 60 - 370 (Roll no. 256).",
+      "voteIds": [
+        "119-h-1-256"
+      ],
+      "actionTime": "17:28:52"
+    },
+    {
+      "actionDate": "2025-09-10",
+      "actor": null,
+      "text": "On agreeing to the Greene (GA) amendment (A018) Failed by recorded vote: 60 - 370 (Roll no. 256).",
+      "voteIds": [
+        "119-h-1-256"
+      ],
+      "actionTime": "17:28:52"
+    }
+  ],
+  "voteIds": [
+    "119-h-1-256"
+  ],
+  "updateDate": "2025-09-18T08:09:12Z",
+  "sources": [
+    {
+      "url": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/hr/BILLSTATUS-119hr3838.xml",
+      "retrieved": "2026-12-14T02:24:09.184Z",
+      "sha256": "a6197f13cd8b3c4d983de4af90da7724e5c722f27ac518629f087d38a3a17b99"
+    }
+  ],
+  "chamber": "house",
+  "purpose": "Amendment sought to strike funding for the Overseas Humanitarian, Disaster, and Civic Aid program.",
+  "description": "An amendment numbered 23 printed in Part A of House Report 119-255 to strike funding for Overseas Humanitarian, Disaster, and Civic Aid program.",
+  "sponsor": "G000596",
+  "amends": {
+    "type": "bill",
+    "id": "119-hr-3838"
+  },
+  "latestAction": {
+    "actionDate": "2025-09-10",
+    "text": "On agreeing to the Greene (GA) amendment (A018) Failed by recorded vote: 60 - 370 (Roll no. 256)."
+  }
+}

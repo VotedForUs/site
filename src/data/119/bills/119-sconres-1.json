@@ -1,0 +1,122 @@
+{
+  "id": "119-sconres-1",
+  "congress": 119,
+  "type": "sconres",
+  "number": 1,
+  "title": "A concurrent resolution extending the life of the Joint Congressional Committee on Inaugural Ceremonies.",
+  "titles": [
+    {
+      "title": "A concurrent resolution extending the life of the Joint Congressional Committee on Inaugural Ceremonies.",
+      "titleType": "Display Title"
+    },
+    {
+      "title": "A concurrent resolution extending the life of the Joint Congressional Committee on Inaugural Ceremonies.",
+      "titleType": "Official Title as Introduced"
+    }
+  ],
+  "crsSummaries": [
+    {
+      "actionDate": "2025-01-03",
+      "actionDesc": "Introduced in Senate",
+      "text": "<p>This concurrent resolution reauthorizes the Joint Congressional Committee on Inaugural Ceremonies&nbsp;relating to the January 20, 2025, Presidential inauguration. The reauthorization is effective beginning January 3, 2025.</p><p>The joint committee is authorized to make the necessary arrangements for the&nbsp;inauguration of the President-elect and the Vice President-elect of the United States, including using the&nbsp;Capitol&nbsp;rotunda and Emancipation Hall for such proceedings and ceremonies.</p><p>The joint committee was established during the 118th Congress and consists of three Senators and three Members of the House of Representatives.</p>",
+      "updateDate": "2025-01-14T15:07:24Z",
+      "versionCode": "00"
+    }
+  ],
+  "relatedBills": [],
+  "laws": [],
+  "status": "inProgress",
+  "timeline": [
+    {
+      "actionDate": "2025-01-03",
+      "actor": null,
+      "text": "Introduced in Senate",
+      "voteIds": []
+    },
+    {
+      "actionDate": "2025-01-03",
+      "actor": "Senate",
+      "text": "Submitted in the Senate, considered, and agreed to without amendment by Unanimous Consent. (consideration: CR S7; text: CR S7)",
+      "voteIds": [
+        "119-s-20250103-sconres1-uc"
+      ]
+    },
+    {
+      "actionDate": "2025-01-03",
+      "actor": "Senate",
+      "text": "Message on Senate action sent to the House.",
+      "voteIds": []
+    },
+    {
+      "actionDate": "2025-01-03",
+      "actor": "House",
+      "text": "Received in the House.",
+      "voteIds": [],
+      "actionTime": "16:54:01"
+    },
+    {
+      "actionDate": "2025-01-03",
+      "actor": "House",
+      "text": "Considered as privileged matter.",
+      "voteIds": [],
+      "actionTime": "18:21:20"
+    },
+    {
+      "actionDate": "2025-01-03",
+      "actor": "House",
+      "text": "On agreeing to the resolution Agreed to without objection.",
+      "voteIds": [
+        "119-h-20250103-sconres1-uc"
+      ],
+      "actionTime": "18:21:21"
+    },
+    {
+      "actionDate": "2025-01-03",
+      "actor": "House",
+      "text": "Motion to reconsider laid on the table Agreed to without objection.",
+      "voteIds": [],
+      "actionTime": "18:21:55"
+    }
+  ],
+  "finalVotes": {},
+  "voteIds": [
+    "119-s-20250103-sconres1-uc",
+    "119-h-20250103-sconres1-uc"
+  ],
+  "sources": [
+    {
+      "url": "https://api.congress.gov/v3/bill/119/sconres/1?format=json",
+      "retrieved": "2026-12-14T03:06:37.206Z",
+      "sha256": "bd59475abc30dfb8381f976e5f02a7d1d0c890d58a624f7f58e29cd0e3307e7b"
+    },
+    {
+      "url": "https://api.congress.gov/v3/bill/119/sconres/1/actions?format=json&limit=250&offset=0",
+      "retrieved": "2026-12-14T03:06:36.855Z",
+      "sha256": "ad9508654f8d22ae64fd879479ed2ad30a0ba6bb10e9cf55427509ff08a2f028"
+    },
+    {
+      "url": "https://api.congress.gov/v3/bill/119/sconres/1/titles?format=json&limit=250",
+      "retrieved": "2026-12-14T03:06:38.107Z",
+      "sha256": "a105b7c8d0261083e4f35c5c7e253f6b16057b3561821f54cdaacd77240dfc34"
+    },
+    {
+      "url": "https://api.congress.gov/v3/bill/119/sconres/1/summaries?format=json&limit=250&offset=0",
+      "retrieved": "2026-12-14T03:06:38.857Z",
+      "sha256": "f8ad5a5c8d25968ecddb48ea2a4140178d20d2150cf03f76ad1fc7b6d887641e"
+    },
+    {
+      "url": "https://api.congress.gov/v3/bill/119/sconres/1/relatedbills?format=json&limit=250&offset=0",
+      "retrieved": "2026-12-14T03:06:39.603Z",
+      "sha256": "a4024bfbbb5c7997ad82f23e8ba1feca4a3eb0baee377992a813a0010f456f8a"
+    }
+  ],
+  "introducedDate": "2025-01-03",
+  "originChamber": "senate",
+  "sponsor": "T000250",
+  "policyArea": "Congress",
+  "latestAction": {
+    "actionDate": "2025-01-03",
+    "text": "Motion to reconsider laid on the table Agreed to without objection."
+  },
+  "updateDate": "2025-05-27T14:12:53Z"
+}

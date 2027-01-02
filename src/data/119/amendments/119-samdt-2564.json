@@ -1,0 +1,77 @@
+{
+  "id": "119-samdt-2564",
+  "congress": 119,
+  "type": "samdt",
+  "number": 2564,
+  "timeline": [
+    {
+      "actionDate": "2025-06-29",
+      "actor": null,
+      "text": "Senate amendment submitted",
+      "voteIds": []
+    },
+    {
+      "actionDate": "2025-07-01",
+      "actor": null,
+      "text": "Roll call votes on amendments in Senate: Amendment SA 2564 not agreed to in Senate by Yea-Nay Vote. 49 - 51. Record Vote Number: 366.",
+      "voteIds": [
+        "119-s-1-366"
+      ]
+    },
+    {
+      "actionDate": "2025-07-01",
+      "actor": null,
+      "text": "Senate amendment not agreed to: Amendment SA 2564 not agreed to in Senate by Yea-Nay Vote. 49 - 51. Record Vote Number: 366.",
+      "voteIds": [
+        "119-s-1-366"
+      ]
+    },
+    {
+      "actionDate": "2025-07-01",
+      "actor": null,
+      "text": "Senate amendment proposed (on the floor): Amendment SA 2564 proposed by Senator Shaheen to Amendment SA 2360.",
+      "voteIds": []
+    },
+    {
+      "actionDate": "2025-07-01",
+      "actor": "Senate",
+      "text": "Amendment SA 2564 proposed by Senator Shaheen to Amendment SA 2360. (consideration: CR S4069-4070) To repeal amendments that terminate certain clean energy credits, and for other purposes.",
+      "voteIds": []
+    },
+    {
+      "actionDate": "2025-07-01",
+      "actor": "Senate",
+      "text": "Amendment SA 2564 not agreed to in Senate by Yea-Nay Vote. 49 - 51. Record Vote Number: 366.",
+      "voteIds": [
+        "119-s-1-366"
+      ]
+    }
+  ],
+  "voteIds": [
+    "119-s-1-366"
+  ],
+  "updateDate": "2026-03-12T15:06:51Z",
+  "sources": [
+    {
+      "url": "https://api.congress.gov/v3/amendment/119/samdt/2564?format=json",
+      "retrieved": "2026-12-14T03:05:09.794Z",
+      "sha256": "84122ef23b18f419acb924b21e39bf90562921bc67d1e69eaf2aded919352a66"
+    },
+    {
+      "url": "https://api.congress.gov/v3/amendment/119/samdt/2564/actions?format=json&limit=250&offset=0",
+      "retrieved": "2026-12-14T03:05:08.876Z",
+      "sha256": "29bf54377b45d52c26e88fd992b5a7ad0130e8087d1385e9b458beb2e17afd1e"
+    }
+  ],
+  "chamber": "senate",
+  "purpose": "To repeal amendments that terminate certain clean energy credits, and for other purposes.",
+  "sponsor": "S001181",
+  "amends": {
+    "type": "amendment",
+    "id": "119-samdt-2360"
+  },
+  "latestAction": {
+    "actionDate": "2025-07-01",
+    "text": "Amendment SA 2564 not agreed to in Senate by Yea-Nay Vote. 49 - 51. Record Vote Number: 366."
+  }
+}

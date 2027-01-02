@@ -1,0 +1,77 @@
+{
+  "id": "119-samdt-999",
+  "congress": 119,
+  "type": "samdt",
+  "number": 999,
+  "timeline": [
+    {
+      "actionDate": "2025-02-20",
+      "actor": null,
+      "text": "Senate amendment submitted",
+      "voteIds": []
+    },
+    {
+      "actionDate": "2025-02-21",
+      "actor": null,
+      "text": "Roll call votes on amendments in Senate: Amendment SA 999 not agreed to in Senate by Yea-Nay Vote. 24 - 76. Record Vote Number: 77.",
+      "voteIds": [
+        "119-s-1-77"
+      ]
+    },
+    {
+      "actionDate": "2025-02-21",
+      "actor": null,
+      "text": "Senate amendment not agreed to: Amendment SA 999 not agreed to in Senate by Yea-Nay Vote. 24 - 76. Record Vote Number: 77.",
+      "voteIds": [
+        "119-s-1-77"
+      ]
+    },
+    {
+      "actionDate": "2025-02-21",
+      "actor": null,
+      "text": "Senate amendment proposed (on the floor): Amendment SA 999 proposed by Senator Paul.",
+      "voteIds": []
+    },
+    {
+      "actionDate": "2025-02-21",
+      "actor": "Senate",
+      "text": "Amendment SA 999 proposed by Senator Paul. (consideration: CR S1109-1110) To require an adequate amount of deficit reduction as part of reconciliation.",
+      "voteIds": []
+    },
+    {
+      "actionDate": "2025-02-21",
+      "actor": "Senate",
+      "text": "Amendment SA 999 not agreed to in Senate by Yea-Nay Vote. 24 - 76. Record Vote Number: 77.",
+      "voteIds": [
+        "119-s-1-77"
+      ]
+    }
+  ],
+  "voteIds": [
+    "119-s-1-77"
+  ],
+  "updateDate": "2025-02-21T06:18:43Z",
+  "sources": [
+    {
+      "url": "https://api.congress.gov/v3/amendment/119/samdt/999?format=json",
+      "retrieved": "2026-12-14T03:06:36.060Z",
+      "sha256": "f5d8d1184b644984f8ce8ad5eed178b97769d99c895cde109ac8b31f54b0f8d8"
+    },
+    {
+      "url": "https://api.congress.gov/v3/amendment/119/samdt/999/actions?format=json&limit=250&offset=0",
+      "retrieved": "2026-12-14T03:06:35.232Z",
+      "sha256": "c8b0c455194478159862abcd5954455184a12aceb2ed5ca409c2bb8b536c0247"
+    }
+  ],
+  "chamber": "senate",
+  "purpose": "To require an adequate amount of deficit reduction as part of reconciliation.",
+  "sponsor": "P000603",
+  "amends": {
+    "type": "bill",
+    "id": "119-sconres-7"
+  },
+  "latestAction": {
+    "actionDate": "2025-02-21",
+    "text": "Amendment SA 999 not agreed to in Senate by Yea-Nay Vote. 24 - 76. Record Vote Number: 77."
+  }
+}

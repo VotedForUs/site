@@ -1,113 +1,56 @@
 {
-  "addressInformation": {
-    "city": "Washington",
-    "district": "DC",
-    "officeAddress": "2447 Rayburn House Office Building",
-    "phoneNumber": "(202) 225-6572",
-    "zipCode": 20515
-  },
-  "bioguideId": "V000133",
-  "birthYear": "1953",
-  "cosponsoredLegislation": {
-    "count": 2044,
-    "url": "https://api.congress.gov/v3/member/V000133/cosponsored-legislation"
-  },
-  "currentMember": true,
-  "depiction": {
-    "attribution": "Image courtesy of the Member",
-    "imageUrl": "/images/legislators/V000133.jpg"
-  },
-  "directOrderName": "Jefferson Van Drew",
-  "district": 2,
-  "firstName": "Jefferson",
-  "honorificName": "Mr.",
-  "invertedOrderName": "Van Drew, Jefferson",
+  "bioguide": "V000133",
+  "displayName": "Jefferson Van Drew",
   "lastName": "Van Drew",
-  "officialWebsiteUrl": "https://vandrew.house.gov",
+  "sortName": "van drew jefferson",
+  "knownAs": [],
+  "chamber": "house",
+  "state": "NJ",
+  "party": "R",
   "partyHistory": [
     {
-      "partyAbbreviation": "R",
-      "partyName": "Republican",
-      "startYear": 2020
+      "party": "D",
+      "start": "2019-01-03",
+      "end": "2019-12-18"
     },
     {
-      "endYear": 2020,
-      "partyAbbreviation": "D",
-      "partyName": "Democratic",
-      "startYear": 2019
+      "party": "R",
+      "start": "2019-12-19"
     }
   ],
-  "previousNames": [
-    {
-      "directOrderName": "Jefferson Van Drew",
-      "endDate": "2024-06-03T03:59:59Z",
-      "firstName": "Jefferson",
-      "honorificName": "Mr.",
-      "invertedOrderName": "Van Drew, Jefferson",
-      "lastName": "Van Drew",
-      "startDate": "2019-01-03T05:00:00Z"
-    },
-    {
-      "directOrderName": "Jefferson Van Drew",
-      "firstName": "Jefferson",
-      "honorificName": "Mr.",
-      "invertedOrderName": "Van Drew, Jefferson",
-      "lastName": "Van Drew",
-      "startDate": "2024-06-03T04:00:00Z"
-    }
-  ],
-  "sponsoredLegislation": {
-    "count": 167,
-    "url": "https://api.congress.gov/v3/member/V000133/sponsored-legislation"
+  "current": true,
+  "portrait": {
+    "file": "portraits/V000133.jpg",
+    "sourceUrl": "https://www.congress.gov/img/member/67c0c39d53fe81a4b3c0cac1_200.jpg",
+    "attribution": "Image courtesy of the Member"
   },
-  "state": "New Jersey",
-  "terms": [
+  "sources": [
     {
-      "chamber": "House of Representatives",
-      "congress": 116,
-      "district": 2,
-      "endYear": 2021,
-      "memberType": "Representative",
-      "startYear": 2019,
-      "stateCode": "NJ",
-      "stateName": "New Jersey"
+      "url": "https://raw.githubusercontent.com/unitedstates/congress-legislators/main/legislators-historical.yaml",
+      "retrieved": "2026-12-14T02:22:17.006Z",
+      "sha256": "1f0363d15fe61482002cc34bfeec629d5bfda6e1cf51ed911b0dfeeb2e6e7170"
     },
     {
-      "chamber": "House of Representatives",
-      "congress": 117,
-      "district": 2,
-      "endYear": 2023,
-      "memberType": "Representative",
-      "startYear": 2021,
-      "stateCode": "NJ",
-      "stateName": "New Jersey"
+      "url": "https://raw.githubusercontent.com/unitedstates/congress-legislators/main/legislators-current.yaml",
+      "retrieved": "2026-12-14T02:22:16.533Z",
+      "sha256": "1758d2f9070b812a31430b92f5bf7f1f4ee67781a9200a65332af40cfebfc06e"
     },
     {
-      "chamber": "House of Representatives",
-      "congress": 118,
-      "district": 2,
-      "endYear": 2025,
-      "memberType": "Representative",
-      "startYear": 2023,
-      "stateCode": "NJ",
-      "stateName": "New Jersey"
+      "url": "https://raw.githubusercontent.com/unitedstates/congress-legislators/main/legislators-social-media.yaml",
+      "retrieved": "2026-12-14T02:22:16.496Z",
+      "sha256": "b469a0f3641099f473f08c2c505aa2dc7307fa16064924893c56cc10c4829bb6"
     },
     {
-      "chamber": "House of Representatives",
-      "congress": 119,
-      "district": 2,
-      "memberType": "Representative",
-      "startYear": 2025,
-      "stateCode": "NJ",
-      "stateName": "New Jersey"
+      "url": "https://api.congress.gov/v3/member/V000133?format=json",
+      "retrieved": "2026-12-13T15:35:46.054Z",
+      "sha256": "a13d78c012431948bd415f7f370777201736583f636b19e08f12a32324751ea4"
     }
   ],
-  "updateDate": "2025-09-24T07:40:16Z",
-  "id": {
-    "bioguide": "V000133",
-    "fec": [
-      "H8NJ02166"
-    ],
+  "firstName": "Jefferson",
+  "district": 2,
+  "officialWebsiteUrl": "https://vandrew.house.gov",
+  "ids": {
+    "fec": "H8NJ02166",
     "govtrack": 412796,
     "wikipedia": "Jeff Van Drew",
     "wikidata": "Q6175202",
@@ -116,32 +59,11 @@
     "votesmart": 24685,
     "icpsr": 21980,
     "ballotpedia": "Jeff Van Drew",
-    "pictorial": 13151,
+    "pictorial": 13151
+  },
+  "social": {
     "twitter": "Congressman_JVD",
-    "twitter_id": 1468677099594698800,
     "facebook": "CongressmanJVD",
-    "instagram": "jeffvandrew",
-    "youtube_id": "UCc5AGO_bQLeiv313Bbr35fg"
-  },
-  "name": {
-    "first": "Jefferson",
-    "last": "Van Drew",
-    "official_full": "Jefferson Van Drew"
-  },
-  "bio": {
-    "gender": "M",
-    "birthday": "1953-02-23"
-  },
-  "latest_term": {
-    "type": "rep",
-    "start": "2025-01-03",
-    "end": "2027-01-03",
-    "state": "NJ",
-    "district": 2,
-    "party": "Republican",
-    "url": "https://vandrew.house.gov",
-    "address": "2447 Rayburn House Office Building Washington DC 20515-3002",
-    "office": "2447 Rayburn House Office Building",
-    "phone": "202-225-6572"
+    "instagram": "jeffvandrew"
   }
 }

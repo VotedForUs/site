@@ -1,117 +1,61 @@
 {
-  "addressInformation": {
-    "city": "Washington",
-    "district": "DC",
-    "officeAddress": "1023 Longworth House Office Building",
-    "phoneNumber": "(202) 225-2661",
-    "zipCode": 20515
-  },
-  "bioguideId": "S001231",
-  "birthYear": "1977",
-  "cosponsoredLegislation": {
-    "count": 447,
-    "url": "https://api.congress.gov/v3/member/S001231/cosponsored-legislation"
-  },
-  "currentMember": true,
-  "depiction": {
-    "attribution": "Image courtesy of the Member",
-    "imageUrl": "/images/legislators/S001231.jpg"
-  },
-  "directOrderName": "Lateefah Simon",
-  "district": 12,
-  "firstName": "Lateefah",
-  "honorificName": "Ms.",
-  "invertedOrderName": "Simon, Lateefah",
+  "bioguide": "S001231",
+  "displayName": "Lateefah Simon",
   "lastName": "Simon",
-  "officialWebsiteUrl": "https://simon.house.gov/",
+  "sortName": "simon lateefah aaliyah",
+  "knownAs": [],
+  "chamber": "house",
+  "state": "CA",
+  "party": "D",
   "partyHistory": [
     {
-      "partyAbbreviation": "D",
-      "partyName": "Democratic",
-      "startYear": 2025
+      "party": "D",
+      "start": "2025-01-03"
     }
   ],
-  "previousNames": [
-    {
-      "directOrderName": "Lateefah Simon",
-      "endDate": "2025-01-10T17:36:18Z",
-      "firstName": "Lateefah",
-      "honorificName": "Ms.",
-      "invertedOrderName": "Simon, Lateefah",
-      "lastName": "Simon",
-      "startDate": "2025-01-03T17:00:00Z"
-    },
-    {
-      "directOrderName": "Lateefah Simon",
-      "firstName": "Lateefah",
-      "honorificName": "Ms.",
-      "invertedOrderName": "Simon, Lateefah",
-      "lastName": "Simon",
-      "startDate": "2025-01-17T05:00:00Z"
-    },
-    {
-      "directOrderName": "Lateefah Simon",
-      "endDate": "2025-01-17T04:59:59Z",
-      "firstName": "Lateefah",
-      "honorificName": "Ms.",
-      "invertedOrderName": "Simon, Lateefah",
-      "lastName": "Simon",
-      "startDate": "2025-01-10T17:36:19Z"
-    }
-  ],
-  "sponsoredLegislation": {
-    "count": 4,
-    "url": "https://api.congress.gov/v3/member/S001231/sponsored-legislation"
+  "current": true,
+  "portrait": {
+    "file": "portraits/S001231.jpg",
+    "sourceUrl": "https://www.congress.gov/img/member/67745f940b34857ecc909197_200.jpg",
+    "attribution": "Image courtesy of the Member"
   },
-  "state": "California",
-  "terms": [
+  "sources": [
     {
-      "chamber": "House of Representatives",
-      "congress": 119,
-      "district": 12,
-      "memberType": "Representative",
-      "startYear": 2025,
-      "stateCode": "CA",
-      "stateName": "California"
+      "url": "https://raw.githubusercontent.com/unitedstates/congress-legislators/main/legislators-historical.yaml",
+      "retrieved": "2026-12-14T02:22:17.006Z",
+      "sha256": "1f0363d15fe61482002cc34bfeec629d5bfda6e1cf51ed911b0dfeeb2e6e7170"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/unitedstates/congress-legislators/main/legislators-current.yaml",
+      "retrieved": "2026-12-14T02:22:16.533Z",
+      "sha256": "1758d2f9070b812a31430b92f5bf7f1f4ee67781a9200a65332af40cfebfc06e"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/unitedstates/congress-legislators/main/legislators-social-media.yaml",
+      "retrieved": "2026-12-14T02:22:16.496Z",
+      "sha256": "b469a0f3641099f473f08c2c505aa2dc7307fa16064924893c56cc10c4829bb6"
+    },
+    {
+      "url": "https://api.congress.gov/v3/member/S001231?format=json",
+      "retrieved": "2026-12-13T15:35:22.791Z",
+      "sha256": "44082625cb2ebae432667c42c27aba806874dc8980c70aac79d293bfa665f660"
     }
   ],
-  "updateDate": "2025-09-24T07:40:12Z",
-  "id": {
-    "bioguide": "S001231",
-    "fec": [
-      "H4CA12154"
-    ],
+  "firstName": "Lateefah",
+  "district": 12,
+  "officialWebsiteUrl": "https://simon.house.gov/",
+  "ids": {
+    "fec": "H4CA12154",
     "govtrack": 456974,
     "opensecrets": "N00052195",
     "wikipedia": "Lateefah Simon",
     "wikidata": "Q6495426",
     "votesmart": 213551,
-    "ballotpedia": "Lateefah Simon",
+    "ballotpedia": "Lateefah Simon"
+  },
+  "social": {
     "twitter": "RepLSimon",
     "facebook": "RepLSimon",
-    "instagram": "RepLSimon",
-    "bluesky": "replsimon.bsky.social"
-  },
-  "name": {
-    "first": "Lateefah",
-    "middle": "Aaliyah",
-    "last": "Simon",
-    "official_full": "Lateefah Simon"
-  },
-  "bio": {
-    "gender": "F",
-    "birthday": "1977-01-29"
-  },
-  "latest_term": {
-    "type": "rep",
-    "start": "2025-01-03",
-    "end": "2027-01-03",
-    "state": "CA",
-    "district": 12,
-    "party": "Democrat",
-    "address": "1023 Longworth House Office Building Washington DC 20515-0512",
-    "office": "1023 Longworth House Office Building",
-    "phone": "202-225-2661",
-    "url": "https://simon.house.gov"
+    "instagram": "RepLSimon"
   }
 }

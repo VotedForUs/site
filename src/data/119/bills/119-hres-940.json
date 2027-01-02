@@ -1,0 +1,92 @@
+{
+  "id": "119-hres-940",
+  "congress": 119,
+  "type": "hres",
+  "number": 940,
+  "title": "Electing a Member to certain standing committees of the House of Representatives.",
+  "titles": [
+    {
+      "title": "Electing a Member to certain standing committees of the House of Representatives.",
+      "titleType": "Display Title"
+    },
+    {
+      "title": "Electing a Member to certain standing committees of the House of Representatives.",
+      "titleType": "Official Title as Introduced"
+    }
+  ],
+  "crsSummaries": [],
+  "relatedBills": [],
+  "laws": [],
+  "status": "inProgress",
+  "timeline": [
+    {
+      "actionDate": "2025-12-10",
+      "actor": null,
+      "text": "Introduced in House",
+      "voteIds": []
+    },
+    {
+      "actionDate": "2025-12-10",
+      "actor": "House",
+      "text": "Considered as privileged matter. (consideration: CR H5555)",
+      "voteIds": [],
+      "actionTime": "21:24:28"
+    },
+    {
+      "actionDate": "2025-12-10",
+      "actor": "House",
+      "text": "On agreeing to the resolution Agreed to without objection. (text: CR H5555)",
+      "voteIds": [
+        "119-h-20251210-hres940-uc"
+      ],
+      "actionTime": "21:24:44"
+    },
+    {
+      "actionDate": "2025-12-10",
+      "actor": "House",
+      "text": "Motion to reconsider laid on the table Agreed to without objection.",
+      "voteIds": [],
+      "actionTime": "21:24:48"
+    }
+  ],
+  "finalVotes": {},
+  "voteIds": [
+    "119-h-20251210-hres940-uc"
+  ],
+  "sources": [
+    {
+      "url": "https://api.congress.gov/v3/bill/119/hres/940?format=json",
+      "retrieved": "2026-12-14T02:54:14.656Z",
+      "sha256": "a1be54109122ca794e4ce5d55cd72ef3d32a57d86965ea80cba97512b1d42de1"
+    },
+    {
+      "url": "https://api.congress.gov/v3/bill/119/hres/940/actions?format=json&limit=250&offset=0",
+      "retrieved": "2026-12-14T02:54:14.173Z",
+      "sha256": "ccbbd7d2f6861b5e363f2d65c6f2db90df3fa9984b024155edd2c467b56a7089"
+    },
+    {
+      "url": "https://api.congress.gov/v3/bill/119/hres/940/titles?format=json&limit=250",
+      "retrieved": "2026-12-14T02:54:15.793Z",
+      "sha256": "5d0b6f5bd8dfbd0a53cc3685ee72408798cc7009628ff43d53bc0b1b70255c40"
+    },
+    {
+      "url": "https://api.congress.gov/v3/bill/119/hres/940/summaries?format=json&limit=250&offset=0",
+      "retrieved": "2026-12-14T02:54:16.330Z",
+      "sha256": "7fce3eda1f2fd24aca11ec99484f75e8549d5075ce136672d11b21f0b9ff08cd"
+    },
+    {
+      "url": "https://api.congress.gov/v3/bill/119/hres/940/relatedbills?format=json&limit=250&offset=0",
+      "retrieved": "2026-12-14T02:54:17.298Z",
+      "sha256": "9c9db41a88334cdad55d3731391908213edfde477ac3b07adb4f5577f6831175"
+    }
+  ],
+  "introducedDate": "2025-12-10",
+  "originChamber": "house",
+  "sponsor": "K000399",
+  "policyArea": "Congress",
+  "latestAction": {
+    "actionDate": "2025-12-10",
+    "text": "Motion to reconsider laid on the table Agreed to without objection."
+  },
+  "updateDate": "2025-12-18T16:02:20Z"
+}

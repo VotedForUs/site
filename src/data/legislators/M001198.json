@@ -1,162 +1,65 @@
 {
-  "addressInformation": {
-    "city": "Washington",
-    "district": "DC",
-    "officeAddress": "479A Russell Senate Office Building  Washington, DC 20510",
-    "phoneNumber": "(202) 224-4774",
-    "zipCode": 20515
-  },
-  "bioguideId": "M001198",
-  "birthYear": "1960",
-  "cosponsoredLegislation": {
-    "count": 1769,
-    "url": "https://api.congress.gov/v3/member/M001198/cosponsored-legislation"
-  },
-  "currentMember": true,
-  "depiction": {
-    "attribution": "Congressional Pictorial Directory",
-    "imageUrl": "/images/legislators/M001198.jpg"
-  },
-  "directOrderName": "Roger Marshall",
-  "firstName": "Roger",
-  "honorificName": "Mr.",
-  "invertedOrderName": "Marshall, Roger",
+  "bioguide": "M001198",
+  "displayName": "Roger Marshall",
   "lastName": "Marshall",
-  "officialWebsiteUrl": "https://www.marshall.senate.gov",
+  "sortName": "marshall roger",
+  "knownAs": [],
+  "chamber": "senate",
+  "state": "KS",
+  "party": "R",
   "partyHistory": [
     {
-      "partyAbbreviation": "R",
-      "partyName": "Republican",
-      "startYear": 2017
+      "party": "R",
+      "start": "2017-01-03"
     }
   ],
-  "previousNames": [
-    {
-      "directOrderName": "Roger Marshall",
-      "firstName": "Roger",
-      "honorificName": "Mr.",
-      "invertedOrderName": "Marshall, Roger",
-      "lastName": "Marshall",
-      "startDate": "2017-01-03T17:00:00Z"
-    }
-  ],
-  "sponsoredLegislation": {
-    "count": 504,
-    "url": "https://api.congress.gov/v3/member/M001198/sponsored-legislation"
+  "current": true,
+  "portrait": {
+    "file": "portraits/M001198.jpg",
+    "sourceUrl": "https://www.congress.gov/img/member/m001198_200.jpg",
+    "attribution": "Congressional Pictorial Directory"
   },
-  "state": "Kansas",
-  "terms": [
+  "sources": [
     {
-      "chamber": "House of Representatives",
-      "congress": 115,
-      "district": 1,
-      "endYear": 2019,
-      "memberType": "Representative",
-      "startYear": 2017,
-      "stateCode": "KS",
-      "stateName": "Kansas"
+      "url": "https://raw.githubusercontent.com/unitedstates/congress-legislators/main/legislators-historical.yaml",
+      "retrieved": "2026-12-14T02:22:17.006Z",
+      "sha256": "1f0363d15fe61482002cc34bfeec629d5bfda6e1cf51ed911b0dfeeb2e6e7170"
     },
     {
-      "chamber": "House of Representatives",
-      "congress": 116,
-      "district": 1,
-      "endYear": 2021,
-      "memberType": "Representative",
-      "startYear": 2019,
-      "stateCode": "KS",
-      "stateName": "Kansas"
+      "url": "https://raw.githubusercontent.com/unitedstates/congress-legislators/main/legislators-current.yaml",
+      "retrieved": "2026-12-14T02:22:16.533Z",
+      "sha256": "1758d2f9070b812a31430b92f5bf7f1f4ee67781a9200a65332af40cfebfc06e"
     },
     {
-      "chamber": "Senate",
-      "congress": 117,
-      "endYear": 2023,
-      "memberType": "Senator",
-      "startYear": 2021,
-      "stateCode": "KS",
-      "stateName": "Kansas"
+      "url": "https://raw.githubusercontent.com/unitedstates/congress-legislators/main/legislators-social-media.yaml",
+      "retrieved": "2026-12-14T02:22:16.496Z",
+      "sha256": "b469a0f3641099f473f08c2c505aa2dc7307fa16064924893c56cc10c4829bb6"
     },
     {
-      "chamber": "Senate",
-      "congress": 118,
-      "endYear": 2025,
-      "memberType": "Senator",
-      "startYear": 2023,
-      "stateCode": "KS",
-      "stateName": "Kansas"
-    },
-    {
-      "chamber": "Senate",
-      "congress": 119,
-      "memberType": "Senator",
-      "startYear": 2025,
-      "stateCode": "KS",
-      "stateName": "Kansas"
+      "url": "https://api.congress.gov/v3/member/M001198?format=json",
+      "retrieved": "2026-12-13T15:33:26.452Z",
+      "sha256": "8747df9a82908dc7b04d0a5c409c6de9607cd556aa7b571b2e132abe0c763674"
     }
   ],
-  "updateDate": "2026-03-08T10:31:55Z",
-  "id": {
-    "bioguide": "M001198",
-    "lis": "S411",
+  "firstName": "Roger",
+  "lis": "S411",
+  "officialWebsiteUrl": "https://www.marshall.senate.gov",
+  "ids": {
     "govtrack": 412704,
     "wikipedia": "Roger Marshall",
     "wikidata": "Q27923290",
     "votesmart": 172080,
-    "fec": [
-      "H6KS01179",
-      "S0KS00315"
-    ],
+    "fec": "H6KS01179,S0KS00315",
     "opensecrets": "N00037034",
     "maplight": 2216,
     "google_entity_id": "kg:/g/11c4btdtm1",
     "cspan": 103425,
     "icpsr": 21734,
-    "ballotpedia": "Roger Marshall",
+    "ballotpedia": "Roger Marshall"
+  },
+  "social": {
     "twitter": "SenatorMarshall",
-    "twitter_id": 1336344005588738000,
     "facebook": "RogerMarshallMD",
-    "instagram": "senrogermarshall",
-    "youtube_id": "UCR3nOFMqBB-kRpKFwgapMaQ"
-  },
-  "name": {
-    "first": "Roger",
-    "last": "Marshall",
-    "official_full": "Roger Marshall"
-  },
-  "bio": {
-    "gender": "M",
-    "birthday": "1960-08-09"
-  },
-  "latest_term": {
-    "type": "sen",
-    "start": "2021-01-03",
-    "end": "2027-01-03",
-    "state": "KS",
-    "class": 2,
-    "state_rank": "junior",
-    "party": "Republican",
-    "url": "https://www.marshall.senate.gov",
-    "contact_form": "https://www.marshall.senate.gov/contact/",
-    "address": "479A Russell Senate Office Building Washington DC 20510",
-    "office": "479a Russell Senate Office Building",
-    "phone": "202-224-4774"
-  },
-  "lis_member_id": "S411",
-  "committees": [
-    {
-      "name": "Committee on Finance",
-      "code": "SSFI00"
-    },
-    {
-      "name": "Committee on the Budget",
-      "code": "SSBU00"
-    },
-    {
-      "name": "Committee on Agriculture, Nutrition, and Forestry",
-      "code": "SSAF00"
-    },
-    {
-      "name": "Committee on Health, Education, Labor, and Pensions",
-      "code": "SSHR00"
-    }
-  ]
+    "instagram": "senrogermarshall"
+  }
 }

@@ -1,134 +1,62 @@
 {
-  "addressInformation": {
-    "city": "Washington",
-    "district": "DC",
-    "officeAddress": "1113 Longworth House Office Building",
-    "phoneNumber": "(202) 225-2956",
-    "zipCode": 20515
-  },
-  "bioguideId": "O000177",
-  "birthYear": "1962",
-  "cosponsoredLegislation": {
-    "count": 131,
-    "url": "https://api.congress.gov/v3/member/O000177/cosponsored-legislation"
-  },
-  "currentMember": true,
-  "depiction": {
-    "attribution": "Image courtesy of the Member",
-    "imageUrl": "/images/legislators/O000177.jpg"
-  },
-  "directOrderName": "Robert F. Onder, Jr.",
-  "district": 3,
-  "firstName": "Robert",
-  "honorificName": "Mr.",
-  "invertedOrderName": "Onder, Robert F.",
+  "bioguide": "O000177",
+  "displayName": "Robert F. Onder, Jr.",
   "lastName": "Onder",
-  "middleName": "F.",
-  "officialWebsiteUrl": "https://onder.house.gov/",
+  "sortName": "onder robert f",
+  "knownAs": [],
+  "chamber": "house",
+  "state": "MO",
+  "party": "R",
   "partyHistory": [
     {
-      "partyAbbreviation": "R",
-      "partyName": "Republican",
-      "startYear": 2025
+      "party": "R",
+      "start": "2025-01-03"
     }
   ],
-  "previousNames": [
-    {
-      "directOrderName": "Robert Onder",
-      "endDate": "2025-01-10T17:36:18Z",
-      "firstName": "Robert",
-      "honorificName": "Mr.",
-      "invertedOrderName": "Onder, Robert",
-      "lastName": "Onder",
-      "middleName": "F.",
-      "startDate": "2025-01-03T17:00:00Z"
-    },
-    {
-      "directOrderName": "Robert Onder",
-      "endDate": "2025-01-17T04:59:59Z",
-      "firstName": "Robert",
-      "honorificName": "Mr.",
-      "invertedOrderName": "Onder, Robert",
-      "lastName": "Onder",
-      "middleName": "F.",
-      "startDate": "2025-01-10T17:36:19Z"
-    },
-    {
-      "directOrderName": "Robert Onder",
-      "endDate": "2025-04-28T13:04:20Z",
-      "firstName": "Robert",
-      "honorificName": "Mr.",
-      "invertedOrderName": "Onder, Robert",
-      "lastName": "Onder",
-      "middleName": "F.",
-      "startDate": "2025-01-17T05:00:00Z"
-    },
-    {
-      "directOrderName": "Robert F. Onder, Jr.",
-      "firstName": "Robert",
-      "honorificName": "Mr.",
-      "invertedOrderName": "Onder, Robert F.",
-      "lastName": "Onder",
-      "middleName": "F.",
-      "startDate": "2025-04-28T13:04:21Z"
-    }
-  ],
-  "sponsoredLegislation": {
-    "count": 16,
-    "url": "https://api.congress.gov/v3/member/O000177/sponsored-legislation"
+  "current": true,
+  "portrait": {
+    "file": "portraits/O000177.jpg",
+    "sourceUrl": "https://www.congress.gov/img/member/67744f970b34857ecc909161_200.jpg",
+    "attribution": "Image courtesy of the Member"
   },
-  "state": "Missouri",
-  "suffixName": "Jr.",
-  "terms": [
+  "sources": [
     {
-      "chamber": "House of Representatives",
-      "congress": 119,
-      "district": 3,
-      "memberType": "Representative",
-      "startYear": 2025,
-      "stateCode": "MO",
-      "stateName": "Missouri"
+      "url": "https://raw.githubusercontent.com/unitedstates/congress-legislators/main/legislators-historical.yaml",
+      "retrieved": "2026-12-14T02:22:17.006Z",
+      "sha256": "1f0363d15fe61482002cc34bfeec629d5bfda6e1cf51ed911b0dfeeb2e6e7170"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/unitedstates/congress-legislators/main/legislators-current.yaml",
+      "retrieved": "2026-12-14T02:22:16.533Z",
+      "sha256": "1758d2f9070b812a31430b92f5bf7f1f4ee67781a9200a65332af40cfebfc06e"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/unitedstates/congress-legislators/main/legislators-social-media.yaml",
+      "retrieved": "2026-12-14T02:22:16.496Z",
+      "sha256": "b469a0f3641099f473f08c2c505aa2dc7307fa16064924893c56cc10c4829bb6"
+    },
+    {
+      "url": "https://api.congress.gov/v3/member/O000177?format=json",
+      "retrieved": "2026-12-13T15:34:09.985Z",
+      "sha256": "c1e4e33f4311b0ddf61f000814285bf1c24679e3ac1dfbe6cfc0fc2c8132da17"
     }
   ],
-  "updateDate": "2025-09-24T07:40:19Z",
-  "id": {
-    "bioguide": "O000177",
-    "fec": [
-      "H8MO09146",
-      "H4MO03221"
-    ],
+  "firstName": "Robert",
+  "district": 3,
+  "officialWebsiteUrl": "https://onder.house.gov/",
+  "ids": {
+    "fec": "H8MO09146,H4MO03221",
     "govtrack": 456998,
     "opensecrets": "N00030025",
     "wikipedia": "Bob Onder",
     "wikidata": "Q27064117",
     "google_entity_id": "kg:/g/11c1tl91ch",
     "votesmart": 66719,
-    "ballotpedia": "Bob Onder",
+    "ballotpedia": "Bob Onder"
+  },
+  "social": {
     "twitter": "RepBobOnder",
     "facebook": "RepBobOnder",
     "instagram": "repbobonder"
-  },
-  "name": {
-    "first": "Robert",
-    "middle": "F.",
-    "last": "Onder",
-    "suffix": "Jr.",
-    "official_full": "Robert F. Onder, Jr."
-  },
-  "bio": {
-    "gender": "M",
-    "birthday": "1962-01-06"
-  },
-  "latest_term": {
-    "type": "rep",
-    "start": "2025-01-03",
-    "end": "2027-01-03",
-    "state": "MO",
-    "district": 3,
-    "party": "Republican",
-    "address": "1113 Longworth House Office Building Washington DC 20515-2503",
-    "office": "1113 Longworth House Office Building",
-    "phone": "202-225-2956",
-    "url": "https://onder.house.gov"
   }
 }

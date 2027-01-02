@@ -1,0 +1,92 @@
+{
+  "id": "119-hres-874",
+  "congress": 119,
+  "type": "hres",
+  "number": 874,
+  "title": "Expressing the profound sorrow of the House of Representatives on the death of the Honorable Richard B. Cheney.",
+  "titles": [
+    {
+      "title": "Expressing the profound sorrow of the House of Representatives on the death of the Honorable Richard B. Cheney.",
+      "titleType": "Display Title"
+    },
+    {
+      "title": "Expressing the profound sorrow of the House of Representatives on the death of the Honorable Richard B. Cheney.",
+      "titleType": "Official Title as Introduced"
+    }
+  ],
+  "crsSummaries": [],
+  "relatedBills": [],
+  "laws": [],
+  "status": "inProgress",
+  "timeline": [
+    {
+      "actionDate": "2025-11-12",
+      "actor": null,
+      "text": "Introduced in House",
+      "voteIds": []
+    },
+    {
+      "actionDate": "2025-11-12",
+      "actor": "House",
+      "text": "Considered as privileged matter. (consideration: CR H4664)",
+      "voteIds": [],
+      "actionTime": "20:25:35"
+    },
+    {
+      "actionDate": "2025-11-12",
+      "actor": "House",
+      "text": "On agreeing to the resolution Agreed to without objection. (text: CR H4664)",
+      "voteIds": [
+        "119-h-20251112-hres874-uc"
+      ],
+      "actionTime": "20:26:06"
+    },
+    {
+      "actionDate": "2025-11-12",
+      "actor": "House",
+      "text": "Motion to reconsider laid on the table Agreed to without objection.",
+      "voteIds": [],
+      "actionTime": "20:26:11"
+    }
+  ],
+  "finalVotes": {},
+  "voteIds": [
+    "119-h-20251112-hres874-uc"
+  ],
+  "sources": [
+    {
+      "url": "https://api.congress.gov/v3/bill/119/hres/874?format=json",
+      "retrieved": "2026-12-14T02:53:42.937Z",
+      "sha256": "bfd9a2c292b6a322776be183f95bd7e655e93934763adbfe34e657e3306b9aad"
+    },
+    {
+      "url": "https://api.congress.gov/v3/bill/119/hres/874/actions?format=json&limit=250&offset=0",
+      "retrieved": "2026-12-14T02:53:42.461Z",
+      "sha256": "56cada891c6a4272fe336f3421e768090a94d6f6472be580517a0b60461d8f7f"
+    },
+    {
+      "url": "https://api.congress.gov/v3/bill/119/hres/874/titles?format=json&limit=250",
+      "retrieved": "2026-12-14T02:53:43.859Z",
+      "sha256": "ac625358b9fce1df30f24e87ea4da8cd0e9ca778397630a4e1d6d075f94e45ae"
+    },
+    {
+      "url": "https://api.congress.gov/v3/bill/119/hres/874/summaries?format=json&limit=250&offset=0",
+      "retrieved": "2026-12-14T02:53:44.579Z",
+      "sha256": "8da6e90a59e5434c8354deea6db96c273382cdf5f4ed579b2687816d036df5ae"
+    },
+    {
+      "url": "https://api.congress.gov/v3/bill/119/hres/874/relatedbills?format=json&limit=250&offset=0",
+      "retrieved": "2026-12-14T02:53:45.360Z",
+      "sha256": "06d0f82a36cbbd479e25fe583bd8e8cc8a06caafd9dbfeb9ccf6c3f6565838fe"
+    }
+  ],
+  "introducedDate": "2025-11-12",
+  "originChamber": "house",
+  "sponsor": "R000395",
+  "policyArea": "Congress",
+  "latestAction": {
+    "actionDate": "2025-11-12",
+    "text": "Motion to reconsider laid on the table Agreed to without objection."
+  },
+  "updateDate": "2025-11-18T17:55:46Z"
+}

@@ -1,116 +1,61 @@
 {
-  "addressInformation": {
-    "city": "Washington",
-    "district": "DC",
-    "officeAddress": "224 Cannon House Office Building",
-    "phoneNumber": "(202) 225-3021",
-    "zipCode": 20515
-  },
-  "bioguideId": "S001229",
-  "birthYear": "1965",
-  "cosponsoredLegislation": {
-    "count": 171,
-    "url": "https://api.congress.gov/v3/member/S001229/cosponsored-legislation"
-  },
-  "currentMember": true,
-  "depiction": {
-    "attribution": "Image courtesy of the Member",
-    "imageUrl": "/images/legislators/S001229.jpg"
-  },
-  "directOrderName": "Jefferson Shreve",
-  "district": 6,
-  "firstName": "Jefferson",
-  "honorificName": "Mr.",
-  "invertedOrderName": "Shreve, Jefferson",
+  "bioguide": "S001229",
+  "displayName": "Jefferson Shreve",
   "lastName": "Shreve",
-  "officialWebsiteUrl": "https://shreve.house.gov/",
+  "sortName": "shreve jefferson scott",
+  "knownAs": [],
+  "chamber": "house",
+  "state": "IN",
+  "party": "R",
   "partyHistory": [
     {
-      "partyAbbreviation": "R",
-      "partyName": "Republican",
-      "startYear": 2025
+      "party": "R",
+      "start": "2025-01-03"
     }
   ],
-  "previousNames": [
-    {
-      "directOrderName": "Jefferson Shreve",
-      "endDate": "2025-01-10T17:36:18Z",
-      "firstName": "Jefferson",
-      "honorificName": "Mr.",
-      "invertedOrderName": "Shreve, Jefferson",
-      "lastName": "Shreve",
-      "startDate": "2025-01-03T17:00:00Z"
-    },
-    {
-      "directOrderName": "Jefferson Shreve",
-      "endDate": "2025-01-17T04:59:59Z",
-      "firstName": "Jefferson",
-      "honorificName": "Mr.",
-      "invertedOrderName": "Shreve, Jefferson",
-      "lastName": "Shreve",
-      "startDate": "2025-01-10T17:36:19Z"
-    },
-    {
-      "directOrderName": "Jefferson Shreve",
-      "firstName": "Jefferson",
-      "honorificName": "Mr.",
-      "invertedOrderName": "Shreve, Jefferson",
-      "lastName": "Shreve",
-      "startDate": "2025-01-17T05:00:00Z"
-    }
-  ],
-  "sponsoredLegislation": {
-    "count": 13,
-    "url": "https://api.congress.gov/v3/member/S001229/sponsored-legislation"
+  "current": true,
+  "portrait": {
+    "file": "portraits/S001229.jpg",
+    "sourceUrl": "https://www.congress.gov/img/member/67745f0e0b34857ecc90918b_200.jpg",
+    "attribution": "Image courtesy of the Member"
   },
-  "state": "Indiana",
-  "terms": [
+  "sources": [
     {
-      "chamber": "House of Representatives",
-      "congress": 119,
-      "district": 6,
-      "memberType": "Representative",
-      "startYear": 2025,
-      "stateCode": "IN",
-      "stateName": "Indiana"
+      "url": "https://raw.githubusercontent.com/unitedstates/congress-legislators/main/legislators-historical.yaml",
+      "retrieved": "2026-12-14T02:22:17.006Z",
+      "sha256": "1f0363d15fe61482002cc34bfeec629d5bfda6e1cf51ed911b0dfeeb2e6e7170"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/unitedstates/congress-legislators/main/legislators-current.yaml",
+      "retrieved": "2026-12-14T02:22:16.533Z",
+      "sha256": "1758d2f9070b812a31430b92f5bf7f1f4ee67781a9200a65332af40cfebfc06e"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/unitedstates/congress-legislators/main/legislators-social-media.yaml",
+      "retrieved": "2026-12-14T02:22:16.496Z",
+      "sha256": "b469a0f3641099f473f08c2c505aa2dc7307fa16064924893c56cc10c4829bb6"
+    },
+    {
+      "url": "https://api.congress.gov/v3/member/S001229?format=json",
+      "retrieved": "2026-12-13T15:35:21.292Z",
+      "sha256": "dacee196c8376a0a131c4725295d1a559ab194d7af800c6802a897a54e37bc8b"
     }
   ],
-  "updateDate": "2025-09-24T07:40:20Z",
-  "id": {
-    "bioguide": "S001229",
-    "fec": [
-      "H4IN06185"
-    ],
+  "firstName": "Jefferson",
+  "district": 6,
+  "officialWebsiteUrl": "https://shreve.house.gov/",
+  "ids": {
+    "fec": "H4IN06185",
     "govtrack": 456988,
     "opensecrets": "N00054651",
     "wikipedia": "Jefferson Shreve",
     "wikidata": "Q130979817",
     "votesmart": 148154,
-    "ballotpedia": "Jefferson Shreve",
+    "ballotpedia": "Jefferson Shreve"
+  },
+  "social": {
     "twitter": "repshreve",
     "facebook": "RepJeffersonShreve",
     "instagram": "repshreve"
-  },
-  "name": {
-    "first": "Jefferson",
-    "middle": "Scott",
-    "last": "Shreve",
-    "official_full": "Jefferson Shreve"
-  },
-  "bio": {
-    "gender": "M",
-    "birthday": "1965-09-24"
-  },
-  "latest_term": {
-    "type": "rep",
-    "start": "2025-01-03",
-    "end": "2027-01-03",
-    "state": "IN",
-    "district": 6,
-    "party": "Republican",
-    "address": "224 Cannon House Office Building Washington DC 20515-1406",
-    "office": "224 Cannon House Office Building",
-    "phone": "202-225-3021",
-    "url": "https://shreve.house.gov"
   }
 }

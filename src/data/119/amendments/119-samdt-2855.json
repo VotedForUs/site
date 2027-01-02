@@ -1,0 +1,77 @@
+{
+  "id": "119-samdt-2855",
+  "congress": 119,
+  "type": "samdt",
+  "number": 2855,
+  "timeline": [
+    {
+      "actionDate": "2025-07-16",
+      "actor": null,
+      "text": "Roll call votes on amendments in Senate: Amendment SA 2855 not agreed to in Senate by Yea-Nay Vote. 47 - 52. Record Vote Number: 397.",
+      "voteIds": [
+        "119-s-1-397"
+      ]
+    },
+    {
+      "actionDate": "2025-07-16",
+      "actor": null,
+      "text": "Senate amendment not agreed to: Amendment SA 2855 not agreed to in Senate by Yea-Nay Vote. 47 - 52. Record Vote Number: 397.",
+      "voteIds": [
+        "119-s-1-397"
+      ]
+    },
+    {
+      "actionDate": "2025-07-16",
+      "actor": null,
+      "text": "Senate amendment submitted",
+      "voteIds": []
+    },
+    {
+      "actionDate": "2025-07-16",
+      "actor": null,
+      "text": "Senate amendment proposed (on the floor): Amendment SA 2855 proposed by Senator Baldwin to Amendment SA 2853.",
+      "voteIds": []
+    },
+    {
+      "actionDate": "2025-07-16",
+      "actor": "Senate",
+      "text": "Amendment SA 2855 proposed by Senator Baldwin to Amendment SA 2853. (consideration: CR S4403) To strike the rescissions of funding for the Corporation for Public Broadcasting.",
+      "voteIds": []
+    },
+    {
+      "actionDate": "2025-07-16",
+      "actor": "Senate",
+      "text": "Amendment SA 2855 not agreed to in Senate by Yea-Nay Vote. 47 - 52. Record Vote Number: 397.",
+      "voteIds": [
+        "119-s-1-397"
+      ]
+    }
+  ],
+  "voteIds": [
+    "119-s-1-397"
+  ],
+  "updateDate": "2026-03-12T15:07:01Z",
+  "sources": [
+    {
+      "url": "https://api.congress.gov/v3/amendment/119/samdt/2855?format=json",
+      "retrieved": "2026-12-14T03:05:40.570Z",
+      "sha256": "8a9fa6d8f6f4047a6a8c045d15ecbaadd4df9c7181a44abebd5a3c1e59d13937"
+    },
+    {
+      "url": "https://api.congress.gov/v3/amendment/119/samdt/2855/actions?format=json&limit=250&offset=0",
+      "retrieved": "2026-12-14T03:05:40.145Z",
+      "sha256": "a457cb5b201e16ca3a755f6cbabdcd8567de0eda345bb4d214359291bfb9df8b"
+    }
+  ],
+  "chamber": "senate",
+  "purpose": "To strike the rescissions of funding for the Corporation for Public Broadcasting.",
+  "sponsor": "B001230",
+  "amends": {
+    "type": "amendment",
+    "id": "119-samdt-2853"
+  },
+  "latestAction": {
+    "actionDate": "2025-07-16",
+    "text": "Amendment SA 2855 not agreed to in Senate by Yea-Nay Vote. 47 - 52. Record Vote Number: 397."
+  }
+}

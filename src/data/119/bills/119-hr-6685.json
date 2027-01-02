@@ -1,0 +1,143 @@
+{
+  "id": "119-hr-6685",
+  "congress": 119,
+  "type": "hr",
+  "number": 6685,
+  "title": "To amend the Internal Revenue Code of 1986 to establish an exception for multiemployer plan participants to the requirements for automatic enrollment.",
+  "titles": [
+    {
+      "title": "To amend the Internal Revenue Code of 1986 to establish an exception for multiemployer plan participants to the requirements for automatic enrollment.",
+      "titleType": "Display Title"
+    },
+    {
+      "title": "To amend the Internal Revenue Code of 1986 to establish an exception for multiemployer plan participants to the requirements for automatic enrollment.",
+      "titleType": "Official Title from EH (Engrossed in House) bill text",
+      "chamberName": "House",
+      "billTextVersionCode": "EH"
+    },
+    {
+      "title": "To amend the Internal Revenue Code of 1986 to establish an exception for multiemployer plan participants to the requirements for automatic enrollment.",
+      "titleType": "Official Title as Introduced",
+      "billTextVersionCode": "IH"
+    }
+  ],
+  "crsSummaries": [
+    {
+      "actionDate": "2025-12-12",
+      "actionDesc": "Introduced in House",
+      "text": "<p><em>The following analysis is based on <a href=\"https://docs.house.gov/billsthisweek/20261207/H6685_SUS_xml.pdf\">draft bill text</a> that was made available by the House of Representatives and may differ from the bill text as introduced.</em></p><p>This bill exempts certain multiemployer retirement plans that are sponsored by more than one employer and maintained as part of a collective bargaining agreement from the automatic enrollment requirements.</p><p>Under current law, certain retirement plans, such as 401(k) and 403(b) plans (types of defined contribution retirement plans) are required to allow employers to automatically enroll employees and contribute a portion of employees’ wages to such plans (unless the employee makes an election not to contribute or to contribute a different amount to the plan). Exceptions apply for defined contribution plans maintained by government entities and churches.</p><p>The bill expands the types of retirement plans that are exempt from the automatic enrollment requirements to include multiemployer defined contribution retirement plans that are sponsored by more than one employer and maintained as part of a collective bargaining agreement.</p>",
+      "updateDate": "2026-12-04T19:43:33Z",
+      "versionCode": "00"
+    }
+  ],
+  "relatedBills": [
+    {
+      "id": "119-s-3615",
+      "relationships": [
+        {
+          "identifiedBy": "CRS",
+          "type": "Related bill"
+        }
+      ]
+    }
+  ],
+  "laws": [],
+  "status": "inProgress",
+  "timeline": [
+    {
+      "actionDate": "2025-12-12",
+      "actor": null,
+      "text": "Introduced in House",
+      "voteIds": []
+    },
+    {
+      "actionDate": "2025-12-12",
+      "actor": "House",
+      "text": "Referred to the House Committee on Ways and Means.",
+      "voteIds": []
+    },
+    {
+      "actionDate": "2026-12-08",
+      "actor": "House",
+      "text": "Mr. Smith (MO) moved to suspend the rules and pass the bill, as amended.",
+      "voteIds": [],
+      "actionTime": "17:33:22"
+    },
+    {
+      "actionDate": "2026-12-08",
+      "actor": "House",
+      "text": "Considered under suspension of the rules. (consideration: CR H6590-6591)",
+      "voteIds": [],
+      "actionTime": "17:33:34"
+    },
+    {
+      "actionDate": "2026-12-08",
+      "actor": "House",
+      "text": "DEBATE - The House proceeded with forty minutes of debate on H.R. 6685.",
+      "voteIds": [],
+      "actionTime": "17:33:35"
+    },
+    {
+      "actionDate": "2026-12-08",
+      "actor": "House",
+      "text": "On motion to suspend the rules and pass the bill, as amended Agreed to by voice vote. (text: CR H6590)",
+      "voteIds": [
+        "119-h-20261208-hr6685-vv"
+      ],
+      "actionTime": "17:47:18"
+    },
+    {
+      "actionDate": "2026-12-08",
+      "actor": "House",
+      "text": "Motion to reconsider laid on the table Agreed to without objection.",
+      "voteIds": [],
+      "actionTime": "17:47:21"
+    },
+    {
+      "actionDate": "2026-12-09",
+      "actor": "Senate",
+      "text": "Received in the Senate and Read twice and referred to the Committee on Finance.",
+      "voteIds": []
+    }
+  ],
+  "finalVotes": {},
+  "voteIds": [
+    "119-h-20261208-hr6685-vv"
+  ],
+  "sources": [
+    {
+      "url": "https://api.congress.gov/v3/bill/119/hr/6685?format=json",
+      "retrieved": "2026-12-14T02:43:48.668Z",
+      "sha256": "f52e262781aeab74fc205a0fb18df87c2a9157094cd3fd87b4ff441512e2e1db"
+    },
+    {
+      "url": "https://api.congress.gov/v3/bill/119/hr/6685/actions?format=json&limit=250&offset=0",
+      "retrieved": "2026-12-14T02:43:47.919Z",
+      "sha256": "396f88fdd7850a433e7b80755224a6160b36cb9b16655aa8a222e7961a30d259"
+    },
+    {
+      "url": "https://api.congress.gov/v3/bill/119/hr/6685/titles?format=json&limit=250",
+      "retrieved": "2026-12-14T02:43:49.908Z",
+      "sha256": "65ef509af0758b0cbc573802e842801765d188f9d4a3be7b3ebaf140ef060d6a"
+    },
+    {
+      "url": "https://api.congress.gov/v3/bill/119/hr/6685/summaries?format=json&limit=250&offset=0",
+      "retrieved": "2026-12-14T02:43:50.170Z",
+      "sha256": "15e0e0dccb2389958289e01d1c0418712e45397dd7a8bc9bee7406614d64d66d"
+    },
+    {
+      "url": "https://api.congress.gov/v3/bill/119/hr/6685/relatedbills?format=json&limit=250&offset=0",
+      "retrieved": "2026-12-14T02:43:50.920Z",
+      "sha256": "1c9f0115b27d7ce008da496834fd62a65ce9a9a41869aab6728b809fe5b0f4eb"
+    }
+  ],
+  "introducedDate": "2025-12-12",
+  "originChamber": "house",
+  "sponsor": "F000475",
+  "policyArea": "Taxation",
+  "latestAction": {
+    "actionDate": "2026-12-09",
+    "text": "Received in the Senate and Read twice and referred to the Committee on Finance."
+  },
+  "updateDate": "2026-12-10T11:56:37Z"
+}

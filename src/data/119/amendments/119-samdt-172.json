@@ -1,0 +1,81 @@
+{
+  "id": "119-samdt-172",
+  "congress": 119,
+  "type": "samdt",
+  "number": 172,
+  "timeline": [
+    {
+      "actionDate": "2025-02-20",
+      "actor": null,
+      "text": "Senate amendment submitted",
+      "voteIds": []
+    },
+    {
+      "actionDate": "2025-02-21",
+      "actor": null,
+      "text": "Roll call votes on amendments in Senate: Motion to waive all applicable budgetary discipline with respect to amendment SA 172 rejected in Senate by Yea-Nay Vote. 49 - 51. Record Vote Number: 75.",
+      "voteIds": [
+        "119-s-1-75"
+      ]
+    },
+    {
+      "actionDate": "2025-02-21",
+      "actor": null,
+      "text": "Senate amendment proposed (on the floor): Amendment SA 172 proposed by Senator Reed.",
+      "voteIds": []
+    },
+    {
+      "actionDate": "2025-02-21",
+      "actor": "Senate",
+      "text": "Amendment SA 172 proposed by Senator Reed. (consideration: CR S1108) To create a point of order against legislation that would reduce Medicare and Medicaid benefits for Americans.",
+      "voteIds": []
+    },
+    {
+      "actionDate": "2025-02-21",
+      "actor": "Senate",
+      "text": "Point of order that the amendment violates section 305(b)(2) of the CBA raised in Senate with respect to amendment SA 172.",
+      "voteIds": []
+    },
+    {
+      "actionDate": "2025-02-21",
+      "actor": "Senate",
+      "text": "Motion to waive all applicable budgetary discipline with respect to amendment SA 172 rejected in Senate by Yea-Nay Vote. 49 - 51. Record Vote Number: 75.",
+      "voteIds": [
+        "119-s-1-75"
+      ]
+    },
+    {
+      "actionDate": "2025-02-21",
+      "actor": "Senate",
+      "text": "Amendment SA 172 ruled out of order by the chair.",
+      "voteIds": []
+    }
+  ],
+  "voteIds": [
+    "119-s-1-75"
+  ],
+  "updateDate": "2025-02-21T05:34:54Z",
+  "sources": [
+    {
+      "url": "https://api.congress.gov/v3/amendment/119/samdt/172?format=json",
+      "retrieved": "2026-12-14T03:04:35.874Z",
+      "sha256": "d5f73d009d8a19f1c6b9968d69628e92def049ab40e6ef25541601e4d27e321b"
+    },
+    {
+      "url": "https://api.congress.gov/v3/amendment/119/samdt/172/actions?format=json&limit=250&offset=0",
+      "retrieved": "2026-12-14T03:04:35.149Z",
+      "sha256": "211e6aa1c48de1797ce5fd1673fe6ec6f4135350bde48685969abd1043d21818"
+    }
+  ],
+  "chamber": "senate",
+  "purpose": "To create a point of order against legislation that would reduce Medicare and Medicaid benefits for Americans.",
+  "sponsor": "R000122",
+  "amends": {
+    "type": "bill",
+    "id": "119-sconres-7"
+  },
+  "latestAction": {
+    "actionDate": "2025-02-21",
+    "text": "Amendment SA 172 ruled out of order by the chair."
+  }
+}

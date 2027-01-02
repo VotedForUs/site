@@ -1,97 +1,61 @@
 {
-  "addressInformation": {
-    "city": "Washington",
-    "district": "DC",
-    "officeAddress": "2446 Rayburn House Office Building",
-    "phoneNumber": "(202) 225-2811",
-    "zipCode": 20515
-  },
-  "bioguideId": "V000139",
-  "birthYear": "1983",
-  "cosponsoredLegislation": {
-    "count": 26,
-    "url": "https://api.congress.gov/v3/member/V000139/cosponsored-legislation"
-  },
-  "currentMember": true,
-  "depiction": {
-    "attribution": "Image courtesy of the Member",
-    "imageUrl": "/images/legislators/V000139.jpg"
-  },
-  "directOrderName": "Matt Van Epps",
-  "district": 7,
-  "firstName": "Matt",
-  "honorificName": "Mr.",
-  "invertedOrderName": "Van Epps, Matt",
+  "bioguide": "V000139",
+  "displayName": "Matt Van Epps",
   "lastName": "Van Epps",
+  "sortName": "van epps matt",
+  "knownAs": [],
+  "chamber": "house",
+  "state": "TN",
+  "party": "R",
   "partyHistory": [
     {
-      "partyAbbreviation": "R",
-      "partyName": "Republican",
-      "startYear": 2025
+      "party": "R",
+      "start": "2025-12-04"
     }
   ],
-  "previousNames": [
-    {
-      "directOrderName": "Matt Van Epps",
-      "firstName": "Matt",
-      "honorificName": "Mr.",
-      "invertedOrderName": "Van Epps, Matt",
-      "lastName": "Van Epps",
-      "startDate": "2025-12-04T05:00:00Z"
-    }
-  ],
-  "sponsoredLegislation": {
-    "count": 1,
-    "url": "https://api.congress.gov/v3/member/V000139/sponsored-legislation"
+  "current": true,
+  "portrait": {
+    "file": "portraits/V000139.jpg",
+    "sourceUrl": "https://www.congress.gov/img/member/6931b7d5f478c0f1228e9abe_200.jpg",
+    "attribution": "Image courtesy of the Member"
   },
-  "state": "Tennessee",
-  "terms": [
+  "sources": [
     {
-      "chamber": "House of Representatives",
-      "congress": 119,
-      "district": 7,
-      "memberType": "Representative",
-      "startYear": 2025,
-      "stateCode": "TN",
-      "stateName": "Tennessee"
+      "url": "https://raw.githubusercontent.com/unitedstates/congress-legislators/main/legislators-historical.yaml",
+      "retrieved": "2026-12-14T02:22:17.006Z",
+      "sha256": "1f0363d15fe61482002cc34bfeec629d5bfda6e1cf51ed911b0dfeeb2e6e7170"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/unitedstates/congress-legislators/main/legislators-current.yaml",
+      "retrieved": "2026-12-14T02:22:16.533Z",
+      "sha256": "1758d2f9070b812a31430b92f5bf7f1f4ee67781a9200a65332af40cfebfc06e"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/unitedstates/congress-legislators/main/legislators-social-media.yaml",
+      "retrieved": "2026-12-14T02:22:16.496Z",
+      "sha256": "b469a0f3641099f473f08c2c505aa2dc7307fa16064924893c56cc10c4829bb6"
+    },
+    {
+      "url": "https://api.congress.gov/v3/member/V000139?format=json",
+      "retrieved": "2026-12-13T15:35:50.562Z",
+      "sha256": "96c36aca06310026a8fddaa548f9dafc72ef9dcc2ddded18d7c768ebea15c28f"
     }
   ],
-  "updateDate": "2025-12-05T14:29:00Z",
-  "id": {
-    "bioguide": "V000139",
-    "fec": [
-      "H6TN07161"
-    ],
+  "firstName": "Matt",
+  "district": 7,
+  "officialWebsiteUrl": "https://vanepps.house.gov",
+  "ids": {
+    "fec": "H6TN07161",
     "govtrack": 457038,
     "wikipedia": "Matt Van Epps",
     "wikidata": "Q136749822",
     "ballotpedia": "Matt Van Epps",
     "house_history": 36507227933,
-    "google_entity_id": "kg:/g/11yfbrb4jl",
+    "google_entity_id": "kg:/g/11yfbrb4jl"
+  },
+  "social": {
     "twitter": "repvanepps",
     "facebook": "RepVanEpps",
-    "instagram": "repvaneppstn",
-    "youtube_id": "UChI1UwZkFRh_Fctl9Ah5z8A"
-  },
-  "name": {
-    "first": "Matt",
-    "last": "Van Epps",
-    "official_full": "Matt Van Epps"
-  },
-  "bio": {
-    "gender": "M",
-    "birthday": "1983-03-29"
-  },
-  "latest_term": {
-    "type": "rep",
-    "start": "2025-12-04",
-    "end": "2027-01-03",
-    "state": "TN",
-    "district": 7,
-    "party": "Republican",
-    "url": "https://vanepps.house.gov",
-    "address": "2446 Rayburn House Office Building Washington DC 20515-4207",
-    "office": "2446 Rayburn House Office Building",
-    "phone": "202-225-2811"
+    "instagram": "repvaneppstn"
   }
 }

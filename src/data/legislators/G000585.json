@@ -1,126 +1,51 @@
 {
-  "addressInformation": {
-    "city": "Washington",
-    "district": "DC",
-    "officeAddress": "506 Cannon House Office Building",
-    "phoneNumber": "(202) 225-6235",
-    "zipCode": 20515
-  },
-  "bioguideId": "G000585",
-  "birthYear": "1974",
-  "cosponsoredLegislation": {
-    "count": 1656,
-    "url": "https://api.congress.gov/v3/member/G000585/cosponsored-legislation"
-  },
-  "currentMember": true,
-  "depiction": {
-    "attribution": "Congressional Pictorial Directory",
-    "imageUrl": "/images/legislators/G000585.jpg"
-  },
-  "directOrderName": "Jimmy Gomez",
-  "district": 34,
-  "firstName": "Jimmy",
-  "honorificName": "Mr.",
-  "invertedOrderName": "Gomez, Jimmy",
+  "bioguide": "G000585",
+  "displayName": "Jimmy Gomez",
   "lastName": "Gomez",
-  "officialWebsiteUrl": "https://gomez.house.gov/",
+  "sortName": "gomez jimmy",
+  "knownAs": [],
+  "chamber": "house",
+  "state": "CA",
+  "party": "D",
   "partyHistory": [
     {
-      "partyAbbreviation": "D",
-      "partyName": "Democratic",
-      "startYear": 2017
+      "party": "D",
+      "start": "2017-07-11"
     }
   ],
-  "previousNames": [
-    {
-      "directOrderName": "Jimmy Gomez",
-      "endDate": "2023-06-01T03:59:59Z",
-      "firstName": "Jimmy",
-      "honorificName": "Mr.",
-      "invertedOrderName": "Gomez, Jimmy",
-      "lastName": "Gomez",
-      "startDate": "2017-07-11T00:00:00Z"
-    },
-    {
-      "directOrderName": "Jimmy Gomez",
-      "endDate": "2024-06-03T03:59:59Z",
-      "firstName": "Jimmy",
-      "honorificName": "Mr.",
-      "invertedOrderName": "Gomez, Jimmy",
-      "lastName": "Gomez",
-      "startDate": "2023-06-01T04:00:00Z"
-    },
-    {
-      "directOrderName": "Jimmy Gomez",
-      "firstName": "Jimmy",
-      "honorificName": "Mr.",
-      "invertedOrderName": "Gomez, Jimmy",
-      "lastName": "Gomez",
-      "startDate": "2024-06-03T04:00:00Z"
-    }
-  ],
-  "sponsoredLegislation": {
-    "count": 85,
-    "url": "https://api.congress.gov/v3/member/G000585/sponsored-legislation"
+  "current": false,
+  "portrait": {
+    "file": "portraits/G000585.jpg",
+    "sourceUrl": "https://www.congress.gov/img/member/115_rp_ca_34_gomez_jimmy_200.jpg",
+    "attribution": "Congressional Pictorial Directory"
   },
-  "state": "California",
-  "terms": [
+  "sources": [
     {
-      "chamber": "House of Representatives",
-      "congress": 115,
-      "district": 34,
-      "endYear": 2019,
-      "memberType": "Representative",
-      "startYear": 2017,
-      "stateCode": "CA",
-      "stateName": "California"
+      "url": "https://raw.githubusercontent.com/unitedstates/congress-legislators/main/legislators-historical.yaml",
+      "retrieved": "2026-12-14T02:22:17.006Z",
+      "sha256": "1f0363d15fe61482002cc34bfeec629d5bfda6e1cf51ed911b0dfeeb2e6e7170"
     },
     {
-      "chamber": "House of Representatives",
-      "congress": 116,
-      "district": 34,
-      "endYear": 2021,
-      "memberType": "Representative",
-      "startYear": 2019,
-      "stateCode": "CA",
-      "stateName": "California"
+      "url": "https://raw.githubusercontent.com/unitedstates/congress-legislators/main/legislators-current.yaml",
+      "retrieved": "2026-12-14T02:22:16.533Z",
+      "sha256": "1758d2f9070b812a31430b92f5bf7f1f4ee67781a9200a65332af40cfebfc06e"
     },
     {
-      "chamber": "House of Representatives",
-      "congress": 117,
-      "district": 34,
-      "endYear": 2023,
-      "memberType": "Representative",
-      "startYear": 2021,
-      "stateCode": "CA",
-      "stateName": "California"
+      "url": "https://raw.githubusercontent.com/unitedstates/congress-legislators/main/legislators-social-media.yaml",
+      "retrieved": "2026-12-14T02:22:16.496Z",
+      "sha256": "b469a0f3641099f473f08c2c505aa2dc7307fa16064924893c56cc10c4829bb6"
     },
     {
-      "chamber": "House of Representatives",
-      "congress": 118,
-      "district": 34,
-      "endYear": 2025,
-      "memberType": "Representative",
-      "startYear": 2023,
-      "stateCode": "CA",
-      "stateName": "California"
-    },
-    {
-      "chamber": "House of Representatives",
-      "congress": 119,
-      "district": 34,
-      "memberType": "Representative",
-      "startYear": 2025,
-      "stateCode": "CA",
-      "stateName": "California"
+      "url": "https://api.congress.gov/v3/member/G000585?format=json",
+      "retrieved": "2026-12-13T15:31:33.556Z",
+      "sha256": "38d1783164b7280b465d037799134c9fce75b050aeff8127b539a7380dbb1516"
     }
   ],
-  "updateDate": "2025-09-24T07:40:15Z",
-  "id": {
-    "bioguide": "G000585",
-    "fec": [
-      "H8CA34266"
-    ],
+  "firstName": "Jimmy",
+  "district": 34,
+  "officialWebsiteUrl": "https://gomez.house.gov",
+  "ids": {
+    "fec": "H8CA34266",
     "govtrack": 412739,
     "opensecrets": "N00040597",
     "votesmart": 138524,
@@ -132,35 +57,11 @@
     "house_history": 15032449022,
     "maplight": 2250,
     "icpsr": 21754,
-    "pictorial": 12948,
+    "pictorial": 12948
+  },
+  "social": {
     "twitter": "RepJimmyGomez",
-    "twitter_id": 2371339658,
     "facebook": "RepJimmyGomez",
-    "instagram": "repjimmygomez",
-    "youtube_id": "UCOmm091WM6D01xTdzsWNvbQ",
-    "mastodon": "@RepJimmyGomez@mastodon.social",
-    "flickr": "194951547@N06",
-    "tiktok": "thejimmygomez"
-  },
-  "name": {
-    "first": "Jimmy",
-    "last": "Gomez",
-    "official_full": "Jimmy Gomez"
-  },
-  "bio": {
-    "birthday": "1974-11-25",
-    "gender": "M"
-  },
-  "latest_term": {
-    "type": "rep",
-    "start": "2025-01-03",
-    "end": "2027-01-03",
-    "state": "CA",
-    "district": 34,
-    "party": "Democrat",
-    "url": "https://gomez.house.gov",
-    "address": "506 Cannon House Office Building Washington DC 20515-0534",
-    "office": "506 Cannon House Office Building",
-    "phone": "202-225-6235"
+    "instagram": "repjimmygomez"
   }
 }

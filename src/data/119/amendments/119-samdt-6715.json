@@ -1,0 +1,72 @@
+{
+  "id": "119-samdt-6715",
+  "congress": 119,
+  "type": "samdt",
+  "number": 6715,
+  "timeline": [
+    {
+      "actionDate": "2026-07-29",
+      "actor": null,
+      "text": "Senate amendment submitted",
+      "voteIds": []
+    },
+    {
+      "actionDate": "2026-08-07",
+      "actor": null,
+      "text": "Roll call votes on amendments in Senate: Amendment SA 6715 not agreed to in Senate by Yea-Nay Vote. 32 - 64. Record Vote Number: 223.",
+      "voteIds": [
+        "119-s-2-223"
+      ]
+    },
+    {
+      "actionDate": "2026-08-07",
+      "actor": null,
+      "text": "Senate amendment not agreed to: Amendment SA 6715 not agreed to in Senate by Yea-Nay Vote. 32 - 64. Record Vote Number: 223.",
+      "voteIds": [
+        "119-s-2-223"
+      ]
+    },
+    {
+      "actionDate": "2026-08-07",
+      "actor": null,
+      "text": "Senate amendment proposed (on the floor): Amendment SA 6715 proposed by Senator Paul to Amendment SA 6711.",
+      "voteIds": []
+    },
+    {
+      "actionDate": "2026-08-07",
+      "actor": "Senate",
+      "text": "Amendment SA 6715 proposed by Senator Paul to Amendment SA 6711. (consideration: CR S4538-4539) To strike the provision relating to duties on countries that purchase Russian-origin crude oil or natural gas or facilitate sanctions evasion.",
+      "voteIds": []
+    },
+    {
+      "actionDate": "2026-08-07",
+      "actor": "Senate",
+      "text": "Amendment SA 6715 not agreed to in Senate by Yea-Nay Vote. 32 - 64. Record Vote Number: 223.",
+      "voteIds": [
+        "119-s-2-223"
+      ]
+    }
+  ],
+  "voteIds": [
+    "119-s-2-223"
+  ],
+  "updateDate": "2026-08-11T11:08:28Z",
+  "sources": [
+    {
+      "url": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/hr/BILLSTATUS-119hr5334.xml",
+      "retrieved": "2026-12-14T02:24:09.184Z",
+      "sha256": "9296b77ca05dcf4daa7dd777fb7801df748712487c5873e6cb5b9c499dc1e735"
+    }
+  ],
+  "chamber": "senate",
+  "purpose": "To strike the provision relating to duties on countries that purchase Russian-origin crude oil or natural gas or facilitate sanctions evasion.",
+  "sponsor": "P000603",
+  "amends": {
+    "type": "amendment",
+    "id": "119-samdt-6711"
+  },
+  "latestAction": {
+    "actionDate": "2026-08-07",
+    "text": "Amendment SA 6715 not agreed to in Senate by Yea-Nay Vote. 32 - 64. Record Vote Number: 223."
+  }
+}

@@ -1,0 +1,81 @@
+{
+  "id": "119-samdt-2775",
+  "congress": 119,
+  "type": "samdt",
+  "number": 2775,
+  "timeline": [
+    {
+      "actionDate": "2025-06-30",
+      "actor": null,
+      "text": "Senate amendment submitted",
+      "voteIds": []
+    },
+    {
+      "actionDate": "2025-07-01",
+      "actor": null,
+      "text": "Roll call votes on amendments in Senate: Motion to waive all applicable budgetary discipline with respect to amendment SA 2275 rejected, not having achieved 60 votes in the affirmative, in Senate by Yea-Nay Vote. 54 - 46. Record Vote Number: 356.",
+      "voteIds": [
+        "119-s-1-356"
+      ]
+    },
+    {
+      "actionDate": "2025-07-01",
+      "actor": null,
+      "text": "Senate amendment proposed (on the floor): Amendment SA 2775 proposed by Senator Thune for Senator Kennedy to Amendment SA 2360.",
+      "voteIds": []
+    },
+    {
+      "actionDate": "2025-07-01",
+      "actor": "Senate",
+      "text": "Amendment SA 2775 proposed by Senator Thune for Senator Kennedy to Amendment SA 2360. (consideration: CR S4061-4062) To amend the Internal Revenue Code of 1986 to provide a deduction for expenses of home educators.",
+      "voteIds": []
+    },
+    {
+      "actionDate": "2025-07-01",
+      "actor": "Senate",
+      "text": "Point of order that the amendment violates section 4106 of H. Con. Res. 71, 115th Congress raised in Senate with respect to amendment SA 2775.",
+      "voteIds": []
+    },
+    {
+      "actionDate": "2025-07-01",
+      "actor": "Senate",
+      "text": "Motion to waive all applicable budgetary discipline with respect to amendment SA 2275 rejected, not having achieved 60 votes in the affirmative, in Senate by Yea-Nay Vote. 54 - 46. Record Vote Number: 356.",
+      "voteIds": [
+        "119-s-1-356"
+      ]
+    },
+    {
+      "actionDate": "2025-07-01",
+      "actor": "Senate",
+      "text": "Amendment SA 2275 ruled out of order by the chair.",
+      "voteIds": []
+    }
+  ],
+  "voteIds": [
+    "119-s-1-356"
+  ],
+  "updateDate": "2026-03-12T15:06:52Z",
+  "sources": [
+    {
+      "url": "https://api.congress.gov/v3/amendment/119/samdt/2775?format=json",
+      "retrieved": "2026-12-14T03:05:24.597Z",
+      "sha256": "fb96ada22db2f71e52388e310e425143eeef8779ec81f9039a04508635d28a0a"
+    },
+    {
+      "url": "https://api.congress.gov/v3/amendment/119/samdt/2775/actions?format=json&limit=250&offset=0",
+      "retrieved": "2026-12-14T03:05:23.838Z",
+      "sha256": "65d560292f1b3f325cd5bb8844e8470758d50ee44dbed466ce048753eb4391f2"
+    }
+  ],
+  "chamber": "senate",
+  "purpose": "To amend the Internal Revenue Code of 1986 to provide a deduction for expenses of home educators.",
+  "sponsor": "K000393",
+  "amends": {
+    "type": "amendment",
+    "id": "119-samdt-2360"
+  },
+  "latestAction": {
+    "actionDate": "2025-07-01",
+    "text": "Amendment SA 2275 ruled out of order by the chair."
+  }
+}

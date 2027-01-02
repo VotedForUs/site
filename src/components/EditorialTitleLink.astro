@@ -7,15 +7,13 @@
 import { editorialBillTitleExists } from '../utils/billTitle.js';
 
 export interface Props {
-  congress: string | number;
-  type: string;
-  number: string | number;
+  /** Bill id (e.g. 119-hr-1), used as the filename/slug. */
+  billId: string;
 }
 
-const { congress, type, number } = Astro.props;
+const { billId } = Astro.props;
 const show = !import.meta.env.PROD;
 
-const billId = `${congress}-${String(type).toUpperCase()}-${number}`;
 const exists = show ? editorialBillTitleExists(billId) : false;
 
 const href = exists

@@ -1,127 +1,60 @@
 {
-  "addressInformation": {
-    "city": "Washington",
-    "district": "DC",
-    "officeAddress": "509 Hart Senate Office Building  Washington, DC 20510",
-    "phoneNumber": "(202) 224-3954",
-    "zipCode": 20510
-  },
-  "bioguideId": "J000312",
-  "birthYear": "1951",
-  "cosponsoredLegislation": {
-    "count": 229,
-    "url": "https://api.congress.gov/v3/member/J000312/cosponsored-legislation"
-  },
-  "currentMember": true,
-  "depiction": {
-    "attribution": "Official U.S. Senate Photo",
-    "imageUrl": "/images/legislators/J000312.jpg"
-  },
-  "directOrderName": "James C. Justice",
-  "firstName": "James",
-  "honorificName": "Mr.",
-  "invertedOrderName": "Justice, James C.",
+  "bioguide": "J000312",
+  "displayName": "James C. Justice",
   "lastName": "Justice",
-  "middleName": "C.",
-  "officialWebsiteUrl": "https://www.justice.senate.gov/",
+  "sortName": "justice jim conley",
+  "knownAs": [
+    "Jim"
+  ],
+  "chamber": "senate",
+  "state": "WV",
+  "party": "R",
   "partyHistory": [
     {
-      "partyAbbreviation": "R",
-      "partyName": "Republican",
-      "startYear": 2025
+      "party": "R",
+      "start": "2025-01-14"
     }
   ],
-  "previousNames": [
+  "current": true,
+  "portrait": {
+    "file": "portraits/J000312.jpg",
+    "sourceUrl": "https://www.congress.gov/img/member/67c86b5e6159152e59828b1a_200.jpg",
+    "attribution": "Official U.S. Senate Photo"
+  },
+  "sources": [
     {
-      "directOrderName": "James C. Justice",
-      "endDate": "2025-02-15T09:44:59Z",
-      "firstName": "James",
-      "invertedOrderName": "Justice, James C.",
-      "lastName": "Justice",
-      "middleName": "C.",
-      "startDate": "2025-01-14T17:30:00Z"
+      "url": "https://raw.githubusercontent.com/unitedstates/congress-legislators/main/legislators-historical.yaml",
+      "retrieved": "2026-12-14T02:22:17.006Z",
+      "sha256": "1f0363d15fe61482002cc34bfeec629d5bfda6e1cf51ed911b0dfeeb2e6e7170"
     },
     {
-      "directOrderName": "James C. Justice",
-      "firstName": "James",
-      "honorificName": "Mr.",
-      "invertedOrderName": "Justice, James C.",
-      "lastName": "Justice",
-      "middleName": "C.",
-      "startDate": "2025-02-15T09:45:00Z"
-    }
-  ],
-  "sponsoredLegislation": {
-    "count": 9,
-    "url": "https://api.congress.gov/v3/member/J000312/sponsored-legislation"
-  },
-  "state": "West Virginia",
-  "terms": [
+      "url": "https://raw.githubusercontent.com/unitedstates/congress-legislators/main/legislators-current.yaml",
+      "retrieved": "2026-12-14T02:22:16.533Z",
+      "sha256": "1758d2f9070b812a31430b92f5bf7f1f4ee67781a9200a65332af40cfebfc06e"
+    },
     {
-      "chamber": "Senate",
-      "congress": 119,
-      "memberType": "Senator",
-      "startYear": 2025,
-      "stateCode": "WV",
-      "stateName": "West Virginia"
+      "url": "https://raw.githubusercontent.com/unitedstates/congress-legislators/main/legislators-social-media.yaml",
+      "retrieved": "2026-12-14T02:22:16.496Z",
+      "sha256": "b469a0f3641099f473f08c2c505aa2dc7307fa16064924893c56cc10c4829bb6"
+    },
+    {
+      "url": "https://api.congress.gov/v3/member/J000312?format=json",
+      "retrieved": "2026-12-13T15:32:28.934Z",
+      "sha256": "58dac68be712be4a1243e7dc832f8f696b4452ec946ee2f284481de4088e800e"
     }
   ],
-  "updateDate": "2026-03-08T10:31:36Z",
-  "id": {
-    "bioguide": "J000312",
-    "lis": "S437",
-    "fec": [
-      "S4WV00332"
-    ],
+  "firstName": "Jim",
+  "lis": "S437",
+  "officialWebsiteUrl": "https://www.justice.senate.gov/",
+  "ids": {
+    "fec": "S4WV00332",
     "govtrack": 456969,
     "opensecrets": "N00053062",
     "wikipedia": "Jim Justice",
-    "wikidata": "Q20684288",
+    "wikidata": "Q20684288"
+  },
+  "social": {
     "facebook": "100044187231175",
     "instagram": "senjimjustice"
-  },
-  "name": {
-    "first": "Jim",
-    "middle": "Conley",
-    "last": "Justice",
-    "suffix": "II",
-    "official_full": "James C. Justice"
-  },
-  "bio": {
-    "gender": "M",
-    "birthday": "1951-04-27"
-  },
-  "latest_term": {
-    "type": "sen",
-    "start": "2025-01-14",
-    "end": "2031-01-03",
-    "state": "WV",
-    "class": 1,
-    "state_rank": "junior",
-    "party": "Republican",
-    "url": "https://www.justice.senate.gov",
-    "address": "509 Hart Senate Office Building Washington DC 20510",
-    "office": "509 Hart Senate Office Building",
-    "phone": "202-224-3954",
-    "contact_form": "https://www.justice.senate.gov/contact/"
-  },
-  "lis_member_id": "S437",
-  "committees": [
-    {
-      "name": "Special Committee on Aging",
-      "code": "SPAG00"
-    },
-    {
-      "name": "Committee on Agriculture, Nutrition, and Forestry",
-      "code": "SSAF00"
-    },
-    {
-      "name": "Committee on Energy and Natural Resources",
-      "code": "SSEG00"
-    },
-    {
-      "name": "Committee on Small Business and Entrepreneurship",
-      "code": "SSSB00"
-    }
-  ]
+  }
 }

@@ -1,127 +1,51 @@
 {
-  "bioguideId": "R000595",
-  "birthYear": "1971",
-  "cosponsoredLegislation": {
-    "count": 3311,
-    "url": "https://api.congress.gov/v3/member/R000595/cosponsored-legislation"
-  },
-  "currentMember": false,
-  "depiction": {
-    "attribution": "<a href=\"http://www.senate.gov/artandhistory/history/common/generic/Photo_Collection_of_the_Senate_Historical_Office.htm\">Courtesy U.S. Senate Historical Office</a>",
-    "imageUrl": "/images/legislators/R000595.jpg"
-  },
-  "directOrderName": "Marco Rubio",
-  "firstName": "Marco",
-  "honorificName": "Mr.",
-  "invertedOrderName": "Rubio, Marco",
+  "bioguide": "R000595",
+  "displayName": "Marco Rubio",
   "lastName": "Rubio",
+  "sortName": "rubio marco",
+  "knownAs": [],
+  "chamber": "senate",
+  "state": "FL",
+  "party": "R",
   "partyHistory": [
     {
-      "partyAbbreviation": "R",
-      "partyName": "Republican",
-      "startYear": 2011
+      "party": "R",
+      "start": "2011-01-05",
+      "end": "2025-01-20"
     }
   ],
-  "previousNames": [
-    {
-      "directOrderName": "Marco Rubio",
-      "firstName": "Marco",
-      "honorificName": "Mr.",
-      "invertedOrderName": "Rubio, Marco",
-      "lastName": "Rubio",
-      "startDate": "2011-01-05T05:00:00Z"
-    }
-  ],
-  "sponsoredLegislation": {
-    "count": 1476,
-    "url": "https://api.congress.gov/v3/member/R000595/sponsored-legislation"
+  "current": false,
+  "portrait": {
+    "file": "portraits/R000595.jpg",
+    "sourceUrl": "https://www.congress.gov/img/member/r000595_200.jpg",
+    "attribution": "<a href=\"http://www.senate.gov/artandhistory/history/common/generic/Photo_Collection_of_the_Senate_Historical_Office.htm\">Courtesy U.S. Senate Historical Office</a>"
   },
-  "state": "Florida",
-  "terms": [
+  "sources": [
     {
-      "chamber": "Senate",
-      "congress": 112,
-      "endYear": 2013,
-      "memberType": "Senator",
-      "startYear": 2011,
-      "stateCode": "FL",
-      "stateName": "Florida"
+      "url": "https://raw.githubusercontent.com/unitedstates/congress-legislators/main/legislators-historical.yaml",
+      "retrieved": "2026-12-14T02:22:17.006Z",
+      "sha256": "1f0363d15fe61482002cc34bfeec629d5bfda6e1cf51ed911b0dfeeb2e6e7170"
     },
     {
-      "chamber": "Senate",
-      "congress": 113,
-      "endYear": 2015,
-      "memberType": "Senator",
-      "startYear": 2013,
-      "stateCode": "FL",
-      "stateName": "Florida"
+      "url": "https://raw.githubusercontent.com/unitedstates/congress-legislators/main/legislators-current.yaml",
+      "retrieved": "2026-12-14T02:22:16.533Z",
+      "sha256": "1758d2f9070b812a31430b92f5bf7f1f4ee67781a9200a65332af40cfebfc06e"
     },
     {
-      "chamber": "Senate",
-      "congress": 114,
-      "endYear": 2017,
-      "memberType": "Senator",
-      "startYear": 2015,
-      "stateCode": "FL",
-      "stateName": "Florida"
-    },
-    {
-      "chamber": "Senate",
-      "congress": 115,
-      "endYear": 2019,
-      "memberType": "Senator",
-      "startYear": 2017,
-      "stateCode": "FL",
-      "stateName": "Florida"
-    },
-    {
-      "chamber": "Senate",
-      "congress": 116,
-      "endYear": 2021,
-      "memberType": "Senator",
-      "startYear": 2019,
-      "stateCode": "FL",
-      "stateName": "Florida"
-    },
-    {
-      "chamber": "Senate",
-      "congress": 117,
-      "endYear": 2023,
-      "memberType": "Senator",
-      "startYear": 2021,
-      "stateCode": "FL",
-      "stateName": "Florida"
-    },
-    {
-      "chamber": "Senate",
-      "congress": 118,
-      "endYear": 2025,
-      "memberType": "Senator",
-      "startYear": 2023,
-      "stateCode": "FL",
-      "stateName": "Florida"
-    },
-    {
-      "chamber": "Senate",
-      "congress": 119,
-      "endYear": 2025,
-      "memberType": "Senator",
-      "startYear": 2025,
-      "stateCode": "FL",
-      "stateName": "Florida"
+      "url": "https://api.congress.gov/v3/member/R000595?format=json",
+      "retrieved": "2026-12-13T15:34:29.500Z",
+      "sha256": "10db199f35a73504afe2c71179384544bae8987e2bc1380f97b3d5b69ae5cbd5"
     }
   ],
-  "updateDate": "2025-01-21T16:11:29Z",
-  "id": {
-    "bioguide": "R000595",
+  "firstName": "Marco",
+  "lis": "S350",
+  "officialWebsiteUrl": "https://www.rubio.senate.gov",
+  "ids": {
     "thomas": "02084",
-    "lis": "S350",
     "govtrack": 412491,
     "opensecrets": "N00030612",
     "votesmart": 1601,
-    "fec": [
-      "S0FL00338"
-    ],
+    "fec": "S0FL00338",
     "cspan": 87599,
     "wikipedia": "Marco Rubio",
     "ballotpedia": "Marco Rubio",
@@ -130,30 +54,5 @@
     "wikidata": "Q324546",
     "google_entity_id": "kg:/m/0dpr5f",
     "pictorial": 13379
-  },
-  "name": {
-    "first": "Marco",
-    "last": "Rubio",
-    "official_full": "Marco Rubio"
-  },
-  "bio": {
-    "birthday": "1971-05-28",
-    "gender": "M"
-  },
-  "latest_term": {
-    "type": "sen",
-    "start": "2023-01-03",
-    "end": "2025-01-20",
-    "state": "FL",
-    "class": 3,
-    "state_rank": "senior",
-    "party": "Republican",
-    "url": "https://www.rubio.senate.gov",
-    "rss_url": "http://www.rubio.senate.gov/public/?a=rss.feed",
-    "contact_form": "https://www.rubio.senate.gov/public/index.cfm/contact",
-    "address": "284 Russell Senate Office Building Washington DC 20510",
-    "office": "284 Russell Senate Office Building",
-    "phone": "202-224-3041"
-  },
-  "lis_member_id": "S350"
+  }
 }

@@ -1,0 +1,82 @@
+{
+  "id": "119-samdt-2310",
+  "congress": 119,
+  "type": "samdt",
+  "number": 2310,
+  "timeline": [
+    {
+      "actionDate": "2025-06-09",
+      "actor": null,
+      "text": "Senate amendment submitted",
+      "voteIds": []
+    },
+    {
+      "actionDate": "2025-06-09",
+      "actor": null,
+      "text": "Senate amendment proposed (on the floor): Amendment SA 2310 proposed by Senator Thune to language proposed to be stricken by amendment no. 2307.",
+      "voteIds": []
+    },
+    {
+      "actionDate": "2025-06-09",
+      "actor": "Senate",
+      "text": "Amendment SA 2310 proposed by Senator Thune to language proposed to be stricken by amendment no. 2307. (consideration: CR S3276) To improve the bill.",
+      "voteIds": []
+    },
+    {
+      "actionDate": "2025-06-11",
+      "actor": "Senate",
+      "text": "Considered by Senate. (consideration: CR S3336)",
+      "voteIds": []
+    },
+    {
+      "actionDate": "2025-06-12",
+      "actor": null,
+      "text": "Roll call votes on amendments in Senate: Motion to table amendment SA 2310 rejected in Senate by Yea-Nay Vote. 45 - 52. Record Vote Number: 309.",
+      "voteIds": [
+        "119-s-1-309"
+      ]
+    },
+    {
+      "actionDate": "2025-06-12",
+      "actor": "Senate",
+      "text": "Considered by Senate. (consideration: CR S3366)",
+      "voteIds": []
+    },
+    {
+      "actionDate": "2025-06-12",
+      "actor": "Senate",
+      "text": "Motion to table amendment SA 2310 rejected in Senate by Yea-Nay Vote. 45 - 52. Record Vote Number: 309.",
+      "voteIds": [
+        "119-s-1-309"
+      ]
+    },
+    {
+      "actionDate": "2025-06-12",
+      "actor": "Senate",
+      "text": "Proposed amendment SA 2310 withdrawn in Senate.",
+      "voteIds": []
+    }
+  ],
+  "voteIds": [
+    "119-s-1-309"
+  ],
+  "updateDate": "2026-03-12T15:11:43Z",
+  "sources": [
+    {
+      "url": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/s/BILLSTATUS-119s1582.xml",
+      "retrieved": "2026-12-14T02:24:35.422Z",
+      "sha256": "43ac5572487c0604f84292116caad45ade9e9f97153de0b77e94987eb4566559"
+    }
+  ],
+  "chamber": "senate",
+  "purpose": "To improve the bill.",
+  "sponsor": "T000250",
+  "amends": {
+    "type": "bill",
+    "id": "119-s-1582"
+  },
+  "latestAction": {
+    "actionDate": "2025-06-12",
+    "text": "Proposed amendment SA 2310 withdrawn in Senate."
+  }
+}

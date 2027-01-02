@@ -1,97 +1,51 @@
 {
-  "addressInformation": {
-    "city": "Washington",
-    "district": "DC",
-    "officeAddress": "1119 Longworth House Office Building",
-    "phoneNumber": "(202) 225-4911",
-    "zipCode": 20515
-  },
-  "bioguideId": "A000380",
-  "birthYear": "1987",
-  "cosponsoredLegislation": {
-    "count": 567,
-    "url": "https://api.congress.gov/v3/member/A000380/cosponsored-legislation"
-  },
-  "currentMember": true,
-  "depiction": {
-    "attribution": "Image courtesy of the Member",
-    "imageUrl": "/images/legislators/A000380.jpg"
-  },
-  "directOrderName": "Gabe Amo",
-  "district": 1,
-  "firstName": "Gabe",
-  "honorificName": "Mr.",
-  "invertedOrderName": "Amo, Gabe",
+  "bioguide": "A000380",
+  "displayName": "Gabe Amo",
   "lastName": "Amo",
-  "nickName": "Gabe",
-  "officialWebsiteUrl": "https://amo.house.gov",
+  "sortName": "amo gabe",
+  "knownAs": [],
+  "chamber": "house",
+  "state": "RI",
+  "party": "D",
   "partyHistory": [
     {
-      "partyAbbreviation": "D",
-      "partyName": "Democratic",
-      "startYear": 2023
+      "party": "D",
+      "start": "2023-11-07"
     }
   ],
-  "previousNames": [
-    {
-      "directOrderName": "Gabe Amo",
-      "endDate": "2024-06-03T03:59:59Z",
-      "firstName": "Gabe",
-      "honorificName": "Mr.",
-      "invertedOrderName": "Amo, Gabe",
-      "lastName": "Amo",
-      "startDate": "2023-11-14T00:04:00Z"
-    },
-    {
-      "directOrderName": "Gabe Amo",
-      "endDate": "2025-01-17T04:59:59Z",
-      "firstName": "Gabe",
-      "honorificName": "Mr.",
-      "invertedOrderName": "Amo, Gabe",
-      "lastName": "Amo",
-      "startDate": "2024-06-03T04:00:00Z"
-    },
-    {
-      "directOrderName": "Gabe Amo",
-      "firstName": "Gabe",
-      "honorificName": "Mr.",
-      "invertedOrderName": "Amo, Gabe",
-      "lastName": "Amo",
-      "startDate": "2025-01-17T05:00:00Z"
-    }
-  ],
-  "sponsoredLegislation": {
-    "count": 23,
-    "url": "https://api.congress.gov/v3/member/A000380/sponsored-legislation"
+  "current": true,
+  "portrait": {
+    "file": "portraits/A000380.jpg",
+    "sourceUrl": "https://www.congress.gov/img/member/669ace45fa2fb0d731226768_200.jpg",
+    "attribution": "Image courtesy of the Member"
   },
-  "state": "Rhode Island",
-  "terms": [
+  "sources": [
     {
-      "chamber": "House of Representatives",
-      "congress": 118,
-      "district": 1,
-      "endYear": 2025,
-      "memberType": "Representative",
-      "startYear": 2023,
-      "stateCode": "RI",
-      "stateName": "Rhode Island"
+      "url": "https://raw.githubusercontent.com/unitedstates/congress-legislators/main/legislators-historical.yaml",
+      "retrieved": "2026-12-14T02:22:17.006Z",
+      "sha256": "1f0363d15fe61482002cc34bfeec629d5bfda6e1cf51ed911b0dfeeb2e6e7170"
     },
     {
-      "chamber": "House of Representatives",
-      "congress": 119,
-      "district": 1,
-      "memberType": "Representative",
-      "startYear": 2025,
-      "stateCode": "RI",
-      "stateName": "Rhode Island"
+      "url": "https://raw.githubusercontent.com/unitedstates/congress-legislators/main/legislators-current.yaml",
+      "retrieved": "2026-12-14T02:22:16.533Z",
+      "sha256": "1758d2f9070b812a31430b92f5bf7f1f4ee67781a9200a65332af40cfebfc06e"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/unitedstates/congress-legislators/main/legislators-social-media.yaml",
+      "retrieved": "2026-12-14T02:22:16.496Z",
+      "sha256": "b469a0f3641099f473f08c2c505aa2dc7307fa16064924893c56cc10c4829bb6"
+    },
+    {
+      "url": "https://api.congress.gov/v3/member/A000380?format=json",
+      "retrieved": "2026-12-13T15:29:01.617Z",
+      "sha256": "e8f7ef94671cb173e2681c55a1608b70e906fa7a9fb08846638911d1f1a2d639"
     }
   ],
-  "updateDate": "2025-09-24T07:40:19Z",
-  "id": {
-    "bioguide": "A000380",
-    "fec": [
-      "H4RI01265"
-    ],
+  "firstName": "Gabe",
+  "district": 1,
+  "officialWebsiteUrl": "https://amo.house.gov",
+  "ids": {
+    "fec": "H4RI01265",
     "govtrack": 456955,
     "opensecrets": "N00052615",
     "wikipedia": "Gabe Amo",
@@ -99,30 +53,11 @@
     "ballotpedia": "Gabe Amo",
     "pictorial": 13239,
     "google_entity_id": "kg:/g/11gbhzs7wg",
-    "votesmart": 212295,
+    "votesmart": 212295
+  },
+  "social": {
     "twitter": "RepGabeAmo",
     "facebook": "61553581414066",
     "instagram": "repgabeamo"
-  },
-  "name": {
-    "first": "Gabe",
-    "last": "Amo",
-    "official_full": "Gabe Amo"
-  },
-  "bio": {
-    "gender": "M",
-    "birthday": "1987-12-11"
-  },
-  "latest_term": {
-    "type": "rep",
-    "start": "2025-01-03",
-    "end": "2027-01-03",
-    "state": "RI",
-    "district": 1,
-    "party": "Democrat",
-    "url": "https://amo.house.gov",
-    "address": "1119 Longworth House Office Building Washington DC 20515-3901",
-    "office": "1119 Longworth House Office Building",
-    "phone": "202-225-4911"
   }
 }

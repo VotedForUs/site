@@ -1,0 +1,53 @@
+---
+/**
+ * The official documents a vote or bill page was built from, as
+ * `vfu votes-sync` recorded them: where, when retrieved, and the SHA-256 of
+ * what came back, so anyone can fetch the same document and check it.
+ */
+import type { SourceRef } from '@votedforus/votes/types';
+import { formatDate } from '../utils/formatDate';
+
+interface Props {
+  sources: SourceRef[];
+}
+
+const { sources } = Astro.props;
+const host = (url: string) => {
+  try {
+    return new URL(url).host;
+  } catch {
+    return url;
+  }
+};
+---
+{sources.length > 0 && (
+  <section class="sources" aria-labelledby="sources-heading">
+    <h2 id="sources-heading">Sources</h2>
+    <ul>
+      {sources.map((s) => (
+        <li>
+          <a href={s.url} rel="noopener noreferrer">{host(s.url)}</a>
+          <span class="source-detail">
+            retrieved {formatDate(s.retrieved)} · SHA-256 <code title={s.sha256}>{s.sha256.slice(0, 12)}</code>
+          </span>
+        </li>
+      ))}
+    </ul>
+  </section>
+)}
+
+<style>
+  .sources ul {
+    list-style: none;
+    padding: 0;
+  }
+  .sources li {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0 0.5em;
+    word-break: break-all;
+  }
+  .source-detail {
+    color: var(--fg-muted);
+  }
+</style>

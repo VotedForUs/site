@@ -1,178 +1,66 @@
 {
-  "addressInformation": {
-    "city": "Washington",
-    "district": "DC",
-    "officeAddress": "2312 Rayburn House Office Building",
-    "phoneNumber": "(202) 225-8220",
-    "zipCode": 20515
-  },
-  "bioguideId": "B001300",
-  "birthYear": "1976",
-  "cosponsoredLegislation": {
-    "count": 3059,
-    "url": "https://api.congress.gov/v3/member/B001300/cosponsored-legislation"
-  },
-  "currentMember": true,
-  "depiction": {
-    "attribution": "Image courtesy of the Member",
-    "imageUrl": "/images/legislators/B001300.jpg"
-  },
-  "directOrderName": "Nanette Diaz Barragán",
-  "district": 44,
-  "firstName": "Nanette",
-  "honorificName": "Ms.",
-  "invertedOrderName": "Barragán, Nanette Diaz",
+  "bioguide": "B001300",
+  "displayName": "Nanette Diaz Barragán",
   "lastName": "Barragán",
-  "middleName": "Diaz",
-  "officialWebsiteUrl": "https://barragan.house.gov",
+  "sortName": "barragan nanette diaz",
+  "knownAs": [],
+  "chamber": "house",
+  "state": "CA",
+  "party": "D",
   "partyHistory": [
     {
-      "partyAbbreviation": "D",
-      "partyName": "Democratic",
-      "startYear": 2017
+      "party": "D",
+      "start": "2017-01-03"
     }
   ],
-  "previousNames": [
-    {
-      "directOrderName": "Nanette Diaz Barragan",
-      "endDate": "2024-02-27T13:20:48Z",
-      "firstName": "Nanette",
-      "honorificName": "Ms.",
-      "invertedOrderName": "Barragan, Nanette Diaz",
-      "lastName": "Barragan",
-      "middleName": "Diaz",
-      "startDate": "2023-06-01T04:00:00Z"
-    },
-    {
-      "directOrderName": "Nanette Diaz Barragan",
-      "endDate": "2023-06-01T03:59:59Z",
-      "firstName": "Nanette",
-      "honorificName": "Ms.",
-      "invertedOrderName": "Barragan, Nanette Diaz",
-      "lastName": "Barragan",
-      "middleName": "Diaz",
-      "startDate": "2017-01-03T05:00:00Z"
-    },
-    {
-      "directOrderName": "Nanette Diaz Barragán",
-      "endDate": "2024-06-03T03:59:59Z",
-      "firstName": "Nanette",
-      "honorificName": "Ms.",
-      "invertedOrderName": "Barragán, Nanette Diaz",
-      "lastName": "Barragán",
-      "middleName": "Diaz",
-      "startDate": "2024-02-27T13:20:49Z"
-    },
-    {
-      "directOrderName": "Nanette Diaz Barragán",
-      "firstName": "Nanette",
-      "honorificName": "Ms.",
-      "invertedOrderName": "Barragán, Nanette Diaz",
-      "lastName": "Barragán",
-      "middleName": "Diaz",
-      "startDate": "2024-06-03T04:00:00Z"
-    }
-  ],
-  "sponsoredLegislation": {
-    "count": 127,
-    "url": "https://api.congress.gov/v3/member/B001300/sponsored-legislation"
+  "current": true,
+  "portrait": {
+    "file": "portraits/B001300.jpg",
+    "sourceUrl": "https://www.congress.gov/img/member/b001300_200.jpg",
+    "attribution": "Image courtesy of the Member"
   },
-  "state": "California",
-  "terms": [
+  "sources": [
     {
-      "chamber": "House of Representatives",
-      "congress": 115,
-      "district": 44,
-      "endYear": 2019,
-      "memberType": "Representative",
-      "startYear": 2017,
-      "stateCode": "CA",
-      "stateName": "California"
+      "url": "https://raw.githubusercontent.com/unitedstates/congress-legislators/main/legislators-historical.yaml",
+      "retrieved": "2026-12-14T02:22:17.006Z",
+      "sha256": "1f0363d15fe61482002cc34bfeec629d5bfda6e1cf51ed911b0dfeeb2e6e7170"
     },
     {
-      "chamber": "House of Representatives",
-      "congress": 116,
-      "district": 44,
-      "endYear": 2021,
-      "memberType": "Representative",
-      "startYear": 2019,
-      "stateCode": "CA",
-      "stateName": "California"
+      "url": "https://raw.githubusercontent.com/unitedstates/congress-legislators/main/legislators-current.yaml",
+      "retrieved": "2026-12-14T02:22:16.533Z",
+      "sha256": "1758d2f9070b812a31430b92f5bf7f1f4ee67781a9200a65332af40cfebfc06e"
     },
     {
-      "chamber": "House of Representatives",
-      "congress": 117,
-      "district": 44,
-      "endYear": 2023,
-      "memberType": "Representative",
-      "startYear": 2021,
-      "stateCode": "CA",
-      "stateName": "California"
+      "url": "https://raw.githubusercontent.com/unitedstates/congress-legislators/main/legislators-social-media.yaml",
+      "retrieved": "2026-12-14T02:22:16.496Z",
+      "sha256": "b469a0f3641099f473f08c2c505aa2dc7307fa16064924893c56cc10c4829bb6"
     },
     {
-      "chamber": "House of Representatives",
-      "congress": 118,
-      "district": 44,
-      "endYear": 2025,
-      "memberType": "Representative",
-      "startYear": 2023,
-      "stateCode": "CA",
-      "stateName": "California"
-    },
-    {
-      "chamber": "House of Representatives",
-      "congress": 119,
-      "district": 44,
-      "memberType": "Representative",
-      "startYear": 2025,
-      "stateCode": "CA",
-      "stateName": "California"
+      "url": "https://api.congress.gov/v3/member/B001300?format=json",
+      "retrieved": "2026-12-13T15:29:22.633Z",
+      "sha256": "bada9a819d1d54e5ccc893b5837fea3bd4424723336726c4ce1608b4aea0548d"
     }
   ],
-  "updateDate": "2025-09-24T07:40:15Z",
-  "id": {
-    "bioguide": "B001300",
+  "firstName": "Nanette",
+  "district": 44,
+  "officialWebsiteUrl": "https://barragan.house.gov",
+  "ids": {
     "govtrack": 412687,
     "wikipedia": "Nanette Barragán",
     "wikidata": "Q21662745",
     "votesmart": 166270,
-    "fec": [
-      "H6CA44103"
-    ],
+    "fec": "H6CA44103",
     "opensecrets": "N00037019",
     "maplight": 2199,
     "google_entity_id": "kg:/g/11bx55ybbz",
     "cspan": 104730,
     "icpsr": 21703,
     "ballotpedia": "Nanette Barragán",
-    "pictorial": 12958,
-    "facebook": "CongresswomanBarragan",
+    "pictorial": 12958
+  },
+  "social": {
     "twitter": "RepBarragan",
-    "twitter_id": 816833925456789500,
-    "instagram": "repbarragan",
-    "mastodon": "@RepBarragan@mastodon.world",
-    "bluesky": "repbarragan.bsky.social"
-  },
-  "name": {
-    "first": "Nanette",
-    "middle": "Diaz",
-    "last": "Barragán",
-    "official_full": "Nanette Diaz Barragán"
-  },
-  "bio": {
-    "gender": "F",
-    "birthday": "1976-09-15"
-  },
-  "latest_term": {
-    "type": "rep",
-    "start": "2025-01-03",
-    "end": "2027-01-03",
-    "state": "CA",
-    "district": 44,
-    "party": "Democrat",
-    "url": "https://barragan.house.gov",
-    "address": "2312 Rayburn House Office Building Washington DC 20515-0544",
-    "office": "2312 Rayburn House Office Building",
-    "phone": "202-225-8220"
+    "facebook": "CongresswomanBarragan",
+    "instagram": "repbarragan"
   }
 }

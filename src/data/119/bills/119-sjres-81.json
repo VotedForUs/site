@@ -1,0 +1,134 @@
+{
+  "id": "119-sjres-81",
+  "congress": 119,
+  "type": "sjres",
+  "number": 81,
+  "title": "A joint resolution terminating the national emergency declared to impose duties on articles imported from Brazil.",
+  "titles": [
+    {
+      "title": "A joint resolution terminating the national emergency declared to impose duties on articles imported from Brazil.",
+      "titleType": "Official Title as Introduced",
+      "billTextVersionCode": "IS"
+    },
+    {
+      "title": "A joint resolution terminating the national emergency declared to impose duties on articles imported from Brazil.",
+      "titleType": "Display Title"
+    }
+  ],
+  "crsSummaries": [
+    {
+      "actionDate": "2025-09-18",
+      "actionDesc": "Introduced in Senate",
+      "text": "<p>This joint resolution terminates the national emergency that was declared by President Donald J. Trump in an executive order on July 30, 2025,&nbsp;that also imposed an&nbsp;additional 40% tariff on certain imports from Brazil based on the emergency declaration. (The executive order exempted certain products, such as civil aircraft and parts, wood pulp, precious metals, energy and energy products, and fertilizers, from this additional tariff.)</p>",
+      "updateDate": "2026-04-28T12:58:14Z",
+      "versionCode": "00"
+    }
+  ],
+  "relatedBills": [
+    {
+      "id": "119-hjres-147",
+      "relationships": [
+        {
+          "identifiedBy": "CRS",
+          "type": "Identical bill"
+        }
+      ]
+    }
+  ],
+  "laws": [],
+  "status": "inProgress",
+  "timeline": [
+    {
+      "actionDate": "2025-09-18",
+      "actor": null,
+      "text": "Introduced in Senate",
+      "voteIds": []
+    },
+    {
+      "actionDate": "2025-09-18",
+      "actor": "Senate",
+      "text": "Read twice and referred to the Committee on Finance.",
+      "voteIds": []
+    },
+    {
+      "actionDate": "2025-10-28",
+      "actor": "Senate",
+      "text": "Senate Committee on Finance discharged pursuant to the order of 10/07/2025.",
+      "voteIds": []
+    },
+    {
+      "actionDate": "2025-10-28",
+      "actor": "Senate",
+      "text": "Measure laid before Senate by unanimous consent. (consideration: CR S7766-7779)",
+      "voteIds": []
+    },
+    {
+      "actionDate": "2025-10-28",
+      "actor": "Senate",
+      "text": "Passed Senate without amendment by Yea-Nay Vote. 52 - 48. Record Vote Number: 594. (text: CR S7778-7779)",
+      "voteIds": [
+        "119-s-1-594"
+      ]
+    },
+    {
+      "actionDate": "2025-10-30",
+      "actor": "Senate",
+      "text": "Message on Senate action sent to the House.",
+      "voteIds": []
+    },
+    {
+      "actionDate": "2025-10-31",
+      "actor": "House",
+      "text": "Received in the House.",
+      "voteIds": [],
+      "actionTime": "13:04:27"
+    },
+    {
+      "actionDate": "2025-10-31",
+      "actor": "House",
+      "text": "Held at the desk.",
+      "voteIds": [],
+      "actionTime": "13:15:21"
+    }
+  ],
+  "finalVotes": {},
+  "voteIds": [
+    "119-s-1-594"
+  ],
+  "sources": [
+    {
+      "url": "https://api.congress.gov/v3/bill/119/sjres/81?format=json",
+      "retrieved": "2026-12-14T03:07:25.242Z",
+      "sha256": "18ed9f12d7e4724eb74055a768228ad936af41a1d5ecf572b77337961d9804ed"
+    },
+    {
+      "url": "https://api.congress.gov/v3/bill/119/sjres/81/actions?format=json&limit=250&offset=0",
+      "retrieved": "2026-12-14T03:07:24.848Z",
+      "sha256": "d4c8609dd05f55f9eb22bee1cafaccac913bdeb9d8212928bcadd75f056b317b"
+    },
+    {
+      "url": "https://api.congress.gov/v3/bill/119/sjres/81/titles?format=json&limit=250",
+      "retrieved": "2026-12-14T03:07:26.199Z",
+      "sha256": "737b9fc673600612b96656b8d10dec3194a896a6ba2f8aa30c5cbc06e5b039d7"
+    },
+    {
+      "url": "https://api.congress.gov/v3/bill/119/sjres/81/summaries?format=json&limit=250&offset=0",
+      "retrieved": "2026-12-14T03:07:26.905Z",
+      "sha256": "7ebc770f10e6222b32e02d32d649a28b91e89a9bacf9b9426f87bd83e9aa52e8"
+    },
+    {
+      "url": "https://api.congress.gov/v3/bill/119/sjres/81/relatedbills?format=json&limit=250&offset=0",
+      "retrieved": "2026-12-14T03:07:27.654Z",
+      "sha256": "b7475ad339c36d81d31bae687263887eaa41a471a94b1df04192b51a70e01fba"
+    }
+  ],
+  "introducedDate": "2025-09-18",
+  "originChamber": "senate",
+  "sponsor": "K000384",
+  "policyArea": "Foreign Trade and International Finance",
+  "latestAction": {
+    "actionDate": "2025-10-31",
+    "text": "Held at the desk."
+  },
+  "updateDate": "2026-04-28T13:01:26Z"
+}

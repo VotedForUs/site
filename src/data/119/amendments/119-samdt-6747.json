@@ -1,0 +1,64 @@
+{
+  "id": "119-samdt-6747",
+  "congress": 119,
+  "type": "samdt",
+  "number": 6747,
+  "timeline": [
+    {
+      "actionDate": "2026-08-06",
+      "actor": null,
+      "text": "Senate amendment submitted",
+      "voteIds": []
+    },
+    {
+      "actionDate": "2026-08-08",
+      "actor": null,
+      "text": "Roll call votes on amendments in Senate: Motion to table amendment SA 6747 agreed to in Senate by Yea-Nay Vote. 61 - 32. Record Vote Number: 227.",
+      "voteIds": [
+        "119-s-2-227"
+      ]
+    },
+    {
+      "actionDate": "2026-08-08",
+      "actor": null,
+      "text": "Senate amendment proposed (on the floor): Amendment SA 6747 proposed by Senator Budd to Amendment SA 6732.",
+      "voteIds": []
+    },
+    {
+      "actionDate": "2026-08-08",
+      "actor": "Senate",
+      "text": "Amendment SA 6747 proposed by Senator Budd to Amendment SA 6732. (consideration: CR S4542, S4554-4555)",
+      "voteIds": []
+    },
+    {
+      "actionDate": "2026-08-08",
+      "actor": "Senate",
+      "text": "Motion to table amendment SA 6747 agreed to in Senate by Yea-Nay Vote. 61 - 32. Record Vote Number: 227.",
+      "voteIds": [
+        "119-s-2-227"
+      ]
+    }
+  ],
+  "voteIds": [
+    "119-s-2-227"
+  ],
+  "updateDate": "2026-08-11T11:08:28Z",
+  "sources": [
+    {
+      "url": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/hr/BILLSTATUS-119hr6500.xml",
+      "retrieved": "2026-12-14T02:24:09.184Z",
+      "sha256": "e49f8d1a6f3750dab1a0b8e40e796cfdf3651e18b3d423de3e71ffdc088fc801"
+    }
+  ],
+  "chamber": "senate",
+  "purpose": "To strike section 2019.",
+  "sponsor": "B001305",
+  "amends": {
+    "type": "amendment",
+    "id": "119-samdt-6732"
+  },
+  "latestAction": {
+    "actionDate": "2026-08-08",
+    "text": "Motion to table amendment SA 6747 agreed to in Senate by Yea-Nay Vote. 61 - 32. Record Vote Number: 227."
+  }
+}

@@ -1,0 +1,77 @@
+{
+  "id": "119-samdt-1989",
+  "congress": 119,
+  "type": "samdt",
+  "number": 1989,
+  "timeline": [
+    {
+      "actionDate": "2025-04-04",
+      "actor": null,
+      "text": "Senate amendment submitted",
+      "voteIds": []
+    },
+    {
+      "actionDate": "2025-04-05",
+      "actor": null,
+      "text": "Roll call votes on amendments in Senate: Amendment SA 1989 not agreed to in Senate by Yea-Nay Vote. 49 - 50. Record Vote Number: 189.",
+      "voteIds": [
+        "119-s-1-189"
+      ]
+    },
+    {
+      "actionDate": "2025-04-05",
+      "actor": null,
+      "text": "Senate amendment not agreed to: Amendment SA 1989 not agreed to in Senate by Yea-Nay Vote. 49 - 50. Record Vote Number: 189.",
+      "voteIds": [
+        "119-s-1-189"
+      ]
+    },
+    {
+      "actionDate": "2025-04-05",
+      "actor": null,
+      "text": "Senate amendment proposed (on the floor): Amendment SA 1989 proposed by Senator Wyden to Amendment SA 1717.",
+      "voteIds": []
+    },
+    {
+      "actionDate": "2025-04-05",
+      "actor": "Senate",
+      "text": "Amendment SA 1989 proposed by Senator Wyden to Amendment SA 1717. (consideration: CR S2359) To strike section 2001(b)(4) relating to reconciliation instructions to the Committee on Energy and Commerce of the House of Representatives to cut $880,000,000,000 from Medicaid.",
+      "voteIds": []
+    },
+    {
+      "actionDate": "2025-04-05",
+      "actor": "Senate",
+      "text": "Amendment SA 1989 not agreed to in Senate by Yea-Nay Vote. 49 - 50. Record Vote Number: 189.",
+      "voteIds": [
+        "119-s-1-189"
+      ]
+    }
+  ],
+  "voteIds": [
+    "119-s-1-189"
+  ],
+  "updateDate": "2025-04-05T06:17:36Z",
+  "sources": [
+    {
+      "url": "https://api.congress.gov/v3/amendment/119/samdt/1989?format=json",
+      "retrieved": "2026-12-14T03:04:46.911Z",
+      "sha256": "7bb9dc8dca97c8fb9894e20f7bf749ba64e7c716f55a60cc8ef25ff28338dfaf"
+    },
+    {
+      "url": "https://api.congress.gov/v3/amendment/119/samdt/1989/actions?format=json&limit=250&offset=0",
+      "retrieved": "2026-12-14T03:04:46.145Z",
+      "sha256": "a153e97c12a7cc10abf617c6289a3f38fa4b56e05d3a2a6ccb05fc898e75f283"
+    }
+  ],
+  "chamber": "senate",
+  "purpose": "To strike section 2001(b)(4) relating to reconciliation instructions to the Committee on Energy and Commerce of the House of Representatives to cut $880,000,000,000 from Medicaid.",
+  "sponsor": "W000779",
+  "amends": {
+    "type": "amendment",
+    "id": "119-samdt-1717"
+  },
+  "latestAction": {
+    "actionDate": "2025-04-05",
+    "text": "Amendment SA 1989 not agreed to in Senate by Yea-Nay Vote. 49 - 50. Record Vote Number: 189."
+  }
+}

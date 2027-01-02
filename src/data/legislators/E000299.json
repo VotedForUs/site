@@ -1,116 +1,51 @@
 {
-  "addressInformation": {
-    "city": "Washington",
-    "district": "DC",
-    "officeAddress": "2448 Rayburn House Office Building",
-    "phoneNumber": "(202) 225-4831",
-    "zipCode": 20515
-  },
-  "bioguideId": "E000299",
-  "birthYear": "1969",
-  "cosponsoredLegislation": {
-    "count": 1467,
-    "url": "https://api.congress.gov/v3/member/E000299/cosponsored-legislation"
-  },
-  "currentMember": true,
-  "depiction": {
-    "attribution": "Image courtesy of the Member",
-    "imageUrl": "/images/legislators/E000299.jpg"
-  },
-  "directOrderName": "Veronica Escobar",
-  "district": 16,
-  "firstName": "Veronica",
-  "honorificName": "Ms.",
-  "invertedOrderName": "Escobar, Veronica",
+  "bioguide": "E000299",
+  "displayName": "Veronica Escobar",
   "lastName": "Escobar",
-  "officialWebsiteUrl": "https://escobar.house.gov",
+  "sortName": "escobar veronica",
+  "knownAs": [],
+  "chamber": "house",
+  "state": "TX",
+  "party": "D",
   "partyHistory": [
     {
-      "partyAbbreviation": "D",
-      "partyName": "Democratic",
-      "startYear": 2019
+      "party": "D",
+      "start": "2019-01-03"
     }
   ],
-  "previousNames": [
-    {
-      "directOrderName": "Veronica Escobar",
-      "endDate": "2023-06-01T03:59:59Z",
-      "firstName": "Veronica",
-      "honorificName": "Ms.",
-      "invertedOrderName": "Escobar, Veronica",
-      "lastName": "Escobar",
-      "startDate": "2019-01-03T05:00:00Z"
-    },
-    {
-      "directOrderName": "Veronica Escobar",
-      "endDate": "2024-06-03T03:59:59Z",
-      "firstName": "Veronica",
-      "honorificName": "Ms.",
-      "invertedOrderName": "Escobar, Veronica",
-      "lastName": "Escobar",
-      "startDate": "2023-06-01T04:00:00Z"
-    },
-    {
-      "directOrderName": "Veronica Escobar",
-      "firstName": "Veronica",
-      "honorificName": "Ms.",
-      "invertedOrderName": "Escobar, Veronica",
-      "lastName": "Escobar",
-      "startDate": "2024-06-03T04:00:00Z"
-    }
-  ],
-  "sponsoredLegislation": {
-    "count": 73,
-    "url": "https://api.congress.gov/v3/member/E000299/sponsored-legislation"
+  "current": true,
+  "portrait": {
+    "file": "portraits/E000299.jpg",
+    "sourceUrl": "https://www.congress.gov/img/member/e000299_200.jpg",
+    "attribution": "Image courtesy of the Member"
   },
-  "state": "Texas",
-  "terms": [
+  "sources": [
     {
-      "chamber": "House of Representatives",
-      "congress": 116,
-      "district": 16,
-      "endYear": 2021,
-      "memberType": "Representative",
-      "startYear": 2019,
-      "stateCode": "TX",
-      "stateName": "Texas"
+      "url": "https://raw.githubusercontent.com/unitedstates/congress-legislators/main/legislators-historical.yaml",
+      "retrieved": "2026-12-14T02:22:17.006Z",
+      "sha256": "1f0363d15fe61482002cc34bfeec629d5bfda6e1cf51ed911b0dfeeb2e6e7170"
     },
     {
-      "chamber": "House of Representatives",
-      "congress": 117,
-      "district": 16,
-      "endYear": 2023,
-      "memberType": "Representative",
-      "startYear": 2021,
-      "stateCode": "TX",
-      "stateName": "Texas"
+      "url": "https://raw.githubusercontent.com/unitedstates/congress-legislators/main/legislators-current.yaml",
+      "retrieved": "2026-12-14T02:22:16.533Z",
+      "sha256": "1758d2f9070b812a31430b92f5bf7f1f4ee67781a9200a65332af40cfebfc06e"
     },
     {
-      "chamber": "House of Representatives",
-      "congress": 118,
-      "district": 16,
-      "endYear": 2025,
-      "memberType": "Representative",
-      "startYear": 2023,
-      "stateCode": "TX",
-      "stateName": "Texas"
+      "url": "https://raw.githubusercontent.com/unitedstates/congress-legislators/main/legislators-social-media.yaml",
+      "retrieved": "2026-12-14T02:22:16.496Z",
+      "sha256": "b469a0f3641099f473f08c2c505aa2dc7307fa16064924893c56cc10c4829bb6"
     },
     {
-      "chamber": "House of Representatives",
-      "congress": 119,
-      "district": 16,
-      "memberType": "Representative",
-      "startYear": 2025,
-      "stateCode": "TX",
-      "stateName": "Texas"
+      "url": "https://api.congress.gov/v3/member/E000299?format=json",
+      "retrieved": "2026-12-13T15:30:46.590Z",
+      "sha256": "832da439f34f6cd9bf341acb844c9b497964f3c2c03e651d1ed8a82ea3d930ec"
     }
   ],
-  "updateDate": "2025-09-24T07:40:16Z",
-  "id": {
-    "bioguide": "E000299",
-    "fec": [
-      "H8TX16109"
-    ],
+  "firstName": "Veronica",
+  "district": 16,
+  "officialWebsiteUrl": "https://escobar.house.gov",
+  "ids": {
+    "fec": "H8TX16109",
     "govtrack": 412825,
     "wikipedia": "Veronica Escobar",
     "wikidata": "Q52274267",
@@ -119,32 +54,11 @@
     "icpsr": 21917,
     "ballotpedia": "Veronica Escobar",
     "google_entity_id": "kg:/g/11ghdw9g9p",
-    "pictorial": 13273,
+    "pictorial": 13273
+  },
+  "social": {
     "twitter": "RepEscobar",
-    "twitter_id": 1075517806551154700,
     "facebook": "RepEscobar",
-    "instagram": "repescobar",
-    "youtube_id": "UC46TX2P8K0CA_4gZv8_R2Og"
-  },
-  "name": {
-    "first": "Veronica",
-    "last": "Escobar",
-    "official_full": "Veronica Escobar"
-  },
-  "bio": {
-    "gender": "F",
-    "birthday": "1969-09-15"
-  },
-  "latest_term": {
-    "type": "rep",
-    "start": "2025-01-03",
-    "end": "2027-01-03",
-    "state": "TX",
-    "district": 16,
-    "party": "Democrat",
-    "url": "https://escobar.house.gov",
-    "address": "2448 Rayburn House Office Building Washington DC 20515-4316",
-    "office": "2448 Rayburn House Office Building",
-    "phone": "202-225-4831"
+    "instagram": "repescobar"
   }
 }

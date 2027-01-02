@@ -1,0 +1,77 @@
+{
+  "id": "119-hamdt-249",
+  "congress": 119,
+  "type": "hamdt",
+  "number": 249,
+  "timeline": [
+    {
+      "actionDate": "2026-07-21",
+      "actor": null,
+      "text": "House Amendment Offered",
+      "voteIds": [],
+      "actionTime": "18:17:00"
+    },
+    {
+      "actionDate": "2026-07-21",
+      "actor": null,
+      "text": "Amendment (A008) offered by Mr. Gallagher. (consideration: CR H4993-4994, H5012-5013; text: CR H4993)",
+      "voteIds": [],
+      "actionTime": "18:17:00"
+    },
+    {
+      "actionDate": "2026-07-21",
+      "actor": null,
+      "text": "Roll call votes on amendments in House",
+      "voteIds": [
+        "119-h-2-261"
+      ],
+      "actionTime": "21:29:41"
+    },
+    {
+      "actionDate": "2026-07-21",
+      "actor": null,
+      "text": "House amendment not agreed to: On agreeing to the Gallagher amendment (A008) Failed by recorded vote: 212 - 216 (Roll no. 261).",
+      "voteIds": [
+        "119-h-2-261"
+      ],
+      "actionTime": "21:29:41"
+    },
+    {
+      "actionDate": "2026-07-21",
+      "actor": null,
+      "text": "On agreeing to the Gallagher amendment (A008) Failed by recorded vote: 212 - 216 (Roll no. 261).",
+      "voteIds": [
+        "119-h-2-261"
+      ],
+      "actionTime": "21:29:41"
+    }
+  ],
+  "voteIds": [
+    "119-h-2-261"
+  ],
+  "updateDate": "2026-07-23T16:34:54Z",
+  "sources": [
+    {
+      "url": "https://api.congress.gov/v3/amendment/119/hamdt/249?format=json",
+      "retrieved": "2026-12-14T02:25:29.269Z",
+      "sha256": "f0e861bddb430f209c57da3db0b0b843ed00c09e0cdcb79101c2e8c5327dbff2"
+    },
+    {
+      "url": "https://api.congress.gov/v3/amendment/119/hamdt/249/actions?format=json&limit=250&offset=0",
+      "retrieved": "2026-12-14T02:25:27.941Z",
+      "sha256": "8f410e96a15dcf048be9f6186a836dc0789a05f02d25e58e699c75cb2e404433"
+    }
+  ],
+  "chamber": "house",
+  "purpose": "Amendment sought to conduct a study to explore mechanisms by which federal authority can preempt or otherwise mitigate state actions that effectively undermine domestic refining capacity critical to national defense.",
+  "description": "An amendment numbered 8 printed in Part A of House Report 119-755 to open up a study to be conducted to explore mechanisms by which federal authority can preempt or otherwise mitigate state actions that effectively undermine domestic refining capacity critical to national defense. Also, the amendment improves transparency on how state fuel policies may impact national security, and how the Federal government may intervene.",
+  "sponsor": "G000607",
+  "amends": {
+    "type": "bill",
+    "id": "119-hr-8800"
+  },
+  "latestAction": {
+    "actionDate": "2026-07-21",
+    "text": "On agreeing to the Gallagher amendment (A008) Failed by recorded vote: 212 - 216 (Roll no. 261)."
+  }
+}

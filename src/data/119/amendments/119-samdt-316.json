@@ -1,0 +1,77 @@
+{
+  "id": "119-samdt-316",
+  "congress": 119,
+  "type": "samdt",
+  "number": 316,
+  "timeline": [
+    {
+      "actionDate": "2025-02-20",
+      "actor": null,
+      "text": "Roll call votes on amendments in Senate: Amendment SA 316 not agreed to in Senate by Yea-Nay Vote. 48 - 52. Record Vote Number: 69.",
+      "voteIds": [
+        "119-s-1-69"
+      ]
+    },
+    {
+      "actionDate": "2025-02-20",
+      "actor": null,
+      "text": "Senate amendment not agreed to: Amendment SA 316 not agreed to in Senate by Yea-Nay Vote. 48 - 52. Record Vote Number: 69.",
+      "voteIds": [
+        "119-s-1-69"
+      ]
+    },
+    {
+      "actionDate": "2025-02-20",
+      "actor": null,
+      "text": "Senate amendment submitted",
+      "voteIds": []
+    },
+    {
+      "actionDate": "2025-02-20",
+      "actor": null,
+      "text": "Senate amendment proposed (on the floor): Amendment SA 316 proposed by Senator Schiff.",
+      "voteIds": []
+    },
+    {
+      "actionDate": "2025-02-20",
+      "actor": "Senate",
+      "text": "Amendment SA 316 proposed by Senator Schiff. (consideration: CR S1104) To establish a deficit-neutral reserve fund relating to supporting Federal wildland firefighters and associated personnel.",
+      "voteIds": []
+    },
+    {
+      "actionDate": "2025-02-20",
+      "actor": "Senate",
+      "text": "Amendment SA 316 not agreed to in Senate by Yea-Nay Vote. 48 - 52. Record Vote Number: 69.",
+      "voteIds": [
+        "119-s-1-69"
+      ]
+    }
+  ],
+  "voteIds": [
+    "119-s-1-69"
+  ],
+  "updateDate": "2026-03-12T15:02:36Z",
+  "sources": [
+    {
+      "url": "https://api.congress.gov/v3/amendment/119/samdt/316?format=json",
+      "retrieved": "2026-12-14T03:05:58.479Z",
+      "sha256": "40ed5baf36f46b901d9e988994d19649e69ae56d9deb2821657e32c6b730077a"
+    },
+    {
+      "url": "https://api.congress.gov/v3/amendment/119/samdt/316/actions?format=json&limit=250&offset=0",
+      "retrieved": "2026-12-14T03:05:57.736Z",
+      "sha256": "eb5df8b8ee160f8cc6b436b86bb588debdadd6bd5c6435658af15026bda22d89"
+    }
+  ],
+  "chamber": "senate",
+  "purpose": "To establish a deficit-neutral reserve fund relating to supporting Federal wildland firefighters and associated personnel.",
+  "sponsor": "S001150",
+  "amends": {
+    "type": "bill",
+    "id": "119-sconres-7"
+  },
+  "latestAction": {
+    "actionDate": "2025-02-20",
+    "text": "Amendment SA 316 not agreed to in Senate by Yea-Nay Vote. 48 - 52. Record Vote Number: 69."
+  }
+}

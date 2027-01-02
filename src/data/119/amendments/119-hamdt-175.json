@@ -1,0 +1,92 @@
+{
+  "id": "119-hamdt-175",
+  "congress": 119,
+  "type": "hamdt",
+  "number": 175,
+  "timeline": [
+    {
+      "actionDate": "2026-04-17",
+      "actor": null,
+      "text": "House Amendment Offered",
+      "voteIds": [],
+      "actionTime": "00:05:03"
+    },
+    {
+      "actionDate": "2026-04-17",
+      "actor": null,
+      "text": "Amendment (A001) offered by Mr. Scott, Austin. (consideration: CR H2953; text: CR H2953)",
+      "voteIds": [],
+      "actionTime": "00:05:03"
+    },
+    {
+      "actionDate": "2026-04-17",
+      "actor": null,
+      "text": "Roll call votes on amendments in House",
+      "voteIds": [
+        "119-h-2-122",
+        "119-h-2-123"
+      ],
+      "actionTime": "01:14:13"
+    },
+    {
+      "actionDate": "2026-04-17",
+      "actor": null,
+      "text": "On ordering the previous question on the amendment and the Agreed to by the Yeas and Nays: 211 - 210 (Roll no. 122).",
+      "voteIds": [
+        "119-h-2-122"
+      ],
+      "actionTime": "01:14:13"
+    },
+    {
+      "actionDate": "2026-04-17",
+      "actor": null,
+      "text": "On ordering the previous question on the amendment and the resolution Agreed to by the Yeas and Nays: 211 - 210 (Roll no. 122).",
+      "voteIds": [
+        "119-h-2-122"
+      ],
+      "actionTime": "01:14:13"
+    },
+    {
+      "actionDate": "2026-04-17",
+      "actor": null,
+      "text": "House amendment not agreed to: On agreeing to the Scott, Austin amendment (A001) Failed by the Yeas and Nays: 200 - 220 (Roll no. 123).",
+      "voteIds": [
+        "119-h-2-123"
+      ],
+      "actionTime": "01:23:24"
+    },
+    {
+      "actionDate": "2026-04-17",
+      "actor": null,
+      "text": "On agreeing to the Scott, Austin amendment (A001) Failed by the Yeas and Nays: 200 - 220 (Roll no. 123).",
+      "voteIds": [
+        "119-h-2-123"
+      ],
+      "actionTime": "01:23:24"
+    }
+  ],
+  "voteIds": [
+    "119-h-2-122",
+    "119-h-2-123"
+  ],
+  "updateDate": "2026-07-04T04:09:20Z",
+  "sources": [
+    {
+      "url": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/hres/BILLSTATUS-119hres1175.xml",
+      "retrieved": "2026-12-14T02:24:47.586Z",
+      "sha256": "910049d664129e5e28a77c19c90d07b9c416c5c6df9826f1379cde7261adcd07"
+    }
+  ],
+  "chamber": "house",
+  "purpose": "Amendment sought to strike the first section after the resolving clause and insert a new paragraph providing for the consideration of H.R. 8035, title VII of the Foreign Intelligence Surveillance Act of 1978.",
+  "description": "An amendment to strike the first section after the resolving clause and insert a new paragraph providing for the consideration of H.R. 8035, title VII of the Foreign Intelligence Surveillance Act of 1978.",
+  "sponsor": "S001189",
+  "amends": {
+    "type": "bill",
+    "id": "119-hres-1175"
+  },
+  "latestAction": {
+    "actionDate": "2026-04-17",
+    "text": "On agreeing to the Scott, Austin amendment (A001) Failed by the Yeas and Nays: 200 - 220 (Roll no. 123)."
+  }
+}

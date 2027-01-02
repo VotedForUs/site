@@ -1,0 +1,135 @@
+{
+  "id": "119-s-2144",
+  "congress": 119,
+  "type": "s",
+  "number": 2144,
+  "title": "A bill to improve the safety and security of Members of Congress, immediate family members of Members of Congress, and congressional staff.",
+  "titles": [
+    {
+      "title": "A bill to improve the safety and security of Members of Congress, immediate family members of Members of Congress, and congressional staff.",
+      "titleType": "Official Title as Introduced",
+      "billTextVersionCode": "IS"
+    },
+    {
+      "title": "A bill to improve the safety and security of Members of Congress, immediate family members of Members of Congress, and congressional staff.",
+      "titleType": "Display Title"
+    }
+  ],
+  "crsSummaries": [],
+  "relatedBills": [
+    {
+      "id": "119-s-2850",
+      "relationships": [
+        {
+          "identifiedBy": "CRS",
+          "type": "Related bill"
+        }
+      ]
+    },
+    {
+      "id": "119-s-2851",
+      "relationships": [
+        {
+          "identifiedBy": "CRS",
+          "type": "Related bill"
+        }
+      ]
+    }
+  ],
+  "laws": [],
+  "status": "inProgress",
+  "timeline": [
+    {
+      "actionDate": "2025-06-23",
+      "actor": null,
+      "text": "Introduced in Senate",
+      "voteIds": []
+    },
+    {
+      "actionDate": "2025-06-23",
+      "actor": "Senate",
+      "text": "Read twice and referred to the Committee on Homeland Security and Governmental Affairs.",
+      "voteIds": []
+    },
+    {
+      "actionDate": "2025-09-29",
+      "actor": "Senate",
+      "text": "Senate Committee on Homeland Security and Governmental Affairs discharged by Unanimous Consent.",
+      "voteIds": []
+    },
+    {
+      "actionDate": "2025-09-29",
+      "actor": "Senate",
+      "text": "Measure laid before Senate by unanimous consent. (consideration: CR S6844)",
+      "voteIds": []
+    },
+    {
+      "actionDate": "2025-09-29",
+      "actor": "Senate",
+      "text": "Passed Senate with an amendment by Unanimous Consent. (text: CR S6841-6842)",
+      "voteIds": [
+        "119-s-20250929-s2144-uc"
+      ]
+    },
+    {
+      "actionDate": "2025-10-08",
+      "actor": "Senate",
+      "text": "Message on Senate action sent to the House.",
+      "voteIds": []
+    },
+    {
+      "actionDate": "2025-10-10",
+      "actor": "House",
+      "text": "Received in the House.",
+      "voteIds": [],
+      "actionTime": "12:33:04"
+    },
+    {
+      "actionDate": "2025-10-10",
+      "actor": "House",
+      "text": "Held at the desk.",
+      "voteIds": [],
+      "actionTime": "12:33:05"
+    }
+  ],
+  "finalVotes": {},
+  "voteIds": [
+    "119-s-20250929-s2144-uc"
+  ],
+  "sources": [
+    {
+      "url": "https://api.congress.gov/v3/bill/119/s/2144?format=json",
+      "retrieved": "2026-12-14T02:56:37.332Z",
+      "sha256": "9fb7c632b67b3387f5566e81b713486db0fe64975894a5aacdb29d0e49a64baa"
+    },
+    {
+      "url": "https://api.congress.gov/v3/bill/119/s/2144/actions?format=json&limit=250&offset=0",
+      "retrieved": "2026-12-14T02:56:36.580Z",
+      "sha256": "f81283d0ba2c422424a2c60412b67512bee2d8150fcd2e988ddbe897517325ae"
+    },
+    {
+      "url": "https://api.congress.gov/v3/bill/119/s/2144/titles?format=json&limit=250",
+      "retrieved": "2026-12-14T02:56:38.261Z",
+      "sha256": "7f7cf2d6112ebedc161f030a371275c33e0a370892d48904d4aa7aa1ff36cce6"
+    },
+    {
+      "url": "https://api.congress.gov/v3/bill/119/s/2144/summaries?format=json&limit=250&offset=0",
+      "retrieved": "2026-12-14T02:56:38.835Z",
+      "sha256": "2add38383875051fc3e28926c1832907771d8b02d31b1384f207179a55516381"
+    },
+    {
+      "url": "https://api.congress.gov/v3/bill/119/s/2144/relatedbills?format=json&limit=250&offset=0",
+      "retrieved": "2026-12-14T02:56:39.814Z",
+      "sha256": "274630be341d7f3e76d09335009f7b56f353f175c31fff21615378a246071bd0"
+    }
+  ],
+  "introducedDate": "2025-06-23",
+  "originChamber": "senate",
+  "sponsor": "K000367",
+  "policyArea": "Congress",
+  "latestAction": {
+    "actionDate": "2025-10-10",
+    "text": "Held at the desk."
+  },
+  "updateDate": "2026-03-12T15:09:20Z"
+}

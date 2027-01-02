@@ -1,107 +1,51 @@
 {
-  "addressInformation": {
-    "city": "Washington",
-    "district": "DC",
-    "officeAddress": "207 Cannon House Office Building",
-    "phoneNumber": "(202) 225-9888",
-    "zipCode": 20515
-  },
-  "bioguideId": "S001211",
-  "birthYear": "1970",
-  "cosponsoredLegislation": {
-    "count": 1083,
-    "url": "https://api.congress.gov/v3/member/S001211/cosponsored-legislation"
-  },
-  "currentMember": true,
-  "depiction": {
-    "attribution": "Image courtesy of the Member",
-    "imageUrl": "/images/legislators/S001211.jpg"
-  },
-  "directOrderName": "Greg Stanton",
-  "district": 4,
-  "firstName": "Greg",
-  "honorificName": "Mr.",
-  "invertedOrderName": "Stanton, Greg",
+  "bioguide": "S001211",
+  "displayName": "Greg Stanton",
   "lastName": "Stanton",
-  "officialWebsiteUrl": "https://stanton.house.gov/",
+  "sortName": "stanton greg",
+  "knownAs": [],
+  "chamber": "house",
+  "state": "AZ",
+  "party": "D",
   "partyHistory": [
     {
-      "partyAbbreviation": "D",
-      "partyName": "Democratic",
-      "startYear": 2019
+      "party": "D",
+      "start": "2019-01-03"
     }
   ],
-  "previousNames": [
-    {
-      "directOrderName": "Greg Stanton",
-      "endDate": "2024-06-03T03:59:59Z",
-      "firstName": "Greg",
-      "honorificName": "Mr.",
-      "invertedOrderName": "Stanton, Greg",
-      "lastName": "Stanton",
-      "startDate": "2019-01-03T05:00:00Z"
-    },
-    {
-      "directOrderName": "Greg Stanton",
-      "firstName": "Greg",
-      "honorificName": "Mr.",
-      "invertedOrderName": "Stanton, Greg",
-      "lastName": "Stanton",
-      "startDate": "2024-06-03T04:00:00Z"
-    }
-  ],
-  "sponsoredLegislation": {
-    "count": 75,
-    "url": "https://api.congress.gov/v3/member/S001211/sponsored-legislation"
+  "current": true,
+  "portrait": {
+    "file": "portraits/S001211.jpg",
+    "sourceUrl": "https://www.congress.gov/img/member/s001211_200.jpg",
+    "attribution": "Image courtesy of the Member"
   },
-  "state": "Arizona",
-  "terms": [
+  "sources": [
     {
-      "chamber": "House of Representatives",
-      "congress": 116,
-      "district": 9,
-      "endYear": 2021,
-      "memberType": "Representative",
-      "startYear": 2019,
-      "stateCode": "AZ",
-      "stateName": "Arizona"
+      "url": "https://raw.githubusercontent.com/unitedstates/congress-legislators/main/legislators-historical.yaml",
+      "retrieved": "2026-12-14T02:22:17.006Z",
+      "sha256": "1f0363d15fe61482002cc34bfeec629d5bfda6e1cf51ed911b0dfeeb2e6e7170"
     },
     {
-      "chamber": "House of Representatives",
-      "congress": 117,
-      "district": 9,
-      "endYear": 2023,
-      "memberType": "Representative",
-      "startYear": 2021,
-      "stateCode": "AZ",
-      "stateName": "Arizona"
+      "url": "https://raw.githubusercontent.com/unitedstates/congress-legislators/main/legislators-current.yaml",
+      "retrieved": "2026-12-14T02:22:16.533Z",
+      "sha256": "1758d2f9070b812a31430b92f5bf7f1f4ee67781a9200a65332af40cfebfc06e"
     },
     {
-      "chamber": "House of Representatives",
-      "congress": 118,
-      "district": 4,
-      "endYear": 2025,
-      "memberType": "Representative",
-      "startYear": 2023,
-      "stateCode": "AZ",
-      "stateName": "Arizona"
+      "url": "https://raw.githubusercontent.com/unitedstates/congress-legislators/main/legislators-social-media.yaml",
+      "retrieved": "2026-12-14T02:22:16.496Z",
+      "sha256": "b469a0f3641099f473f08c2c505aa2dc7307fa16064924893c56cc10c4829bb6"
     },
     {
-      "chamber": "House of Representatives",
-      "congress": 119,
-      "district": 4,
-      "memberType": "Representative",
-      "startYear": 2025,
-      "stateCode": "AZ",
-      "stateName": "Arizona"
+      "url": "https://api.congress.gov/v3/member/S001211?format=json",
+      "retrieved": "2026-12-13T15:35:09.280Z",
+      "sha256": "d3d4852bc5668ffdc294d3d2fc7095badbb0ee319efa9afecd8b87158ec890b2"
     }
   ],
-  "updateDate": "2025-09-24T07:40:17Z",
-  "id": {
-    "bioguide": "S001211",
-    "fec": [
-      "H8AZ09040"
-    ],
+  "firstName": "Greg",
+  "district": 4,
+  "officialWebsiteUrl": "https://stanton.house.gov/",
+  "ids": {
+    "fec": "H8AZ09040",
     "govtrack": 412753,
     "wikipedia": "Greg Stanton",
     "wikidata": "Q5606289",
@@ -110,33 +54,11 @@
     "votesmart": 72030,
     "icpsr": 21968,
     "ballotpedia": "Greg Stanton",
-    "pictorial": 12909,
+    "pictorial": 12909
+  },
+  "social": {
     "twitter": "RepGregStanton",
-    "twitter_id": 1080885078425784300,
     "facebook": "repgregstanton",
-    "instagram": "repgregstanton",
-    "bluesky": "repgregstanton.bsky.social",
-    "threads": "repgregstanton"
-  },
-  "name": {
-    "first": "Greg",
-    "last": "Stanton",
-    "official_full": "Greg Stanton"
-  },
-  "bio": {
-    "gender": "M",
-    "birthday": "1970-03-08"
-  },
-  "latest_term": {
-    "type": "rep",
-    "start": "2025-01-03",
-    "end": "2027-01-03",
-    "state": "AZ",
-    "district": 4,
-    "party": "Democrat",
-    "url": "https://stanton.house.gov",
-    "address": "207 Cannon House Office Building Washington DC 20515-0304",
-    "office": "207 Cannon House Office Building",
-    "phone": "202-225-9888"
+    "instagram": "repgregstanton"
   }
 }

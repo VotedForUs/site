@@ -1,76 +1,49 @@
 {
-  "addressInformation": {
-    "city": "Washington",
-    "district": "DC",
-    "zipCode": 20515
-  },
-  "bioguideId": "W000832",
-  "currentMember": true,
-  "directOrderName": "Aisha Wahab",
-  "district": 14,
-  "firstName": "Aisha",
-  "honorificName": "Ms.",
-  "invertedOrderName": "Wahab, Aisha",
+  "bioguide": "W000832",
+  "displayName": "Aisha Wahab",
   "lastName": "Wahab",
+  "sortName": "wahab aisha",
+  "knownAs": [],
+  "chamber": "house",
+  "state": "CA",
+  "party": "D",
   "partyHistory": [
     {
-      "partyAbbreviation": "D",
-      "partyName": "Democratic",
-      "startYear": 2026
+      "party": "D",
+      "start": "2026-09-02"
     }
   ],
-  "previousNames": [
+  "current": true,
+  "portrait": {
+    "file": "portraits/W000832.jpg",
+    "sourceUrl": "https://www.congress.gov/img/member/6a986b632a68122e10181e6b_200.jpg",
+    "attribution": "Image courtesy of the Member"
+  },
+  "sources": [
     {
-      "directOrderName": "Aisha Wahab",
-      "firstName": "Aisha",
-      "honorificName": "Ms.",
-      "invertedOrderName": "Wahab, Aisha",
-      "lastName": "Wahab",
-      "startDate": "2026-09-02T04:00:00Z"
-    }
-  ],
-  "state": "California",
-  "terms": [
+      "url": "https://raw.githubusercontent.com/unitedstates/congress-legislators/main/legislators-historical.yaml",
+      "retrieved": "2026-12-14T02:22:17.006Z",
+      "sha256": "1f0363d15fe61482002cc34bfeec629d5bfda6e1cf51ed911b0dfeeb2e6e7170"
+    },
     {
-      "chamber": "House of Representatives",
-      "congress": 119,
-      "district": 14,
-      "memberType": "Representative",
-      "startYear": 2026,
-      "stateCode": "CA",
-      "stateName": "California"
+      "url": "https://raw.githubusercontent.com/unitedstates/congress-legislators/main/legislators-current.yaml",
+      "retrieved": "2026-12-14T02:22:16.533Z",
+      "sha256": "1758d2f9070b812a31430b92f5bf7f1f4ee67781a9200a65332af40cfebfc06e"
+    },
+    {
+      "url": "https://api.congress.gov/v3/member/W000832?format=json",
+      "retrieved": "2026-12-13T15:36:10.076Z",
+      "sha256": "1953b6754507e35918f490286ed6dd249e77192e6e93c13d459120c9d608a2cc"
     }
   ],
-  "updateDate": "2026-09-03T07:30:24Z",
-  "id": {
-    "bioguide": "W000832",
-    "fec": [
-      "H0CA15213"
-    ],
+  "firstName": "Aisha",
+  "district": 14,
+  "officialWebsiteUrl": "https://wahab.house.gov/",
+  "ids": {
+    "fec": "H0CA15213",
     "govtrack": 457046,
     "wikipedia": "Aisha Wahab",
     "wikidata": "Q115794283",
     "ballotpedia": "Aisha Wahab"
-  },
-  "name": {
-    "first": "Aisha",
-    "last": "Wahab",
-    "official_full": "Aisha Wahab"
-  },
-  "bio": {
-    "gender": "F",
-    "birthday": "1987-01-11"
-  },
-  "latest_term": {
-    "type": "rep",
-    "start": "2026-09-02",
-    "end": "2027-01-03",
-    "state": "CA",
-    "district": 14,
-    "party": "Democrat",
-    "address": "174 Cannon House Office Building Washington DC 20515-0514",
-    "office": "174 Cannon House Office Building",
-    "phone": "202-225-5065",
-    "url": "https://wahab.house.gov/"
   }
 }

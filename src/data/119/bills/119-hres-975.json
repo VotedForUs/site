@@ -1,0 +1,98 @@
+{
+  "id": "119-hres-975",
+  "congress": 119,
+  "type": "hres",
+  "number": 975,
+  "title": "To inform the Senate that a quorum of the House has assembled.",
+  "titles": [
+    {
+      "title": "To inform the Senate that a quorum of the House has assembled.",
+      "titleType": "Display Title"
+    },
+    {
+      "title": "To inform the Senate that a quorum of the House has assembled.",
+      "titleType": "Official Title from EH (Engrossed in House) bill text",
+      "chamberName": "House",
+      "billTextVersionCode": "EH"
+    },
+    {
+      "title": "To inform the Senate that a quorum of the House has assembled.",
+      "titleType": "Official Title as Introduced"
+    }
+  ],
+  "crsSummaries": [],
+  "relatedBills": [],
+  "laws": [],
+  "status": "inProgress",
+  "timeline": [
+    {
+      "actionDate": "2026-01-06",
+      "actor": null,
+      "text": "Introduced in House",
+      "voteIds": []
+    },
+    {
+      "actionDate": "2026-01-06",
+      "actor": "House",
+      "text": "Considered as privileged matter. (consideration: CR H4)",
+      "voteIds": [],
+      "actionTime": "19:01:18"
+    },
+    {
+      "actionDate": "2026-01-06",
+      "actor": "House",
+      "text": "On agreeing to the resolution Agreed to without objection. (text: CR H4)",
+      "voteIds": [
+        "119-h-20260106-hres975-uc"
+      ],
+      "actionTime": "19:01:39"
+    },
+    {
+      "actionDate": "2026-01-06",
+      "actor": "House",
+      "text": "Motion to reconsider laid on the table Agreed to without objection.",
+      "voteIds": [],
+      "actionTime": "19:01:44"
+    }
+  ],
+  "finalVotes": {},
+  "voteIds": [
+    "119-h-20260106-hres975-uc"
+  ],
+  "sources": [
+    {
+      "url": "https://api.congress.gov/v3/bill/119/hres/975?format=json",
+      "retrieved": "2026-12-14T02:54:33.425Z",
+      "sha256": "f2ad5c9a5915a8f54e6a94495fe32f283b477317a080ad039f66e4678831ff7f"
+    },
+    {
+      "url": "https://api.congress.gov/v3/bill/119/hres/975/actions?format=json&limit=250&offset=0",
+      "retrieved": "2026-12-14T02:54:33.008Z",
+      "sha256": "405c1d112f469518e38fa6a40a143ec6441353295c7b0a8cde5fae389cd9c5a2"
+    },
+    {
+      "url": "https://api.congress.gov/v3/bill/119/hres/975/titles?format=json&limit=250",
+      "retrieved": "2026-12-14T02:54:34.339Z",
+      "sha256": "d3c4a283720ca882c3360b2e4ca8506af9e82b5c64b6dbd96164718cb0179350"
+    },
+    {
+      "url": "https://api.congress.gov/v3/bill/119/hres/975/summaries?format=json&limit=250&offset=0",
+      "retrieved": "2026-12-14T02:54:35.085Z",
+      "sha256": "1a644a3517140d4d7f4e43be37a4b6cbe553d692d8f356dac2a8de1e9ab7c5e3"
+    },
+    {
+      "url": "https://api.congress.gov/v3/bill/119/hres/975/relatedbills?format=json&limit=250&offset=0",
+      "retrieved": "2026-12-14T02:54:35.820Z",
+      "sha256": "084e151eef79b399f5cf16c4f0b76861f9f72d4b46da3026a679cefd11b687dc"
+    }
+  ],
+  "introducedDate": "2026-01-06",
+  "originChamber": "house",
+  "sponsor": "T000467",
+  "policyArea": "Congress",
+  "latestAction": {
+    "actionDate": "2026-01-06",
+    "text": "Motion to reconsider laid on the table Agreed to without objection."
+  },
+  "updateDate": "2026-07-11T20:09:47Z"
+}

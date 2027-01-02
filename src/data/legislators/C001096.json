@@ -1,191 +1,73 @@
 {
-  "addressInformation": {
-    "city": "Washington",
-    "district": "DC",
-    "officeAddress": "313 Hart Senate Office Building  Washington, DC 20510",
-    "phoneNumber": "(202) 224-2043",
-    "zipCode": 20515
-  },
-  "bioguideId": "C001096",
-  "birthYear": "1961",
-  "cosponsoredLegislation": {
-    "count": 3256,
-    "url": "https://api.congress.gov/v3/member/C001096/cosponsored-legislation"
-  },
-  "currentMember": true,
-  "depiction": {
-    "attribution": "Image courtesy of the Member",
-    "imageUrl": "/images/legislators/C001096.jpg"
-  },
-  "directOrderName": "Kevin Cramer",
-  "firstName": "Kevin",
-  "honorificName": "Mr.",
-  "invertedOrderName": "Cramer, Kevin",
+  "bioguide": "C001096",
+  "displayName": "Kevin Cramer",
   "lastName": "Cramer",
-  "officialWebsiteUrl": "https://www.cramer.senate.gov",
+  "sortName": "cramer kevin",
+  "knownAs": [],
+  "chamber": "senate",
+  "state": "ND",
+  "party": "R",
   "partyHistory": [
     {
-      "partyAbbreviation": "R",
-      "partyName": "Republican",
-      "startYear": 2013
-    }
-  ],
-  "previousNames": [
-    {
-      "directOrderName": "Kevin Cramer",
-      "firstName": "Kevin",
-      "honorificName": "Mr.",
-      "invertedOrderName": "Cramer, Kevin",
-      "lastName": "Cramer",
-      "startDate": "2023-04-01T06:35:00Z"
+      "party": "R",
+      "start": "2013-01-03",
+      "end": "2015-01-03"
     },
     {
-      "directOrderName": "Kevin Cramer",
-      "endDate": "2023-04-01T06:34:59Z",
-      "firstName": "Kevin",
-      "honorificName": "Mr.",
-      "invertedOrderName": "Cramer, Kevin",
-      "lastName": "Cramer",
-      "startDate": "2013-01-03T17:00:00Z"
+      "party": "R",
+      "start": "2015-01-06"
     }
   ],
-  "sponsoredLegislation": {
-    "count": 240,
-    "url": "https://api.congress.gov/v3/member/C001096/sponsored-legislation"
+  "current": true,
+  "portrait": {
+    "file": "portraits/C001096.jpg",
+    "sourceUrl": "https://www.congress.gov/img/member/c001096_200.jpg",
+    "attribution": "Image courtesy of the Member"
   },
-  "state": "North Dakota",
-  "terms": [
+  "sources": [
     {
-      "chamber": "House of Representatives",
-      "congress": 113,
-      "endYear": 2015,
-      "memberType": "Representative",
-      "startYear": 2013,
-      "stateCode": "ND",
-      "stateName": "North Dakota"
+      "url": "https://raw.githubusercontent.com/unitedstates/congress-legislators/main/legislators-historical.yaml",
+      "retrieved": "2026-12-14T02:22:17.006Z",
+      "sha256": "1f0363d15fe61482002cc34bfeec629d5bfda6e1cf51ed911b0dfeeb2e6e7170"
     },
     {
-      "chamber": "House of Representatives",
-      "congress": 114,
-      "endYear": 2017,
-      "memberType": "Representative",
-      "startYear": 2015,
-      "stateCode": "ND",
-      "stateName": "North Dakota"
+      "url": "https://raw.githubusercontent.com/unitedstates/congress-legislators/main/legislators-current.yaml",
+      "retrieved": "2026-12-14T02:22:16.533Z",
+      "sha256": "1758d2f9070b812a31430b92f5bf7f1f4ee67781a9200a65332af40cfebfc06e"
     },
     {
-      "chamber": "House of Representatives",
-      "congress": 115,
-      "endYear": 2019,
-      "memberType": "Representative",
-      "startYear": 2017,
-      "stateCode": "ND",
-      "stateName": "North Dakota"
+      "url": "https://raw.githubusercontent.com/unitedstates/congress-legislators/main/legislators-social-media.yaml",
+      "retrieved": "2026-12-14T02:22:16.496Z",
+      "sha256": "b469a0f3641099f473f08c2c505aa2dc7307fa16064924893c56cc10c4829bb6"
     },
     {
-      "chamber": "Senate",
-      "congress": 116,
-      "endYear": 2021,
-      "memberType": "Senator",
-      "startYear": 2019,
-      "stateCode": "ND",
-      "stateName": "North Dakota"
-    },
-    {
-      "chamber": "Senate",
-      "congress": 117,
-      "endYear": 2023,
-      "memberType": "Senator",
-      "startYear": 2021,
-      "stateCode": "ND",
-      "stateName": "North Dakota"
-    },
-    {
-      "chamber": "Senate",
-      "congress": 118,
-      "endYear": 2025,
-      "memberType": "Senator",
-      "startYear": 2023,
-      "stateCode": "ND",
-      "stateName": "North Dakota"
-    },
-    {
-      "chamber": "Senate",
-      "congress": 119,
-      "memberType": "Senator",
-      "startYear": 2025,
-      "stateCode": "ND",
-      "stateName": "North Dakota"
+      "url": "https://api.congress.gov/v3/member/C001096?format=json",
+      "retrieved": "2026-12-13T15:29:59.414Z",
+      "sha256": "47abf4e25f4b39089e94eed2681c40e371ab03d757eeb97dd7b1b18526f014b8"
     }
   ],
-  "updateDate": "2026-03-08T10:30:58Z",
-  "id": {
+  "firstName": "Kevin",
+  "lis": "S398",
+  "officialWebsiteUrl": "https://www.cramer.senate.gov",
+  "ids": {
     "govtrack": 412555,
-    "bioguide": "C001096",
     "thomas": "02144",
     "cspan": 7600,
     "votesmart": 444,
     "wikipedia": "Kevin Cramer",
-    "fec": [
-      "H0ND01026",
-      "H6ND00074",
-      "S8ND00120"
-    ],
+    "fec": "H0ND01026,H6ND00074,S8ND00120",
     "opensecrets": "N00004614",
     "ballotpedia": "Kevin Cramer",
     "maplight": 1779,
     "icpsr": 21350,
     "wikidata": "Q3957020",
     "google_entity_id": "kg:/m/02rhrnw",
-    "lis": "S398",
-    "pictorial": 13408,
-    "youtube": "kevincramer",
-    "facebook": "CongressmanKevinCramer",
-    "youtube_id": "UCqUPdO9XaAW-dvwwXKbIVdA",
+    "pictorial": 13408
+  },
+  "social": {
     "twitter": "SenKevinCramer",
-    "twitter_id": 1048784496,
+    "facebook": "CongressmanKevinCramer",
+    "youtube": "kevincramer",
     "instagram": "repkevincramer"
-  },
-  "name": {
-    "first": "Kevin",
-    "last": "Cramer",
-    "official_full": "Kevin Cramer"
-  },
-  "bio": {
-    "gender": "M",
-    "birthday": "1961-01-21"
-  },
-  "latest_term": {
-    "type": "sen",
-    "start": "2025-01-03",
-    "end": "2031-01-03",
-    "state": "ND",
-    "class": 1,
-    "state_rank": "junior",
-    "party": "Republican",
-    "url": "https://www.cramer.senate.gov",
-    "contact_form": "https://www.cramer.senate.gov/contact/contact-kevin",
-    "address": "313 Hart Senate Office Building Washington DC 20510",
-    "office": "313 Hart Senate Office Building",
-    "phone": "202-224-2043"
-  },
-  "lis_member_id": "S398",
-  "committees": [
-    {
-      "name": "Committee on Environment and Public Works",
-      "code": "SSEV00"
-    },
-    {
-      "name": "Committee on Armed Services",
-      "code": "SSAS00"
-    },
-    {
-      "name": "Committee on Veterans' Affairs",
-      "code": "SSVA00"
-    },
-    {
-      "name": "Committee on Banking, Housing, and Urban Affairs",
-      "code": "SSBK00"
-    }
-  ]
+  }
 }

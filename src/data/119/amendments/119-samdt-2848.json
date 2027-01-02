@@ -1,0 +1,89 @@
+{
+  "id": "119-samdt-2848",
+  "congress": 119,
+  "type": "samdt",
+  "number": 2848,
+  "timeline": [
+    {
+      "actionDate": "2025-07-01",
+      "actor": null,
+      "text": "Roll call votes on amendments in Senate: Amendment SA 2848 agreed to in Senate by Yea-Nay Vote. 51 - 50. Record Vote Number: 370.",
+      "voteIds": [
+        "119-s-1-370"
+      ]
+    },
+    {
+      "actionDate": "2025-07-01",
+      "actor": null,
+      "text": "Senate amendment agreed to: Amendment SA 2848 agreed to in Senate by Yea-Nay Vote. 51 - 50. Record Vote Number: 370.",
+      "voteIds": [
+        "119-s-1-370"
+      ]
+    },
+    {
+      "actionDate": "2025-07-01",
+      "actor": null,
+      "text": "Senate amendment submitted",
+      "voteIds": []
+    },
+    {
+      "actionDate": "2025-07-01",
+      "actor": null,
+      "text": "Senate amendment proposed (on the floor): Amendment SA 2848 proposed by Senator Graham to Amendment SA 2360.",
+      "voteIds": []
+    },
+    {
+      "actionDate": "2025-07-01",
+      "actor": "Senate",
+      "text": "Amendment SA 2848 proposed by Senator Graham to Amendment SA 2360. (consideration: CR S4072-4073) To improve the bill.",
+      "voteIds": []
+    },
+    {
+      "actionDate": "2025-07-01",
+      "actor": "Senate",
+      "text": "Point of order that page 1, lines 3-5 violate section 313(b)(1)(A) of the Congressional Budget Act raised in Senate with respect to amendment SA 2848.",
+      "voteIds": []
+    },
+    {
+      "actionDate": "2025-07-01",
+      "actor": "Senate",
+      "text": "Ruling of the Chair that the point of order raised by Senator Schumer that page 1 lines 3-5 of amendment SA 2848 violates section 313(b)(1)(A) of the Congressional Budget Act sustained by the Chair and the text is stricken.",
+      "voteIds": []
+    },
+    {
+      "actionDate": "2025-07-01",
+      "actor": "Senate",
+      "text": "Amendment SA 2848 agreed to in Senate by Yea-Nay Vote. 51 - 50. Record Vote Number: 370.",
+      "voteIds": [
+        "119-s-1-370"
+      ]
+    }
+  ],
+  "voteIds": [
+    "119-s-1-370"
+  ],
+  "updateDate": "2026-03-12T15:06:53Z",
+  "sources": [
+    {
+      "url": "https://api.congress.gov/v3/amendment/119/samdt/2848?format=json",
+      "retrieved": "2026-12-14T03:05:35.001Z",
+      "sha256": "020fb5f850bfcb5a466e7f904fe7cb317229be5d69cb2b4800ccc704f0ef308e"
+    },
+    {
+      "url": "https://api.congress.gov/v3/amendment/119/samdt/2848/actions?format=json&limit=250&offset=0",
+      "retrieved": "2026-12-14T03:05:33.737Z",
+      "sha256": "98a7ab0c16ec2735578582c30a7b0cfad229d302035b3bf713e7d6379dbd3047"
+    }
+  ],
+  "chamber": "senate",
+  "purpose": "To improve the bill.",
+  "sponsor": "G000359",
+  "amends": {
+    "type": "amendment",
+    "id": "119-samdt-2360"
+  },
+  "latestAction": {
+    "actionDate": "2025-07-01",
+    "text": "Amendment SA 2848 agreed to in Senate by Yea-Nay Vote. 51 - 50. Record Vote Number: 370."
+  }
+}

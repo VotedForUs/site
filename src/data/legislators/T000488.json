@@ -1,128 +1,62 @@
 {
-  "addressInformation": {
-    "city": "Washington",
-    "district": "DC",
-    "officeAddress": "154 Cannon House Office Building",
-    "phoneNumber": "(202) 225-5802",
-    "zipCode": 20515
-  },
-  "bioguideId": "T000488",
-  "birthYear": "1955",
-  "cosponsoredLegislation": {
-    "count": 1363,
-    "url": "https://api.congress.gov/v3/member/T000488/cosponsored-legislation"
-  },
-  "currentMember": true,
-  "depiction": {
-    "attribution": "Image courtesy of the Member",
-    "imageUrl": "/images/legislators/T000488.jpg"
-  },
-  "directOrderName": "Shri Thanedar",
-  "district": 13,
-  "firstName": "Shri",
-  "honorificName": "Mr.",
-  "invertedOrderName": "Thanedar, Shri",
+  "bioguide": "T000488",
+  "displayName": "Shri Thanedar",
   "lastName": "Thanedar",
-  "officialWebsiteUrl": "https://thanedar.house.gov",
+  "sortName": "thanedar shri",
+  "knownAs": [],
+  "chamber": "house",
+  "state": "MI",
+  "party": "D",
   "partyHistory": [
     {
-      "partyAbbreviation": "D",
-      "partyName": "Democratic",
-      "startYear": 2023
+      "party": "D",
+      "start": "2023-01-03"
     }
   ],
-  "previousNames": [
-    {
-      "directOrderName": "Shri Thanedar",
-      "endDate": "2024-06-03T03:59:59Z",
-      "firstName": "Shri",
-      "honorificName": "Mr.",
-      "invertedOrderName": "Thanedar, Shri",
-      "lastName": "Thanedar",
-      "startDate": "2023-01-03T17:00:00Z"
-    },
-    {
-      "directOrderName": "Shri Thanedar",
-      "endDate": "2025-01-17T04:59:59Z",
-      "firstName": "Shri",
-      "honorificName": "Mr.",
-      "invertedOrderName": "Thanedar, Shri",
-      "lastName": "Thanedar",
-      "startDate": "2024-06-03T04:00:00Z"
-    },
-    {
-      "directOrderName": "Shri Thanedar",
-      "firstName": "Shri",
-      "honorificName": "Mr.",
-      "invertedOrderName": "Thanedar, Shri",
-      "lastName": "Thanedar",
-      "startDate": "2025-01-17T05:00:00Z"
-    }
-  ],
-  "sponsoredLegislation": {
-    "count": 57,
-    "url": "https://api.congress.gov/v3/member/T000488/sponsored-legislation"
+  "current": true,
+  "portrait": {
+    "file": "portraits/T000488.jpg",
+    "sourceUrl": "https://www.congress.gov/img/member/68122bf2246d1b6bd8d9f6a2_200.jpg",
+    "attribution": "Image courtesy of the Member"
   },
-  "state": "Michigan",
-  "terms": [
+  "sources": [
     {
-      "chamber": "House of Representatives",
-      "congress": 118,
-      "district": 13,
-      "endYear": 2025,
-      "memberType": "Representative",
-      "startYear": 2023,
-      "stateCode": "MI",
-      "stateName": "Michigan"
+      "url": "https://raw.githubusercontent.com/unitedstates/congress-legislators/main/legislators-historical.yaml",
+      "retrieved": "2026-12-14T02:22:17.006Z",
+      "sha256": "1f0363d15fe61482002cc34bfeec629d5bfda6e1cf51ed911b0dfeeb2e6e7170"
     },
     {
-      "chamber": "House of Representatives",
-      "congress": 119,
-      "district": 13,
-      "memberType": "Representative",
-      "startYear": 2025,
-      "stateCode": "MI",
-      "stateName": "Michigan"
+      "url": "https://raw.githubusercontent.com/unitedstates/congress-legislators/main/legislators-current.yaml",
+      "retrieved": "2026-12-14T02:22:16.533Z",
+      "sha256": "1758d2f9070b812a31430b92f5bf7f1f4ee67781a9200a65332af40cfebfc06e"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/unitedstates/congress-legislators/main/legislators-social-media.yaml",
+      "retrieved": "2026-12-14T02:22:16.496Z",
+      "sha256": "b469a0f3641099f473f08c2c505aa2dc7307fa16064924893c56cc10c4829bb6"
+    },
+    {
+      "url": "https://api.congress.gov/v3/member/T000488?format=json",
+      "retrieved": "2026-12-13T15:35:37.808Z",
+      "sha256": "f134754b0ba4775796cf9dc69d80ab82c05a6a760b5b00997731b40c65c005b4"
     }
   ],
-  "updateDate": "2025-09-24T07:40:18Z",
-  "id": {
-    "bioguide": "T000488",
-    "fec": [
-      "H2MI13204"
-    ],
+  "firstName": "Shri",
+  "district": 13,
+  "officialWebsiteUrl": "https://thanedar.house.gov",
+  "ids": {
+    "fec": "H2MI13204",
     "govtrack": 456908,
     "opensecrets": "N00049602",
     "wikidata": "Q7503912",
     "wikipedia": "Shri Thanedar",
     "ballotpedia": "Shri Thanedar",
     "votesmart": 182346,
-    "pictorial": 13106,
+    "pictorial": 13106
+  },
+  "social": {
     "twitter": "RepShriThanedar",
-    "twitter_id": 1610719275265802200,
     "facebook": "CongressmanShriThanedar",
-    "instagram": "RepShriThanedar",
-    "bluesky": "thanedar.house.gov"
-  },
-  "name": {
-    "first": "Shri",
-    "last": "Thanedar",
-    "official_full": "Shri Thanedar"
-  },
-  "bio": {
-    "gender": "M",
-    "birthday": "1955-02-22"
-  },
-  "latest_term": {
-    "type": "rep",
-    "start": "2025-01-03",
-    "end": "2027-01-03",
-    "state": "MI",
-    "district": 13,
-    "party": "Democrat",
-    "url": "https://thanedar.house.gov",
-    "address": "154 Cannon House Office Building Washington DC 20515-2213",
-    "office": "154 Cannon House Office Building",
-    "phone": "202-225-5802"
+    "instagram": "RepShriThanedar"
   }
 }

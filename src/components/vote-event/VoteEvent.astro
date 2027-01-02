@@ -1,0 +1,34 @@
+---
+/**
+ * One vote: the single copy of its HTML, and the element that orders it.
+ *
+ * Prototype for review — the votes list panel and the vote page's roll would
+ * both become this. The markup is `renderVoteEvent`, the same function the
+ * browser would call for a vote it fetches, so a built vote and a fetched vote
+ * are the same HTML. See `vote-event.css` for the views and
+ * `vfu-vote-event.ts` for what script adds.
+ *
+ * The state and "only my members" filters are not here: the page has one of
+ * each for every vote on it, and sets `state` and `only-mine` on each
+ * `vfu-vote-event`.
+ */
+import './vote-event.css';
+import { renderVoteEvent, type VoteEventModel } from './render';
+import { seoConfig } from '../../../utils/seoConfig';
+
+type Props = Omit<VoteEventModel, 'base' | 'origin'> & {
+  /** The state the page's control chose: only its delegation shows, and "By state" is not offered. */
+  state?: string;
+  /** The page's "only my members". */
+  onlyMine?: boolean;
+};
+
+const { state, onlyMine, ...model } = Astro.props;
+const html = renderVoteEvent({ ...model, base: import.meta.env.BASE_URL, origin: seoConfig.baseURL });
+---
+
+<vfu-vote-event state={state || undefined} only-mine={onlyMine || undefined} set:html={html} />
+
+<script>
+  import './vfu-vote-event';
+</script>

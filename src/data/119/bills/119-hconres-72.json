@@ -1,0 +1,149 @@
+{
+  "id": "119-hconres-72",
+  "congress": 119,
+  "type": "hconres",
+  "number": 72,
+  "title": "Authorizing the use of Emancipation Hall in the Capitol Visitor Center for a ceremony as part of the commemoration of the days of remembrance of victims of the Holocaust.",
+  "titles": [
+    {
+      "title": "Authorizing the use of Emancipation Hall in the Capitol Visitor Center for a ceremony as part of the commemoration of the days of remembrance of victims of the Holocaust.",
+      "titleType": "Display Title"
+    },
+    {
+      "title": "Authorizing the use of Emancipation Hall in the Capitol Visitor Center for a ceremony as part of the commemoration of the days of remembrance of victims of the Holocaust.",
+      "titleType": "Official Title from EH (Engrossed in House) bill text",
+      "chamberName": "House",
+      "billTextVersionCode": "EH"
+    },
+    {
+      "title": "Authorizing the use of Emancipation Hall in the Capitol Visitor Center for a ceremony as part of the commemoration of the days of remembrance of victims of the Holocaust.",
+      "titleType": "Official Title as Introduced",
+      "billTextVersionCode": "IH"
+    }
+  ],
+  "crsSummaries": [],
+  "relatedBills": [
+    {
+      "id": "119-hconres-17",
+      "relationships": [
+        {
+          "identifiedBy": "CRS",
+          "type": "Related bill"
+        }
+      ]
+    }
+  ],
+  "laws": [],
+  "status": "inProgress",
+  "timeline": [
+    {
+      "actionDate": "2026-02-02",
+      "actor": null,
+      "text": "Submitted in House",
+      "voteIds": []
+    },
+    {
+      "actionDate": "2026-02-02",
+      "actor": "House",
+      "text": "Referred to the House Committee on House Administration.",
+      "voteIds": []
+    },
+    {
+      "actionDate": "2026-02-11",
+      "actor": "House",
+      "text": "Committee on House Administration discharged.",
+      "voteIds": []
+    },
+    {
+      "actionDate": "2026-02-11",
+      "actor": "House",
+      "text": "Mrs. Miller (IL) asked unanimous consent to discharge from committee and consider.",
+      "voteIds": [],
+      "actionTime": "18:44:29"
+    },
+    {
+      "actionDate": "2026-02-11",
+      "actor": "House",
+      "text": "Considered by unanimous consent. (consideration: CR H2172)",
+      "voteIds": [],
+      "actionTime": "18:44:52"
+    },
+    {
+      "actionDate": "2026-02-11",
+      "actor": "House",
+      "text": "On agreeing to the resolution Agreed to without objection. (text: CR H2172)",
+      "voteIds": [
+        "119-h-20260211-hconres72-uc"
+      ],
+      "actionTime": "18:45:11"
+    },
+    {
+      "actionDate": "2026-02-11",
+      "actor": "House",
+      "text": "Motion to reconsider laid on the table Agreed to without objection.",
+      "voteIds": [],
+      "actionTime": "18:45:15"
+    },
+    {
+      "actionDate": "2026-02-12",
+      "actor": "Senate",
+      "text": "Received in the Senate.",
+      "voteIds": []
+    },
+    {
+      "actionDate": "2026-03-02",
+      "actor": "Senate",
+      "text": "Resolution agreed to in Senate without amendment by Unanimous Consent. (consideration: CR S728)",
+      "voteIds": [
+        "119-s-20260302-hconres72-uc"
+      ]
+    },
+    {
+      "actionDate": "2026-03-03",
+      "actor": "Senate",
+      "text": "Message on Senate action sent to the House.",
+      "voteIds": []
+    }
+  ],
+  "finalVotes": {},
+  "voteIds": [
+    "119-h-20260211-hconres72-uc",
+    "119-s-20260302-hconres72-uc"
+  ],
+  "sources": [
+    {
+      "url": "https://api.congress.gov/v3/bill/119/hconres/72?format=json",
+      "retrieved": "2026-12-14T02:26:47.743Z",
+      "sha256": "6bbeda4befaf8f441e06fc301fe54ad468313d7f63378a0a982bbfde8b02ccb5"
+    },
+    {
+      "url": "https://api.congress.gov/v3/bill/119/hconres/72/actions?format=json&limit=250&offset=0",
+      "retrieved": "2026-12-14T02:26:46.941Z",
+      "sha256": "0108cad4e46410c78246046f8219a5e725e3a006674564905dcc5acb6a46f0ee"
+    },
+    {
+      "url": "https://api.congress.gov/v3/bill/119/hconres/72/titles?format=json&limit=250",
+      "retrieved": "2026-12-14T02:26:48.109Z",
+      "sha256": "8fc1888a475bf0610e2992f40637f0110e133761729759ee3ec15fa72610dd92"
+    },
+    {
+      "url": "https://api.congress.gov/v3/bill/119/hconres/72/summaries?format=json&limit=250&offset=0",
+      "retrieved": "2026-12-14T02:26:48.786Z",
+      "sha256": "5296b618d73df0eb392b67443ad06760047544294dc18ce06174ad59b6b0a602"
+    },
+    {
+      "url": "https://api.congress.gov/v3/bill/119/hconres/72/relatedbills?format=json&limit=250&offset=0",
+      "retrieved": "2026-12-14T02:26:49.562Z",
+      "sha256": "1710d3415f2eb21da98b67d09631baaea1dee04c3e8549ae2850078e1beb166c"
+    }
+  ],
+  "introducedDate": "2026-02-02",
+  "originChamber": "house",
+  "sponsor": "K000392",
+  "policyArea": "Congress",
+  "latestAction": {
+    "actionDate": "2026-03-03",
+    "text": "Message on Senate action sent to the House."
+  },
+  "updateDate": "2026-07-10T15:08:29Z"
+}

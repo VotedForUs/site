@@ -1,0 +1,76 @@
+{
+  "id": "119-samdt-4287",
+  "congress": 119,
+  "type": "samdt",
+  "number": 4287,
+  "timeline": [
+    {
+      "actionDate": "2026-01-29",
+      "actor": null,
+      "text": "Senate amendment submitted",
+      "voteIds": []
+    },
+    {
+      "actionDate": "2026-01-30",
+      "actor": null,
+      "text": "Roll call votes on amendments in Senate: Motion to waive all applicable budgetary discipline with respect to amendment SA 4287, not having achieved 60 votes in the affirmative, rejected in Senate by Yea-Nay Vote. 47 - 52. Record Vote Number: 19.",
+      "voteIds": [
+        "119-s-2-19"
+      ]
+    },
+    {
+      "actionDate": "2026-01-30",
+      "actor": null,
+      "text": "Senate amendment proposed (on the floor): Amendment SA 4287 proposed by Senator Merkley.",
+      "voteIds": []
+    },
+    {
+      "actionDate": "2026-01-30",
+      "actor": "Senate",
+      "text": "Amendment SA 4287 proposed by Senator Merkley. (consideration: CR S415-416) To prevent the deferral or rescission of appropriations within 90 days of their expiration.",
+      "voteIds": []
+    },
+    {
+      "actionDate": "2026-01-30",
+      "actor": "Senate",
+      "text": "Point of order that the amendment violates section 306 of the CBA raised in Senate with respect to amendment SA 4287.",
+      "voteIds": []
+    },
+    {
+      "actionDate": "2026-01-30",
+      "actor": "Senate",
+      "text": "Motion to waive all applicable budgetary discipline with respect to amendment SA 4287, not having achieved 60 votes in the affirmative, rejected in Senate by Yea-Nay Vote. 47 - 52. Record Vote Number: 19.",
+      "voteIds": [
+        "119-s-2-19"
+      ]
+    },
+    {
+      "actionDate": "2026-01-30",
+      "actor": "Senate",
+      "text": "Amendment SA 4287 ruled out of order by the chair.",
+      "voteIds": []
+    }
+  ],
+  "voteIds": [
+    "119-s-2-19"
+  ],
+  "updateDate": "2026-03-09T20:24:24Z",
+  "sources": [
+    {
+      "url": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/hr/BILLSTATUS-119hr7148.xml",
+      "retrieved": "2026-12-14T02:24:09.184Z",
+      "sha256": "0f61d374526686c46b06541f1c2123acae1e38381a9819a69e31d0c933dd4eb6"
+    }
+  ],
+  "chamber": "senate",
+  "purpose": "To prevent the deferral or rescission of appropriations within 90 days of their expiration.",
+  "sponsor": "M001176",
+  "amends": {
+    "type": "bill",
+    "id": "119-hr-7148"
+  },
+  "latestAction": {
+    "actionDate": "2026-01-30",
+    "text": "Amendment SA 4287 ruled out of order by the chair."
+  }
+}

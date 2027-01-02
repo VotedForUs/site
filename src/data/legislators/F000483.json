@@ -1,118 +1,61 @@
 {
-  "addressInformation": {
-    "city": "Washington",
-    "district": "DC",
-    "officeAddress": "1517 Longworth House Office Building",
-    "phoneNumber": "(202) 225-4176",
-    "zipCode": 20515
-  },
-  "bioguideId": "F000483",
-  "birthYear": "1966",
-  "cosponsoredLegislation": {
-    "count": 272,
-    "url": "https://api.congress.gov/v3/member/F000483/cosponsored-legislation"
-  },
-  "currentMember": true,
-  "depiction": {
-    "attribution": "Image courtesy of the Member",
-    "imageUrl": "/images/legislators/F000483.jpg"
-  },
-  "directOrderName": "Laura Friedman",
-  "district": 30,
-  "firstName": "Laura",
-  "honorificName": "Ms.",
-  "invertedOrderName": "Friedman, Laura",
+  "bioguide": "F000483",
+  "displayName": "Laura Friedman",
   "lastName": "Friedman",
-  "officialWebsiteUrl": "https://friedman.house.gov/",
+  "sortName": "friedman laura syril",
+  "knownAs": [],
+  "chamber": "house",
+  "state": "CA",
+  "party": "D",
   "partyHistory": [
     {
-      "partyAbbreviation": "D",
-      "partyName": "Democratic",
-      "startYear": 2025
+      "party": "D",
+      "start": "2025-01-03"
     }
   ],
-  "previousNames": [
-    {
-      "directOrderName": "Laura Friedman",
-      "firstName": "Laura",
-      "honorificName": "Ms.",
-      "invertedOrderName": "Friedman, Laura",
-      "lastName": "Friedman",
-      "startDate": "2025-01-17T05:00:00Z"
-    },
-    {
-      "directOrderName": "Laura Friedman",
-      "endDate": "2025-01-10T17:36:18Z",
-      "firstName": "Laura",
-      "honorificName": "Ms.",
-      "invertedOrderName": "Friedman, Laura",
-      "lastName": "Friedman",
-      "startDate": "2025-01-03T17:00:00Z"
-    },
-    {
-      "directOrderName": "Laura Friedman",
-      "endDate": "2025-01-17T04:59:59Z",
-      "firstName": "Laura",
-      "honorificName": "Ms.",
-      "invertedOrderName": "Friedman, Laura",
-      "lastName": "Friedman",
-      "startDate": "2025-01-10T17:36:19Z"
-    }
-  ],
-  "sponsoredLegislation": {
-    "count": 9,
-    "url": "https://api.congress.gov/v3/member/F000483/sponsored-legislation"
+  "current": true,
+  "portrait": {
+    "file": "portraits/F000483.jpg",
+    "sourceUrl": "https://www.congress.gov/img/member/6a0f0dcb69b12040cf77e337_200.jpg",
+    "attribution": "Image courtesy of the Member"
   },
-  "state": "California",
-  "terms": [
+  "sources": [
     {
-      "chamber": "House of Representatives",
-      "congress": 119,
-      "district": 30,
-      "memberType": "Representative",
-      "startYear": 2025,
-      "stateCode": "CA",
-      "stateName": "California"
+      "url": "https://raw.githubusercontent.com/unitedstates/congress-legislators/main/legislators-historical.yaml",
+      "retrieved": "2026-12-14T02:22:17.006Z",
+      "sha256": "1f0363d15fe61482002cc34bfeec629d5bfda6e1cf51ed911b0dfeeb2e6e7170"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/unitedstates/congress-legislators/main/legislators-current.yaml",
+      "retrieved": "2026-12-14T02:22:16.533Z",
+      "sha256": "1758d2f9070b812a31430b92f5bf7f1f4ee67781a9200a65332af40cfebfc06e"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/unitedstates/congress-legislators/main/legislators-social-media.yaml",
+      "retrieved": "2026-12-14T02:22:16.496Z",
+      "sha256": "b469a0f3641099f473f08c2c505aa2dc7307fa16064924893c56cc10c4829bb6"
+    },
+    {
+      "url": "https://api.congress.gov/v3/member/F000483?format=json",
+      "retrieved": "2026-12-13T15:31:17.529Z",
+      "sha256": "885c475ad115da5508c4c1afcf6503051fcf9605704b11b583d3907ea561a472"
     }
   ],
-  "updateDate": "2025-09-24T07:40:20Z",
-  "id": {
-    "bioguide": "F000483",
-    "fec": [
-      "H4CA30149"
-    ],
+  "firstName": "Laura",
+  "district": 30,
+  "officialWebsiteUrl": "https://friedman.house.gov/",
+  "ids": {
+    "fec": "H4CA30149",
     "govtrack": 456979,
     "opensecrets": "N00052209",
     "wikipedia": "Laura Friedman",
     "wikidata": "Q6498920",
     "votesmart": 111792,
-    "ballotpedia": "Laura Friedman",
+    "ballotpedia": "Laura Friedman"
+  },
+  "social": {
     "twitter": "RepFriedmanCA",
     "facebook": "RepLauraFriedman",
-    "instagram": "RepLauraFriedman",
-    "bluesky": "friedman.house.gov",
-    "threads": "replaurafriedman"
-  },
-  "name": {
-    "first": "Laura",
-    "middle": "Syril",
-    "last": "Friedman",
-    "official_full": "Laura Friedman"
-  },
-  "bio": {
-    "gender": "F",
-    "birthday": "1966-12-03"
-  },
-  "latest_term": {
-    "type": "rep",
-    "start": "2025-01-03",
-    "end": "2027-01-03",
-    "state": "CA",
-    "district": 30,
-    "party": "Democrat",
-    "address": "1517 Longworth House Office Building Washington DC 20515-0530",
-    "office": "1517 Longworth House Office Building",
-    "phone": "202-225-4176",
-    "url": "https://friedman.house.gov"
+    "instagram": "RepLauraFriedman"
   }
 }

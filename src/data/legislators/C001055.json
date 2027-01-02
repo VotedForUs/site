@@ -1,137 +1,56 @@
 {
-  "addressInformation": {
-    "city": "Washington",
-    "district": "DC",
-    "officeAddress": "2210 Rayburn House Office Building",
-    "phoneNumber": "(202) 225-2726",
-    "zipCode": 20515
-  },
-  "bioguideId": "C001055",
-  "birthYear": "1952",
-  "cosponsoredLegislation": {
-    "count": 3020,
-    "url": "https://api.congress.gov/v3/member/C001055/cosponsored-legislation"
-  },
-  "currentMember": true,
-  "depiction": {
-    "attribution": "Image courtesy of the Member",
-    "imageUrl": "/images/legislators/C001055.jpg"
-  },
-  "directOrderName": "Ed Case",
-  "district": 1,
-  "firstName": "Ed",
-  "honorificName": "Mr.",
-  "invertedOrderName": "Case, Ed",
+  "bioguide": "C001055",
+  "displayName": "Ed Case",
   "lastName": "Case",
-  "officialWebsiteUrl": "https://case.house.gov/",
+  "sortName": "case ed",
+  "knownAs": [],
+  "chamber": "house",
+  "state": "HI",
+  "party": "D",
   "partyHistory": [
     {
-      "partyAbbreviation": "D",
-      "partyName": "Democratic",
-      "startYear": 2002
-    }
-  ],
-  "previousNames": [
-    {
-      "directOrderName": "Ed Case",
-      "endDate": "2024-06-03T03:59:59Z",
-      "firstName": "Ed",
-      "honorificName": "Mr.",
-      "invertedOrderName": "Case, Ed",
-      "lastName": "Case",
-      "startDate": "2002-11-30T00:00:00Z"
+      "party": "D",
+      "start": "2003-01-07",
+      "end": "2007-01-03"
     },
     {
-      "directOrderName": "Ed Case",
-      "firstName": "Ed",
-      "honorificName": "Mr.",
-      "invertedOrderName": "Case, Ed",
-      "lastName": "Case",
-      "startDate": "2024-06-03T04:00:00Z"
+      "party": "D",
+      "start": "2019-01-03"
     }
   ],
-  "sponsoredLegislation": {
-    "count": 132,
-    "url": "https://api.congress.gov/v3/member/C001055/sponsored-legislation"
+  "current": true,
+  "portrait": {
+    "file": "portraits/C001055.jpg",
+    "sourceUrl": "https://www.congress.gov/img/member/c001055_200.jpg",
+    "attribution": "Image courtesy of the Member"
   },
-  "state": "Hawaii",
-  "terms": [
+  "sources": [
     {
-      "chamber": "House of Representatives",
-      "congress": 107,
-      "district": 2,
-      "endYear": 2003,
-      "memberType": "Representative",
-      "startYear": 2002,
-      "stateCode": "HI",
-      "stateName": "Hawaii"
+      "url": "https://raw.githubusercontent.com/unitedstates/congress-legislators/main/legislators-historical.yaml",
+      "retrieved": "2026-12-14T02:22:17.006Z",
+      "sha256": "1f0363d15fe61482002cc34bfeec629d5bfda6e1cf51ed911b0dfeeb2e6e7170"
     },
     {
-      "chamber": "House of Representatives",
-      "congress": 108,
-      "district": 2,
-      "endYear": 2005,
-      "memberType": "Representative",
-      "startYear": 2003,
-      "stateCode": "HI",
-      "stateName": "Hawaii"
+      "url": "https://raw.githubusercontent.com/unitedstates/congress-legislators/main/legislators-current.yaml",
+      "retrieved": "2026-12-14T02:22:16.533Z",
+      "sha256": "1758d2f9070b812a31430b92f5bf7f1f4ee67781a9200a65332af40cfebfc06e"
     },
     {
-      "chamber": "House of Representatives",
-      "congress": 109,
-      "district": 2,
-      "endYear": 2007,
-      "memberType": "Representative",
-      "startYear": 2005,
-      "stateCode": "HI",
-      "stateName": "Hawaii"
+      "url": "https://raw.githubusercontent.com/unitedstates/congress-legislators/main/legislators-social-media.yaml",
+      "retrieved": "2026-12-14T02:22:16.496Z",
+      "sha256": "b469a0f3641099f473f08c2c505aa2dc7307fa16064924893c56cc10c4829bb6"
     },
     {
-      "chamber": "House of Representatives",
-      "congress": 116,
-      "district": 1,
-      "endYear": 2021,
-      "memberType": "Representative",
-      "startYear": 2019,
-      "stateCode": "HI",
-      "stateName": "Hawaii"
-    },
-    {
-      "chamber": "House of Representatives",
-      "congress": 117,
-      "district": 1,
-      "endYear": 2023,
-      "memberType": "Representative",
-      "startYear": 2021,
-      "stateCode": "HI",
-      "stateName": "Hawaii"
-    },
-    {
-      "chamber": "House of Representatives",
-      "congress": 118,
-      "district": 1,
-      "endYear": 2025,
-      "memberType": "Representative",
-      "startYear": 2023,
-      "stateCode": "HI",
-      "stateName": "Hawaii"
-    },
-    {
-      "chamber": "House of Representatives",
-      "congress": 119,
-      "district": 1,
-      "memberType": "Representative",
-      "startYear": 2025,
-      "stateCode": "HI",
-      "stateName": "Hawaii"
+      "url": "https://api.congress.gov/v3/member/C001055?format=json",
+      "retrieved": "2026-12-13T15:29:46.654Z",
+      "sha256": "9578aef6ecb272164424f3bd49a9293b6ab5fc2ff9d32841490fa17c1785ae1f"
     }
   ],
-  "updateDate": "2025-09-24T07:40:15Z",
-  "id": {
-    "bioguide": "C001055",
-    "fec": [
-      "H2HI02128"
-    ],
+  "firstName": "Ed",
+  "district": 1,
+  "officialWebsiteUrl": "https://case.house.gov/",
+  "ids": {
+    "fec": "H2HI02128",
     "thomas": "01693",
     "govtrack": 400069,
     "opensecrets": "N00025882",
@@ -142,32 +61,12 @@
     "google_entity_id": "kg:/m/0255s6",
     "ballotpedia": "Ed Case",
     "pictorial": 13025,
-    "votesmart": 3422,
+    "votesmart": 3422
+  },
+  "social": {
     "twitter": "RepEdCase",
-    "twitter_id": 1081350574589833200,
     "facebook": "RepEdCase",
-    "instagram": "repedcase",
-    "youtube": "RepEdCase"
-  },
-  "name": {
-    "first": "Ed",
-    "last": "Case",
-    "official_full": "Ed Case"
-  },
-  "bio": {
-    "birthday": "1952-09-27",
-    "gender": "M"
-  },
-  "latest_term": {
-    "type": "rep",
-    "start": "2025-01-03",
-    "end": "2027-01-03",
-    "state": "HI",
-    "district": 1,
-    "party": "Democrat",
-    "url": "https://case.house.gov",
-    "address": "2210 Rayburn House Office Building Washington DC 20515-1101",
-    "office": "2210 Rayburn House Office Building",
-    "phone": "202-225-2726"
+    "youtube": "RepEdCase",
+    "instagram": "repedcase"
   }
 }

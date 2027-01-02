@@ -1,138 +1,70 @@
 {
-  "addressInformation": {
-    "city": "Washington",
-    "district": "DC",
-    "officeAddress": "127A Russell Senate Office Building  Washington, DC 20510",
-    "phoneNumber": "(202) 224-3424",
-    "zipCode": 20515
-  },
-  "bioguideId": "L000571",
-  "birthYear": "1954",
-  "cosponsoredLegislation": {
-    "count": 2181,
-    "url": "https://api.congress.gov/v3/member/L000571/cosponsored-legislation"
-  },
-  "currentMember": true,
-  "depiction": {
-    "attribution": "Collection of the U.S. House of Representatives",
-    "imageUrl": "/images/legislators/L000571.jpg"
-  },
-  "directOrderName": "Cynthia M. Lummis",
-  "firstName": "Cynthia",
-  "honorificName": "Ms.",
-  "invertedOrderName": "Lummis, Cynthia M.",
+  "bioguide": "L000571",
+  "displayName": "Cynthia M. Lummis",
   "lastName": "Lummis",
-  "middleName": "M.",
-  "officialWebsiteUrl": "https://www.lummis.senate.gov",
+  "sortName": "lummis cynthia m",
+  "knownAs": [],
+  "chamber": "senate",
+  "state": "WY",
+  "party": "R",
   "partyHistory": [
     {
-      "partyAbbreviation": "R",
-      "partyName": "Republican",
-      "startYear": 2009
-    }
-  ],
-  "previousNames": [
-    {
-      "directOrderName": "Cynthia M. Lummis",
-      "firstName": "Cynthia",
-      "honorificName": "Ms.",
-      "invertedOrderName": "Lummis, Cynthia M.",
-      "lastName": "Lummis",
-      "middleName": "M.",
-      "startDate": "2023-04-27T06:35:00Z"
+      "party": "R",
+      "start": "2009-01-06",
+      "end": "2011-01-03"
     },
     {
-      "directOrderName": "Cynthia M. Lummis",
-      "endDate": "2023-04-27T06:34:59Z",
-      "firstName": "Cynthia",
-      "honorificName": "Ms.",
-      "invertedOrderName": "Lummis, Cynthia M.",
-      "lastName": "Lummis",
-      "middleName": "M.",
-      "startDate": "2009-01-03T17:00:00Z"
+      "party": "R",
+      "start": "2011-01-05",
+      "end": "2015-01-03"
+    },
+    {
+      "party": "R",
+      "start": "2015-01-06",
+      "end": "2017-01-03"
+    },
+    {
+      "party": "R",
+      "start": "2021-01-03"
     }
   ],
-  "sponsoredLegislation": {
-    "count": 237,
-    "url": "https://api.congress.gov/v3/member/L000571/sponsored-legislation"
+  "current": true,
+  "portrait": {
+    "file": "portraits/L000571.jpg",
+    "sourceUrl": "https://www.congress.gov/img/member/l000571_200.jpg",
+    "attribution": "Collection of the U.S. House of Representatives"
   },
-  "state": "Wyoming",
-  "terms": [
+  "sources": [
     {
-      "chamber": "House of Representatives",
-      "congress": 111,
-      "endYear": 2011,
-      "memberType": "Representative",
-      "startYear": 2009,
-      "stateCode": "WY",
-      "stateName": "Wyoming"
+      "url": "https://raw.githubusercontent.com/unitedstates/congress-legislators/main/legislators-historical.yaml",
+      "retrieved": "2026-12-14T02:22:17.006Z",
+      "sha256": "1f0363d15fe61482002cc34bfeec629d5bfda6e1cf51ed911b0dfeeb2e6e7170"
     },
     {
-      "chamber": "House of Representatives",
-      "congress": 112,
-      "endYear": 2013,
-      "memberType": "Representative",
-      "startYear": 2011,
-      "stateCode": "WY",
-      "stateName": "Wyoming"
+      "url": "https://raw.githubusercontent.com/unitedstates/congress-legislators/main/legislators-current.yaml",
+      "retrieved": "2026-12-14T02:22:16.533Z",
+      "sha256": "1758d2f9070b812a31430b92f5bf7f1f4ee67781a9200a65332af40cfebfc06e"
     },
     {
-      "chamber": "House of Representatives",
-      "congress": 113,
-      "endYear": 2015,
-      "memberType": "Representative",
-      "startYear": 2013,
-      "stateCode": "WY",
-      "stateName": "Wyoming"
+      "url": "https://raw.githubusercontent.com/unitedstates/congress-legislators/main/legislators-social-media.yaml",
+      "retrieved": "2026-12-14T02:22:16.496Z",
+      "sha256": "b469a0f3641099f473f08c2c505aa2dc7307fa16064924893c56cc10c4829bb6"
     },
     {
-      "chamber": "House of Representatives",
-      "congress": 114,
-      "endYear": 2017,
-      "memberType": "Representative",
-      "startYear": 2015,
-      "stateCode": "WY",
-      "stateName": "Wyoming"
-    },
-    {
-      "chamber": "Senate",
-      "congress": 117,
-      "endYear": 2023,
-      "memberType": "Senator",
-      "startYear": 2021,
-      "stateCode": "WY",
-      "stateName": "Wyoming"
-    },
-    {
-      "chamber": "Senate",
-      "congress": 118,
-      "endYear": 2025,
-      "memberType": "Senator",
-      "startYear": 2023,
-      "stateCode": "WY",
-      "stateName": "Wyoming"
-    },
-    {
-      "chamber": "Senate",
-      "congress": 119,
-      "memberType": "Senator",
-      "startYear": 2025,
-      "stateCode": "WY",
-      "stateName": "Wyoming"
+      "url": "https://api.congress.gov/v3/member/L000571?format=json",
+      "retrieved": "2026-12-13T15:32:53.432Z",
+      "sha256": "4491e31174ba3cc93ba9ddad16548cea0e8fda749657c18e5f0f3a1726b4dd09"
     }
   ],
-  "updateDate": "2026-03-08T10:31:52Z",
-  "id": {
-    "bioguide": "L000571",
-    "lis": "S410",
+  "firstName": "Cynthia",
+  "lis": "S410",
+  "officialWebsiteUrl": "https://www.lummis.senate.gov",
+  "ids": {
     "thomas": "01960",
     "govtrack": 412294,
     "opensecrets": "N00029788",
     "votesmart": 15546,
-    "fec": [
-      "H8WY00148",
-      "S0WY00137"
-    ],
+    "fec": "H8WY00148,S0WY00137",
     "cspan": 1031365,
     "wikipedia": "Cynthia Lummis",
     "house_history": 17319,
@@ -141,49 +73,11 @@
     "icpsr": 20953,
     "wikidata": "Q456064",
     "google_entity_id": "kg:/m/02qvjv3",
-    "pictorial": 13361,
+    "pictorial": 13361
+  },
+  "social": {
     "twitter": "SenLummis",
-    "twitter_id": 22831059,
     "facebook": "sencynthialummis",
     "instagram": "sencynthialummis"
-  },
-  "name": {
-    "first": "Cynthia",
-    "middle": "M.",
-    "last": "Lummis",
-    "official_full": "Cynthia M. Lummis"
-  },
-  "bio": {
-    "gender": "F",
-    "birthday": "1954-09-10"
-  },
-  "latest_term": {
-    "type": "sen",
-    "start": "2021-01-03",
-    "end": "2027-01-03",
-    "state": "WY",
-    "class": 2,
-    "state_rank": "junior",
-    "party": "Republican",
-    "url": "https://www.lummis.senate.gov",
-    "contact_form": "https://www.lummis.senate.gov/contact/contact-form/",
-    "address": "127A Russell Senate Office Building Washington DC 20510",
-    "office": "127a Russell Senate Office Building",
-    "phone": "202-224-3424"
-  },
-  "lis_member_id": "S410",
-  "committees": [
-    {
-      "name": "Committee on Environment and Public Works",
-      "code": "SSEV00"
-    },
-    {
-      "name": "Committee on Commerce, Science, and Transportation",
-      "code": "SSCM00"
-    },
-    {
-      "name": "Committee on Banking, Housing, and Urban Affairs",
-      "code": "SSBK00"
-    }
-  ]
+  }
 }

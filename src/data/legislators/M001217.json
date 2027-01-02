@@ -1,129 +1,63 @@
 {
-  "addressInformation": {
-    "city": "Washington",
-    "district": "DC",
-    "officeAddress": "242 Cannon House Office Building",
-    "phoneNumber": "(202) 225-3001",
-    "zipCode": 20515
-  },
-  "bioguideId": "M001217",
-  "birthYear": "1980",
-  "cosponsoredLegislation": {
-    "count": 753,
-    "url": "https://api.congress.gov/v3/member/M001217/cosponsored-legislation"
-  },
-  "currentMember": true,
-  "depiction": {
-    "attribution": "Image courtesy of the Member",
-    "imageUrl": "/images/legislators/M001217.jpg"
-  },
-  "directOrderName": "Jared Moskowitz",
-  "district": 23,
-  "firstName": "Jared",
-  "honorificName": "Mr.",
-  "invertedOrderName": "Moskowitz, Jared",
+  "bioguide": "M001217",
+  "displayName": "Jared Moskowitz",
   "lastName": "Moskowitz",
-  "officialWebsiteUrl": "https://moskowitz.house.gov",
+  "sortName": "moskowitz jared evan",
+  "knownAs": [],
+  "chamber": "house",
+  "state": "FL",
+  "party": "D",
   "partyHistory": [
     {
-      "partyAbbreviation": "D",
-      "partyName": "Democratic",
-      "startYear": 2023
+      "party": "D",
+      "start": "2023-01-03"
     }
   ],
-  "previousNames": [
-    {
-      "directOrderName": "Jared Moskowitz",
-      "endDate": "2024-06-03T03:59:59Z",
-      "firstName": "Jared",
-      "honorificName": "Mr.",
-      "invertedOrderName": "Moskowitz, Jared",
-      "lastName": "Moskowitz",
-      "startDate": "2023-01-03T17:00:00Z"
-    },
-    {
-      "directOrderName": "Jared Moskowitz",
-      "endDate": "2025-01-17T04:59:59Z",
-      "firstName": "Jared",
-      "honorificName": "Mr.",
-      "invertedOrderName": "Moskowitz, Jared",
-      "lastName": "Moskowitz",
-      "startDate": "2024-06-03T04:00:00Z"
-    },
-    {
-      "directOrderName": "Jared Moskowitz",
-      "firstName": "Jared",
-      "honorificName": "Mr.",
-      "invertedOrderName": "Moskowitz, Jared",
-      "lastName": "Moskowitz",
-      "startDate": "2025-01-17T05:00:00Z"
-    }
-  ],
-  "sponsoredLegislation": {
-    "count": 34,
-    "url": "https://api.congress.gov/v3/member/M001217/sponsored-legislation"
+  "current": true,
+  "portrait": {
+    "file": "portraits/M001217.jpg",
+    "sourceUrl": "https://www.congress.gov/img/member/m001217_200.jpg",
+    "attribution": "Image courtesy of the Member"
   },
-  "state": "Florida",
-  "terms": [
+  "sources": [
     {
-      "chamber": "House of Representatives",
-      "congress": 118,
-      "district": 23,
-      "endYear": 2025,
-      "memberType": "Representative",
-      "startYear": 2023,
-      "stateCode": "FL",
-      "stateName": "Florida"
+      "url": "https://raw.githubusercontent.com/unitedstates/congress-legislators/main/legislators-historical.yaml",
+      "retrieved": "2026-12-14T02:22:17.006Z",
+      "sha256": "1f0363d15fe61482002cc34bfeec629d5bfda6e1cf51ed911b0dfeeb2e6e7170"
     },
     {
-      "chamber": "House of Representatives",
-      "congress": 119,
-      "district": 23,
-      "memberType": "Representative",
-      "startYear": 2025,
-      "stateCode": "FL",
-      "stateName": "Florida"
+      "url": "https://raw.githubusercontent.com/unitedstates/congress-legislators/main/legislators-current.yaml",
+      "retrieved": "2026-12-14T02:22:16.533Z",
+      "sha256": "1758d2f9070b812a31430b92f5bf7f1f4ee67781a9200a65332af40cfebfc06e"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/unitedstates/congress-legislators/main/legislators-social-media.yaml",
+      "retrieved": "2026-12-14T02:22:16.496Z",
+      "sha256": "b469a0f3641099f473f08c2c505aa2dc7307fa16064924893c56cc10c4829bb6"
+    },
+    {
+      "url": "https://api.congress.gov/v3/member/M001217?format=json",
+      "retrieved": "2026-12-13T15:33:36.210Z",
+      "sha256": "dd6070a807cf660c81555402167f446452cfa7e136b803cedb4032eae0e95666"
     }
   ],
-  "updateDate": "2025-09-24T07:40:18Z",
-  "id": {
-    "bioguide": "M001217",
-    "fec": [
-      "H2FL22171"
-    ],
+  "firstName": "Jared",
+  "district": 23,
+  "officialWebsiteUrl": "https://moskowitz.house.gov",
+  "ids": {
+    "fec": "H2FL22171",
     "govtrack": 456893,
     "opensecrets": "N00050596",
     "wikidata": "Q16221073",
     "wikipedia": "Jared Moskowitz",
     "votesmart": 138155,
     "pictorial": 13004,
-    "ballotpedia": "Jared Moskowitz",
+    "ballotpedia": "Jared Moskowitz"
+  },
+  "social": {
     "twitter": "RepMoskowitz",
-    "twitter_id": 1610009027743830000,
     "facebook": "RepMoskowitz",
-    "instagram": "repmoskowitz",
-    "youtube": "RepMoskowitz"
-  },
-  "name": {
-    "first": "Jared",
-    "middle": "Evan",
-    "last": "Moskowitz",
-    "official_full": "Jared Moskowitz"
-  },
-  "bio": {
-    "gender": "M",
-    "birthday": "1980-12-18"
-  },
-  "latest_term": {
-    "type": "rep",
-    "start": "2025-01-03",
-    "end": "2027-01-03",
-    "state": "FL",
-    "district": 23,
-    "party": "Democrat",
-    "url": "https://moskowitz.house.gov",
-    "address": "242 Cannon House Office Building Washington DC 20515-0923",
-    "office": "242 Cannon House Office Building",
-    "phone": "202-225-3001"
+    "youtube": "RepMoskowitz",
+    "instagram": "repmoskowitz"
   }
 }

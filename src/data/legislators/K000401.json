@@ -1,96 +1,56 @@
 {
-  "addressInformation": {
-    "city": "Washington",
-    "district": "DC",
-    "officeAddress": "2445 Rayburn House Office Building",
-    "phoneNumber": "(202) 225-2523",
-    "zipCode": 20515
-  },
-  "bioguideId": "K000401",
-  "birthYear": "1985",
-  "cosponsoredLegislation": {
-    "count": 266,
-    "url": "https://api.congress.gov/v3/member/K000401/cosponsored-legislation"
-  },
-  "currentMember": true,
-  "depiction": {
-    "attribution": "Image courtesy of the Member",
-    "imageUrl": "/images/legislators/K000401.jpg"
-  },
-  "directOrderName": "Kevin Kiley",
-  "district": 3,
-  "firstName": "Kevin",
-  "honorificName": "Mr.",
-  "invertedOrderName": "Kiley, Kevin",
+  "bioguide": "K000401",
+  "displayName": "Kevin Kiley",
   "lastName": "Kiley",
-  "officialWebsiteUrl": "https://kiley.house.gov",
+  "sortName": "kiley kevin patrick",
+  "knownAs": [],
+  "chamber": "house",
+  "state": "CA",
+  "party": "I",
   "partyHistory": [
     {
-      "partyAbbreviation": "R",
-      "partyName": "Republican",
-      "startYear": 2023
-    }
-  ],
-  "previousNames": [
-    {
-      "directOrderName": "Kevin Kiley",
-      "endDate": "2024-06-03T03:59:59Z",
-      "firstName": "Kevin",
-      "honorificName": "Mr.",
-      "invertedOrderName": "Kiley, Kevin",
-      "lastName": "Kiley",
-      "startDate": "2023-01-03T17:00:00Z"
+      "party": "R",
+      "start": "2023-01-03",
+      "end": "2026-03-08"
     },
     {
-      "directOrderName": "Kevin Kiley",
-      "endDate": "2025-01-17T04:59:59Z",
-      "firstName": "Kevin",
-      "honorificName": "Mr.",
-      "invertedOrderName": "Kiley, Kevin",
-      "lastName": "Kiley",
-      "startDate": "2024-06-03T04:00:00Z"
-    },
-    {
-      "directOrderName": "Kevin Kiley",
-      "firstName": "Kevin",
-      "honorificName": "Mr.",
-      "invertedOrderName": "Kiley, Kevin",
-      "lastName": "Kiley",
-      "startDate": "2025-01-17T05:00:00Z"
+      "party": "I",
+      "start": "2026-03-09"
     }
   ],
-  "sponsoredLegislation": {
-    "count": 41,
-    "url": "https://api.congress.gov/v3/member/K000401/sponsored-legislation"
+  "current": true,
+  "portrait": {
+    "file": "portraits/K000401.jpg",
+    "sourceUrl": "https://www.congress.gov/img/member/k000401_200.jpg",
+    "attribution": "Image courtesy of the Member"
   },
-  "state": "California",
-  "terms": [
+  "sources": [
     {
-      "chamber": "House of Representatives",
-      "congress": 118,
-      "district": 3,
-      "endYear": 2025,
-      "memberType": "Representative",
-      "startYear": 2023,
-      "stateCode": "CA",
-      "stateName": "California"
+      "url": "https://raw.githubusercontent.com/unitedstates/congress-legislators/main/legislators-historical.yaml",
+      "retrieved": "2026-12-14T02:22:17.006Z",
+      "sha256": "1f0363d15fe61482002cc34bfeec629d5bfda6e1cf51ed911b0dfeeb2e6e7170"
     },
     {
-      "chamber": "House of Representatives",
-      "congress": 119,
-      "district": 3,
-      "memberType": "Representative",
-      "startYear": 2025,
-      "stateCode": "CA",
-      "stateName": "California"
+      "url": "https://raw.githubusercontent.com/unitedstates/congress-legislators/main/legislators-current.yaml",
+      "retrieved": "2026-12-14T02:22:16.533Z",
+      "sha256": "1758d2f9070b812a31430b92f5bf7f1f4ee67781a9200a65332af40cfebfc06e"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/unitedstates/congress-legislators/main/legislators-social-media.yaml",
+      "retrieved": "2026-12-14T02:22:16.496Z",
+      "sha256": "b469a0f3641099f473f08c2c505aa2dc7307fa16064924893c56cc10c4829bb6"
+    },
+    {
+      "url": "https://api.congress.gov/v3/member/K000401?format=json",
+      "retrieved": "2026-12-13T15:32:44.327Z",
+      "sha256": "29ba4ebf04b3f33555a86ff9c9a14e08445c05c591e29f0ad45c575dc1af8ff9"
     }
   ],
-  "updateDate": "2025-09-24T07:40:17Z",
-  "id": {
-    "bioguide": "K000401",
-    "fec": [
-      "H2CA03157"
-    ],
+  "firstName": "Kevin",
+  "district": 3,
+  "officialWebsiteUrl": "https://kiley.house.gov",
+  "ids": {
+    "fec": "H2CA03157",
     "govtrack": 456881,
     "opensecrets": "N00050259",
     "wikidata": "Q27987136",
@@ -98,46 +58,11 @@
     "google_entity_id": "kg:/g/11c5qpst__",
     "votesmart": 169303,
     "ballotpedia": "Kevin Kiley",
-    "pictorial": 12917,
+    "pictorial": 12917
+  },
+  "social": {
     "twitter": "RepKiley",
-    "twitter_id": 1610356961475809300,
     "facebook": "100089382125341",
     "youtube": "repkevinkiley"
-  },
-  "name": {
-    "first": "Kevin",
-    "middle": "Patrick",
-    "last": "Kiley",
-    "official_full": "Kevin Kiley"
-  },
-  "bio": {
-    "gender": "M",
-    "birthday": "1985-01-30"
-  },
-  "latest_term": {
-    "type": "rep",
-    "start": "2025-01-03",
-    "end": "2027-01-03",
-    "state": "CA",
-    "district": 3,
-    "party": "Independent",
-    "caucus": "Republican",
-    "party_affiliations": [
-      {
-        "start": "2025-01-03",
-        "end": "2026-03-08",
-        "party": "Republican"
-      },
-      {
-        "start": "2026-03-09",
-        "end": "2027-01-03",
-        "party": "Independent",
-        "caucus": "Republican"
-      }
-    ],
-    "url": "https://kiley.house.gov",
-    "address": "2445 Rayburn House Office Building Washington DC 20515-0503",
-    "office": "2445 Rayburn House Office Building",
-    "phone": "202-225-2523"
   }
 }

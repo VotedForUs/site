@@ -1,96 +1,51 @@
 {
-  "addressInformation": {
-    "city": "Washington",
-    "district": "DC",
-    "officeAddress": "346 Cannon House Office Building",
-    "phoneNumber": "(202) 225-4035",
-    "zipCode": 20515
-  },
-  "bioguideId": "M001216",
-  "birthYear": "1980",
-  "cosponsoredLegislation": {
-    "count": 363,
-    "url": "https://api.congress.gov/v3/member/M001216/cosponsored-legislation"
-  },
-  "currentMember": true,
-  "depiction": {
-    "attribution": "Image courtesy of the Member",
-    "imageUrl": "/images/legislators/M001216.jpg"
-  },
-  "directOrderName": "Cory Mills",
-  "district": 7,
-  "firstName": "Cory",
-  "honorificName": "Mr.",
-  "invertedOrderName": "Mills, Cory",
+  "bioguide": "M001216",
+  "displayName": "Cory Mills",
   "lastName": "Mills",
-  "officialWebsiteUrl": "https://mills.house.gov",
+  "sortName": "mills cory",
+  "knownAs": [],
+  "chamber": "house",
+  "state": "FL",
+  "party": "R",
   "partyHistory": [
     {
-      "partyAbbreviation": "R",
-      "partyName": "Republican",
-      "startYear": 2023
+      "party": "R",
+      "start": "2023-01-03"
     }
   ],
-  "previousNames": [
-    {
-      "directOrderName": "Cory Mills",
-      "endDate": "2024-06-03T03:59:59Z",
-      "firstName": "Cory",
-      "honorificName": "Mr.",
-      "invertedOrderName": "Mills, Cory",
-      "lastName": "Mills",
-      "startDate": "2023-01-03T17:00:00Z"
-    },
-    {
-      "directOrderName": "Cory Mills",
-      "endDate": "2025-01-17T04:59:59Z",
-      "firstName": "Cory",
-      "honorificName": "Mr.",
-      "invertedOrderName": "Mills, Cory",
-      "lastName": "Mills",
-      "startDate": "2024-06-03T04:00:00Z"
-    },
-    {
-      "directOrderName": "Cory Mills",
-      "firstName": "Cory",
-      "honorificName": "Mr.",
-      "invertedOrderName": "Mills, Cory",
-      "lastName": "Mills",
-      "startDate": "2025-01-17T05:00:00Z"
-    }
-  ],
-  "sponsoredLegislation": {
-    "count": 47,
-    "url": "https://api.congress.gov/v3/member/M001216/sponsored-legislation"
+  "current": true,
+  "portrait": {
+    "file": "portraits/M001216.jpg",
+    "sourceUrl": "https://www.congress.gov/img/member/m001216_200.jpg",
+    "attribution": "Image courtesy of the Member"
   },
-  "state": "Florida",
-  "terms": [
+  "sources": [
     {
-      "chamber": "House of Representatives",
-      "congress": 118,
-      "district": 7,
-      "endYear": 2025,
-      "memberType": "Representative",
-      "startYear": 2023,
-      "stateCode": "FL",
-      "stateName": "Florida"
+      "url": "https://raw.githubusercontent.com/unitedstates/congress-legislators/main/legislators-historical.yaml",
+      "retrieved": "2026-12-14T02:22:17.006Z",
+      "sha256": "1f0363d15fe61482002cc34bfeec629d5bfda6e1cf51ed911b0dfeeb2e6e7170"
     },
     {
-      "chamber": "House of Representatives",
-      "congress": 119,
-      "district": 7,
-      "memberType": "Representative",
-      "startYear": 2025,
-      "stateCode": "FL",
-      "stateName": "Florida"
+      "url": "https://raw.githubusercontent.com/unitedstates/congress-legislators/main/legislators-current.yaml",
+      "retrieved": "2026-12-14T02:22:16.533Z",
+      "sha256": "1758d2f9070b812a31430b92f5bf7f1f4ee67781a9200a65332af40cfebfc06e"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/unitedstates/congress-legislators/main/legislators-social-media.yaml",
+      "retrieved": "2026-12-14T02:22:16.496Z",
+      "sha256": "b469a0f3641099f473f08c2c505aa2dc7307fa16064924893c56cc10c4829bb6"
+    },
+    {
+      "url": "https://api.congress.gov/v3/member/M001216?format=json",
+      "retrieved": "2026-12-13T15:33:35.460Z",
+      "sha256": "ff17125de8e992cadb02fd7bd7cf16af3e1939b22c68a189505710db0f6d6e43"
     }
   ],
-  "updateDate": "2025-09-24T07:40:18Z",
-  "id": {
-    "bioguide": "M001216",
-    "fec": [
-      "H2FL07156"
-    ],
+  "firstName": "Cory",
+  "district": 7,
+  "officialWebsiteUrl": "https://mills.house.gov",
+  "ids": {
+    "fec": "H2FL07156",
     "govtrack": 456889,
     "opensecrets": "N00048179",
     "wikidata": "Q115137377",
@@ -98,30 +53,11 @@
     "votesmart": 209085,
     "pictorial": 12988,
     "google_entity_id": "kg:/g/11lkx217y6",
-    "ballotpedia": "Cory Mills",
+    "ballotpedia": "Cory Mills"
+  },
+  "social": {
     "twitter": "RepMillsPress",
     "facebook": "100089218152197",
     "instagram": "repcorymills"
-  },
-  "name": {
-    "first": "Cory",
-    "last": "Mills",
-    "official_full": "Cory Mills"
-  },
-  "bio": {
-    "gender": "M",
-    "birthday": "1980-07-30"
-  },
-  "latest_term": {
-    "type": "rep",
-    "start": "2025-01-03",
-    "end": "2027-01-03",
-    "state": "FL",
-    "district": 7,
-    "party": "Republican",
-    "url": "https://mills.house.gov",
-    "address": "346 Cannon House Office Building Washington DC 20515-0907",
-    "office": "346 Cannon House Office Building",
-    "phone": "202-225-4035"
   }
 }

@@ -1,116 +1,61 @@
 {
-  "addressInformation": {
-    "city": "Washington",
-    "district": "DC",
-    "officeAddress": "424 Cannon House Office Building",
-    "phoneNumber": "(202) 225-5665",
-    "zipCode": 20515
-  },
-  "bioguideId": "W000829",
-  "birthYear": "1976",
-  "cosponsoredLegislation": {
-    "count": 200,
-    "url": "https://api.congress.gov/v3/member/W000829/cosponsored-legislation"
-  },
-  "currentMember": true,
-  "depiction": {
-    "attribution": "Image courtesy of the Member",
-    "imageUrl": "/images/legislators/W000829.jpg"
-  },
-  "directOrderName": "Tony Wied",
-  "district": 8,
-  "firstName": "Tony",
-  "honorificName": "Mr.",
-  "invertedOrderName": "Wied, Tony",
+  "bioguide": "W000829",
+  "displayName": "Tony Wied",
   "lastName": "Wied",
-  "officialWebsiteUrl": "https://wied.house.gov/",
+  "sortName": "wied tony",
+  "knownAs": [],
+  "chamber": "house",
+  "state": "WI",
+  "party": "R",
   "partyHistory": [
     {
-      "partyAbbreviation": "R",
-      "partyName": "Republican",
-      "startYear": 2024
+      "party": "R",
+      "start": "2024-11-05"
     }
   ],
-  "previousNames": [
-    {
-      "directOrderName": "Tony Wied",
-      "endDate": "2025-01-17T04:59:59Z",
-      "firstName": "Tony",
-      "honorificName": "Mr.",
-      "invertedOrderName": "Wied, Tony",
-      "lastName": "Wied",
-      "startDate": "2024-11-13T00:02:00Z"
-    },
-    {
-      "directOrderName": "Tony Wied",
-      "firstName": "Tony",
-      "honorificName": "Mr.",
-      "invertedOrderName": "Wied, Tony",
-      "lastName": "Wied",
-      "startDate": "2025-01-17T05:00:00Z"
-    }
-  ],
-  "sponsoredLegislation": {
-    "count": 15,
-    "url": "https://api.congress.gov/v3/member/W000829/sponsored-legislation"
+  "current": true,
+  "portrait": {
+    "file": "portraits/W000829.jpg",
+    "sourceUrl": "https://www.congress.gov/img/member/6734b6724c72e343a6aff9e6_200.jpg",
+    "attribution": "Image courtesy of the Member"
   },
-  "state": "Wisconsin",
-  "terms": [
+  "sources": [
     {
-      "chamber": "House of Representatives",
-      "congress": 118,
-      "district": 8,
-      "endYear": 2025,
-      "memberType": "Representative",
-      "startYear": 2024,
-      "stateCode": "WI",
-      "stateName": "Wisconsin"
+      "url": "https://raw.githubusercontent.com/unitedstates/congress-legislators/main/legislators-historical.yaml",
+      "retrieved": "2026-12-14T02:22:17.006Z",
+      "sha256": "1f0363d15fe61482002cc34bfeec629d5bfda6e1cf51ed911b0dfeeb2e6e7170"
     },
     {
-      "chamber": "House of Representatives",
-      "congress": 119,
-      "district": 8,
-      "memberType": "Representative",
-      "startYear": 2025,
-      "stateCode": "WI",
-      "stateName": "Wisconsin"
+      "url": "https://raw.githubusercontent.com/unitedstates/congress-legislators/main/legislators-current.yaml",
+      "retrieved": "2026-12-14T02:22:16.533Z",
+      "sha256": "1758d2f9070b812a31430b92f5bf7f1f4ee67781a9200a65332af40cfebfc06e"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/unitedstates/congress-legislators/main/legislators-social-media.yaml",
+      "retrieved": "2026-12-14T02:22:16.496Z",
+      "sha256": "b469a0f3641099f473f08c2c505aa2dc7307fa16064924893c56cc10c4829bb6"
+    },
+    {
+      "url": "https://api.congress.gov/v3/member/W000829?format=json",
+      "retrieved": "2026-12-13T15:36:07.824Z",
+      "sha256": "19e444db9a5ebbe9415ca34adecad2194853451373e78d864e4a3bc3ab595dae"
     }
   ],
-  "updateDate": "2025-09-24T07:40:19Z",
-  "id": {
-    "bioguide": "W000829",
-    "fec": [
-      "H4WI08119"
-    ],
+  "firstName": "Tony",
+  "district": 8,
+  "officialWebsiteUrl": "https://wied.house.gov/",
+  "ids": {
+    "fec": "H4WI08119",
     "govtrack": 456963,
     "opensecrets": "N00055013",
     "wikipedia": "Tony Wied",
     "wikidata": "Q131033476",
     "ballotpedia": "Tony Wied",
-    "votesmart": 218131,
+    "votesmart": 218131
+  },
+  "social": {
     "twitter": "RepTonyWied",
     "facebook": "61568624194199",
     "instagram": "reptonywied"
-  },
-  "name": {
-    "first": "Tony",
-    "last": "Wied",
-    "official_full": "Tony Wied"
-  },
-  "bio": {
-    "gender": "M",
-    "birthday": "1976-05-03"
-  },
-  "latest_term": {
-    "type": "rep",
-    "start": "2025-01-03",
-    "end": "2027-01-03",
-    "state": "WI",
-    "district": 8,
-    "party": "Republican",
-    "address": "424 Cannon House Office Building Washington DC 20515-4908",
-    "office": "424 Cannon House Office Building",
-    "phone": "202-225-5665",
-    "url": "https://wied.house.gov"
   }
 }

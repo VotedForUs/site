@@ -1,0 +1,116 @@
+{
+  "id": "119-sconres-15",
+  "congress": 119,
+  "type": "sconres",
+  "number": 15,
+  "title": "A concurrent resolution expressing support for America's law enforcement professionals.",
+  "titles": [
+    {
+      "title": "A concurrent resolution expressing support for America's law enforcement professionals.",
+      "titleType": "Display Title"
+    },
+    {
+      "title": "A concurrent resolution expressing support for America's law enforcement professionals.",
+      "titleType": "Official Title as Introduced"
+    }
+  ],
+  "crsSummaries": [],
+  "relatedBills": [
+    {
+      "id": "119-hconres-31",
+      "relationships": [
+        {
+          "identifiedBy": "CRS",
+          "type": "Related bill"
+        }
+      ]
+    },
+    {
+      "id": "119-hconres-98",
+      "relationships": [
+        {
+          "identifiedBy": "CRS",
+          "type": "Related bill"
+        }
+      ]
+    }
+  ],
+  "laws": [],
+  "status": "inProgress",
+  "timeline": [
+    {
+      "actionDate": "2025-06-18",
+      "actor": null,
+      "text": "Introduced in Senate",
+      "voteIds": []
+    },
+    {
+      "actionDate": "2025-06-18",
+      "actor": "Senate",
+      "text": "Submitted in the Senate, considered, and agreed to without amendment and with a preamble by Unanimous Consent. (consideration: CR S3478; text: CR S3477)",
+      "voteIds": [
+        "119-s-20250618-sconres15-uc"
+      ]
+    },
+    {
+      "actionDate": "2025-06-23",
+      "actor": "Senate",
+      "text": "Message on Senate action sent to the House.",
+      "voteIds": []
+    },
+    {
+      "actionDate": "2025-06-23",
+      "actor": "House",
+      "text": "Received in the House.",
+      "voteIds": [],
+      "actionTime": "15:19:26"
+    },
+    {
+      "actionDate": "2025-06-23",
+      "actor": "House",
+      "text": "Held at the desk.",
+      "voteIds": [],
+      "actionTime": "15:29:07"
+    }
+  ],
+  "finalVotes": {},
+  "voteIds": [
+    "119-s-20250618-sconres15-uc"
+  ],
+  "sources": [
+    {
+      "url": "https://api.congress.gov/v3/bill/119/sconres/15?format=json",
+      "retrieved": "2026-12-14T03:06:44.712Z",
+      "sha256": "e69d89a579fcb7680c97b9c376032ac3749395cc6a71617d19b4ab535b618641"
+    },
+    {
+      "url": "https://api.congress.gov/v3/bill/119/sconres/15/actions?format=json&limit=250&offset=0",
+      "retrieved": "2026-12-14T03:06:44.236Z",
+      "sha256": "1293af64a860719722f4bf369a864772a7ae2800477f1f85d3dfab43d20dfa8c"
+    },
+    {
+      "url": "https://api.congress.gov/v3/bill/119/sconres/15/titles?format=json&limit=250",
+      "retrieved": "2026-12-14T03:06:45.592Z",
+      "sha256": "e259b6433e7a2ffcd37aa893e616c07807cb8abebb0731eda9bb722192cd55b7"
+    },
+    {
+      "url": "https://api.congress.gov/v3/bill/119/sconres/15/summaries?format=json&limit=250&offset=0",
+      "retrieved": "2026-12-14T03:06:46.215Z",
+      "sha256": "b301f159ea5610858493109a5bcc923768cffd755bf44727f66eb7bd6d55bc7e"
+    },
+    {
+      "url": "https://api.congress.gov/v3/bill/119/sconres/15/relatedbills?format=json&limit=250&offset=0",
+      "retrieved": "2026-12-14T03:06:47.102Z",
+      "sha256": "293869c63cd0437b73582ebab28cbcd5825b2fa273751fbb735c6269906145d4"
+    }
+  ],
+  "introducedDate": "2025-06-18",
+  "originChamber": "senate",
+  "sponsor": "C001075",
+  "policyArea": "Crime and Law Enforcement",
+  "latestAction": {
+    "actionDate": "2025-06-23",
+    "text": "Held at the desk."
+  },
+  "updateDate": "2026-05-29T02:59:31Z"
+}

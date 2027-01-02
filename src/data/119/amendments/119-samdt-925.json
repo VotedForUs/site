@@ -1,0 +1,81 @@
+{
+  "id": "119-samdt-925",
+  "congress": 119,
+  "type": "samdt",
+  "number": 925,
+  "timeline": [
+    {
+      "actionDate": "2025-02-20",
+      "actor": null,
+      "text": "Roll call votes on amendments in Senate: Motion to waive all applicable budgetary discipline with respect to amendment SA 925 rejected in Senate by Yea-Nay Vote. 47 - 53. Record Vote Number: 67.",
+      "voteIds": [
+        "119-s-1-67"
+      ]
+    },
+    {
+      "actionDate": "2025-02-20",
+      "actor": null,
+      "text": "Senate amendment submitted",
+      "voteIds": []
+    },
+    {
+      "actionDate": "2025-02-20",
+      "actor": null,
+      "text": "Senate amendment proposed (on the floor): Amendment SA 925 proposed by Senator Hickenlooper.",
+      "voteIds": []
+    },
+    {
+      "actionDate": "2025-02-20",
+      "actor": "Senate",
+      "text": "Amendment SA 925 proposed by Senator Hickenlooper. (consideration: CR S1103) To create a point of order against legislation that would raise energy costs for Americans, including higher monthly electricity bills, building material expenses, and transportation costs.",
+      "voteIds": []
+    },
+    {
+      "actionDate": "2025-02-20",
+      "actor": "Senate",
+      "text": "Point of order that the amendment violates section 305(b)(2) of the CBA raised in Senate with respect to amendment SA 925.",
+      "voteIds": []
+    },
+    {
+      "actionDate": "2025-02-20",
+      "actor": "Senate",
+      "text": "Motion to waive all applicable budgetary discipline with respect to amendment SA 925 rejected in Senate by Yea-Nay Vote. 47 - 53. Record Vote Number: 67.",
+      "voteIds": [
+        "119-s-1-67"
+      ]
+    },
+    {
+      "actionDate": "2025-02-20",
+      "actor": "Senate",
+      "text": "Amendment SA 925 ruled out of order by the chair.",
+      "voteIds": []
+    }
+  ],
+  "voteIds": [
+    "119-s-1-67"
+  ],
+  "updateDate": "2026-03-12T15:03:24Z",
+  "sources": [
+    {
+      "url": "https://api.congress.gov/v3/amendment/119/samdt/925?format=json",
+      "retrieved": "2026-12-14T03:06:31.533Z",
+      "sha256": "906157d056fa5023adb8320cd7af96d1e6ab3fb86c2905e76bc2f415a087ff56"
+    },
+    {
+      "url": "https://api.congress.gov/v3/amendment/119/samdt/925/actions?format=json&limit=250&offset=0",
+      "retrieved": "2026-12-14T03:06:30.693Z",
+      "sha256": "65b01e1cbd51934b0d9d189a846d7198c5d80c527cceb62da6f934bdaecbc681"
+    }
+  ],
+  "chamber": "senate",
+  "purpose": "To create a point of order against legislation that would raise energy costs for Americans, including higher monthly electricity bills, building material expenses, and transportation costs.",
+  "sponsor": "H000273",
+  "amends": {
+    "type": "bill",
+    "id": "119-sconres-7"
+  },
+  "latestAction": {
+    "actionDate": "2025-02-20",
+    "text": "Amendment SA 925 ruled out of order by the chair."
+  }
+}

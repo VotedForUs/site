@@ -4,22 +4,27 @@
 import type { VotedCardProps } from '../../types/votedCard.js';
 
 export const votedResolvedFixtures = {
-  "sandersSjres3Nay": {
-    "nameTitle": "Sen. Bernard Sanders (VT)",
-    "party": "Independent",
-    "stateName": "Vermont",
+  "alsobrooksSjres197Yea": {
+    "nameTitle": "Sen. Angela D. Alsobrooks",
+    "party": "Democrat",
+    "stateName": "Maryland",
     "chamber": "sen",
-    "state": "VT",
-    "imageUrl": "/images/legislators/S000033.jpg",
-    "voteCast": "Nay",
-    "voteTitle": "On the Joint Resolution S.J.Res. 3",
-    "legislationIdentifier": "S.J. Res. 3",
+    "state": "MD",
+    "imageUrl": "",
+    "voteCast": "Yea",
+    "voteTitle": "On the Motion to Proceed",
+    "legislationIdentifier": "S.J. Res. 197",
     "legislationType": "joint resolution",
-    "billTitle": "Disapproval of IRS rule on the Gross Proceeds Reporting by Brokers That Regularly Provide Services Effectuating Digital Asset Sales",
-    "displayName": "Sen. Bernard Sanders",
-    "memberSubtitle": "Independent, Vermont Senator",
+    "billTitle": "Disapproval of Centers for Medicare & Medicaid Services of the Department of Health and Human Services rule on the Patient Protection and Affordable Care Act, HHS Notice of Benefit and Payment Parameters for 2027; and Basic Health Program",
+    "displayName": "Sen. Angela D. Alsobrooks",
+    "memberSubtitle": "Democrat, Maryland Senator",
     "voteVerb": "voted",
-    "emoji": "👎",
-    "actionLabel": "Nay"
+    "emoji": "👍",
+    "actionLabel": "Yea",
+    "bioguideId": "A000382",
+    "voteDate": "2026-09-29",
+    "schemaActionOption": "Yea",
+    "schemaDescription": "On the Motion to Proceed",
+    "billUrl": "/bills/119-sjres-197"
   }
 } as const satisfies Record<string, VotedCardProps>;

@@ -1,155 +1,67 @@
 {
-  "addressInformation": {
-    "city": "Washington",
-    "district": "DC",
-    "officeAddress": "2346 Rayburn House Office Building",
-    "phoneNumber": "(202) 225-3106",
-    "zipCode": 20515
-  },
-  "bioguideId": "J000298",
-  "birthYear": "1965",
-  "cosponsoredLegislation": {
-    "count": 3056,
-    "url": "https://api.congress.gov/v3/member/J000298/cosponsored-legislation"
-  },
-  "currentMember": true,
-  "depiction": {
-    "attribution": "Congressional Pictorial Directory",
-    "imageUrl": "/images/legislators/J000298.jpg"
-  },
-  "directOrderName": "Pramila Jayapal",
-  "district": 7,
-  "firstName": "Pramila",
-  "honorificName": "Ms.",
-  "invertedOrderName": "Jayapal, Pramila",
+  "bioguide": "J000298",
+  "displayName": "Pramila Jayapal",
   "lastName": "Jayapal",
-  "officialWebsiteUrl": "https://jayapal.house.gov",
+  "sortName": "jayapal pramila",
+  "knownAs": [],
+  "chamber": "house",
+  "state": "WA",
+  "party": "D",
   "partyHistory": [
     {
-      "partyAbbreviation": "D",
-      "partyName": "Democratic",
-      "startYear": 2017
+      "party": "D",
+      "start": "2017-01-03"
     }
   ],
-  "previousNames": [
-    {
-      "directOrderName": "Pramila Jayapal",
-      "endDate": "2024-06-03T03:59:59Z",
-      "firstName": "Pramila",
-      "honorificName": "Ms.",
-      "invertedOrderName": "Jayapal, Pramila",
-      "lastName": "Jayapal",
-      "startDate": "2017-01-03T05:00:00Z"
-    },
-    {
-      "directOrderName": "Pramila Jayapal",
-      "firstName": "Pramila",
-      "honorificName": "Ms.",
-      "invertedOrderName": "Jayapal, Pramila",
-      "lastName": "Jayapal",
-      "startDate": "2024-06-03T04:00:00Z"
-    }
-  ],
-  "sponsoredLegislation": {
-    "count": 182,
-    "url": "https://api.congress.gov/v3/member/J000298/sponsored-legislation"
+  "current": true,
+  "portrait": {
+    "file": "portraits/J000298.jpg",
+    "sourceUrl": "https://www.congress.gov/img/member/116_rp_wa_7_jayapal_pramila_200.jpg",
+    "attribution": "Congressional Pictorial Directory"
   },
-  "state": "Washington",
-  "terms": [
+  "sources": [
     {
-      "chamber": "House of Representatives",
-      "congress": 115,
-      "district": 7,
-      "endYear": 2019,
-      "memberType": "Representative",
-      "startYear": 2017,
-      "stateCode": "WA",
-      "stateName": "Washington"
+      "url": "https://raw.githubusercontent.com/unitedstates/congress-legislators/main/legislators-historical.yaml",
+      "retrieved": "2026-12-14T02:22:17.006Z",
+      "sha256": "1f0363d15fe61482002cc34bfeec629d5bfda6e1cf51ed911b0dfeeb2e6e7170"
     },
     {
-      "chamber": "House of Representatives",
-      "congress": 116,
-      "district": 7,
-      "endYear": 2021,
-      "memberType": "Representative",
-      "startYear": 2019,
-      "stateCode": "WA",
-      "stateName": "Washington"
+      "url": "https://raw.githubusercontent.com/unitedstates/congress-legislators/main/legislators-current.yaml",
+      "retrieved": "2026-12-14T02:22:16.533Z",
+      "sha256": "1758d2f9070b812a31430b92f5bf7f1f4ee67781a9200a65332af40cfebfc06e"
     },
     {
-      "chamber": "House of Representatives",
-      "congress": 117,
-      "district": 7,
-      "endYear": 2023,
-      "memberType": "Representative",
-      "startYear": 2021,
-      "stateCode": "WA",
-      "stateName": "Washington"
+      "url": "https://raw.githubusercontent.com/unitedstates/congress-legislators/main/legislators-social-media.yaml",
+      "retrieved": "2026-12-14T02:22:16.496Z",
+      "sha256": "b469a0f3641099f473f08c2c505aa2dc7307fa16064924893c56cc10c4829bb6"
     },
     {
-      "chamber": "House of Representatives",
-      "congress": 118,
-      "district": 7,
-      "endYear": 2025,
-      "memberType": "Representative",
-      "startYear": 2023,
-      "stateCode": "WA",
-      "stateName": "Washington"
-    },
-    {
-      "chamber": "House of Representatives",
-      "congress": 119,
-      "district": 7,
-      "memberType": "Representative",
-      "startYear": 2025,
-      "stateCode": "WA",
-      "stateName": "Washington"
+      "url": "https://api.congress.gov/v3/member/J000298?format=json",
+      "retrieved": "2026-12-13T15:32:21.073Z",
+      "sha256": "17abbe6e693cf7058e4d284a50e0237054c567d5a38f973322e2b957a18af8f5"
     }
   ],
-  "updateDate": "2025-09-24T07:40:15Z",
-  "id": {
-    "bioguide": "J000298",
+  "firstName": "Pramila",
+  "district": 7,
+  "officialWebsiteUrl": "https://jayapal.house.gov",
+  "ids": {
     "govtrack": 412730,
     "wikipedia": "Pramila Jayapal",
     "wikidata": "Q18978140",
     "votesmart": 153141,
-    "fec": [
-      "H6WA07458"
-    ],
+    "fec": "H6WA07458",
     "opensecrets": "N00038858",
     "maplight": 2242,
     "google_entity_id": "kg:/m/0c3dxcq",
     "cspan": 9267128,
     "icpsr": 21726,
     "ballotpedia": "Pramila Jayapal",
-    "pictorial": 13318,
-    "facebook": "RepJayapal",
+    "pictorial": 13318
+  },
+  "social": {
     "twitter": "RepJayapal",
-    "twitter_id": 815733290955112400,
-    "instagram": "repjayapal",
-    "youtube_id": "UCmyD0_-2Oowkfwc_Raghclw",
-    "mastodon": "@RepJayapal@mastodon.social",
-    "youtube": "repjayapal"
-  },
-  "name": {
-    "first": "Pramila",
-    "last": "Jayapal",
-    "official_full": "Pramila Jayapal"
-  },
-  "bio": {
-    "gender": "F",
-    "birthday": "1965-09-21"
-  },
-  "latest_term": {
-    "type": "rep",
-    "start": "2025-01-03",
-    "end": "2027-01-03",
-    "state": "WA",
-    "district": 7,
-    "party": "Democrat",
-    "url": "https://jayapal.house.gov",
-    "address": "2346 Rayburn House Office Building Washington DC 20515-4707",
-    "office": "2346 Rayburn House Office Building",
-    "phone": "202-225-3106"
+    "facebook": "RepJayapal",
+    "youtube": "repjayapal",
+    "instagram": "repjayapal"
   }
 }

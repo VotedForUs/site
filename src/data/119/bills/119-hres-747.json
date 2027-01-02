@@ -1,0 +1,102 @@
+{
+  "id": "119-hres-747",
+  "congress": 119,
+  "type": "hres",
+  "number": 747,
+  "title": "Directing the Clerk of the House of Representatives to request the Senate to return to the House the bill (H.R. 3426) entitled \"To amend title 40, United States Code, to limit the construction of new courthouses under certain circumstances, and for other purposes.\".",
+  "titles": [
+    {
+      "title": "Directing the Clerk of the House of Representatives to request the Senate to return to the House the bill (H.R. 3426) entitled \"To amend title 40, United States Code, to limit the construction of new courthouses under certain circumstances, and for other purposes.\".",
+      "titleType": "Display Title"
+    },
+    {
+      "title": "Directing the Clerk of the House of Representatives to request the Senate to return to the House the bill (H.R. 3426) entitled \"To amend title 40, United States Code, to limit the construction of new courthouses under certain circumstances, and for other purposes.\".",
+      "titleType": "Official Title as Introduced"
+    }
+  ],
+  "crsSummaries": [],
+  "relatedBills": [
+    {
+      "id": "119-hr-3426",
+      "relationships": [
+        {
+          "identifiedBy": "House",
+          "type": "Related bill"
+        }
+      ]
+    }
+  ],
+  "laws": [],
+  "status": "inProgress",
+  "timeline": [
+    {
+      "actionDate": "2025-09-19",
+      "actor": null,
+      "text": "Introduced in House",
+      "voteIds": []
+    },
+    {
+      "actionDate": "2025-09-19",
+      "actor": "House",
+      "text": "Considered as privileged matter. (consideration: CR H4478)",
+      "voteIds": [],
+      "actionTime": "10:54:26"
+    },
+    {
+      "actionDate": "2025-09-19",
+      "actor": "House",
+      "text": "On agreeing to the resolution Agreed to without objection. (text: CR H4478)",
+      "voteIds": [
+        "119-h-20250919-hres747-uc"
+      ],
+      "actionTime": "10:54:50"
+    },
+    {
+      "actionDate": "2025-09-19",
+      "actor": "House",
+      "text": "Motion to reconsider laid on the table Agreed to without objection.",
+      "voteIds": [],
+      "actionTime": "10:54:54"
+    }
+  ],
+  "finalVotes": {},
+  "voteIds": [
+    "119-h-20250919-hres747-uc"
+  ],
+  "sources": [
+    {
+      "url": "https://api.congress.gov/v3/bill/119/hres/747?format=json",
+      "retrieved": "2026-12-14T02:53:27.927Z",
+      "sha256": "e7b83acfae9d776339c63bb1c5fb9556950bcbecf03336e7da145af21be81112"
+    },
+    {
+      "url": "https://api.congress.gov/v3/bill/119/hres/747/actions?format=json&limit=250&offset=0",
+      "retrieved": "2026-12-14T02:53:27.465Z",
+      "sha256": "fbb8d695b1c41325e98453b683d9800c3f56b39154a8710c79f3da36cf18428b"
+    },
+    {
+      "url": "https://api.congress.gov/v3/bill/119/hres/747/titles?format=json&limit=250",
+      "retrieved": "2026-12-14T02:53:28.809Z",
+      "sha256": "6c7647cc3eeb7f683d9562462b3b3eee6de729376d4ff53612abe50e2487771f"
+    },
+    {
+      "url": "https://api.congress.gov/v3/bill/119/hres/747/summaries?format=json&limit=250&offset=0",
+      "retrieved": "2026-12-14T02:53:29.653Z",
+      "sha256": "7a128270b6538e4ec156a66eda03ba5c10126c59e452ed37c1130256ac55db15"
+    },
+    {
+      "url": "https://api.congress.gov/v3/bill/119/hres/747/relatedbills?format=json&limit=250&offset=0",
+      "retrieved": "2026-12-14T02:53:30.301Z",
+      "sha256": "64a9bf075882ccbe4adc6bd1b8bc5a3c1fa550d2c9f29a253aa82249bc8bc786"
+    }
+  ],
+  "introducedDate": "2025-09-19",
+  "originChamber": "house",
+  "sponsor": "C001053",
+  "policyArea": "Congress",
+  "latestAction": {
+    "actionDate": "2025-09-19",
+    "text": "Motion to reconsider laid on the table Agreed to without objection."
+  },
+  "updateDate": "2025-09-24T14:55:41Z"
+}

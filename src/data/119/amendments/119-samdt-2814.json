@@ -1,0 +1,77 @@
+{
+  "id": "119-samdt-2814",
+  "congress": 119,
+  "type": "samdt",
+  "number": 2814,
+  "timeline": [
+    {
+      "actionDate": "2025-06-30",
+      "actor": null,
+      "text": "Senate amendment submitted",
+      "voteIds": []
+    },
+    {
+      "actionDate": "2025-07-01",
+      "actor": null,
+      "text": "Roll call votes on amendments in Senate: Amendment SA 2814 agreed to in Senate by Yea-Nay Vote. 99 - 1. Record Vote Number: 363.",
+      "voteIds": [
+        "119-s-1-363"
+      ]
+    },
+    {
+      "actionDate": "2025-07-01",
+      "actor": null,
+      "text": "Senate amendment agreed to: Amendment SA 2814 agreed to in Senate by Yea-Nay Vote. 99 - 1. Record Vote Number: 363.",
+      "voteIds": [
+        "119-s-1-363"
+      ]
+    },
+    {
+      "actionDate": "2025-07-01",
+      "actor": null,
+      "text": "Senate amendment proposed (on the floor): Amendment SA 2814 proposed by Senator Blackburn to Amendment SA 2360.",
+      "voteIds": []
+    },
+    {
+      "actionDate": "2025-07-01",
+      "actor": "Senate",
+      "text": "Amendment SA 2814 proposed by Senator Blackburn to Amendment SA 2360. (consideration: CR S4068) To strike the section relating to support for artificial intelligence.",
+      "voteIds": []
+    },
+    {
+      "actionDate": "2025-07-01",
+      "actor": "Senate",
+      "text": "Amendment SA 2814 agreed to in Senate by Yea-Nay Vote. 99 - 1. Record Vote Number: 363.",
+      "voteIds": [
+        "119-s-1-363"
+      ]
+    }
+  ],
+  "voteIds": [
+    "119-s-1-363"
+  ],
+  "updateDate": "2026-03-12T15:06:52Z",
+  "sources": [
+    {
+      "url": "https://api.congress.gov/v3/amendment/119/samdt/2814?format=json",
+      "retrieved": "2026-12-14T03:05:27.715Z",
+      "sha256": "6b67eaedbef50496e15cf71735bae83de7bb685b0eaaaf912b9a36e485d54971"
+    },
+    {
+      "url": "https://api.congress.gov/v3/amendment/119/samdt/2814/actions?format=json&limit=250&offset=0",
+      "retrieved": "2026-12-14T03:05:26.863Z",
+      "sha256": "2bc10f449d855ba7f18f0d194d21d13bee61f18416ed016d9871f3ef0a236ef1"
+    }
+  ],
+  "chamber": "senate",
+  "purpose": "To strike the section relating to support for artificial intelligence.",
+  "sponsor": "B001243",
+  "amends": {
+    "type": "amendment",
+    "id": "119-samdt-2360"
+  },
+  "latestAction": {
+    "actionDate": "2025-07-01",
+    "text": "Amendment SA 2814 agreed to in Senate by Yea-Nay Vote. 99 - 1. Record Vote Number: 363."
+  }
+}

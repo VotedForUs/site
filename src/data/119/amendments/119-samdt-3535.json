@@ -1,0 +1,77 @@
+{
+  "id": "119-samdt-3535",
+  "congress": 119,
+  "type": "samdt",
+  "number": 3535,
+  "timeline": [
+    {
+      "actionDate": "2025-08-01",
+      "actor": null,
+      "text": "Senate amendment submitted",
+      "voteIds": []
+    },
+    {
+      "actionDate": "2025-10-09",
+      "actor": null,
+      "text": "Roll call votes on amendments in Senate: Amendment SA 3535, under the order of 10/9/2025, not having achieved 60 votes in the affirmative, not agreed to in Senate by Yea-Nay Vote. 53 - 43. Record Vote Number: 563.",
+      "voteIds": [
+        "119-s-1-563"
+      ]
+    },
+    {
+      "actionDate": "2025-10-09",
+      "actor": null,
+      "text": "Senate amendment not agreed to: Amendment SA 3535, under the order of 10/9/2025, not having achieved 60 votes in the affirmative, not agreed to in Senate by Yea-Nay Vote. 53 - 43. Record Vote Number: 563.",
+      "voteIds": [
+        "119-s-1-563"
+      ]
+    },
+    {
+      "actionDate": "2025-10-09",
+      "actor": null,
+      "text": "Senate amendment proposed (on the floor): Amendment SA 3535 proposed by Senator Scott FL to Amendment SA 3748.",
+      "voteIds": []
+    },
+    {
+      "actionDate": "2025-10-09",
+      "actor": "Senate",
+      "text": "Amendment SA 3535 proposed by Senator Scott FL to Amendment SA 3748. (consideration: CR S7063-7065)",
+      "voteIds": []
+    },
+    {
+      "actionDate": "2025-10-09",
+      "actor": "Senate",
+      "text": "Amendment SA 3535, under the order of 10/9/2025, not having achieved 60 votes in the affirmative, not agreed to in Senate by Yea-Nay Vote. 53 - 43. Record Vote Number: 563.",
+      "voteIds": [
+        "119-s-1-563"
+      ]
+    }
+  ],
+  "voteIds": [
+    "119-s-1-563"
+  ],
+  "updateDate": "2026-06-17T11:08:31Z",
+  "sources": [
+    {
+      "url": "https://api.congress.gov/v3/amendment/119/samdt/3535?format=json",
+      "retrieved": "2026-12-14T03:06:01.561Z",
+      "sha256": "776997629c69d92ee57ca836d78c64952d308f2ce9a0b4f69d267a9a0ab09102"
+    },
+    {
+      "url": "https://api.congress.gov/v3/amendment/119/samdt/3535/actions?format=json&limit=250&offset=0",
+      "retrieved": "2026-12-14T03:06:00.711Z",
+      "sha256": "6be7139a13f012a33a06ee7a0512025c2640fd4304fa74031012eb5338645881"
+    }
+  ],
+  "chamber": "senate",
+  "purpose": "To require Presidential appointment and Senate confirmation of the Inspector General of the Board of Governors of the Federal Reserve System and the Bureau of Consumer Financial Protection.",
+  "sponsor": "S001217",
+  "amends": {
+    "type": "amendment",
+    "id": "119-samdt-3748"
+  },
+  "latestAction": {
+    "actionDate": "2025-10-09",
+    "text": "Amendment SA 3535, under the order of 10/9/2025, not having achieved 60 votes in the affirmative, not agreed to in Senate by Yea-Nay Vote. 53 - 43. Record Vote Number: 563."
+  }
+}

@@ -1,0 +1,81 @@
+{
+  "id": "119-samdt-2705",
+  "congress": 119,
+  "type": "samdt",
+  "number": 2705,
+  "timeline": [
+    {
+      "actionDate": "2025-06-30",
+      "actor": null,
+      "text": "Roll call votes on amendments in Senate: Motion to waive section 313(b)(1)(D) of the Congressional Budget Act with respect to amendment SA 2705, not having achieved 60 votes in the affirmative, rejected in Senate by Yea-Nay Vote. 56 - 44. Record Vote Number: 342.",
+      "voteIds": [
+        "119-s-1-342"
+      ]
+    },
+    {
+      "actionDate": "2025-06-30",
+      "actor": null,
+      "text": "Senate amendment submitted",
+      "voteIds": []
+    },
+    {
+      "actionDate": "2025-06-30",
+      "actor": null,
+      "text": "Senate amendment proposed (on the floor): Amendment SA 2705 proposed by Senator Cornyn to Amendment SA 2360.",
+      "voteIds": []
+    },
+    {
+      "actionDate": "2025-06-30",
+      "actor": "Senate",
+      "text": "Amendment SA 2705 proposed by Senator Cornyn to Amendment SA 2360. (consideration: CR S4048-4049)",
+      "voteIds": []
+    },
+    {
+      "actionDate": "2025-06-30",
+      "actor": "Senate",
+      "text": "Point of order that the amendment violates section 313(b)(1)(D) of the Congressional Budget Act raised in Senate with respect to amendment SA 2705.",
+      "voteIds": []
+    },
+    {
+      "actionDate": "2025-06-30",
+      "actor": "Senate",
+      "text": "Motion to waive section 313(b)(1)(D) of the Congressional Budget Act with respect to amendment SA 2705, not having achieved 60 votes in the affirmative, rejected in Senate by Yea-Nay Vote. 56 - 44. Record Vote Number: 342.",
+      "voteIds": [
+        "119-s-1-342"
+      ]
+    },
+    {
+      "actionDate": "2025-06-30",
+      "actor": "Senate",
+      "text": "Amendment SA 2705 ruled out of order by the chair.",
+      "voteIds": []
+    }
+  ],
+  "voteIds": [
+    "119-s-1-342"
+  ],
+  "updateDate": "2025-06-30T20:46:27Z",
+  "sources": [
+    {
+      "url": "https://api.congress.gov/v3/amendment/119/samdt/2705?format=json",
+      "retrieved": "2026-12-14T03:05:14.146Z",
+      "sha256": "321606874a5b841c3f66f3708aa3a4af8de29eb2d7ade345b5a25ec6f985f876"
+    },
+    {
+      "url": "https://api.congress.gov/v3/amendment/119/samdt/2705/actions?format=json&limit=250&offset=0",
+      "retrieved": "2026-12-14T03:05:13.343Z",
+      "sha256": "2f6964151c8ba0ebe5605881182fc446b4168f9a3a07fd9625f8c18d79a1a423"
+    }
+  ],
+  "chamber": "senate",
+  "purpose": "To reduce the FMAP for the Medicaid expansion to 80 percent in expansion States that provide State-funded coverage to aliens who are not qualified aliens and who are have been charged with or convicted of certain acts.",
+  "sponsor": "C001056",
+  "amends": {
+    "type": "amendment",
+    "id": "119-samdt-2360"
+  },
+  "latestAction": {
+    "actionDate": "2025-06-30",
+    "text": "Amendment SA 2705 ruled out of order by the chair."
+  }
+}

@@ -1,0 +1,88 @@
+{
+  "id": "119-hamdt-40",
+  "congress": 119,
+  "type": "hamdt",
+  "number": 40,
+  "timeline": [
+    {
+      "actionDate": "2025-07-02",
+      "actor": null,
+      "text": "House Amendment Offered",
+      "voteIds": [],
+      "actionTime": "13:00:08"
+    },
+    {
+      "actionDate": "2025-07-02",
+      "actor": null,
+      "text": "Amendment (A001) offered by Ms. Foxx. (consideration: CR H3056-3058; text: CR H3056)",
+      "voteIds": [],
+      "actionTime": "13:00:08"
+    },
+    {
+      "actionDate": "2025-07-02",
+      "actor": null,
+      "text": "Roll call votes on amendments in House",
+      "voteIds": [
+        "119-h-1-187",
+        "119-h-1-188"
+      ],
+      "actionTime": "14:15:24"
+    },
+    {
+      "actionDate": "2025-07-02",
+      "actor": null,
+      "text": "On ordering the previous question on the amendment and the resolution Agreed to by the Yeas and Nays: 214 - 212 (Roll no. 187).",
+      "voteIds": [
+        "119-h-1-187"
+      ],
+      "actionTime": "14:15:24"
+    },
+    {
+      "actionDate": "2025-07-02",
+      "actor": null,
+      "text": "House amendment agreed to: On agreeing to the Foxx amendment (A001) Agreed to by recorded vote: 220 - 212 (Roll no. 188).",
+      "voteIds": [
+        "119-h-1-188"
+      ],
+      "actionTime": "21:32:40"
+    },
+    {
+      "actionDate": "2025-07-02",
+      "actor": null,
+      "text": "On agreeing to the Foxx amendment (A001) Agreed to by recorded vote: 220 - 212 (Roll no. 188).",
+      "voteIds": [
+        "119-h-1-188"
+      ],
+      "actionTime": "21:32:40"
+    }
+  ],
+  "voteIds": [
+    "119-h-1-187",
+    "119-h-1-188"
+  ],
+  "updateDate": "2025-07-10T08:09:13Z",
+  "sources": [
+    {
+      "url": "https://api.congress.gov/v3/amendment/119/hamdt/40?format=json",
+      "retrieved": "2026-12-14T02:25:53.926Z",
+      "sha256": "56218e99293b22b39a9cfc41b7548725bdd3d7c33461be5afeadc5dd9cacf48e"
+    },
+    {
+      "url": "https://api.congress.gov/v3/amendment/119/hamdt/40/actions?format=json&limit=250&offset=0",
+      "retrieved": "2026-12-14T02:25:53.388Z",
+      "sha256": "97d63da386b939981b8f7cac467fb7b8441dbb5efc9e266e9dafd2d3dd9e791a"
+    }
+  ],
+  "chamber": "house",
+  "purpose": "Amendment adds at the end of the resolution the language that the previous question shall be considered as ordered on the motion to its adoption without intervening motion.",
+  "description": "An amendment adding at the end of the resolution the language that the previous question shall be considered as ordered on the motion to its adoption without intervening motion.",
+  "sponsor": "F000450",
+  "amends": {
+    "type": "bill",
+    "id": "119-hres-566"
+  },
+  "latestAction": {
+    "actionDate": "2025-07-02",
+    "text": "On agreeing to the Foxx amendment (A001) Agreed to by recorded vote: 220 - 212 (Roll no. 188)."
+  }
+}

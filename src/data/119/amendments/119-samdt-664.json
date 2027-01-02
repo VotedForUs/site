@@ -1,0 +1,77 @@
+{
+  "id": "119-samdt-664",
+  "congress": 119,
+  "type": "samdt",
+  "number": 664,
+  "timeline": [
+    {
+      "actionDate": "2025-02-20",
+      "actor": null,
+      "text": "Senate amendment submitted",
+      "voteIds": []
+    },
+    {
+      "actionDate": "2025-02-21",
+      "actor": null,
+      "text": "Roll call votes on amendments in Senate: Amendment SA 664 not agreed to in Senate by Yea-Nay Vote. 47 - 53. Record Vote Number: 78.",
+      "voteIds": [
+        "119-s-1-78"
+      ]
+    },
+    {
+      "actionDate": "2025-02-21",
+      "actor": null,
+      "text": "Senate amendment not agreed to: Amendment SA 664 not agreed to in Senate by Yea-Nay Vote. 47 - 53. Record Vote Number: 78.",
+      "voteIds": [
+        "119-s-1-78"
+      ]
+    },
+    {
+      "actionDate": "2025-02-21",
+      "actor": null,
+      "text": "Senate amendment proposed (on the floor): Amendment SA 664 proposed by Senator Slotkin.",
+      "voteIds": []
+    },
+    {
+      "actionDate": "2025-02-21",
+      "actor": "Senate",
+      "text": "Amendment SA 664 proposed by Senator Slotkin. (consideration: CR S1110) To establish a deficit-neutral reserve fund relating to preventing reductions in funding and staffing necessary to respond to, control, and prevent avian flu.",
+      "voteIds": []
+    },
+    {
+      "actionDate": "2025-02-21",
+      "actor": "Senate",
+      "text": "Amendment SA 664 not agreed to in Senate by Yea-Nay Vote. 47 - 53. Record Vote Number: 78.",
+      "voteIds": [
+        "119-s-1-78"
+      ]
+    }
+  ],
+  "voteIds": [
+    "119-s-1-78"
+  ],
+  "updateDate": "2025-02-21T06:33:57Z",
+  "sources": [
+    {
+      "url": "https://api.congress.gov/v3/amendment/119/samdt/664?format=json",
+      "retrieved": "2026-12-14T03:06:22.610Z",
+      "sha256": "1334ce9addba11d7eafe1b5dcfdf57e18d9a9984ec8c72770033a639251bcd71"
+    },
+    {
+      "url": "https://api.congress.gov/v3/amendment/119/samdt/664/actions?format=json&limit=250&offset=0",
+      "retrieved": "2026-12-14T03:06:21.736Z",
+      "sha256": "696d0c77b6d11e48d6106d18dd2d4b88e90f8f4e5bccee8c0d564146175e50bb"
+    }
+  ],
+  "chamber": "senate",
+  "purpose": "To establish a deficit-neutral reserve fund relating to preventing reductions in funding and staffing necessary to respond to, control, and prevent avian flu.",
+  "sponsor": "S001208",
+  "amends": {
+    "type": "bill",
+    "id": "119-sconres-7"
+  },
+  "latestAction": {
+    "actionDate": "2025-02-21",
+    "text": "Amendment SA 664 not agreed to in Senate by Yea-Nay Vote. 47 - 53. Record Vote Number: 78."
+  }
+}

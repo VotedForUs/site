@@ -1,0 +1,171 @@
+{
+  "id": "119-s-2-45",
+  "congress": 119,
+  "chamber": "senate",
+  "kind": "roll-call",
+  "session": 2,
+  "rollNumber": 45,
+  "date": "2026-03-04T11:01:00-05:00",
+  "question": "On the Motion to Proceed",
+  "result": "Motion to Proceed Agreed to",
+  "outcome": "passed",
+  "subjects": [
+    {
+      "type": "bill",
+      "id": "119-hr-6644"
+    }
+  ],
+  "officialCounts": {
+    "affirmative": 90,
+    "negative": 8,
+    "present": 1,
+    "notVoting": 1
+  },
+  "officialCountsSource": "senate-count",
+  "partyCounts": {
+    "source": "derived-from-positions",
+    "parties": {
+      "D": {
+        "affirmative": 42,
+        "negative": 2,
+        "present": 1,
+        "notVoting": 0
+      },
+      "R": {
+        "affirmative": 46,
+        "negative": 6,
+        "present": 0,
+        "notVoting": 1
+      },
+      "I": {
+        "affirmative": 2,
+        "negative": 0,
+        "present": 0,
+        "notVoting": 0
+      }
+    }
+  },
+  "positions": {
+    "Yea": [
+      "A000382",
+      "B001230",
+      "B001236",
+      "B001243",
+      "B001261",
+      "B001267",
+      "B001277",
+      "B001299",
+      "B001303",
+      "B001305",
+      "B001319",
+      "C000127",
+      "C000880",
+      "C001035",
+      "C001047",
+      "C001075",
+      "C001088",
+      "C001095",
+      "C001096",
+      "C001098",
+      "C001113",
+      "C001114",
+      "D000563",
+      "D000618",
+      "D000622",
+      "E000295",
+      "F000463",
+      "F000479",
+      "G000359",
+      "G000386",
+      "G000555",
+      "G000574",
+      "H000273",
+      "H000601",
+      "H001042",
+      "H001046",
+      "H001061",
+      "H001076",
+      "H001079",
+      "H001089",
+      "H001104",
+      "J000312",
+      "K000367",
+      "K000377",
+      "K000383",
+      "K000384",
+      "K000393",
+      "K000394",
+      "L000570",
+      "L000571",
+      "L000575",
+      "M000133",
+      "M000355",
+      "M000934",
+      "M001111",
+      "M001153",
+      "M001176",
+      "M001190",
+      "M001198",
+      "M001242",
+      "M001243",
+      "M001244",
+      "O000174",
+      "P000145",
+      "P000595",
+      "R000122",
+      "R000584",
+      "R000605",
+      "R000608",
+      "R000618",
+      "S000033",
+      "S000148",
+      "S001150",
+      "S001181",
+      "S001184",
+      "S001194",
+      "S001198",
+      "S001203",
+      "S001208",
+      "S001227",
+      "S001232",
+      "T000250",
+      "W000437",
+      "W000779",
+      "W000790",
+      "W000800",
+      "W000802",
+      "W000805",
+      "W000817",
+      "Y000064"
+    ],
+    "Present": [
+      "B001288"
+    ],
+    "Not Voting": [
+      "C001056"
+    ],
+    "Nay": [
+      "J000293",
+      "L000577",
+      "M001169",
+      "P000603",
+      "S001217",
+      "T000278",
+      "T000476",
+      "V000128"
+    ]
+  },
+  "tieBreaker": null,
+  "sources": [
+    {
+      "url": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1192/vote_119_2_00045.xml",
+      "retrieved": "2026-12-12T02:11:16.231Z",
+      "sha256": "81c113ce14f2e7141ca09945ece517c30756d4fb273e5199ebb0de828896915e"
+    }
+  ],
+  "revision": 1,
+  "questionText": "On the Motion to Proceed H.R. 6644",
+  "resultText": "Motion to Proceed Agreed to (90-8)",
+  "majorityRequired": "1/2",
+  "sourceUpdated": "2026-03-04T12:15:00-05:00"
+}

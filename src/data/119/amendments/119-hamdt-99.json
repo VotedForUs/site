@@ -1,0 +1,72 @@
+{
+  "id": "119-hamdt-99",
+  "congress": 119,
+  "type": "hamdt",
+  "number": 99,
+  "timeline": [
+    {
+      "actionDate": "2025-09-10",
+      "actor": null,
+      "text": "House Amendment Offered",
+      "voteIds": [],
+      "actionTime": "15:05:32"
+    },
+    {
+      "actionDate": "2025-09-10",
+      "actor": null,
+      "text": "Amendment (A023) offered by Mr. Meeks. (consideration: CR H4197-4198, H4213-4214; text: CR H4197)",
+      "voteIds": [],
+      "actionTime": "15:05:32"
+    },
+    {
+      "actionDate": "2025-09-10",
+      "actor": null,
+      "text": "Roll call votes on amendments in House",
+      "voteIds": [
+        "119-h-1-244"
+      ],
+      "actionTime": "16:35:30"
+    },
+    {
+      "actionDate": "2025-09-10",
+      "actor": null,
+      "text": "House amendment agreed to: On agreeing to the Meeks amendment (A023) Agreed to by recorded vote: 261 - 167 (Roll no. 244).",
+      "voteIds": [
+        "119-h-1-244"
+      ],
+      "actionTime": "16:35:30"
+    },
+    {
+      "actionDate": "2025-09-10",
+      "actor": null,
+      "text": "On agreeing to the Meeks amendment (A023) Agreed to by recorded vote: 261 - 167 (Roll no. 244).",
+      "voteIds": [
+        "119-h-1-244"
+      ],
+      "actionTime": "16:35:30"
+    }
+  ],
+  "voteIds": [
+    "119-h-1-244"
+  ],
+  "updateDate": "2026-01-16T09:09:14Z",
+  "sources": [
+    {
+      "url": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/hr/BILLSTATUS-119hr3838.xml",
+      "retrieved": "2026-12-14T02:24:09.184Z",
+      "sha256": "a6197f13cd8b3c4d983de4af90da7724e5c722f27ac518629f087d38a3a17b99"
+    }
+  ],
+  "chamber": "house",
+  "purpose": "Amendment repeals the 2002 and 1991 Authorization for Use of Military Force (AUMFs).",
+  "description": "An amendment numbered 34 printed in Part A of House Report 119-255 to insert the text of H.R. 1488, repealing the 2002 and 1991, Authorization for Use of Military Force (AUMFs).",
+  "sponsor": "M001137",
+  "amends": {
+    "type": "bill",
+    "id": "119-hr-3838"
+  },
+  "latestAction": {
+    "actionDate": "2025-09-10",
+    "text": "On agreeing to the Meeks amendment (A023) Agreed to by recorded vote: 261 - 167 (Roll no. 244)."
+  }
+}

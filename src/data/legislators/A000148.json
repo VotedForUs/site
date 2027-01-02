@@ -1,97 +1,51 @@
 {
-  "addressInformation": {
-    "city": "Washington",
-    "district": "DC",
-    "officeAddress": "1524 Longworth House Office Building",
-    "phoneNumber": "(202) 225-5931",
-    "zipCode": 20515
-  },
-  "bioguideId": "A000148",
-  "birthYear": "1988",
-  "cosponsoredLegislation": {
-    "count": 946,
-    "url": "https://api.congress.gov/v3/member/A000148/cosponsored-legislation"
-  },
-  "currentMember": true,
-  "depiction": {
-    "attribution": "Image courtesy of the Member",
-    "imageUrl": "/images/legislators/A000148.jpg"
-  },
-  "directOrderName": "Jake Auchincloss",
-  "district": 4,
-  "firstName": "Jake",
-  "honorificName": "Mr.",
-  "invertedOrderName": "Auchincloss, Jake",
+  "bioguide": "A000148",
+  "displayName": "Jake Auchincloss",
   "lastName": "Auchincloss",
-  "officialWebsiteUrl": "https://auchincloss.house.gov",
+  "sortName": "auchincloss jake daniel",
+  "knownAs": [],
+  "chamber": "house",
+  "state": "MA",
+  "party": "D",
   "partyHistory": [
     {
-      "partyAbbreviation": "D",
-      "partyName": "Democratic",
-      "startYear": 2021
+      "party": "D",
+      "start": "2021-01-03"
     }
   ],
-  "previousNames": [
-    {
-      "directOrderName": "Jake Auchincloss",
-      "endDate": "2024-06-03T03:59:59Z",
-      "firstName": "Jake",
-      "honorificName": "Mr.",
-      "invertedOrderName": "Auchincloss, Jake",
-      "lastName": "Auchincloss",
-      "startDate": "2021-01-03T17:00:00Z"
-    },
-    {
-      "directOrderName": "Jake Auchincloss",
-      "firstName": "Jake",
-      "honorificName": "Mr.",
-      "invertedOrderName": "Auchincloss, Jake",
-      "lastName": "Auchincloss",
-      "startDate": "2024-06-03T04:00:00Z"
-    }
-  ],
-  "sponsoredLegislation": {
-    "count": 23,
-    "url": "https://api.congress.gov/v3/member/A000148/sponsored-legislation"
+  "current": true,
+  "portrait": {
+    "file": "portraits/A000148.jpg",
+    "sourceUrl": "https://www.congress.gov/img/member/67817e391f9ad6ea6fb1ebda_200.jpg",
+    "attribution": "Image courtesy of the Member"
   },
-  "state": "Massachusetts",
-  "terms": [
+  "sources": [
     {
-      "chamber": "House of Representatives",
-      "congress": 117,
-      "district": 4,
-      "endYear": 2023,
-      "memberType": "Representative",
-      "startYear": 2021,
-      "stateCode": "MA",
-      "stateName": "Massachusetts"
+      "url": "https://raw.githubusercontent.com/unitedstates/congress-legislators/main/legislators-historical.yaml",
+      "retrieved": "2026-12-14T02:22:17.006Z",
+      "sha256": "1f0363d15fe61482002cc34bfeec629d5bfda6e1cf51ed911b0dfeeb2e6e7170"
     },
     {
-      "chamber": "House of Representatives",
-      "congress": 118,
-      "district": 4,
-      "endYear": 2025,
-      "memberType": "Representative",
-      "startYear": 2023,
-      "stateCode": "MA",
-      "stateName": "Massachusetts"
+      "url": "https://raw.githubusercontent.com/unitedstates/congress-legislators/main/legislators-current.yaml",
+      "retrieved": "2026-12-14T02:22:16.533Z",
+      "sha256": "1758d2f9070b812a31430b92f5bf7f1f4ee67781a9200a65332af40cfebfc06e"
     },
     {
-      "chamber": "House of Representatives",
-      "congress": 119,
-      "district": 4,
-      "memberType": "Representative",
-      "startYear": 2025,
-      "stateCode": "MA",
-      "stateName": "Massachusetts"
+      "url": "https://raw.githubusercontent.com/unitedstates/congress-legislators/main/legislators-social-media.yaml",
+      "retrieved": "2026-12-14T02:22:16.496Z",
+      "sha256": "b469a0f3641099f473f08c2c505aa2dc7307fa16064924893c56cc10c4829bb6"
+    },
+    {
+      "url": "https://api.congress.gov/v3/member/A000148?format=json",
+      "retrieved": "2026-12-13T15:28:56.361Z",
+      "sha256": "99d723f532982320c1f45b4f19a31d2f2f4bd5062da1480f300858696a5e490c"
     }
   ],
-  "updateDate": "2025-09-24T07:40:16Z",
-  "id": {
-    "bioguide": "A000148",
-    "fec": [
-      "H0MA04192"
-    ],
+  "firstName": "Jake",
+  "district": 4,
+  "officialWebsiteUrl": "https://auchincloss.house.gov",
+  "ids": {
+    "fec": "H0MA04192",
     "opensecrets": "N00045506",
     "govtrack": 456825,
     "wikidata": "Q101196632",
@@ -99,33 +53,11 @@
     "google_entity_id": "kg:/g/11f0xw2_p4",
     "pictorial": 13078,
     "votesmart": 173832,
-    "ballotpedia": "Jake Auchincloss",
+    "ballotpedia": "Jake Auchincloss"
+  },
+  "social": {
     "twitter": "RepAuchincloss",
-    "twitter_id": 1330278736554582000,
     "facebook": "RepAuchincloss",
-    "youtube": "RepAuchincloss",
-    "bluesky": "repauchincloss.bsky.social"
-  },
-  "name": {
-    "first": "Jake",
-    "middle": "Daniel",
-    "last": "Auchincloss",
-    "official_full": "Jake Auchincloss"
-  },
-  "bio": {
-    "gender": "M",
-    "birthday": "1988-01-29"
-  },
-  "latest_term": {
-    "type": "rep",
-    "start": "2025-01-03",
-    "end": "2027-01-03",
-    "state": "MA",
-    "district": 4,
-    "party": "Democrat",
-    "url": "https://auchincloss.house.gov",
-    "address": "1524 Longworth House Office Building Washington DC 20515-2104",
-    "office": "1524 Longworth House Office Building",
-    "phone": "202-225-5931"
+    "youtube": "RepAuchincloss"
   }
 }

@@ -1,259 +1,90 @@
 {
-  "addressInformation": {
-    "city": "Washington",
-    "district": "DC",
-    "officeAddress": "2132 Rayburn House Office Building",
-    "phoneNumber": "(202) 225-5635",
-    "zipCode": 20515
-  },
-  "bioguideId": "N000002",
-  "birthYear": "1947",
-  "cosponsoredLegislation": {
-    "count": 7590,
-    "url": "https://api.congress.gov/v3/member/N000002/cosponsored-legislation"
-  },
-  "currentMember": true,
-  "depiction": {
-    "attribution": "Image courtesy of the Member",
-    "imageUrl": "/images/legislators/N000002.jpg"
-  },
-  "directOrderName": "Jerrold Nadler",
-  "district": 12,
-  "firstName": "Jerrold",
-  "honorificName": "Mr.",
-  "invertedOrderName": "Nadler, Jerrold",
+  "bioguide": "N000002",
+  "displayName": "Jerrold Nadler",
   "lastName": "Nadler",
-  "officialWebsiteUrl": "https://nadler.house.gov",
+  "sortName": "nadler jerrold l",
+  "knownAs": [],
+  "chamber": "house",
+  "state": "NY",
+  "party": "D",
   "partyHistory": [
     {
-      "partyAbbreviation": "D",
-      "partyName": "Democratic",
-      "startYear": 1991
-    }
-  ],
-  "previousNames": [
-    {
-      "directOrderName": "Jerrold Nadler",
-      "endDate": "2024-02-27T13:20:55Z",
-      "firstName": "JERROLD",
-      "invertedOrderName": "Nadler, Jerrold",
-      "lastName": "NADLER",
-      "startDate": "1991-01-03T05:00:00Z"
+      "party": "D",
+      "start": "1992-11-03",
+      "end": "1993-01-03"
     },
     {
-      "directOrderName": "Jerrold Nadler",
-      "endDate": "2024-06-03T03:59:59Z",
-      "firstName": "Jerrold",
-      "honorificName": "Mr.",
-      "invertedOrderName": "Nadler, Jerrold",
-      "lastName": "Nadler",
-      "startDate": "2024-02-27T13:20:56Z"
+      "party": "D",
+      "start": "1993-01-05",
+      "end": "1997-01-03"
     },
     {
-      "directOrderName": "Jerrold Nadler",
-      "firstName": "Jerrold",
-      "honorificName": "Mr.",
-      "invertedOrderName": "Nadler, Jerrold",
-      "lastName": "Nadler",
-      "startDate": "2024-06-03T04:00:00Z"
+      "party": "D",
+      "start": "1997-01-07",
+      "end": "1999-01-03"
+    },
+    {
+      "party": "D",
+      "start": "1999-01-06",
+      "end": "2003-01-03"
+    },
+    {
+      "party": "D",
+      "start": "2003-01-07",
+      "end": "2009-01-03"
+    },
+    {
+      "party": "D",
+      "start": "2009-01-06",
+      "end": "2011-01-03"
+    },
+    {
+      "party": "D",
+      "start": "2011-01-05",
+      "end": "2015-01-03"
+    },
+    {
+      "party": "D",
+      "start": "2015-01-06"
     }
   ],
-  "sponsoredLegislation": {
-    "count": 542,
-    "url": "https://api.congress.gov/v3/member/N000002/sponsored-legislation"
+  "current": true,
+  "portrait": {
+    "file": "portraits/N000002.jpg",
+    "sourceUrl": "https://www.congress.gov/img/member/n000002_200.jpg",
+    "attribution": "Image courtesy of the Member"
   },
-  "state": "New York",
-  "terms": [
+  "sources": [
     {
-      "chamber": "House of Representatives",
-      "congress": 102,
-      "district": 17,
-      "endYear": 1993,
-      "memberType": "Representative",
-      "startYear": 1991,
-      "stateCode": "NY",
-      "stateName": "New York"
+      "url": "https://raw.githubusercontent.com/unitedstates/congress-legislators/main/legislators-historical.yaml",
+      "retrieved": "2026-12-14T02:22:17.006Z",
+      "sha256": "1f0363d15fe61482002cc34bfeec629d5bfda6e1cf51ed911b0dfeeb2e6e7170"
     },
     {
-      "chamber": "House of Representatives",
-      "congress": 103,
-      "district": 8,
-      "endYear": 1995,
-      "memberType": "Representative",
-      "startYear": 1993,
-      "stateCode": "NY",
-      "stateName": "New York"
+      "url": "https://raw.githubusercontent.com/unitedstates/congress-legislators/main/legislators-current.yaml",
+      "retrieved": "2026-12-14T02:22:16.533Z",
+      "sha256": "1758d2f9070b812a31430b92f5bf7f1f4ee67781a9200a65332af40cfebfc06e"
     },
     {
-      "chamber": "House of Representatives",
-      "congress": 104,
-      "district": 8,
-      "endYear": 1997,
-      "memberType": "Representative",
-      "startYear": 1995,
-      "stateCode": "NY",
-      "stateName": "New York"
+      "url": "https://raw.githubusercontent.com/unitedstates/congress-legislators/main/legislators-social-media.yaml",
+      "retrieved": "2026-12-14T02:22:16.496Z",
+      "sha256": "b469a0f3641099f473f08c2c505aa2dc7307fa16064924893c56cc10c4829bb6"
     },
     {
-      "chamber": "House of Representatives",
-      "congress": 105,
-      "district": 8,
-      "endYear": 1999,
-      "memberType": "Representative",
-      "startYear": 1997,
-      "stateCode": "NY",
-      "stateName": "New York"
-    },
-    {
-      "chamber": "House of Representatives",
-      "congress": 106,
-      "district": 8,
-      "endYear": 2001,
-      "memberType": "Representative",
-      "startYear": 1999,
-      "stateCode": "NY",
-      "stateName": "New York"
-    },
-    {
-      "chamber": "House of Representatives",
-      "congress": 107,
-      "district": 8,
-      "endYear": 2003,
-      "memberType": "Representative",
-      "startYear": 2001,
-      "stateCode": "NY",
-      "stateName": "New York"
-    },
-    {
-      "chamber": "House of Representatives",
-      "congress": 108,
-      "district": 8,
-      "endYear": 2005,
-      "memberType": "Representative",
-      "startYear": 2003,
-      "stateCode": "NY",
-      "stateName": "New York"
-    },
-    {
-      "chamber": "House of Representatives",
-      "congress": 109,
-      "district": 8,
-      "endYear": 2007,
-      "memberType": "Representative",
-      "startYear": 2005,
-      "stateCode": "NY",
-      "stateName": "New York"
-    },
-    {
-      "chamber": "House of Representatives",
-      "congress": 110,
-      "district": 8,
-      "endYear": 2009,
-      "memberType": "Representative",
-      "startYear": 2007,
-      "stateCode": "NY",
-      "stateName": "New York"
-    },
-    {
-      "chamber": "House of Representatives",
-      "congress": 111,
-      "district": 8,
-      "endYear": 2011,
-      "memberType": "Representative",
-      "startYear": 2009,
-      "stateCode": "NY",
-      "stateName": "New York"
-    },
-    {
-      "chamber": "House of Representatives",
-      "congress": 112,
-      "district": 8,
-      "endYear": 2013,
-      "memberType": "Representative",
-      "startYear": 2011,
-      "stateCode": "NY",
-      "stateName": "New York"
-    },
-    {
-      "chamber": "House of Representatives",
-      "congress": 113,
-      "district": 10,
-      "endYear": 2015,
-      "memberType": "Representative",
-      "startYear": 2013,
-      "stateCode": "NY",
-      "stateName": "New York"
-    },
-    {
-      "chamber": "House of Representatives",
-      "congress": 114,
-      "district": 10,
-      "endYear": 2017,
-      "memberType": "Representative",
-      "startYear": 2015,
-      "stateCode": "NY",
-      "stateName": "New York"
-    },
-    {
-      "chamber": "House of Representatives",
-      "congress": 115,
-      "district": 10,
-      "endYear": 2019,
-      "memberType": "Representative",
-      "startYear": 2017,
-      "stateCode": "NY",
-      "stateName": "New York"
-    },
-    {
-      "chamber": "House of Representatives",
-      "congress": 116,
-      "district": 10,
-      "endYear": 2021,
-      "memberType": "Representative",
-      "startYear": 2019,
-      "stateCode": "NY",
-      "stateName": "New York"
-    },
-    {
-      "chamber": "House of Representatives",
-      "congress": 117,
-      "district": 10,
-      "endYear": 2023,
-      "memberType": "Representative",
-      "startYear": 2021,
-      "stateCode": "NY",
-      "stateName": "New York"
-    },
-    {
-      "chamber": "House of Representatives",
-      "congress": 118,
-      "district": 12,
-      "endYear": 2025,
-      "memberType": "Representative",
-      "startYear": 2023,
-      "stateCode": "NY",
-      "stateName": "New York"
-    },
-    {
-      "chamber": "House of Representatives",
-      "congress": 119,
-      "district": 12,
-      "memberType": "Representative",
-      "startYear": 2025,
-      "stateCode": "NY",
-      "stateName": "New York"
+      "url": "https://api.congress.gov/v3/member/N000002?format=json",
+      "retrieved": "2026-12-13T15:33:58.424Z",
+      "sha256": "6783e3f23f7555685d912fbedd6e205858a4a375e96e4cfc8ae6bb56709642e6"
     }
   ],
-  "updateDate": "2025-09-24T07:40:18Z",
-  "id": {
-    "bioguide": "N000002",
+  "firstName": "Jerrold",
+  "district": 12,
+  "officialWebsiteUrl": "https://nadler.house.gov",
+  "ids": {
     "thomas": "00850",
     "govtrack": 400289,
     "opensecrets": "N00000939",
     "votesmart": 26980,
-    "fec": [
-      "H2NY17071"
-    ],
+    "fec": "H2NY17071",
     "cspan": 26159,
     "wikipedia": "Jerry Nadler",
     "house_history": 18837,
@@ -262,35 +93,11 @@
     "wikidata": "Q505598",
     "google_entity_id": "kg:/m/03tk11",
     "ballotpedia": "Jerrold Nadler",
-    "pictorial": 13180,
+    "pictorial": 13180
+  },
+  "social": {
     "twitter": "RepJerryNadler",
     "facebook": "CongressmanNadler",
-    "youtube": "congressmannadler",
-    "youtube_id": "UCQKj0qU1e7o2f5ftSh-c9aQ",
-    "twitter_id": 40302336,
-    "bluesky": "nadler.house.gov"
-  },
-  "name": {
-    "first": "Jerrold",
-    "middle": "L.",
-    "last": "Nadler",
-    "official_full": "Jerrold Nadler"
-  },
-  "bio": {
-    "birthday": "1947-06-13",
-    "gender": "M"
-  },
-  "latest_term": {
-    "type": "rep",
-    "start": "2025-01-03",
-    "end": "2027-01-03",
-    "state": "NY",
-    "district": 12,
-    "party": "Democrat",
-    "url": "https://nadler.house.gov",
-    "rss_url": "http://nadler.house.gov/rss.xml",
-    "address": "2132 Rayburn House Office Building Washington DC 20515-3212",
-    "office": "2132 Rayburn House Office Building",
-    "phone": "202-225-5635"
+    "youtube": "congressmannadler"
   }
 }

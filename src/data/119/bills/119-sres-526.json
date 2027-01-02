@@ -1,0 +1,131 @@
+{
+  "id": "119-sres-526",
+  "congress": 119,
+  "type": "sres",
+  "number": 526,
+  "title": "A resolution withholding the pay of Senators if a Government shutdown occurs.",
+  "titles": [
+    {
+      "title": "A resolution withholding the pay of Senators if a Government shutdown occurs.",
+      "titleType": "Official Title as Introduced",
+      "billTextVersionCode": "IS"
+    },
+    {
+      "title": "A resolution withholding the pay of Senators if a Government shutdown occurs.",
+      "titleType": "Display Title"
+    }
+  ],
+  "crsSummaries": [
+    {
+      "actionDate": "2025-12-17",
+      "actionDesc": "Reported to Senate",
+      "text": "<p>This resolution withholds compensation from Senators&nbsp;during any federal government shutdown (i.e., lapse in appropriations for one or more federal agencies or departments).&nbsp;Senators are to be paid as soon as practicable after the date on which the government shutdown ends.</p><p>The restriction applies&nbsp;beginning on the day after the regularly scheduled general election for federal office held in November 2026. (As&nbsp;background, the U.S. Constitution provides that&nbsp;legislation varying the level of compensation paid to members of Congress may&nbsp;not take effect until an intervening election has occurred.)</p>",
+      "updateDate": "2026-07-29T12:28:51Z",
+      "versionCode": "25"
+    }
+  ],
+  "relatedBills": [],
+  "laws": [],
+  "status": "inProgress",
+  "timeline": [
+    {
+      "actionDate": "2025-12-03",
+      "actor": null,
+      "text": "Introduced in Senate",
+      "voteIds": []
+    },
+    {
+      "actionDate": "2025-12-03",
+      "actor": "Senate",
+      "text": "Referred to the Committee on Rules and Administration. (text: CR S8486)",
+      "voteIds": []
+    },
+    {
+      "actionDate": "2025-12-17",
+      "actor": "Senate",
+      "text": "Committee on Rules and Administration. Reported by Senator McConnell without amendment. Without written report.",
+      "voteIds": []
+    },
+    {
+      "actionDate": "2025-12-17",
+      "actor": "Senate",
+      "text": "Placed on Senate Legislative Calendar under General Orders. Calendar No. 296.",
+      "voteIds": []
+    },
+    {
+      "actionDate": "2026-05-11",
+      "actor": "Senate",
+      "text": "Motion to proceed to consideration of measure made in Senate. (CR S2190)",
+      "voteIds": []
+    },
+    {
+      "actionDate": "2026-05-11",
+      "actor": "Senate",
+      "text": "Cloture motion on the motion to proceed to the measure presented in Senate. (CR S2190)",
+      "voteIds": []
+    },
+    {
+      "actionDate": "2026-05-13",
+      "actor": "Senate",
+      "text": "Cloture on the motion to proceed invoked in Senate by Yea-Nay Vote. 99 - 0. Record Vote Number: 119. (consideration: CR S2255-2259)",
+      "voteIds": [
+        "119-s-2-119"
+      ]
+    },
+    {
+      "actionDate": "2026-05-13",
+      "actor": "Senate",
+      "text": "Measure laid before Senate by motion.",
+      "voteIds": []
+    },
+    {
+      "actionDate": "2026-05-14",
+      "actor": "Senate",
+      "text": "Resolution agreed to in Senate without amendment by Voice Vote. (consideration: CR S2295)",
+      "voteIds": [
+        "119-s-20260514-sres526-vv"
+      ]
+    }
+  ],
+  "finalVotes": {},
+  "voteIds": [
+    "119-s-2-119",
+    "119-s-20260514-sres526-vv"
+  ],
+  "sources": [
+    {
+      "url": "https://api.congress.gov/v3/bill/119/sres/526?format=json",
+      "retrieved": "2026-12-14T03:07:54.791Z",
+      "sha256": "ca0c18a582273e40a2804b65fce338e4d281146707c4ea72f9463ec58e61bf02"
+    },
+    {
+      "url": "https://api.congress.gov/v3/bill/119/sres/526/actions?format=json&limit=250&offset=0",
+      "retrieved": "2026-12-14T03:07:54.169Z",
+      "sha256": "54853121c28481216a7600021f32eb9005852347cef6badabcec3c72dbba83e8"
+    },
+    {
+      "url": "https://api.congress.gov/v3/bill/119/sres/526/titles?format=json&limit=250",
+      "retrieved": "2026-12-14T03:07:55.441Z",
+      "sha256": "538ec512c1f05a0850e2b372c0860c9abf60f84c14fd320f8d22583e9f99a06b"
+    },
+    {
+      "url": "https://api.congress.gov/v3/bill/119/sres/526/summaries?format=json&limit=250&offset=0",
+      "retrieved": "2026-12-14T03:07:56.162Z",
+      "sha256": "e446e3b5111a7c4dd0c05e28087ffac9532375a102652c0adece17c4e9059a6f"
+    },
+    {
+      "url": "https://api.congress.gov/v3/bill/119/sres/526/relatedbills?format=json&limit=250&offset=0",
+      "retrieved": "2026-12-14T03:07:56.927Z",
+      "sha256": "cefae8a987c993189a7c5a024a273a3a016b14f05a6be44cc5b2032810cb2038"
+    }
+  ],
+  "introducedDate": "2025-12-03",
+  "originChamber": "senate",
+  "sponsor": "K000393",
+  "policyArea": "Congress",
+  "latestAction": {
+    "actionDate": "2026-05-14",
+    "text": "Resolution agreed to in Senate without amendment by Voice Vote. (consideration: CR S2295)"
+  },
+  "updateDate": "2026-07-29T12:29:03Z"
+}

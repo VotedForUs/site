@@ -1,0 +1,98 @@
+{
+  "id": "119-hres-886",
+  "congress": 119,
+  "type": "hres",
+  "number": 886,
+  "title": "Electing a member to a certain standing committee of the House of Representatives.",
+  "titles": [
+    {
+      "title": "Electing a member to a certain standing committee of the House of Representatives.",
+      "titleType": "Display Title"
+    },
+    {
+      "title": "Electing a member to a certain standing committee of the House of Representatives.",
+      "titleType": "Official Title from EH (Engrossed in House) bill text",
+      "chamberName": "House",
+      "billTextVersionCode": "EH"
+    },
+    {
+      "title": "Electing a member to a certain standing committee of the House of Representatives.",
+      "titleType": "Official Title as Introduced"
+    }
+  ],
+  "crsSummaries": [],
+  "relatedBills": [],
+  "laws": [],
+  "status": "inProgress",
+  "timeline": [
+    {
+      "actionDate": "2025-11-18",
+      "actor": null,
+      "text": "Introduced in House",
+      "voteIds": []
+    },
+    {
+      "actionDate": "2025-11-18",
+      "actor": "House",
+      "text": "Considered as privileged matter. (consideration: CR H4718)",
+      "voteIds": [],
+      "actionTime": "12:13:13"
+    },
+    {
+      "actionDate": "2025-11-18",
+      "actor": "House",
+      "text": "On agreeing to the resolution Agreed to without objection. (text: CR H4718)",
+      "voteIds": [
+        "119-h-20251118-hres886-uc"
+      ],
+      "actionTime": "12:13:35"
+    },
+    {
+      "actionDate": "2025-11-18",
+      "actor": "House",
+      "text": "Motion to reconsider laid on the table Agreed to without objection.",
+      "voteIds": [],
+      "actionTime": "12:13:39"
+    }
+  ],
+  "finalVotes": {},
+  "voteIds": [
+    "119-h-20251118-hres886-uc"
+  ],
+  "sources": [
+    {
+      "url": "https://api.congress.gov/v3/bill/119/hres/886?format=json",
+      "retrieved": "2026-12-14T02:53:50.440Z",
+      "sha256": "969e71c44489da89b849f62b7bff5077f5e7928248f0b744baadbd3103da2f0f"
+    },
+    {
+      "url": "https://api.congress.gov/v3/bill/119/hres/886/actions?format=json&limit=250&offset=0",
+      "retrieved": "2026-12-14T02:53:49.992Z",
+      "sha256": "9d2e3780b54b077c02e6fff0e98bfdf7966d3d71827d859f3b3cefb2fcf629ac"
+    },
+    {
+      "url": "https://api.congress.gov/v3/bill/119/hres/886/titles?format=json&limit=250",
+      "retrieved": "2026-12-14T02:53:51.359Z",
+      "sha256": "b2620c4bf0811bd7891a24258007d97a0b5e6e85ac30c042a465911211b40c86"
+    },
+    {
+      "url": "https://api.congress.gov/v3/bill/119/hres/886/summaries?format=json&limit=250&offset=0",
+      "retrieved": "2026-12-14T02:53:52.094Z",
+      "sha256": "5d7c53e3f137a3415ec05451ec7186d3cec7b9a5cb5875ae7940a90a51aec744"
+    },
+    {
+      "url": "https://api.congress.gov/v3/bill/119/hres/886/relatedbills?format=json&limit=250&offset=0",
+      "retrieved": "2026-12-14T02:53:52.816Z",
+      "sha256": "28aae756236b437ca5467b68fd7dbbdd753b09fc2e952150fa6e5cb28bb16ebf"
+    }
+  ],
+  "introducedDate": "2025-11-18",
+  "originChamber": "house",
+  "sponsor": "F000450",
+  "policyArea": "Congress",
+  "latestAction": {
+    "actionDate": "2025-11-18",
+    "text": "Motion to reconsider laid on the table Agreed to without objection."
+  },
+  "updateDate": "2026-07-11T20:14:39Z"
+}

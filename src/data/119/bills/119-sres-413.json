@@ -1,0 +1,77 @@
+{
+  "id": "119-sres-413",
+  "congress": 119,
+  "type": "sres",
+  "number": 413,
+  "title": "A resolution authorizing the use of funds from the Senators' Official Personnel and Office Expense Account for security enhancements and services provided to Senators.",
+  "titles": [
+    {
+      "title": "A resolution authorizing the use of funds from the Senators' Official Personnel and Office Expense Account for security enhancements and services provided to Senators.",
+      "titleType": "Display Title"
+    },
+    {
+      "title": "A resolution authorizing the use of funds from the Senators' Official Personnel and Office Expense Account for security enhancements and services provided to Senators.",
+      "titleType": "Official Title as Introduced"
+    }
+  ],
+  "crsSummaries": [],
+  "relatedBills": [],
+  "laws": [],
+  "status": "inProgress",
+  "timeline": [
+    {
+      "actionDate": "2025-09-18",
+      "actor": null,
+      "text": "Introduced in Senate",
+      "voteIds": []
+    },
+    {
+      "actionDate": "2025-09-18",
+      "actor": "Senate",
+      "text": "Submitted in the Senate, considered, and agreed to without amendment by Unanimous Consent. (consideration: CR S6720; text: CR S6743)",
+      "voteIds": [
+        "119-s-20250918-sres413-uc"
+      ]
+    }
+  ],
+  "finalVotes": {},
+  "voteIds": [
+    "119-s-20250918-sres413-uc"
+  ],
+  "sources": [
+    {
+      "url": "https://api.congress.gov/v3/bill/119/sres/413?format=json",
+      "retrieved": "2026-12-14T03:07:43.490Z",
+      "sha256": "9738e0f6bbe1b9e5959955c2be5739ae684a02a1248d0c79fe093805074689b8"
+    },
+    {
+      "url": "https://api.congress.gov/v3/bill/119/sres/413/actions?format=json&limit=250&offset=0",
+      "retrieved": "2026-12-14T03:07:42.732Z",
+      "sha256": "5aabe9986fc3ea394cc3274f30571ecf6317fbab8ef8a675ca0a694176b6404d"
+    },
+    {
+      "url": "https://api.congress.gov/v3/bill/119/sres/413/titles?format=json&limit=250",
+      "retrieved": "2026-12-14T03:07:44.239Z",
+      "sha256": "574ab0017c142ccd1b10e07e4f65f8977322ab7343999b47dbf1ed187712f91e"
+    },
+    {
+      "url": "https://api.congress.gov/v3/bill/119/sres/413/summaries?format=json&limit=250&offset=0",
+      "retrieved": "2026-12-14T03:07:44.916Z",
+      "sha256": "4d14b9712c206d80ae32bda22b7b77630e72cb3924b2d06e62d5ba44d6af49b9"
+    },
+    {
+      "url": "https://api.congress.gov/v3/bill/119/sres/413/relatedbills?format=json&limit=250&offset=0",
+      "retrieved": "2026-12-14T03:07:45.675Z",
+      "sha256": "61ef06ba0d15f87bb12b20e0507ff683cd3e790ea63684ef352065cfc92ae9cc"
+    }
+  ],
+  "introducedDate": "2025-09-18",
+  "originChamber": "senate",
+  "sponsor": "T000250",
+  "policyArea": "Congress",
+  "latestAction": {
+    "actionDate": "2025-09-18",
+    "text": "Submitted in the Senate, considered, and agreed to without amendment by Unanimous Consent. (consideration: CR S6720; text: CR S6743)"
+  },
+  "updateDate": "2025-09-24T13:35:58Z"
+}

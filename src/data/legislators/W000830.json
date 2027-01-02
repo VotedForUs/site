@@ -1,116 +1,61 @@
 {
-  "addressInformation": {
-    "city": "Washington",
-    "district": "DC",
-    "officeAddress": "1504 Longworth House Office Building",
-    "phoneNumber": "(202) 225-1956",
-    "zipCode": 20515
-  },
-  "bioguideId": "W000830",
-  "birthYear": "1974",
-  "cosponsoredLegislation": {
-    "count": 196,
-    "url": "https://api.congress.gov/v3/member/W000830/cosponsored-legislation"
-  },
-  "currentMember": true,
-  "depiction": {
-    "attribution": "Image courtesy of the Member",
-    "imageUrl": "/images/legislators/W000830.jpg"
-  },
-  "directOrderName": "George Whitesides",
-  "district": 27,
-  "firstName": "George",
-  "honorificName": "Mr.",
-  "invertedOrderName": "Whitesides, George",
+  "bioguide": "W000830",
+  "displayName": "George Whitesides",
   "lastName": "Whitesides",
-  "officialWebsiteUrl": "https://whitesides.house.gov/",
+  "sortName": "whitesides george thomas",
+  "knownAs": [],
+  "chamber": "house",
+  "state": "CA",
+  "party": "D",
   "partyHistory": [
     {
-      "partyAbbreviation": "D",
-      "partyName": "Democratic",
-      "startYear": 2025
+      "party": "D",
+      "start": "2025-01-03"
     }
   ],
-  "previousNames": [
-    {
-      "directOrderName": "George Whitesides",
-      "endDate": "2025-01-10T17:36:18Z",
-      "firstName": "George",
-      "honorificName": "Mr.",
-      "invertedOrderName": "Whitesides, George",
-      "lastName": "Whitesides",
-      "startDate": "2025-01-03T17:00:00Z"
-    },
-    {
-      "directOrderName": "George Whitesides",
-      "endDate": "2025-01-17T04:59:59Z",
-      "firstName": "George",
-      "honorificName": "Mr.",
-      "invertedOrderName": "Whitesides, George",
-      "lastName": "Whitesides",
-      "startDate": "2025-01-10T17:36:19Z"
-    },
-    {
-      "directOrderName": "George Whitesides",
-      "firstName": "George",
-      "honorificName": "Mr.",
-      "invertedOrderName": "Whitesides, George",
-      "lastName": "Whitesides",
-      "startDate": "2025-01-17T05:00:00Z"
-    }
-  ],
-  "sponsoredLegislation": {
-    "count": 8,
-    "url": "https://api.congress.gov/v3/member/W000830/sponsored-legislation"
+  "current": true,
+  "portrait": {
+    "file": "portraits/W000830.jpg",
+    "sourceUrl": "https://www.congress.gov/img/member/68dc43db199559bad714973d_200.jpg",
+    "attribution": "Image courtesy of the Member"
   },
-  "state": "California",
-  "terms": [
+  "sources": [
     {
-      "chamber": "House of Representatives",
-      "congress": 119,
-      "district": 27,
-      "memberType": "Representative",
-      "startYear": 2025,
-      "stateCode": "CA",
-      "stateName": "California"
+      "url": "https://raw.githubusercontent.com/unitedstates/congress-legislators/main/legislators-historical.yaml",
+      "retrieved": "2026-12-14T02:22:17.006Z",
+      "sha256": "1f0363d15fe61482002cc34bfeec629d5bfda6e1cf51ed911b0dfeeb2e6e7170"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/unitedstates/congress-legislators/main/legislators-current.yaml",
+      "retrieved": "2026-12-14T02:22:16.533Z",
+      "sha256": "1758d2f9070b812a31430b92f5bf7f1f4ee67781a9200a65332af40cfebfc06e"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/unitedstates/congress-legislators/main/legislators-social-media.yaml",
+      "retrieved": "2026-12-14T02:22:16.496Z",
+      "sha256": "b469a0f3641099f473f08c2c505aa2dc7307fa16064924893c56cc10c4829bb6"
+    },
+    {
+      "url": "https://api.congress.gov/v3/member/W000830?format=json",
+      "retrieved": "2026-12-13T15:36:08.577Z",
+      "sha256": "8cf209c7206ba4fb2c8aac55b68cd46eae75330d7fee2a80adde7ed08f97e1df"
     }
   ],
-  "updateDate": "2025-09-30T21:12:36Z",
-  "id": {
-    "bioguide": "W000830",
-    "fec": [
-      "H4CA27111"
-    ],
+  "firstName": "George",
+  "district": 27,
+  "officialWebsiteUrl": "https://whitesides.house.gov/",
+  "ids": {
+    "fec": "H4CA27111",
     "govtrack": 456977,
     "opensecrets": "N00052205",
     "wikipedia": "George T. Whitesides",
     "wikidata": "Q3511804",
     "votesmart": 213585,
-    "ballotpedia": "George Whitesides",
+    "ballotpedia": "George Whitesides"
+  },
+  "social": {
     "twitter": "Rep_Whitesides",
     "facebook": "repwhitesides",
     "instagram": "repwhitesides"
-  },
-  "name": {
-    "first": "George",
-    "middle": "Thomas",
-    "last": "Whitesides",
-    "official_full": "George Whitesides"
-  },
-  "bio": {
-    "gender": "M",
-    "birthday": "1974-03-03"
-  },
-  "latest_term": {
-    "type": "rep",
-    "start": "2025-01-03",
-    "end": "2027-01-03",
-    "state": "CA",
-    "district": 27,
-    "party": "Democrat",
-    "address": "1504 Longworth House Office Building Washington DC 20515-0527",
-    "office": "1504 Longworth House Office Building",
-    "phone": "202-225-1956",
-    "url": "https://whitesides.house.gov"
   }
 }

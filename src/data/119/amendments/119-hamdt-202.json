@@ -1,0 +1,79 @@
+{
+  "id": "119-hamdt-202",
+  "congress": 119,
+  "type": "hamdt",
+  "number": 202,
+  "timeline": [
+    {
+      "actionDate": "2026-04-30",
+      "actor": null,
+      "text": "House Amendment Offered",
+      "voteIds": [],
+      "actionTime": "02:02:34"
+    },
+    {
+      "actionDate": "2026-04-30",
+      "actor": null,
+      "text": "Amendment (A024) offered by Ms. Scholten. (consideration: CR H3287-3288; text: CR H3287)",
+      "voteIds": [],
+      "actionTime": "02:02:34"
+    },
+    {
+      "actionDate": "2026-04-30",
+      "actor": null,
+      "text": "Scholten amendment (A024) modified by unanimous consent. To strike Page 430 each time it appears, and insert Page 431.",
+      "voteIds": [],
+      "actionTime": "02:03:09"
+    },
+    {
+      "actionDate": "2026-04-30",
+      "actor": null,
+      "text": "House amendment agreed to: On agreeing to the Scholten amendment (A024) as modified Agreed to by recorded vote: 233 - 194 (Roll no. 150).",
+      "voteIds": [
+        "119-h-2-150"
+      ],
+      "actionTime": "10:52:59"
+    },
+    {
+      "actionDate": "2026-04-30",
+      "actor": null,
+      "text": "Roll call votes on amendments in House",
+      "voteIds": [
+        "119-h-2-150"
+      ],
+      "actionTime": "10:52:59"
+    },
+    {
+      "actionDate": "2026-04-30",
+      "actor": null,
+      "text": "On agreeing to the Scholten amendment (A024) as modified Agreed to by recorded vote: 233 - 194 (Roll no. 150). (consideration: CR H3307-3308)",
+      "voteIds": [
+        "119-h-2-150"
+      ],
+      "actionTime": "10:52:59"
+    }
+  ],
+  "voteIds": [
+    "119-h-2-150"
+  ],
+  "updateDate": "2026-05-05T08:24:24Z",
+  "sources": [
+    {
+      "url": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/hr/BILLSTATUS-119hr7567.xml",
+      "retrieved": "2026-12-14T02:24:09.184Z",
+      "sha256": "2f8fca8d51a0cce544b6853e057ba7358a65e776d0bd44674ede74f1a7bb3895"
+    }
+  ],
+  "chamber": "house",
+  "purpose": "Amendment revises the Agriculture Advanced Research and Development Authority program to provide federal support for sustainable agriculture and innovative sustainability solutions.",
+  "description": "An amendment numbered 39 printed in Part B of House Report 119-628 to revise the Agriculture Advanced Research and Development Authority program to provide federal support for sustainable agriculture and innovative sustainability solutions.",
+  "sponsor": "S001221",
+  "amends": {
+    "type": "bill",
+    "id": "119-hr-7567"
+  },
+  "latestAction": {
+    "actionDate": "2026-04-30",
+    "text": "On agreeing to the Scholten amendment (A024) as modified Agreed to by recorded vote: 233 - 194 (Roll no. 150). (consideration: CR H3307-3308)"
+  }
+}

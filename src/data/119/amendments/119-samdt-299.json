@@ -1,0 +1,77 @@
+{
+  "id": "119-samdt-299",
+  "congress": 119,
+  "type": "samdt",
+  "number": 299,
+  "timeline": [
+    {
+      "actionDate": "2025-02-20",
+      "actor": null,
+      "text": "Senate amendment submitted",
+      "voteIds": []
+    },
+    {
+      "actionDate": "2025-02-21",
+      "actor": null,
+      "text": "Roll call votes on amendments in Senate: Amendment SA 299 not agreed to in Senate by Yea-Nay Vote. 47 - 53. Record Vote Number: 76.",
+      "voteIds": [
+        "119-s-1-76"
+      ]
+    },
+    {
+      "actionDate": "2025-02-21",
+      "actor": null,
+      "text": "Senate amendment not agreed to: Amendment SA 299 not agreed to in Senate by Yea-Nay Vote. 47 - 53. Record Vote Number: 76.",
+      "voteIds": [
+        "119-s-1-76"
+      ]
+    },
+    {
+      "actionDate": "2025-02-21",
+      "actor": null,
+      "text": "Senate amendment proposed (on the floor): Amendment SA 299 proposed by Senator Reed.",
+      "voteIds": []
+    },
+    {
+      "actionDate": "2025-02-21",
+      "actor": "Senate",
+      "text": "Amendment SA 299 proposed by Senator Reed. (consideration: CR S1108-1109) To ensure continued United States support for the Government of Ukraine to stand firm against aggression by the Government of Russia in Europe.",
+      "voteIds": []
+    },
+    {
+      "actionDate": "2025-02-21",
+      "actor": "Senate",
+      "text": "Amendment SA 299 not agreed to in Senate by Yea-Nay Vote. 47 - 53. Record Vote Number: 76.",
+      "voteIds": [
+        "119-s-1-76"
+      ]
+    }
+  ],
+  "voteIds": [
+    "119-s-1-76"
+  ],
+  "updateDate": "2025-02-21T06:17:59Z",
+  "sources": [
+    {
+      "url": "https://api.congress.gov/v3/amendment/119/samdt/299?format=json",
+      "retrieved": "2026-12-14T03:05:55.487Z",
+      "sha256": "6506941dc4c8636d587e38885451c11e51a8d55db632cb78455507b6618fa111"
+    },
+    {
+      "url": "https://api.congress.gov/v3/amendment/119/samdt/299/actions?format=json&limit=250&offset=0",
+      "retrieved": "2026-12-14T03:05:54.718Z",
+      "sha256": "949cac7b9e97857adfa8522eb70a2b5b166bddc45cf841669da06fe8e6f77164"
+    }
+  ],
+  "chamber": "senate",
+  "purpose": "To ensure continued United States support for the Government of Ukraine to stand firm against aggression by the Government of Russia in Europe.",
+  "sponsor": "R000122",
+  "amends": {
+    "type": "bill",
+    "id": "119-sconres-7"
+  },
+  "latestAction": {
+    "actionDate": "2025-02-21",
+    "text": "Amendment SA 299 not agreed to in Senate by Yea-Nay Vote. 47 - 53. Record Vote Number: 76."
+  }
+}

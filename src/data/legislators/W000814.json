@@ -1,154 +1,59 @@
 {
-  "addressInformation": {
-    "city": "Washington",
-    "district": "DC",
-    "officeAddress": "107 Cannon House Office Building",
-    "phoneNumber": "(202) 225-2831",
-    "zipCode": 20515
-  },
-  "bioguideId": "W000814",
-  "birthYear": "1953",
-  "cosponsoredLegislation": {
-    "count": 3066,
-    "url": "https://api.congress.gov/v3/member/W000814/cosponsored-legislation"
-  },
-  "currentMember": true,
-  "depiction": {
-    "attribution": "Image courtesy of the Member",
-    "imageUrl": "/images/legislators/W000814.jpg"
-  },
-  "directOrderName": "Randy K. Weber, Sr.",
-  "district": 14,
-  "firstName": "Randy",
-  "honorificName": "Mr.",
-  "invertedOrderName": "Weber, Randy K. Sr.",
+  "bioguide": "W000814",
+  "displayName": "Randy K. Weber, Sr.",
   "lastName": "Weber",
-  "middleName": "K.",
-  "officialWebsiteUrl": "https://weber.house.gov",
+  "sortName": "weber randy k",
+  "knownAs": [],
+  "chamber": "house",
+  "state": "TX",
+  "party": "R",
   "partyHistory": [
     {
-      "partyAbbreviation": "R",
-      "partyName": "Republican",
-      "startYear": 2013
-    }
-  ],
-  "previousNames": [
-    {
-      "directOrderName": "Randy K. Weber, Sr.",
-      "endDate": "2024-02-27T13:20:58Z",
-      "firstName": "Randy",
-      "honorificName": "Mr.",
-      "invertedOrderName": "Weber, Randy K., Sr.",
-      "lastName": "Weber",
-      "middleName": "K.",
-      "startDate": "2013-01-03T05:00:00Z"
+      "party": "R",
+      "start": "2013-01-03",
+      "end": "2015-01-03"
     },
     {
-      "directOrderName": "Randy K. Weber, Sr.",
-      "endDate": "2024-06-03T03:59:59Z",
-      "firstName": "Randy",
-      "honorificName": "Mr.",
-      "invertedOrderName": "Weber, Randy K.",
-      "lastName": "Weber",
-      "middleName": "K.",
-      "startDate": "2024-02-27T13:20:59Z"
-    },
-    {
-      "directOrderName": "Randy K. Weber, Sr.",
-      "firstName": "Randy",
-      "honorificName": "Mr.",
-      "invertedOrderName": "Weber, Randy K. Sr.",
-      "lastName": "Weber",
-      "middleName": "K.",
-      "startDate": "2024-06-03T04:00:00Z"
+      "party": "R",
+      "start": "2015-01-06"
     }
   ],
-  "sponsoredLegislation": {
-    "count": 103,
-    "url": "https://api.congress.gov/v3/member/W000814/sponsored-legislation"
+  "current": true,
+  "portrait": {
+    "file": "portraits/W000814.jpg",
+    "sourceUrl": "https://www.congress.gov/img/member/w000814_200.jpg",
+    "attribution": "Image courtesy of the Member"
   },
-  "state": "Texas",
-  "suffixName": "Sr.",
-  "terms": [
+  "sources": [
     {
-      "chamber": "House of Representatives",
-      "congress": 113,
-      "district": 14,
-      "endYear": 2015,
-      "memberType": "Representative",
-      "startYear": 2013,
-      "stateCode": "TX",
-      "stateName": "Texas"
+      "url": "https://raw.githubusercontent.com/unitedstates/congress-legislators/main/legislators-historical.yaml",
+      "retrieved": "2026-12-14T02:22:17.006Z",
+      "sha256": "1f0363d15fe61482002cc34bfeec629d5bfda6e1cf51ed911b0dfeeb2e6e7170"
     },
     {
-      "chamber": "House of Representatives",
-      "congress": 114,
-      "district": 14,
-      "endYear": 2017,
-      "memberType": "Representative",
-      "startYear": 2015,
-      "stateCode": "TX",
-      "stateName": "Texas"
+      "url": "https://raw.githubusercontent.com/unitedstates/congress-legislators/main/legislators-current.yaml",
+      "retrieved": "2026-12-14T02:22:16.533Z",
+      "sha256": "1758d2f9070b812a31430b92f5bf7f1f4ee67781a9200a65332af40cfebfc06e"
     },
     {
-      "chamber": "House of Representatives",
-      "congress": 115,
-      "district": 14,
-      "endYear": 2019,
-      "memberType": "Representative",
-      "startYear": 2017,
-      "stateCode": "TX",
-      "stateName": "Texas"
+      "url": "https://raw.githubusercontent.com/unitedstates/congress-legislators/main/legislators-social-media.yaml",
+      "retrieved": "2026-12-14T02:22:16.496Z",
+      "sha256": "b469a0f3641099f473f08c2c505aa2dc7307fa16064924893c56cc10c4829bb6"
     },
     {
-      "chamber": "House of Representatives",
-      "congress": 116,
-      "district": 14,
-      "endYear": 2021,
-      "memberType": "Representative",
-      "startYear": 2019,
-      "stateCode": "TX",
-      "stateName": "Texas"
-    },
-    {
-      "chamber": "House of Representatives",
-      "congress": 117,
-      "district": 14,
-      "endYear": 2023,
-      "memberType": "Representative",
-      "startYear": 2021,
-      "stateCode": "TX",
-      "stateName": "Texas"
-    },
-    {
-      "chamber": "House of Representatives",
-      "congress": 118,
-      "district": 14,
-      "endYear": 2025,
-      "memberType": "Representative",
-      "startYear": 2023,
-      "stateCode": "TX",
-      "stateName": "Texas"
-    },
-    {
-      "chamber": "House of Representatives",
-      "congress": 119,
-      "district": 14,
-      "memberType": "Representative",
-      "startYear": 2025,
-      "stateCode": "TX",
-      "stateName": "Texas"
+      "url": "https://api.congress.gov/v3/member/W000814?format=json",
+      "retrieved": "2026-12-13T15:36:03.321Z",
+      "sha256": "a78bff73ee116deeadae2026eec25999cf8c612d46b4041af490eade72731f55"
     }
   ],
-  "updateDate": "2025-09-24T07:40:13Z",
-  "id": {
+  "firstName": "Randy",
+  "district": 14,
+  "officialWebsiteUrl": "https://weber.house.gov",
+  "ids": {
     "govtrack": 412574,
-    "bioguide": "W000814",
     "thomas": "02161",
     "cspan": 79698,
-    "fec": [
-      "H2TX14149"
-    ],
+    "fec": "H2TX14149",
     "wikipedia": "Randy Weber",
     "votesmart": 102026,
     "opensecrets": "N00033539",
@@ -157,36 +62,12 @@
     "icpsr": 21360,
     "wikidata": "Q4014569",
     "google_entity_id": "kg:/m/0km63t0",
-    "pictorial": 13271,
+    "pictorial": 13271
+  },
+  "social": {
     "twitter": "TXRandy14",
     "facebook": "TXRandy14",
     "youtube": "TXRandy14",
-    "youtube_id": "UCJSZRrAcd5i1bHLjR66PZdg",
-    "twitter_id": 1058051748,
     "instagram": "TXRandy14"
-  },
-  "name": {
-    "first": "Randy",
-    "last": "Weber",
-    "middle": "K.",
-    "suffix": "Sr.",
-    "official_full": "Randy K. Weber, Sr."
-  },
-  "bio": {
-    "gender": "M",
-    "birthday": "1953-07-02"
-  },
-  "latest_term": {
-    "type": "rep",
-    "start": "2025-01-03",
-    "end": "2027-01-03",
-    "state": "TX",
-    "district": 14,
-    "party": "Republican",
-    "url": "https://weber.house.gov",
-    "rss_url": "http://weber.house.gov/rss.xml",
-    "address": "107 Cannon House Office Building Washington DC 20515-4314",
-    "office": "107 Cannon House Office Building",
-    "phone": "202-225-2831"
   }
 }

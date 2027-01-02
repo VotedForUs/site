@@ -1,0 +1,41 @@
+---
+/**
+ * Every congress the site has bills for, each opening its bill list.
+ * URL: /bills
+ *
+ * One row today. It exists because "Bills" is a crumb on every bill page and
+ * a crumb that 404s is worse than a page with one row — and it is where a
+ * second congress will be listed when there is one.
+ */
+import Layout from '../../layouts/Layout.astro';
+import ResultGroup from '../../components/ResultGroup.astro';
+import ResultRow from '../../components/ResultRow.astro';
+import { readFinderIndex } from '../../utils/finderIndex';
+import { groupByStatus, termOf } from '../../utils/billList.js';
+import { withBaseUrl } from '../../utils/withBaseUrl';
+
+const base = import.meta.env.BASE_URL;
+const rows = readFinderIndex().bills ?? [];
+const terms = [...new Set(rows.map(termOf))].sort((a, b) => Number(b) - Number(a));
+---
+
+<Layout title="Bills — VotedFor.Us" description="Bills with a recorded floor vote, by congress.">
+  <section class="section stack">
+    <h1>Bills</h1>
+    <p>Every bill with a recorded floor vote, by congress.</p>
+    <ResultGroup label="congresses" count={terms.length}>
+      {terms.map((term) => {
+        const ofTerm = rows.filter((row) => termOf(row) === term);
+        const meta = groupByStatus(ofTerm).map((group) => `${group.rows.length} ${group.label}`).join(' · ');
+        return (
+          <ResultRow href={withBaseUrl(`/bills/${term}`, base)}>
+            <Fragment slot="lead"><span class="row-id">{term}</span></Fragment>
+            <Fragment slot="title">{`${term}th Congress`}</Fragment>
+            <Fragment slot="meta">{meta}</Fragment>
+            <Fragment slot="trailing">{`${ofTerm.length} bills`}</Fragment>
+          </ResultRow>
+        );
+      })}
+    </ResultGroup>
+  </section>
+</Layout>

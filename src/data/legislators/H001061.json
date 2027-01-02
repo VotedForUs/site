@@ -1,134 +1,55 @@
 {
-  "addressInformation": {
-    "city": "Washington",
-    "district": "DC",
-    "officeAddress": "338 Russell Senate Office Building  Washington, DC 20510",
-    "phoneNumber": "(202) 224-2551",
-    "zipCode": 20510
-  },
-  "bioguideId": "H001061",
-  "birthYear": "1957",
-  "cosponsoredLegislation": {
-    "count": 2008,
-    "url": "https://api.congress.gov/v3/member/H001061/cosponsored-legislation"
-  },
-  "currentMember": true,
-  "depiction": {
-    "attribution": "<a href=\"http://www.senate.gov/artandhistory/history/common/generic/Photo_Collection_of_the_Senate_Historical_Office.htm\">Courtesy U.S. Senate Historical Office</a>",
-    "imageUrl": "/images/legislators/H001061.jpg"
-  },
-  "directOrderName": "John Hoeven",
-  "firstName": "John",
-  "honorificName": "Mr.",
-  "invertedOrderName": "Hoeven, John",
+  "bioguide": "H001061",
+  "displayName": "John Hoeven",
   "lastName": "Hoeven",
-  "officialWebsiteUrl": "https://www.hoeven.senate.gov",
+  "sortName": "hoeven john",
+  "knownAs": [],
+  "chamber": "senate",
+  "state": "ND",
+  "party": "R",
   "partyHistory": [
     {
-      "partyAbbreviation": "R",
-      "partyName": "Republican",
-      "startYear": 2011
+      "party": "R",
+      "start": "2011-01-05"
     }
   ],
-  "previousNames": [
-    {
-      "directOrderName": "John Hoeven",
-      "firstName": "John",
-      "honorificName": "Mr.",
-      "invertedOrderName": "Hoeven, John",
-      "lastName": "Hoeven",
-      "startDate": "2011-01-05T05:00:00Z"
-    }
-  ],
-  "sponsoredLegislation": {
-    "count": 493,
-    "url": "https://api.congress.gov/v3/member/H001061/sponsored-legislation"
+  "current": true,
+  "portrait": {
+    "file": "portraits/H001061.jpg",
+    "sourceUrl": "https://www.congress.gov/img/member/h001061_200.jpg",
+    "attribution": "<a href=\"http://www.senate.gov/artandhistory/history/common/generic/Photo_Collection_of_the_Senate_Historical_Office.htm\">Courtesy U.S. Senate Historical Office</a>"
   },
-  "state": "North Dakota",
-  "terms": [
+  "sources": [
     {
-      "chamber": "Senate",
-      "congress": 112,
-      "endYear": 2013,
-      "memberType": "Senator",
-      "startYear": 2011,
-      "stateCode": "ND",
-      "stateName": "North Dakota"
+      "url": "https://raw.githubusercontent.com/unitedstates/congress-legislators/main/legislators-historical.yaml",
+      "retrieved": "2026-12-14T02:22:17.006Z",
+      "sha256": "1f0363d15fe61482002cc34bfeec629d5bfda6e1cf51ed911b0dfeeb2e6e7170"
     },
     {
-      "chamber": "Senate",
-      "congress": 113,
-      "endYear": 2015,
-      "memberType": "Senator",
-      "startYear": 2013,
-      "stateCode": "ND",
-      "stateName": "North Dakota"
+      "url": "https://raw.githubusercontent.com/unitedstates/congress-legislators/main/legislators-current.yaml",
+      "retrieved": "2026-12-14T02:22:16.533Z",
+      "sha256": "1758d2f9070b812a31430b92f5bf7f1f4ee67781a9200a65332af40cfebfc06e"
     },
     {
-      "chamber": "Senate",
-      "congress": 114,
-      "endYear": 2017,
-      "memberType": "Senator",
-      "startYear": 2015,
-      "stateCode": "ND",
-      "stateName": "North Dakota"
+      "url": "https://raw.githubusercontent.com/unitedstates/congress-legislators/main/legislators-social-media.yaml",
+      "retrieved": "2026-12-14T02:22:16.496Z",
+      "sha256": "b469a0f3641099f473f08c2c505aa2dc7307fa16064924893c56cc10c4829bb6"
     },
     {
-      "chamber": "Senate",
-      "congress": 115,
-      "endYear": 2019,
-      "memberType": "Senator",
-      "startYear": 2017,
-      "stateCode": "ND",
-      "stateName": "North Dakota"
-    },
-    {
-      "chamber": "Senate",
-      "congress": 116,
-      "endYear": 2021,
-      "memberType": "Senator",
-      "startYear": 2019,
-      "stateCode": "ND",
-      "stateName": "North Dakota"
-    },
-    {
-      "chamber": "Senate",
-      "congress": 117,
-      "endYear": 2023,
-      "memberType": "Senator",
-      "startYear": 2021,
-      "stateCode": "ND",
-      "stateName": "North Dakota"
-    },
-    {
-      "chamber": "Senate",
-      "congress": 118,
-      "endYear": 2025,
-      "memberType": "Senator",
-      "startYear": 2023,
-      "stateCode": "ND",
-      "stateName": "North Dakota"
-    },
-    {
-      "chamber": "Senate",
-      "congress": 119,
-      "memberType": "Senator",
-      "startYear": 2025,
-      "stateCode": "ND",
-      "stateName": "North Dakota"
+      "url": "https://api.congress.gov/v3/member/H001061?format=json",
+      "retrieved": "2026-12-13T15:31:56.196Z",
+      "sha256": "2a80afb4b1d7fc38c1dcc7b764ab9cd4d57f6b321d24c64610b3fc1e912b3737"
     }
   ],
-  "updateDate": "2026-03-08T10:31:30Z",
-  "id": {
-    "bioguide": "H001061",
+  "firstName": "John",
+  "lis": "S344",
+  "officialWebsiteUrl": "https://www.hoeven.senate.gov",
+  "ids": {
     "thomas": "02079",
-    "lis": "S344",
     "govtrack": 412494,
     "opensecrets": "N00031688",
     "votesmart": 41788,
-    "fec": [
-      "S0ND00093"
-    ],
+    "fec": "S0ND00093",
     "cspan": 85233,
     "wikipedia": "John Hoeven",
     "ballotpedia": "John Hoeven",
@@ -136,56 +57,12 @@
     "icpsr": 41107,
     "wikidata": "Q374762",
     "google_entity_id": "kg:/m/01qb45",
-    "pictorial": 13422,
+    "pictorial": 13422
+  },
+  "social": {
     "twitter": "SenJohnHoeven",
     "facebook": "SenatorJohnHoeven",
     "youtube": "senatorjohnhoevennd",
-    "youtube_id": "UC1kQIC2Q_Fq9_NRqdb6eHiw",
-    "instagram": "senjohnhoeven",
-    "instagram_id": 1237544252,
-    "twitter_id": 382791093
-  },
-  "name": {
-    "first": "John",
-    "last": "Hoeven",
-    "official_full": "John Hoeven"
-  },
-  "bio": {
-    "birthday": "1957-03-13",
-    "gender": "M"
-  },
-  "latest_term": {
-    "type": "sen",
-    "start": "2023-01-03",
-    "end": "2029-01-03",
-    "state": "ND",
-    "class": 3,
-    "state_rank": "senior",
-    "party": "Republican",
-    "url": "https://www.hoeven.senate.gov",
-    "rss_url": "http://www.hoeven.senate.gov/public/index.cfm/rss/feed",
-    "contact_form": "https://www.hoeven.senate.gov/contact/contact-the-senator",
-    "address": "338 Russell Senate Office Building Washington DC 20510",
-    "office": "338 Russell Senate Office Building",
-    "phone": "202-224-2551"
-  },
-  "lis_member_id": "S344",
-  "committees": [
-    {
-      "name": "Committee on Appropriations",
-      "code": "SSAP00"
-    },
-    {
-      "name": "Committee on Agriculture, Nutrition, and Forestry",
-      "code": "SSAF00"
-    },
-    {
-      "name": "Committee on Energy and Natural Resources",
-      "code": "SSEG00"
-    },
-    {
-      "name": "Committee on Indian Affairs",
-      "code": "SLIA00"
-    }
-  ]
+    "instagram": "senjohnhoeven"
+  }
 }

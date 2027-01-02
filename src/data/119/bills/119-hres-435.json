@@ -1,0 +1,92 @@
+{
+  "id": "119-hres-435",
+  "congress": 119,
+  "type": "hres",
+  "number": 435,
+  "title": "Expressing the profound sorrow of the House of Representatives on the death of the Honorable Gerald E. Connolly.",
+  "titles": [
+    {
+      "title": "Expressing the profound sorrow of the House of Representatives on the death of the Honorable Gerald E. Connolly.",
+      "titleType": "Display Title"
+    },
+    {
+      "title": "Expressing the profound sorrow of the House of Representatives on the death of the Honorable Gerald E. Connolly.",
+      "titleType": "Official Title as Introduced"
+    }
+  ],
+  "crsSummaries": [],
+  "relatedBills": [],
+  "laws": [],
+  "status": "inProgress",
+  "timeline": [
+    {
+      "actionDate": "2025-05-21",
+      "actor": null,
+      "text": "Introduced in House",
+      "voteIds": []
+    },
+    {
+      "actionDate": "2025-05-22",
+      "actor": "House",
+      "text": "Considered as privileged matter. (consideration: CR H2235)",
+      "voteIds": [],
+      "actionTime": "02:51:54"
+    },
+    {
+      "actionDate": "2025-05-22",
+      "actor": "House",
+      "text": "On agreeing to the resolution Agreed to without objection. (text: CR H2235)",
+      "voteIds": [
+        "119-h-20250522-hres435-uc"
+      ],
+      "actionTime": "02:52:47"
+    },
+    {
+      "actionDate": "2025-05-22",
+      "actor": "House",
+      "text": "Motion to reconsider laid on the table Agreed to without objection.",
+      "voteIds": [],
+      "actionTime": "02:52:52"
+    }
+  ],
+  "finalVotes": {},
+  "voteIds": [
+    "119-h-20250522-hres435-uc"
+  ],
+  "sources": [
+    {
+      "url": "https://api.congress.gov/v3/bill/119/hres/435?format=json",
+      "retrieved": "2026-12-14T02:52:00.239Z",
+      "sha256": "2fa24eec0a2dfa904a784e634379375074dbae8d868a68e8dd669a7e2f85365b"
+    },
+    {
+      "url": "https://api.congress.gov/v3/bill/119/hres/435/actions?format=json&limit=250&offset=0",
+      "retrieved": "2026-12-14T02:51:59.521Z",
+      "sha256": "98414d2d9780314e262aae1ee39e1904f0d6f2b821e36ab055faa7c66907417a"
+    },
+    {
+      "url": "https://api.congress.gov/v3/bill/119/hres/435/titles?format=json&limit=250",
+      "retrieved": "2026-12-14T02:52:00.866Z",
+      "sha256": "da4b63f0086800718e5079fc9660d990ec705397324ac7fab80d0eaf6fec0ff6"
+    },
+    {
+      "url": "https://api.congress.gov/v3/bill/119/hres/435/summaries?format=json&limit=250&offset=0",
+      "retrieved": "2026-12-14T02:52:01.615Z",
+      "sha256": "bbae8eeb0e073b48ba90660db1c7c5ee9ef23fe2519e8f7300c139173819ab85"
+    },
+    {
+      "url": "https://api.congress.gov/v3/bill/119/hres/435/relatedbills?format=json&limit=250&offset=0",
+      "retrieved": "2026-12-14T02:52:02.391Z",
+      "sha256": "36b22e350c3351a4d4d77e63284894e547ef88c528c46246da2c0b34a9a52fb2"
+    }
+  ],
+  "introducedDate": "2025-05-21",
+  "originChamber": "house",
+  "sponsor": "S000185",
+  "policyArea": "Congress",
+  "latestAction": {
+    "actionDate": "2025-05-22",
+    "text": "Motion to reconsider laid on the table Agreed to without objection."
+  },
+  "updateDate": "2025-06-02T14:18:52Z"
+}

@@ -1,0 +1,105 @@
+{
+  "id": "119-hres-469",
+  "congress": 119,
+  "type": "hres",
+  "number": 469,
+  "title": "Permitting official photographs of the House of Representatives to be taken while the House is in actual session on a date designated by the Speaker.",
+  "titles": [
+    {
+      "title": "Permitting official photographs of the House of Representatives to be taken while the House is in actual session on a date designated by the Speaker.",
+      "titleType": "Display Title"
+    },
+    {
+      "title": "Permitting official photographs of the House of Representatives to be taken while the House is in actual session on a date designated by the Speaker.",
+      "titleType": "Official Title from EH (Engrossed in House) bill text",
+      "chamberName": "House",
+      "billTextVersionCode": "EH"
+    },
+    {
+      "title": "Permitting official photographs of the House of Representatives to be taken while the House is in actual session on a date designated by the Speaker.",
+      "titleType": "Official Title as Introduced"
+    }
+  ],
+  "crsSummaries": [],
+  "relatedBills": [],
+  "laws": [],
+  "status": "inProgress",
+  "timeline": [
+    {
+      "actionDate": "2025-06-04",
+      "actor": null,
+      "text": "Introduced in House",
+      "voteIds": []
+    },
+    {
+      "actionDate": "2025-06-04",
+      "actor": "House",
+      "text": "Considered by unanimous consent. (consideration: CR H2458)",
+      "voteIds": [],
+      "actionTime": "17:11:25"
+    },
+    {
+      "actionDate": "2025-06-04",
+      "actor": "House",
+      "text": "Mr. Steil asked unanimous consent to consider as introduced.",
+      "voteIds": [],
+      "actionTime": "17:11:25"
+    },
+    {
+      "actionDate": "2025-06-04",
+      "actor": "House",
+      "text": "On agreeing to the resolution Agreed to without objection. (text: CR H2458)",
+      "voteIds": [
+        "119-h-20250604-hres469-uc"
+      ],
+      "actionTime": "17:12:03"
+    },
+    {
+      "actionDate": "2025-06-04",
+      "actor": "House",
+      "text": "Motion to reconsider laid on the table Agreed to without objection.",
+      "voteIds": [],
+      "actionTime": "17:12:04"
+    }
+  ],
+  "finalVotes": {},
+  "voteIds": [
+    "119-h-20250604-hres469-uc"
+  ],
+  "sources": [
+    {
+      "url": "https://api.congress.gov/v3/bill/119/hres/469?format=json",
+      "retrieved": "2026-12-14T02:52:13.903Z",
+      "sha256": "70ce8ac0d0039f9242d9b1e6946360213533c537c5b93c8bf2e3a237838fe7f1"
+    },
+    {
+      "url": "https://api.congress.gov/v3/bill/119/hres/469/actions?format=json&limit=250&offset=0",
+      "retrieved": "2026-12-14T02:52:12.827Z",
+      "sha256": "34622cbdf7c0ca7e618586888e6376079ea9e7f841b160fa1d4ea27e409a97fa"
+    },
+    {
+      "url": "https://api.congress.gov/v3/bill/119/hres/469/titles?format=json&limit=250",
+      "retrieved": "2026-12-14T02:52:14.371Z",
+      "sha256": "0690f1dc3444344fd390445e05dfa88c7c803f2729a7144c5e8ca4e68de18193"
+    },
+    {
+      "url": "https://api.congress.gov/v3/bill/119/hres/469/summaries?format=json&limit=250&offset=0",
+      "retrieved": "2026-12-14T02:52:14.945Z",
+      "sha256": "1684f07b122ff3bb8171d27c3fcf8a624e0380c7ff3ce15c13ed0750b3541770"
+    },
+    {
+      "url": "https://api.congress.gov/v3/bill/119/hres/469/relatedbills?format=json&limit=250&offset=0",
+      "retrieved": "2026-12-14T02:52:15.660Z",
+      "sha256": "111fd6bd66dc6753fce34905df9404b8043efe523853b648a3a9d411d58bd87a"
+    }
+  ],
+  "introducedDate": "2025-06-04",
+  "originChamber": "house",
+  "sponsor": "S001213",
+  "policyArea": "Congress",
+  "latestAction": {
+    "actionDate": "2025-06-04",
+    "text": "Motion to reconsider laid on the table Agreed to without objection."
+  },
+  "updateDate": "2026-07-11T20:54:31Z"
+}

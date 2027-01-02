@@ -1,0 +1,77 @@
+{
+  "id": "119-samdt-3853",
+  "congress": 119,
+  "type": "samdt",
+  "number": 3853,
+  "timeline": [
+    {
+      "actionDate": "2025-09-10",
+      "actor": null,
+      "text": "Senate amendment submitted",
+      "voteIds": []
+    },
+    {
+      "actionDate": "2025-10-09",
+      "actor": null,
+      "text": "Roll call votes on amendments in Senate: Amendment SA 3853, under the order of 10/9/2025, not having achieved 60 votes in the affirmative, not agreed to in Senate by Yea-Nay Vote. 10 - 88. Record Vote Number: 568.",
+      "voteIds": [
+        "119-s-1-568"
+      ]
+    },
+    {
+      "actionDate": "2025-10-09",
+      "actor": null,
+      "text": "Senate amendment not agreed to: Amendment SA 3853, under the order of 10/9/2025, not having achieved 60 votes in the affirmative, not agreed to in Senate by Yea-Nay Vote. 10 - 88. Record Vote Number: 568.",
+      "voteIds": [
+        "119-s-1-568"
+      ]
+    },
+    {
+      "actionDate": "2025-10-09",
+      "actor": null,
+      "text": "Senate amendment proposed (on the floor): Amendment SA 3853 proposed by Senator Sanders to Amendment SA 3748.",
+      "voteIds": []
+    },
+    {
+      "actionDate": "2025-10-09",
+      "actor": "Senate",
+      "text": "Amendment SA 3853 proposed by Senator Sanders to Amendment SA 3748. (consideration: CR S7073-7074)",
+      "voteIds": []
+    },
+    {
+      "actionDate": "2025-10-09",
+      "actor": "Senate",
+      "text": "Amendment SA 3853, under the order of 10/9/2025, not having achieved 60 votes in the affirmative, not agreed to in Senate by Yea-Nay Vote. 10 - 88. Record Vote Number: 568.",
+      "voteIds": [
+        "119-s-1-568"
+      ]
+    }
+  ],
+  "voteIds": [
+    "119-s-1-568"
+  ],
+  "updateDate": "2026-06-17T11:08:32Z",
+  "sources": [
+    {
+      "url": "https://api.congress.gov/v3/amendment/119/samdt/3853?format=json",
+      "retrieved": "2026-12-14T03:06:07.539Z",
+      "sha256": "26beb5eeb51fff95d4791a8b5e9bfb2b7be712325d5c6f73336925c0f479619b"
+    },
+    {
+      "url": "https://api.congress.gov/v3/amendment/119/samdt/3853/actions?format=json&limit=250&offset=0",
+      "retrieved": "2026-12-14T03:06:06.742Z",
+      "sha256": "68621cee27655caaa0636ad97bbb3a008a739b95fdb2fb36cfbe6e3569ba441e"
+    }
+  ],
+  "chamber": "senate",
+  "purpose": "To reduce the bloated Pentagon budget by 10 percent and instead expand veteran dental care at the Department of Veterans Affairs.",
+  "sponsor": "S000033",
+  "amends": {
+    "type": "amendment",
+    "id": "119-samdt-3748"
+  },
+  "latestAction": {
+    "actionDate": "2025-10-09",
+    "text": "Amendment SA 3853, under the order of 10/9/2025, not having achieved 60 votes in the affirmative, not agreed to in Senate by Yea-Nay Vote. 10 - 88. Record Vote Number: 568."
+  }
+}

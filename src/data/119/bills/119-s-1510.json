@@ -1,0 +1,131 @@
+{
+  "id": "119-s-1510",
+  "congress": 119,
+  "type": "s",
+  "number": 1510,
+  "title": "Civil Rights Cold Case Records Collection Reauthorization Act",
+  "titles": [
+    {
+      "title": "Civil Rights Cold Case Records Collection Reauthorization Act",
+      "titleType": "Display Title"
+    },
+    {
+      "title": "Civil Rights Cold Case Records Collection Reauthorization Act",
+      "titleType": "Short Title(s) as Passed Senate",
+      "chamberName": "Senate",
+      "billTextVersionCode": "ES"
+    },
+    {
+      "title": "Civil Rights Cold Case Records Collection Reauthorization Act",
+      "titleType": "Short Title(s) as Introduced",
+      "billTextVersionCode": "IS"
+    },
+    {
+      "title": "A bill to amend the Civil Rights Cold Case Records Collection Act of 2018 to strengthen the powers of the Civil Rights Cold Case Records Review Board, and for other purposes.",
+      "titleType": "Official Title as Introduced",
+      "billTextVersionCode": "IS"
+    }
+  ],
+  "crsSummaries": [],
+  "relatedBills": [
+    {
+      "id": "119-hr-3087",
+      "relationships": [
+        {
+          "identifiedBy": "CRS",
+          "type": "Identical bill"
+        }
+      ]
+    }
+  ],
+  "laws": [],
+  "status": "inProgress",
+  "timeline": [
+    {
+      "actionDate": "2025-04-29",
+      "actor": null,
+      "text": "Introduced in Senate",
+      "voteIds": []
+    },
+    {
+      "actionDate": "2025-04-29",
+      "actor": "Senate",
+      "text": "Read twice and referred to the Committee on Homeland Security and Governmental Affairs.",
+      "voteIds": []
+    },
+    {
+      "actionDate": "2025-12-15",
+      "actor": "Senate",
+      "text": "Senate Committee on Homeland Security and Governmental Affairs discharged by Unanimous Consent.",
+      "voteIds": []
+    },
+    {
+      "actionDate": "2025-12-15",
+      "actor": "Senate",
+      "text": "Passed Senate without amendment by Unanimous Consent. (consideration: CR S8708; text: CR S8708)",
+      "voteIds": [
+        "119-s-20251215-s1510-uc"
+      ]
+    },
+    {
+      "actionDate": "2025-12-16",
+      "actor": "Senate",
+      "text": "Message on Senate action sent to the House.",
+      "voteIds": []
+    },
+    {
+      "actionDate": "2025-12-16",
+      "actor": "House",
+      "text": "Received in the House.",
+      "voteIds": [],
+      "actionTime": "12:04:13"
+    },
+    {
+      "actionDate": "2025-12-16",
+      "actor": "House",
+      "text": "Held at the desk.",
+      "voteIds": [],
+      "actionTime": "12:21:39"
+    }
+  ],
+  "finalVotes": {},
+  "voteIds": [
+    "119-s-20251215-s1510-uc"
+  ],
+  "sources": [
+    {
+      "url": "https://api.congress.gov/v3/bill/119/s/1510?format=json",
+      "retrieved": "2026-12-14T02:55:48.316Z",
+      "sha256": "406cbdb815d72f5a10a703e7c913d2db54f08ae4c3e54d4a841c0273bd1dacd1"
+    },
+    {
+      "url": "https://api.congress.gov/v3/bill/119/s/1510/actions?format=json&limit=250&offset=0",
+      "retrieved": "2026-12-14T02:55:47.567Z",
+      "sha256": "0827a1d0eddbf42f1bb5753a1b2c3c93ab173d4b26506f292c4fabc88378766f"
+    },
+    {
+      "url": "https://api.congress.gov/v3/bill/119/s/1510/titles?format=json&limit=250",
+      "retrieved": "2026-12-14T02:55:49.325Z",
+      "sha256": "1314648e290170687634f1502f0b1da6360ed4c688820ebfcf7d8590198c3d56"
+    },
+    {
+      "url": "https://api.congress.gov/v3/bill/119/s/1510/summaries?format=json&limit=250&offset=0",
+      "retrieved": "2026-12-14T02:55:49.822Z",
+      "sha256": "59adad0fa10378546145d1b0ebc435456e39f6b97a02c5f66881cfe791acbbc0"
+    },
+    {
+      "url": "https://api.congress.gov/v3/bill/119/s/1510/relatedbills?format=json&limit=250&offset=0",
+      "retrieved": "2026-12-14T02:55:50.785Z",
+      "sha256": "6c031cea568100acf076906f3aca148c64cdd101490a2a926da4c220ef63c54b"
+    }
+  ],
+  "introducedDate": "2025-04-29",
+  "originChamber": "senate",
+  "sponsor": "C001098",
+  "policyArea": "Civil Rights and Liberties, Minority Issues",
+  "latestAction": {
+    "actionDate": "2025-12-16",
+    "text": "Held at the desk."
+  },
+  "updateDate": "2025-12-17T19:24:29Z"
+}

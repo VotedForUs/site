@@ -1,0 +1,173 @@
+{
+  "id": "119-s-1-562",
+  "congress": 119,
+  "chamber": "senate",
+  "kind": "roll-call",
+  "session": 1,
+  "rollNumber": 562,
+  "date": "2025-10-09T18:14:00-04:00",
+  "question": "On the Amendment",
+  "result": "Amendment Rejected",
+  "outcome": "rejected",
+  "subjects": [
+    {
+      "type": "amendment",
+      "id": "119-samdt-3761"
+    },
+    {
+      "type": "bill",
+      "id": "119-s-2296"
+    }
+  ],
+  "officialCounts": {
+    "affirmative": 14,
+    "negative": 83,
+    "present": 0,
+    "notVoting": 3
+  },
+  "officialCountsSource": "senate-count",
+  "partyCounts": {
+    "source": "derived-from-positions",
+    "parties": {
+      "D": {
+        "affirmative": 7,
+        "negative": 37,
+        "present": 0,
+        "notVoting": 1
+      },
+      "R": {
+        "affirmative": 6,
+        "negative": 45,
+        "present": 0,
+        "notVoting": 2
+      },
+      "I": {
+        "affirmative": 1,
+        "negative": 1,
+        "present": 0,
+        "notVoting": 0
+      }
+    }
+  },
+  "positions": {
+    "Nay": [
+      "A000382",
+      "B001230",
+      "B001236",
+      "B001243",
+      "B001261",
+      "B001267",
+      "B001277",
+      "B001288",
+      "B001299",
+      "B001303",
+      "B001305",
+      "B001319",
+      "C000880",
+      "C001035",
+      "C001047",
+      "C001056",
+      "C001075",
+      "C001088",
+      "C001095",
+      "C001096",
+      "C001114",
+      "D000618",
+      "D000622",
+      "E000295",
+      "F000463",
+      "F000479",
+      "G000359",
+      "G000386",
+      "G000555",
+      "G000574",
+      "H000273",
+      "H000601",
+      "H001042",
+      "H001046",
+      "H001061",
+      "H001076",
+      "H001079",
+      "H001104",
+      "J000293",
+      "J000312",
+      "K000367",
+      "K000377",
+      "K000383",
+      "K000384",
+      "K000393",
+      "K000394",
+      "L000570",
+      "L000575",
+      "M000355",
+      "M000934",
+      "M001111",
+      "M001190",
+      "M001242",
+      "M001243",
+      "M001244",
+      "O000174",
+      "P000145",
+      "P000595",
+      "R000122",
+      "R000584",
+      "R000605",
+      "R000608",
+      "R000618",
+      "S000148",
+      "S001150",
+      "S001181",
+      "S001184",
+      "S001194",
+      "S001198",
+      "S001203",
+      "S001208",
+      "S001227",
+      "S001232",
+      "T000250",
+      "T000278",
+      "T000476",
+      "V000128",
+      "W000437",
+      "W000779",
+      "W000790",
+      "W000802",
+      "W000805",
+      "Y000064"
+    ],
+    "Yea": [
+      "C000127",
+      "D000563",
+      "H001089",
+      "L000571",
+      "L000577",
+      "M000133",
+      "M001169",
+      "M001176",
+      "M001198",
+      "P000603",
+      "S000033",
+      "S001217",
+      "W000800",
+      "W000817"
+    ],
+    "Not Voting": [
+      "C001098",
+      "C001113",
+      "M001153"
+    ]
+  },
+  "tieBreaker": null,
+  "sources": [
+    {
+      "url": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1191/vote_119_1_00562.xml",
+      "retrieved": "2026-12-12T02:10:59.397Z",
+      "sha256": "e4ad1d3ab80c359753080833aeda0be99aecdc4c54968907e683da045c92cc4a"
+    }
+  ],
+  "revision": 1,
+  "questionText": "On the Amendment S.Amdt. 3761 to S.Amdt. 3748 to S. 2296 (No short title on file)",
+  "resultText": "Amendment Rejected (14-83, 3/5 majority required)",
+  "majorityRequired": "3/5",
+  "sourceUpdated": "2025-10-09T18:43:00-04:00"
+}

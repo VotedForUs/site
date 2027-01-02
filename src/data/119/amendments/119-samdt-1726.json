@@ -1,0 +1,77 @@
+{
+  "id": "119-samdt-1726",
+  "congress": 119,
+  "type": "samdt",
+  "number": 1726,
+  "timeline": [
+    {
+      "actionDate": "2025-04-03",
+      "actor": null,
+      "text": "Senate amendment submitted",
+      "voteIds": []
+    },
+    {
+      "actionDate": "2025-04-04",
+      "actor": null,
+      "text": "Roll call votes on amendments in Senate: Amendment SA 1726 not agreed to in Senate by Yea-Nay Vote. 47 - 51. Record Vote Number: 173.",
+      "voteIds": [
+        "119-s-1-173"
+      ]
+    },
+    {
+      "actionDate": "2025-04-04",
+      "actor": null,
+      "text": "Senate amendment not agreed to: Amendment SA 1726 not agreed to in Senate by Yea-Nay Vote. 47 - 51. Record Vote Number: 173.",
+      "voteIds": [
+        "119-s-1-173"
+      ]
+    },
+    {
+      "actionDate": "2025-04-04",
+      "actor": null,
+      "text": "Senate amendment proposed (on the floor): Amendment SA 1726 proposed by Senator Lujan to Amendment SA 1717.",
+      "voteIds": []
+    },
+    {
+      "actionDate": "2025-04-04",
+      "actor": "Senate",
+      "text": "Amendment SA 1726 proposed by Senator Lujan to Amendment SA 1717. (consideration: CR S2345) To strike the provision relating to instructions to the Committee on Agriculture.",
+      "voteIds": []
+    },
+    {
+      "actionDate": "2025-04-04",
+      "actor": "Senate",
+      "text": "Amendment SA 1726 not agreed to in Senate by Yea-Nay Vote. 47 - 51. Record Vote Number: 173.",
+      "voteIds": [
+        "119-s-1-173"
+      ]
+    }
+  ],
+  "voteIds": [
+    "119-s-1-173"
+  ],
+  "updateDate": "2026-03-12T15:05:00Z",
+  "sources": [
+    {
+      "url": "https://api.congress.gov/v3/amendment/119/samdt/1726?format=json",
+      "retrieved": "2026-12-14T03:04:38.348Z",
+      "sha256": "d069c115374f2f4c600b42f0c7e377feb6be1ed29d98833a4e35258800d65a47"
+    },
+    {
+      "url": "https://api.congress.gov/v3/amendment/119/samdt/1726/actions?format=json&limit=250&offset=0",
+      "retrieved": "2026-12-14T03:04:36.634Z",
+      "sha256": "d1f01cdaa330adc6efaa6d7a8160c5b3de0a31ed2baccd730c52796f67bc4049"
+    }
+  ],
+  "chamber": "senate",
+  "purpose": "To strike the provision relating to instructions to the Committee on Agriculture.",
+  "sponsor": "L000570",
+  "amends": {
+    "type": "amendment",
+    "id": "119-samdt-1717"
+  },
+  "latestAction": {
+    "actionDate": "2025-04-04",
+    "text": "Amendment SA 1726 not agreed to in Senate by Yea-Nay Vote. 47 - 51. Record Vote Number: 173."
+  }
+}

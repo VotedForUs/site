@@ -1,181 +1,70 @@
 {
-  "addressInformation": {
-    "city": "Washington",
-    "district": "DC",
-    "officeAddress": "2188 Rayburn House Office Building",
-    "phoneNumber": "(202) 225-3376",
-    "zipCode": 20515
-  },
-  "bioguideId": "C001066",
-  "birthYear": "1966",
-  "cosponsoredLegislation": {
-    "count": 3621,
-    "url": "https://api.congress.gov/v3/member/C001066/cosponsored-legislation"
-  },
-  "currentMember": true,
-  "depiction": {
-    "attribution": "Image courtesy of the Member",
-    "imageUrl": "/images/legislators/C001066.jpg"
-  },
-  "directOrderName": "Kathy Castor",
-  "district": 14,
-  "firstName": "Kathy",
-  "honorificName": "Ms.",
-  "invertedOrderName": "Castor, Kathy",
+  "bioguide": "C001066",
+  "displayName": "Kathy Castor",
   "lastName": "Castor",
-  "officialWebsiteUrl": "https://castor.house.gov/",
+  "sortName": "castor kathy",
+  "knownAs": [],
+  "chamber": "house",
+  "state": "FL",
+  "party": "D",
   "partyHistory": [
     {
-      "partyAbbreviation": "D",
-      "partyName": "Democratic",
-      "startYear": 2007
-    }
-  ],
-  "previousNames": [
-    {
-      "directOrderName": "Kathy Castor",
-      "endDate": "2024-06-03T03:59:59Z",
-      "firstName": "Kathy",
-      "honorificName": "Ms.",
-      "invertedOrderName": "Castor, Kathy",
-      "lastName": "Castor",
-      "startDate": "2007-01-03T05:00:00Z"
+      "party": "D",
+      "start": "2007-01-04",
+      "end": "2009-01-03"
     },
     {
-      "directOrderName": "Kathy Castor",
-      "endDate": "2025-01-17T04:59:59Z",
-      "firstName": "Kathy",
-      "honorificName": "Ms.",
-      "invertedOrderName": "Castor, Kathy",
-      "lastName": "Castor",
-      "startDate": "2024-06-03T04:00:00Z"
+      "party": "D",
+      "start": "2009-01-06",
+      "end": "2011-01-03"
     },
     {
-      "directOrderName": "Kathy Castor",
-      "firstName": "Kathy",
-      "honorificName": "Ms.",
-      "invertedOrderName": "Castor, Kathy",
-      "lastName": "Castor",
-      "startDate": "2025-01-17T05:00:00Z"
+      "party": "D",
+      "start": "2011-01-05",
+      "end": "2015-01-03"
+    },
+    {
+      "party": "D",
+      "start": "2015-01-06"
     }
   ],
-  "sponsoredLegislation": {
-    "count": 208,
-    "url": "https://api.congress.gov/v3/member/C001066/sponsored-legislation"
+  "current": true,
+  "portrait": {
+    "file": "portraits/C001066.jpg",
+    "sourceUrl": "https://www.congress.gov/img/member/c001066_200.jpg",
+    "attribution": "Image courtesy of the Member"
   },
-  "state": "Florida",
-  "terms": [
+  "sources": [
     {
-      "chamber": "House of Representatives",
-      "congress": 110,
-      "district": 11,
-      "endYear": 2009,
-      "memberType": "Representative",
-      "startYear": 2007,
-      "stateCode": "FL",
-      "stateName": "Florida"
+      "url": "https://raw.githubusercontent.com/unitedstates/congress-legislators/main/legislators-historical.yaml",
+      "retrieved": "2026-12-14T02:22:17.006Z",
+      "sha256": "1f0363d15fe61482002cc34bfeec629d5bfda6e1cf51ed911b0dfeeb2e6e7170"
     },
     {
-      "chamber": "House of Representatives",
-      "congress": 111,
-      "district": 11,
-      "endYear": 2011,
-      "memberType": "Representative",
-      "startYear": 2009,
-      "stateCode": "FL",
-      "stateName": "Florida"
+      "url": "https://raw.githubusercontent.com/unitedstates/congress-legislators/main/legislators-current.yaml",
+      "retrieved": "2026-12-14T02:22:16.533Z",
+      "sha256": "1758d2f9070b812a31430b92f5bf7f1f4ee67781a9200a65332af40cfebfc06e"
     },
     {
-      "chamber": "House of Representatives",
-      "congress": 112,
-      "district": 11,
-      "endYear": 2013,
-      "memberType": "Representative",
-      "startYear": 2011,
-      "stateCode": "FL",
-      "stateName": "Florida"
+      "url": "https://raw.githubusercontent.com/unitedstates/congress-legislators/main/legislators-social-media.yaml",
+      "retrieved": "2026-12-14T02:22:16.496Z",
+      "sha256": "b469a0f3641099f473f08c2c505aa2dc7307fa16064924893c56cc10c4829bb6"
     },
     {
-      "chamber": "House of Representatives",
-      "congress": 113,
-      "district": 14,
-      "endYear": 2015,
-      "memberType": "Representative",
-      "startYear": 2013,
-      "stateCode": "FL",
-      "stateName": "Florida"
-    },
-    {
-      "chamber": "House of Representatives",
-      "congress": 114,
-      "district": 14,
-      "endYear": 2017,
-      "memberType": "Representative",
-      "startYear": 2015,
-      "stateCode": "FL",
-      "stateName": "Florida"
-    },
-    {
-      "chamber": "House of Representatives",
-      "congress": 115,
-      "district": 14,
-      "endYear": 2019,
-      "memberType": "Representative",
-      "startYear": 2017,
-      "stateCode": "FL",
-      "stateName": "Florida"
-    },
-    {
-      "chamber": "House of Representatives",
-      "congress": 116,
-      "district": 14,
-      "endYear": 2021,
-      "memberType": "Representative",
-      "startYear": 2019,
-      "stateCode": "FL",
-      "stateName": "Florida"
-    },
-    {
-      "chamber": "House of Representatives",
-      "congress": 117,
-      "district": 14,
-      "endYear": 2023,
-      "memberType": "Representative",
-      "startYear": 2021,
-      "stateCode": "FL",
-      "stateName": "Florida"
-    },
-    {
-      "chamber": "House of Representatives",
-      "congress": 118,
-      "district": 14,
-      "endYear": 2025,
-      "memberType": "Representative",
-      "startYear": 2023,
-      "stateCode": "FL",
-      "stateName": "Florida"
-    },
-    {
-      "chamber": "House of Representatives",
-      "congress": 119,
-      "district": 14,
-      "memberType": "Representative",
-      "startYear": 2025,
-      "stateCode": "FL",
-      "stateName": "Florida"
+      "url": "https://api.congress.gov/v3/member/C001066?format=json",
+      "retrieved": "2026-12-13T15:29:50.407Z",
+      "sha256": "fe34401142e7cc892131e0811d2c67a172416c499ea7732ef42448b9a4ce4586"
     }
   ],
-  "updateDate": "2025-09-24T07:40:13Z",
-  "id": {
-    "bioguide": "C001066",
+  "firstName": "Kathy",
+  "district": 14,
+  "officialWebsiteUrl": "https://castor.house.gov/",
+  "ids": {
     "thomas": "01839",
     "govtrack": 412195,
     "opensecrets": "N00027514",
     "votesmart": 53825,
-    "fec": [
-      "H6FL11126",
-      "H6FL11134"
-    ],
+    "fec": "H6FL11126,H6FL11134",
     "cspan": 1022874,
     "wikipedia": "Kathy Castor",
     "house_history": 11796,
@@ -184,35 +73,12 @@
     "icpsr": 20708,
     "wikidata": "Q458492",
     "google_entity_id": "kg:/m/0dq1v6",
-    "pictorial": 12995,
-    "youtube": "RepKathyCastor",
-    "youtube_id": "UC_irxhmLqVenTFPxDxznG6g",
-    "facebook": "USRepKathyCastor",
+    "pictorial": 12995
+  },
+  "social": {
     "twitter": "USRepKCastor",
-    "twitter_id": 1880674038,
-    "instagram": "usrepkathycastor",
-    "bluesky": "usrepkathycastor.bsky.social"
-  },
-  "name": {
-    "first": "Kathy",
-    "last": "Castor",
-    "official_full": "Kathy Castor"
-  },
-  "bio": {
-    "gender": "F",
-    "birthday": "1966-08-20"
-  },
-  "latest_term": {
-    "type": "rep",
-    "start": "2025-01-03",
-    "end": "2027-01-03",
-    "state": "FL",
-    "district": 14,
-    "party": "Democrat",
-    "url": "https://castor.house.gov",
-    "rss_url": "http://castor.house.gov/news/rss.aspx",
-    "address": "2188 Rayburn House Office Building Washington DC 20515-0914",
-    "office": "2188 Rayburn House Office Building",
-    "phone": "202-225-3376"
+    "facebook": "USRepKathyCastor",
+    "youtube": "RepKathyCastor",
+    "instagram": "usrepkathycastor"
   }
 }

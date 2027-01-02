@@ -1,0 +1,77 @@
+{
+  "id": "119-hamdt-256",
+  "congress": 119,
+  "type": "hamdt",
+  "number": 256,
+  "timeline": [
+    {
+      "actionDate": "2026-07-21",
+      "actor": null,
+      "text": "House Amendment Offered",
+      "voteIds": [],
+      "actionTime": "19:48:22"
+    },
+    {
+      "actionDate": "2026-07-21",
+      "actor": null,
+      "text": "Amendment (A015) offered by Ms. Mace. (consideration: CR H5005-5006, H5017; text: CR H5005)",
+      "voteIds": [],
+      "actionTime": "19:48:22"
+    },
+    {
+      "actionDate": "2026-07-21",
+      "actor": null,
+      "text": "Roll call votes on amendments in House",
+      "voteIds": [
+        "119-h-2-268"
+      ],
+      "actionTime": "21:49:53"
+    },
+    {
+      "actionDate": "2026-07-21",
+      "actor": null,
+      "text": "House amendment agreed to: On agreeing to the Mace amendment (A015) Agreed to by recorded vote: 221 - 203 (Roll no. 268).",
+      "voteIds": [
+        "119-h-2-268"
+      ],
+      "actionTime": "21:49:53"
+    },
+    {
+      "actionDate": "2026-07-21",
+      "actor": null,
+      "text": "On agreeing to the Mace amendment (A015) Agreed to by recorded vote: 221 - 203 (Roll no. 268).",
+      "voteIds": [
+        "119-h-2-268"
+      ],
+      "actionTime": "21:49:53"
+    }
+  ],
+  "voteIds": [
+    "119-h-2-268"
+  ],
+  "updateDate": "2026-07-23T16:43:46Z",
+  "sources": [
+    {
+      "url": "https://api.congress.gov/v3/amendment/119/hamdt/256?format=json",
+      "retrieved": "2026-12-14T02:25:44.916Z",
+      "sha256": "39ebb84f43b6b423cb687a8a9aff6c464dd157c8370638a889604e8ab024272c"
+    },
+    {
+      "url": "https://api.congress.gov/v3/amendment/119/hamdt/256/actions?format=json&limit=250&offset=0",
+      "retrieved": "2026-12-14T02:25:44.211Z",
+      "sha256": "f105b096a9c342b68b523eb43314a3da9f985501bd9c2d9325bebd85b3984a86"
+    }
+  ],
+  "chamber": "house",
+  "purpose": "Amendment prohibits male participation in female sports at Department of Defense Education Activity schools.",
+  "description": "An amendment numbered 20 printed in Part A of House Report 119-755 to prohibit male participation in female sports at DoDEA schools.",
+  "sponsor": "M000194",
+  "amends": {
+    "type": "bill",
+    "id": "119-hr-8800"
+  },
+  "latestAction": {
+    "actionDate": "2026-07-21",
+    "text": "On agreeing to the Mace amendment (A015) Agreed to by recorded vote: 221 - 203 (Roll no. 268)."
+  }
+}

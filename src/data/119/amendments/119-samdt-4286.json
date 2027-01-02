@@ -1,0 +1,64 @@
+{
+  "id": "119-samdt-4286",
+  "congress": 119,
+  "type": "samdt",
+  "number": 4286,
+  "timeline": [
+    {
+      "actionDate": "2026-01-29",
+      "actor": null,
+      "text": "Senate amendment submitted",
+      "voteIds": []
+    },
+    {
+      "actionDate": "2026-01-30",
+      "actor": null,
+      "text": "Roll call votes on amendments in Senate: Motion to table agreed to in Senate by Yea-Nay Vote. 58 - 42. Record Vote Number: 17.",
+      "voteIds": [
+        "119-s-2-17"
+      ]
+    },
+    {
+      "actionDate": "2026-01-30",
+      "actor": null,
+      "text": "Senate amendment proposed (on the floor): Amendment SA 4286 proposed by Senator Lee.",
+      "voteIds": []
+    },
+    {
+      "actionDate": "2026-01-30",
+      "actor": "Senate",
+      "text": "Amendment SA 4286 proposed by Senator Lee. (consideration: CR S414) To eliminate funding for the United States African Development Foundation.",
+      "voteIds": []
+    },
+    {
+      "actionDate": "2026-01-30",
+      "actor": "Senate",
+      "text": "Motion to table agreed to in Senate by Yea-Nay Vote. 58 - 42. Record Vote Number: 17.",
+      "voteIds": [
+        "119-s-2-17"
+      ]
+    }
+  ],
+  "voteIds": [
+    "119-s-2-17"
+  ],
+  "updateDate": "2026-03-09T20:24:24Z",
+  "sources": [
+    {
+      "url": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/hr/BILLSTATUS-119hr7148.xml",
+      "retrieved": "2026-12-14T02:24:09.184Z",
+      "sha256": "0f61d374526686c46b06541f1c2123acae1e38381a9819a69e31d0c933dd4eb6"
+    }
+  ],
+  "chamber": "senate",
+  "purpose": "To eliminate funding for the United States African Development Foundation.",
+  "sponsor": "L000577",
+  "amends": {
+    "type": "bill",
+    "id": "119-hr-7148"
+  },
+  "latestAction": {
+    "actionDate": "2026-01-30",
+    "text": "Motion to table agreed to in Senate by Yea-Nay Vote. 58 - 42. Record Vote Number: 17."
+  }
+}

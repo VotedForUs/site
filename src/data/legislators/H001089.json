@@ -1,167 +1,65 @@
 {
-  "addressInformation": {
-    "city": "Washington",
-    "district": "DC",
-    "officeAddress": "381 Russell Senate Office Building  Washington, DC 20510",
-    "phoneNumber": "(202) 224-6154",
-    "zipCode": 20510
-  },
-  "bioguideId": "H001089",
-  "birthYear": "1979",
-  "cosponsoredLegislation": {
-    "count": 941,
-    "url": "https://api.congress.gov/v3/member/H001089/cosponsored-legislation"
-  },
-  "currentMember": true,
-  "depiction": {
-    "imageUrl": "/images/legislators/H001089.jpg"
-  },
-  "directOrderName": "Josh Hawley",
-  "firstName": "Josh",
-  "honorificName": "Mr.",
-  "invertedOrderName": "Hawley, Josh",
+  "bioguide": "H001089",
+  "displayName": "Josh Hawley",
   "lastName": "Hawley",
-  "officialWebsiteUrl": "https://www.hawley.senate.gov",
+  "sortName": "hawley joshua",
+  "knownAs": [
+    "Joshua"
+  ],
+  "chamber": "senate",
+  "state": "MO",
+  "party": "R",
   "partyHistory": [
     {
-      "partyAbbreviation": "R",
-      "partyName": "Republican",
-      "startYear": 2019
+      "party": "R",
+      "start": "2019-01-03"
     }
   ],
-  "previousNames": [
-    {
-      "directOrderName": "Josh Hawley",
-      "endDate": "2025-04-12T08:44:59Z",
-      "firstName": "Josh",
-      "honorificName": "Mr.",
-      "invertedOrderName": "Hawley, Josh",
-      "lastName": "Hawley",
-      "startDate": "2019-01-03T17:00:00Z"
-    },
-    {
-      "directOrderName": "Josh Hawley",
-      "endDate": "2025-05-28T08:44:59Z",
-      "firstName": "Josh",
-      "honorificName": "Mr.",
-      "invertedOrderName": "Hawley, Josh",
-      "lastName": "Hawley",
-      "startDate": "2025-04-12T08:45:00Z"
-    },
-    {
-      "directOrderName": "Josh Hawley",
-      "firstName": "Josh",
-      "honorificName": "Mr.",
-      "invertedOrderName": "Hawley, Josh",
-      "lastName": "Hawley",
-      "startDate": "2025-05-28T08:45:00Z"
-    }
-  ],
-  "sponsoredLegislation": {
-    "count": 338,
-    "url": "https://api.congress.gov/v3/member/H001089/sponsored-legislation"
+  "current": true,
+  "portrait": {
+    "file": "portraits/H001089.jpg",
+    "sourceUrl": "https://www.congress.gov/img/member/h001089_200.jpg"
   },
-  "state": "Missouri",
-  "terms": [
+  "sources": [
     {
-      "chamber": "Senate",
-      "congress": 116,
-      "endYear": 2021,
-      "memberType": "Senator",
-      "startYear": 2019,
-      "stateCode": "MO",
-      "stateName": "Missouri"
+      "url": "https://raw.githubusercontent.com/unitedstates/congress-legislators/main/legislators-historical.yaml",
+      "retrieved": "2026-12-14T02:22:17.006Z",
+      "sha256": "1f0363d15fe61482002cc34bfeec629d5bfda6e1cf51ed911b0dfeeb2e6e7170"
     },
     {
-      "chamber": "Senate",
-      "congress": 117,
-      "endYear": 2023,
-      "memberType": "Senator",
-      "startYear": 2021,
-      "stateCode": "MO",
-      "stateName": "Missouri"
+      "url": "https://raw.githubusercontent.com/unitedstates/congress-legislators/main/legislators-current.yaml",
+      "retrieved": "2026-12-14T02:22:16.533Z",
+      "sha256": "1758d2f9070b812a31430b92f5bf7f1f4ee67781a9200a65332af40cfebfc06e"
     },
     {
-      "chamber": "Senate",
-      "congress": 118,
-      "endYear": 2025,
-      "memberType": "Senator",
-      "startYear": 2023,
-      "stateCode": "MO",
-      "stateName": "Missouri"
+      "url": "https://raw.githubusercontent.com/unitedstates/congress-legislators/main/legislators-social-media.yaml",
+      "retrieved": "2026-12-14T02:22:16.496Z",
+      "sha256": "b469a0f3641099f473f08c2c505aa2dc7307fa16064924893c56cc10c4829bb6"
     },
     {
-      "chamber": "Senate",
-      "congress": 119,
-      "memberType": "Senator",
-      "startYear": 2025,
-      "stateCode": "MO",
-      "stateName": "Missouri"
+      "url": "https://api.congress.gov/v3/member/H001089?format=json",
+      "retrieved": "2026-12-13T15:32:05.205Z",
+      "sha256": "8dbd7a4e1bd89f7de88b66c151e64fab13c28198d23247967c00b69f2520a538"
     }
   ],
-  "updateDate": "2026-03-08T10:31:24Z",
-  "id": {
-    "bioguide": "H001089",
-    "fec": [
-      "S8MO00160"
-    ],
+  "firstName": "Joshua",
+  "lis": "S399",
+  "officialWebsiteUrl": "https://www.hawley.senate.gov",
+  "ids": {
+    "fec": "S8MO00160",
     "govtrack": 412840,
     "opensecrets": "N00041620",
     "wikipedia": "Josh Hawley",
     "wikidata": "Q23020745",
     "ballotpedia": "Josh Hawley",
-    "lis": "S399",
     "google_entity_id": "kg:/g/11bwy_95zy",
     "votesmart": 169716,
     "icpsr": 41901,
-    "pictorial": 13427,
+    "pictorial": 13427
+  },
+  "social": {
     "twitter": "SenHawleyPress",
-    "twitter_id": 1080960924687704000,
     "facebook": "SenatorHawley",
-    "instagram": "senatorhawley",
-    "youtube_id": "UCMzt8xq6qQ3XQ_DlNfJx0-w"
-  },
-  "name": {
-    "first": "Joshua",
-    "nickname": "Josh",
-    "last": "Hawley",
-    "official_full": "Josh Hawley"
-  },
-  "bio": {
-    "gender": "M",
-    "birthday": "1979-12-31"
-  },
-  "latest_term": {
-    "type": "sen",
-    "start": "2025-01-03",
-    "end": "2031-01-03",
-    "state": "MO",
-    "class": 1,
-    "state_rank": "senior",
-    "party": "Republican",
-    "url": "https://www.hawley.senate.gov",
-    "contact_form": "https://www.hawley.senate.gov/contact-senator-hawley",
-    "address": "381 Russell Senate Office Building Washington DC 20510",
-    "office": "381 Russell Senate Office Building",
-    "phone": "202-224-6154"
-  },
-  "lis_member_id": "S399",
-  "committees": [
-    {
-      "name": "Committee on Small Business and Entrepreneurship",
-      "code": "SSSB00"
-    },
-    {
-      "name": "Committee on the Judiciary",
-      "code": "SSJU00"
-    },
-    {
-      "name": "Committee on Homeland Security and Governmental Affairs",
-      "code": "SSGA00"
-    },
-    {
-      "name": "Committee on Health, Education, Labor, and Pensions",
-      "code": "SSHR00"
-    }
-  ]
+    "instagram": "senatorhawley"
+  }
 }

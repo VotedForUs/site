@@ -1,205 +1,70 @@
 {
-  "addressInformation": {
-    "city": "Washington",
-    "district": "DC",
-    "officeAddress": "141 Hart Senate Office Building  Washington, DC 20510",
-    "phoneNumber": "(202) 224-5653",
-    "zipCode": 20515
-  },
-  "bioguideId": "B001230",
-  "birthYear": "1962",
-  "cosponsoredLegislation": {
-    "count": 6781,
-    "url": "https://api.congress.gov/v3/member/B001230/cosponsored-legislation"
-  },
-  "currentMember": true,
-  "depiction": {
-    "attribution": "<a href=\"http://www.senate.gov/artandhistory/history/common/generic/Photo_Collection_of_the_Senate_Historical_Office.htm\">Courtesy U.S. Senate Historical Office</a>",
-    "imageUrl": "/images/legislators/B001230.jpg"
-  },
-  "directOrderName": "Tammy Baldwin",
-  "firstName": "Tammy",
-  "honorificName": "Ms.",
-  "invertedOrderName": "Baldwin, Tammy",
+  "bioguide": "B001230",
+  "displayName": "Tammy Baldwin",
   "lastName": "Baldwin",
-  "officialWebsiteUrl": "https://www.baldwin.senate.gov/",
+  "sortName": "baldwin tammy",
+  "knownAs": [],
+  "chamber": "senate",
+  "state": "WI",
+  "party": "D",
   "partyHistory": [
     {
-      "partyAbbreviation": "D",
-      "partyName": "Democratic",
-      "startYear": 1999
-    }
-  ],
-  "previousNames": [
-    {
-      "directOrderName": "Tammy Baldwin",
-      "firstName": "Tammy",
-      "honorificName": "Ms.",
-      "invertedOrderName": "Baldwin, Tammy",
-      "lastName": "Baldwin",
-      "startDate": "2023-04-01T06:35:00Z"
+      "party": "D",
+      "start": "1999-01-06",
+      "end": "2003-01-03"
     },
     {
-      "directOrderName": "Tammy Baldwin",
-      "endDate": "2023-04-01T06:34:59Z",
-      "firstName": "Tammy",
-      "honorificName": "Ms.",
-      "invertedOrderName": "Baldwin, Tammy",
-      "lastName": "Baldwin",
-      "startDate": "1999-01-06T05:00:00Z"
+      "party": "D",
+      "start": "2003-01-07",
+      "end": "2009-01-03"
+    },
+    {
+      "party": "D",
+      "start": "2009-01-06",
+      "end": "2011-01-03"
+    },
+    {
+      "party": "D",
+      "start": "2011-01-05"
     }
   ],
-  "sponsoredLegislation": {
-    "count": 724,
-    "url": "https://api.congress.gov/v3/member/B001230/sponsored-legislation"
+  "current": true,
+  "portrait": {
+    "file": "portraits/B001230.jpg",
+    "sourceUrl": "https://www.congress.gov/img/member/b001230_200.jpg",
+    "attribution": "<a href=\"http://www.senate.gov/artandhistory/history/common/generic/Photo_Collection_of_the_Senate_Historical_Office.htm\">Courtesy U.S. Senate Historical Office</a>"
   },
-  "state": "Wisconsin",
-  "terms": [
+  "sources": [
     {
-      "chamber": "House of Representatives",
-      "congress": 106,
-      "district": 2,
-      "endYear": 2001,
-      "memberType": "Representative",
-      "startYear": 1999,
-      "stateCode": "WI",
-      "stateName": "Wisconsin"
+      "url": "https://raw.githubusercontent.com/unitedstates/congress-legislators/main/legislators-historical.yaml",
+      "retrieved": "2026-12-14T02:22:17.006Z",
+      "sha256": "1f0363d15fe61482002cc34bfeec629d5bfda6e1cf51ed911b0dfeeb2e6e7170"
     },
     {
-      "chamber": "House of Representatives",
-      "congress": 107,
-      "district": 2,
-      "endYear": 2003,
-      "memberType": "Representative",
-      "startYear": 2001,
-      "stateCode": "WI",
-      "stateName": "Wisconsin"
+      "url": "https://raw.githubusercontent.com/unitedstates/congress-legislators/main/legislators-current.yaml",
+      "retrieved": "2026-12-14T02:22:16.533Z",
+      "sha256": "1758d2f9070b812a31430b92f5bf7f1f4ee67781a9200a65332af40cfebfc06e"
     },
     {
-      "chamber": "House of Representatives",
-      "congress": 108,
-      "district": 2,
-      "endYear": 2005,
-      "memberType": "Representative",
-      "startYear": 2003,
-      "stateCode": "WI",
-      "stateName": "Wisconsin"
+      "url": "https://raw.githubusercontent.com/unitedstates/congress-legislators/main/legislators-social-media.yaml",
+      "retrieved": "2026-12-14T02:22:16.496Z",
+      "sha256": "b469a0f3641099f473f08c2c505aa2dc7307fa16064924893c56cc10c4829bb6"
     },
     {
-      "chamber": "House of Representatives",
-      "congress": 109,
-      "district": 2,
-      "endYear": 2007,
-      "memberType": "Representative",
-      "startYear": 2005,
-      "stateCode": "WI",
-      "stateName": "Wisconsin"
-    },
-    {
-      "chamber": "House of Representatives",
-      "congress": 110,
-      "district": 2,
-      "endYear": 2009,
-      "memberType": "Representative",
-      "startYear": 2007,
-      "stateCode": "WI",
-      "stateName": "Wisconsin"
-    },
-    {
-      "chamber": "House of Representatives",
-      "congress": 111,
-      "district": 2,
-      "endYear": 2011,
-      "memberType": "Representative",
-      "startYear": 2009,
-      "stateCode": "WI",
-      "stateName": "Wisconsin"
-    },
-    {
-      "chamber": "House of Representatives",
-      "congress": 112,
-      "district": 2,
-      "endYear": 2013,
-      "memberType": "Representative",
-      "startYear": 2011,
-      "stateCode": "WI",
-      "stateName": "Wisconsin"
-    },
-    {
-      "chamber": "Senate",
-      "congress": 113,
-      "endYear": 2015,
-      "memberType": "Senator",
-      "startYear": 2013,
-      "stateCode": "WI",
-      "stateName": "Wisconsin"
-    },
-    {
-      "chamber": "Senate",
-      "congress": 114,
-      "endYear": 2017,
-      "memberType": "Senator",
-      "startYear": 2015,
-      "stateCode": "WI",
-      "stateName": "Wisconsin"
-    },
-    {
-      "chamber": "Senate",
-      "congress": 115,
-      "endYear": 2019,
-      "memberType": "Senator",
-      "startYear": 2017,
-      "stateCode": "WI",
-      "stateName": "Wisconsin"
-    },
-    {
-      "chamber": "Senate",
-      "congress": 116,
-      "endYear": 2021,
-      "memberType": "Senator",
-      "startYear": 2019,
-      "stateCode": "WI",
-      "stateName": "Wisconsin"
-    },
-    {
-      "chamber": "Senate",
-      "congress": 117,
-      "endYear": 2023,
-      "memberType": "Senator",
-      "startYear": 2021,
-      "stateCode": "WI",
-      "stateName": "Wisconsin"
-    },
-    {
-      "chamber": "Senate",
-      "congress": 118,
-      "endYear": 2025,
-      "memberType": "Senator",
-      "startYear": 2023,
-      "stateCode": "WI",
-      "stateName": "Wisconsin"
-    },
-    {
-      "chamber": "Senate",
-      "congress": 119,
-      "memberType": "Senator",
-      "startYear": 2025,
-      "stateCode": "WI",
-      "stateName": "Wisconsin"
+      "url": "https://api.congress.gov/v3/member/B001230?format=json",
+      "retrieved": "2026-12-13T15:29:07.620Z",
+      "sha256": "1e71e11b9c3a411d534857addaba42cbfa228764793cee780859377210082440"
     }
   ],
-  "updateDate": "2026-03-08T10:30:26Z",
-  "id": {
-    "bioguide": "B001230",
+  "firstName": "Tammy",
+  "lis": "S354",
+  "officialWebsiteUrl": "https://www.baldwin.senate.gov/",
+  "ids": {
     "thomas": "01558",
-    "lis": "S354",
     "govtrack": 400013,
     "opensecrets": "N00004367",
     "votesmart": 3470,
-    "fec": [
-      "H8WI00018",
-      "S2WI00219"
-    ],
+    "fec": "H8WI00018,S2WI00219",
     "cspan": 57884,
     "wikipedia": "Tammy Baldwin",
     "house_history": 10361,
@@ -208,52 +73,12 @@
     "icpsr": 29940,
     "wikidata": "Q40628",
     "google_entity_id": "kg:/m/024v02",
-    "pictorial": 13412,
+    "pictorial": 13412
+  },
+  "social": {
     "twitter": "SenatorBaldwin",
     "facebook": "senatortammybaldwin",
     "youtube": "witammybaldwin",
-    "youtube_id": "UC_XjYCRbbI2_TDDjJidwk0Q",
-    "twitter_id": 1074518754,
-    "instagram": "senatorbaldwin",
-    "tiktok": "SenatorTammyBaldwin"
-  },
-  "name": {
-    "first": "Tammy",
-    "last": "Baldwin",
-    "official_full": "Tammy Baldwin"
-  },
-  "bio": {
-    "birthday": "1962-02-11",
-    "gender": "F"
-  },
-  "latest_term": {
-    "type": "sen",
-    "start": "2025-01-03",
-    "end": "2031-01-03",
-    "state": "WI",
-    "class": 1,
-    "state_rank": "junior",
-    "party": "Democrat",
-    "url": "https://www.baldwin.senate.gov",
-    "rss_url": "http://www.baldwin.senate.gov/rss/feeds/?type=all",
-    "contact_form": "https://www.baldwin.senate.gov/feedback",
-    "address": "141 Hart Senate Office Building Washington DC 20510",
-    "office": "141 Hart Senate Office Building",
-    "phone": "202-224-5653"
-  },
-  "lis_member_id": "S354",
-  "committees": [
-    {
-      "name": "Committee on Appropriations",
-      "code": "SSAP00"
-    },
-    {
-      "name": "Committee on Commerce, Science, and Transportation",
-      "code": "SSCM00"
-    },
-    {
-      "name": "Committee on Health, Education, Labor, and Pensions",
-      "code": "SSHR00"
-    }
-  ]
+    "instagram": "senatorbaldwin"
+  }
 }

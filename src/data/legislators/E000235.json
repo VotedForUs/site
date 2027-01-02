@@ -1,87 +1,51 @@
 {
-  "addressInformation": {
-    "city": "Washington",
-    "district": "DC",
-    "officeAddress": "443 Cannon House Office Building",
-    "phoneNumber": "(202) 225-5772",
-    "zipCode": 20515
-  },
-  "bioguideId": "E000235",
-  "birthYear": "1959",
-  "cosponsoredLegislation": {
-    "count": 394,
-    "url": "https://api.congress.gov/v3/member/E000235/cosponsored-legislation"
-  },
-  "currentMember": true,
-  "depiction": {
-    "attribution": "Image courtesy of the Member",
-    "imageUrl": "/images/legislators/E000235.jpg"
-  },
-  "directOrderName": "Mike Ezell",
-  "district": 4,
-  "firstName": "Mike",
-  "honorificName": "Mr.",
-  "invertedOrderName": "Ezell, Mike",
+  "bioguide": "E000235",
+  "displayName": "Mike Ezell",
   "lastName": "Ezell",
-  "officialWebsiteUrl": "https://ezell.house.gov",
+  "sortName": "ezell mike",
+  "knownAs": [],
+  "chamber": "house",
+  "state": "MS",
+  "party": "R",
   "partyHistory": [
     {
-      "partyAbbreviation": "R",
-      "partyName": "Republican",
-      "startYear": 2023
+      "party": "R",
+      "start": "2023-01-03"
     }
   ],
-  "previousNames": [
-    {
-      "directOrderName": "Mike Ezell",
-      "endDate": "2024-06-03T03:59:59Z",
-      "firstName": "Mike",
-      "honorificName": "Mr.",
-      "invertedOrderName": "Ezell, Mike",
-      "lastName": "Ezell",
-      "startDate": "2023-01-03T17:00:00Z"
-    },
-    {
-      "directOrderName": "Mike Ezell",
-      "firstName": "Mike",
-      "honorificName": "Mr.",
-      "invertedOrderName": "Ezell, Mike",
-      "lastName": "Ezell",
-      "startDate": "2024-06-03T04:00:00Z"
-    }
-  ],
-  "sponsoredLegislation": {
-    "count": 37,
-    "url": "https://api.congress.gov/v3/member/E000235/sponsored-legislation"
+  "current": true,
+  "portrait": {
+    "file": "portraits/E000235.jpg",
+    "sourceUrl": "https://www.congress.gov/img/member/e000235_200.jpg",
+    "attribution": "Image courtesy of the Member"
   },
-  "state": "Mississippi",
-  "terms": [
+  "sources": [
     {
-      "chamber": "House of Representatives",
-      "congress": 118,
-      "district": 4,
-      "endYear": 2025,
-      "memberType": "Representative",
-      "startYear": 2023,
-      "stateCode": "MS",
-      "stateName": "Mississippi"
+      "url": "https://raw.githubusercontent.com/unitedstates/congress-legislators/main/legislators-historical.yaml",
+      "retrieved": "2026-12-14T02:22:17.006Z",
+      "sha256": "1f0363d15fe61482002cc34bfeec629d5bfda6e1cf51ed911b0dfeeb2e6e7170"
     },
     {
-      "chamber": "House of Representatives",
-      "congress": 119,
-      "district": 4,
-      "memberType": "Representative",
-      "startYear": 2025,
-      "stateCode": "MS",
-      "stateName": "Mississippi"
+      "url": "https://raw.githubusercontent.com/unitedstates/congress-legislators/main/legislators-current.yaml",
+      "retrieved": "2026-12-14T02:22:16.533Z",
+      "sha256": "1758d2f9070b812a31430b92f5bf7f1f4ee67781a9200a65332af40cfebfc06e"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/unitedstates/congress-legislators/main/legislators-social-media.yaml",
+      "retrieved": "2026-12-14T02:22:16.496Z",
+      "sha256": "b469a0f3641099f473f08c2c505aa2dc7307fa16064924893c56cc10c4829bb6"
+    },
+    {
+      "url": "https://api.congress.gov/v3/member/E000235?format=json",
+      "retrieved": "2026-12-13T15:30:41.338Z",
+      "sha256": "229f5975d615539be4004bf96faca99716c7578f76b48a3eadce995a255fcec5"
     }
   ],
-  "updateDate": "2025-09-24T07:40:18Z",
-  "id": {
-    "bioguide": "E000235",
-    "fec": [
-      "H2MS04258"
-    ],
+  "firstName": "Mike",
+  "district": 4,
+  "officialWebsiteUrl": "https://ezell.house.gov",
+  "ids": {
+    "fec": "H2MS04258",
     "govtrack": 456911,
     "opensecrets": "N00048240",
     "wikidata": "Q115137554",
@@ -89,32 +53,11 @@
     "votesmart": 202526,
     "pictorial": 13127,
     "google_entity_id": "kg:/g/11nfmh8y4w",
-    "ballotpedia": "Mike Ezell",
+    "ballotpedia": "Mike Ezell"
+  },
+  "social": {
     "twitter": "RepEzell",
-    "twitter_id": 1602788004749344800,
     "facebook": "repezell",
-    "instagram": "repmikeezell",
-    "youtube_id": "UCseRXy2_n4j97lndfkQ_hAw"
-  },
-  "name": {
-    "first": "Mike",
-    "last": "Ezell",
-    "official_full": "Mike Ezell"
-  },
-  "bio": {
-    "gender": "M",
-    "birthday": "1959-04-06"
-  },
-  "latest_term": {
-    "type": "rep",
-    "start": "2025-01-03",
-    "end": "2027-01-03",
-    "state": "MS",
-    "district": 4,
-    "party": "Republican",
-    "url": "https://ezell.house.gov",
-    "address": "443 Cannon House Office Building Washington DC 20515-2404",
-    "office": "443 Cannon House Office Building",
-    "phone": "202-225-5772"
+    "instagram": "repmikeezell"
   }
 }

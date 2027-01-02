@@ -1,0 +1,77 @@
+{
+  "id": "119-samdt-2180",
+  "congress": 119,
+  "type": "samdt",
+  "number": 2180,
+  "timeline": [
+    {
+      "actionDate": "2025-04-04",
+      "actor": null,
+      "text": "Senate amendment submitted",
+      "voteIds": []
+    },
+    {
+      "actionDate": "2025-04-05",
+      "actor": null,
+      "text": "Senate amendment not agreed to: Amendment SA 2180 not agreed to in Senate by Yea-Nay Vote. 48 - 51. Record Vote Number: 182.",
+      "voteIds": [
+        "119-s-1-182"
+      ]
+    },
+    {
+      "actionDate": "2025-04-05",
+      "actor": null,
+      "text": "Roll call votes on amendments in Senate: Amendment SA 2180 not agreed to in Senate by Yea-Nay Vote. 48 - 51. Record Vote Number: 182.",
+      "voteIds": [
+        "119-s-1-182"
+      ]
+    },
+    {
+      "actionDate": "2025-04-05",
+      "actor": null,
+      "text": "Senate amendment proposed (on the floor): Amendment SA 2180 proposed by Senator Hirono to Amendment SA 1717.",
+      "voteIds": []
+    },
+    {
+      "actionDate": "2025-04-05",
+      "actor": "Senate",
+      "text": "Amendment SA 2180 proposed by Senator Hirono to Amendment SA 1717. (consideration: CR S2353-2354) To prevent DOGE from closing Social Security offices, preserving access to benefits for seniors and people with disabilities.",
+      "voteIds": []
+    },
+    {
+      "actionDate": "2025-04-05",
+      "actor": "Senate",
+      "text": "Amendment SA 2180 not agreed to in Senate by Yea-Nay Vote. 48 - 51. Record Vote Number: 182.",
+      "voteIds": [
+        "119-s-1-182"
+      ]
+    }
+  ],
+  "voteIds": [
+    "119-s-1-182"
+  ],
+  "updateDate": "2025-04-05T04:26:36Z",
+  "sources": [
+    {
+      "url": "https://api.congress.gov/v3/amendment/119/samdt/2180?format=json",
+      "retrieved": "2026-12-14T03:04:56.103Z",
+      "sha256": "566537a800f46d91741024bc044afd036f65a46e9034b2d3d374b62b3f2e61b8"
+    },
+    {
+      "url": "https://api.congress.gov/v3/amendment/119/samdt/2180/actions?format=json&limit=250&offset=0",
+      "retrieved": "2026-12-14T03:04:55.334Z",
+      "sha256": "ee92fddc02dd89d1c4cee4047521c4e210d122c6ba7ad07a279cd4f2e68e82c8"
+    }
+  ],
+  "chamber": "senate",
+  "purpose": "To prevent DOGE from closing Social Security offices, preserving access to benefits for seniors and people with disabilities.",
+  "sponsor": "H001042",
+  "amends": {
+    "type": "amendment",
+    "id": "119-samdt-1717"
+  },
+  "latestAction": {
+    "actionDate": "2025-04-05",
+    "text": "Amendment SA 2180 not agreed to in Senate by Yea-Nay Vote. 48 - 51. Record Vote Number: 182."
+  }
+}

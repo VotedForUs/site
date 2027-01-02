@@ -1,154 +1,60 @@
 {
-  "addressInformation": {
-    "city": "Washington",
-    "district": "DC",
-    "officeAddress": "2422 Rayburn House Office Building",
-    "phoneNumber": "(202) 225-4076",
-    "zipCode": 20515
-  },
-  "bioguideId": "C001087",
-  "birthYear": "1966",
-  "cosponsoredLegislation": {
-    "count": 1602,
-    "url": "https://api.congress.gov/v3/member/C001087/cosponsored-legislation"
-  },
-  "currentMember": true,
-  "depiction": {
-    "attribution": "Image courtesy of the Member",
-    "imageUrl": "/images/legislators/C001087.jpg"
-  },
-  "directOrderName": "Eric A. \"Rick\" Crawford",
-  "district": 1,
-  "firstName": "Eric",
-  "honorificName": "Mr.",
-  "invertedOrderName": "Crawford, Eric A. \"Rick\"",
+  "bioguide": "C001087",
+  "displayName": "Eric A. \"Rick\" Crawford",
   "lastName": "Crawford",
-  "middleName": "A. \"Rick\"",
-  "officialWebsiteUrl": "https://crawford.house.gov/",
+  "sortName": "crawford eric a",
+  "knownAs": [],
+  "chamber": "house",
+  "state": "AR",
+  "party": "R",
   "partyHistory": [
     {
-      "partyAbbreviation": "R",
-      "partyName": "Republican",
-      "startYear": 2011
-    }
-  ],
-  "previousNames": [
-    {
-      "directOrderName": "Eric A. \"Rick\" Crawford",
-      "endDate": "2024-06-03T03:59:59Z",
-      "firstName": "Eric",
-      "honorificName": "Mr.",
-      "invertedOrderName": "Crawford, Eric A. \"Rick\"",
-      "lastName": "Crawford",
-      "middleName": "A. \"Rick\"",
-      "startDate": "2011-01-03T05:00:00Z"
+      "party": "R",
+      "start": "2011-01-05",
+      "end": "2015-01-03"
     },
     {
-      "directOrderName": "Eric A. \"Rick\" Crawford",
-      "firstName": "Eric",
-      "honorificName": "Mr.",
-      "invertedOrderName": "Crawford, Eric A. \"Rick\"",
-      "lastName": "Crawford",
-      "middleName": "A. \"Rick\"",
-      "startDate": "2024-06-03T04:00:00Z"
+      "party": "R",
+      "start": "2015-01-06"
     }
   ],
-  "sponsoredLegislation": {
-    "count": 139,
-    "url": "https://api.congress.gov/v3/member/C001087/sponsored-legislation"
+  "current": true,
+  "portrait": {
+    "file": "portraits/C001087.jpg",
+    "sourceUrl": "https://www.congress.gov/img/member/6916065185b49de40f52cad4_200.jpg",
+    "attribution": "Image courtesy of the Member"
   },
-  "state": "Arkansas",
-  "terms": [
+  "sources": [
     {
-      "chamber": "House of Representatives",
-      "congress": 112,
-      "district": 1,
-      "endYear": 2013,
-      "memberType": "Representative",
-      "startYear": 2011,
-      "stateCode": "AR",
-      "stateName": "Arkansas"
+      "url": "https://raw.githubusercontent.com/unitedstates/congress-legislators/main/legislators-historical.yaml",
+      "retrieved": "2026-12-14T02:22:17.006Z",
+      "sha256": "1f0363d15fe61482002cc34bfeec629d5bfda6e1cf51ed911b0dfeeb2e6e7170"
     },
     {
-      "chamber": "House of Representatives",
-      "congress": 113,
-      "district": 1,
-      "endYear": 2015,
-      "memberType": "Representative",
-      "startYear": 2013,
-      "stateCode": "AR",
-      "stateName": "Arkansas"
+      "url": "https://raw.githubusercontent.com/unitedstates/congress-legislators/main/legislators-current.yaml",
+      "retrieved": "2026-12-14T02:22:16.533Z",
+      "sha256": "1758d2f9070b812a31430b92f5bf7f1f4ee67781a9200a65332af40cfebfc06e"
     },
     {
-      "chamber": "House of Representatives",
-      "congress": 114,
-      "district": 1,
-      "endYear": 2017,
-      "memberType": "Representative",
-      "startYear": 2015,
-      "stateCode": "AR",
-      "stateName": "Arkansas"
+      "url": "https://raw.githubusercontent.com/unitedstates/congress-legislators/main/legislators-social-media.yaml",
+      "retrieved": "2026-12-14T02:22:16.496Z",
+      "sha256": "b469a0f3641099f473f08c2c505aa2dc7307fa16064924893c56cc10c4829bb6"
     },
     {
-      "chamber": "House of Representatives",
-      "congress": 115,
-      "district": 1,
-      "endYear": 2019,
-      "memberType": "Representative",
-      "startYear": 2017,
-      "stateCode": "AR",
-      "stateName": "Arkansas"
-    },
-    {
-      "chamber": "House of Representatives",
-      "congress": 116,
-      "district": 1,
-      "endYear": 2021,
-      "memberType": "Representative",
-      "startYear": 2019,
-      "stateCode": "AR",
-      "stateName": "Arkansas"
-    },
-    {
-      "chamber": "House of Representatives",
-      "congress": 117,
-      "district": 1,
-      "endYear": 2023,
-      "memberType": "Representative",
-      "startYear": 2021,
-      "stateCode": "AR",
-      "stateName": "Arkansas"
-    },
-    {
-      "chamber": "House of Representatives",
-      "congress": 118,
-      "district": 1,
-      "endYear": 2025,
-      "memberType": "Representative",
-      "startYear": 2023,
-      "stateCode": "AR",
-      "stateName": "Arkansas"
-    },
-    {
-      "chamber": "House of Representatives",
-      "congress": 119,
-      "district": 1,
-      "memberType": "Representative",
-      "startYear": 2025,
-      "stateCode": "AR",
-      "stateName": "Arkansas"
+      "url": "https://api.congress.gov/v3/member/C001087?format=json",
+      "retrieved": "2026-12-13T15:29:56.414Z",
+      "sha256": "6de6e897c5b2719d9df1469a0973f8b803ed1f61391df6928cae127b5010e441"
     }
   ],
-  "updateDate": "2025-11-13T17:04:30Z",
-  "id": {
-    "bioguide": "C001087",
+  "firstName": "Eric",
+  "district": 1,
+  "officialWebsiteUrl": "https://crawford.house.gov/",
+  "ids": {
     "thomas": "01989",
     "govtrack": 412400,
     "opensecrets": "N00030770",
     "votesmart": 119208,
-    "fec": [
-      "H0AR01083"
-    ],
+    "fec": "H0AR01083",
     "cspan": 623259,
     "wikipedia": "Rick Crawford (politician)",
     "house_history": 11831,
@@ -157,37 +63,12 @@
     "icpsr": 21106,
     "wikidata": "Q2151554",
     "google_entity_id": "kg:/m/0czb3pp",
-    "pictorial": 12901,
+    "pictorial": 12901
+  },
+  "social": {
     "twitter": "RepRickCrawford",
     "facebook": "RepRickCrawford",
     "youtube": "RepRickCrawford",
-    "youtube_id": "UCLKAkVl4BHRK73lmDiIgPYg",
-    "instagram": "reprickcrawford",
-    "instagram_id": 389864684,
-    "twitter_id": 233693291
-  },
-  "name": {
-    "first": "Eric",
-    "middle": "A.",
-    "last": "Crawford",
-    "official_full": "Eric A. \"Rick\" Crawford",
-    "nickname": "Rick"
-  },
-  "bio": {
-    "birthday": "1966-01-22",
-    "gender": "M"
-  },
-  "latest_term": {
-    "type": "rep",
-    "start": "2025-01-03",
-    "end": "2027-01-03",
-    "state": "AR",
-    "district": 1,
-    "party": "Republican",
-    "url": "https://crawford.house.gov",
-    "rss_url": "http://crawford.house.gov/news/rss.aspx",
-    "address": "2422 Rayburn House Office Building Washington DC 20515-0401",
-    "office": "2422 Rayburn House Office Building",
-    "phone": "202-225-4076"
+    "instagram": "reprickcrawford"
   }
 }

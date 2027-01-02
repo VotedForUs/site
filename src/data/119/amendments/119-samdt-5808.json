@@ -1,0 +1,72 @@
+{
+  "id": "119-samdt-5808",
+  "congress": 119,
+  "type": "samdt",
+  "number": 5808,
+  "timeline": [
+    {
+      "actionDate": "2026-06-04",
+      "actor": null,
+      "text": "Senate amendment submitted",
+      "voteIds": []
+    },
+    {
+      "actionDate": "2026-06-05",
+      "actor": null,
+      "text": "Roll call votes on amendments in Senate: Amendment SA 5808 not agreed to in Senate by Yea-Nay Vote. 46 - 53. Record Vote Number: 157.",
+      "voteIds": [
+        "119-s-2-157"
+      ]
+    },
+    {
+      "actionDate": "2026-06-05",
+      "actor": null,
+      "text": "Senate amendment not agreed to: Amendment SA 5808 not agreed to in Senate by Yea-Nay Vote. 46 - 53. Record Vote Number: 157.",
+      "voteIds": [
+        "119-s-2-157"
+      ]
+    },
+    {
+      "actionDate": "2026-06-05",
+      "actor": null,
+      "text": "Senate amendment proposed (on the floor): Amendment SA 5808 proposed by Senator Padilla to Amendment SA 5453.",
+      "voteIds": []
+    },
+    {
+      "actionDate": "2026-06-05",
+      "actor": "Senate",
+      "text": "Amendment SA 5808 proposed by Senator Padilla to Amendment SA 5453. To make appropriations for transparency and accountability.",
+      "voteIds": []
+    },
+    {
+      "actionDate": "2026-06-05",
+      "actor": "Senate",
+      "text": "Amendment SA 5808 not agreed to in Senate by Yea-Nay Vote. 46 - 53. Record Vote Number: 157.",
+      "voteIds": [
+        "119-s-2-157"
+      ]
+    }
+  ],
+  "voteIds": [
+    "119-s-2-157"
+  ],
+  "updateDate": "2026-08-22T11:08:49Z",
+  "sources": [
+    {
+      "url": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/s/BILLSTATUS-119s2.xml",
+      "retrieved": "2026-12-14T02:24:35.422Z",
+      "sha256": "320224873910017695464be7c47fdc7313467e35b9ccc41d587cdf7222a72750"
+    }
+  ],
+  "chamber": "senate",
+  "purpose": "To make appropriations for transparency and accountability.",
+  "sponsor": "P000145",
+  "amends": {
+    "type": "amendment",
+    "id": "119-samdt-5453"
+  },
+  "latestAction": {
+    "actionDate": "2026-06-05",
+    "text": "Amendment SA 5808 not agreed to in Senate by Yea-Nay Vote. 46 - 53. Record Vote Number: 157."
+  }
+}

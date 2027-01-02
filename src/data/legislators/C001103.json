@@ -1,131 +1,51 @@
 {
-  "addressInformation": {
-    "city": "Washington",
-    "district": "DC",
-    "officeAddress": "2432 Rayburn House Office Building",
-    "phoneNumber": "(202) 225-5831",
-    "zipCode": 20515
-  },
-  "bioguideId": "C001103",
-  "birthYear": "1957",
-  "cosponsoredLegislation": {
-    "count": 1850,
-    "url": "https://api.congress.gov/v3/member/C001103/cosponsored-legislation"
-  },
-  "currentMember": true,
-  "depiction": {
-    "attribution": "Image courtesy of the Member",
-    "imageUrl": "/images/legislators/C001103.jpg"
-  },
-  "directOrderName": "Earl L. \"Buddy\" Carter",
-  "district": 1,
-  "firstName": "Earl",
-  "honorificName": "Mr.",
-  "invertedOrderName": "Carter, Earl L. \"Buddy\"",
+  "bioguide": "C001103",
+  "displayName": "Earl L. \"Buddy\" Carter",
   "lastName": "Carter",
-  "middleName": "L. \"Buddy\"",
-  "officialWebsiteUrl": "https://buddycarter.house.gov/",
+  "sortName": "carter earl l",
+  "knownAs": [],
+  "chamber": "house",
+  "state": "GA",
+  "party": "R",
   "partyHistory": [
     {
-      "partyAbbreviation": "R",
-      "partyName": "Republican",
-      "startYear": 2015
+      "party": "R",
+      "start": "2015-01-06"
     }
   ],
-  "previousNames": [
-    {
-      "directOrderName": "Earl L. \"Buddy\" Carter",
-      "endDate": "2024-06-03T03:59:59Z",
-      "firstName": "Earl",
-      "honorificName": "Mr.",
-      "invertedOrderName": "Carter, Earl L. \"Buddy\"",
-      "lastName": "Carter",
-      "middleName": "L. \"Buddy\"",
-      "startDate": "2015-01-06T05:00:00Z"
-    },
-    {
-      "directOrderName": "Earl L. \"Buddy\" Carter",
-      "firstName": "Earl",
-      "honorificName": "Mr.",
-      "invertedOrderName": "Carter, Earl L. \"Buddy\"",
-      "lastName": "Carter",
-      "middleName": "L. \"Buddy\"",
-      "startDate": "2024-06-03T04:00:00Z"
-    }
-  ],
-  "sponsoredLegislation": {
-    "count": 208,
-    "url": "https://api.congress.gov/v3/member/C001103/sponsored-legislation"
+  "current": true,
+  "portrait": {
+    "file": "portraits/C001103.jpg",
+    "sourceUrl": "https://www.congress.gov/img/member/c001103_200.jpg",
+    "attribution": "Image courtesy of the Member"
   },
-  "state": "Georgia",
-  "terms": [
+  "sources": [
     {
-      "chamber": "House of Representatives",
-      "congress": 114,
-      "district": 1,
-      "endYear": 2017,
-      "memberType": "Representative",
-      "startYear": 2015,
-      "stateCode": "GA",
-      "stateName": "Georgia"
+      "url": "https://raw.githubusercontent.com/unitedstates/congress-legislators/main/legislators-historical.yaml",
+      "retrieved": "2026-12-14T02:22:17.006Z",
+      "sha256": "1f0363d15fe61482002cc34bfeec629d5bfda6e1cf51ed911b0dfeeb2e6e7170"
     },
     {
-      "chamber": "House of Representatives",
-      "congress": 115,
-      "district": 1,
-      "endYear": 2019,
-      "memberType": "Representative",
-      "startYear": 2017,
-      "stateCode": "GA",
-      "stateName": "Georgia"
+      "url": "https://raw.githubusercontent.com/unitedstates/congress-legislators/main/legislators-current.yaml",
+      "retrieved": "2026-12-14T02:22:16.533Z",
+      "sha256": "1758d2f9070b812a31430b92f5bf7f1f4ee67781a9200a65332af40cfebfc06e"
     },
     {
-      "chamber": "House of Representatives",
-      "congress": 116,
-      "district": 1,
-      "endYear": 2021,
-      "memberType": "Representative",
-      "startYear": 2019,
-      "stateCode": "GA",
-      "stateName": "Georgia"
+      "url": "https://raw.githubusercontent.com/unitedstates/congress-legislators/main/legislators-social-media.yaml",
+      "retrieved": "2026-12-14T02:22:16.496Z",
+      "sha256": "b469a0f3641099f473f08c2c505aa2dc7307fa16064924893c56cc10c4829bb6"
     },
     {
-      "chamber": "House of Representatives",
-      "congress": 117,
-      "district": 1,
-      "endYear": 2023,
-      "memberType": "Representative",
-      "startYear": 2021,
-      "stateCode": "GA",
-      "stateName": "Georgia"
-    },
-    {
-      "chamber": "House of Representatives",
-      "congress": 118,
-      "district": 1,
-      "endYear": 2025,
-      "memberType": "Representative",
-      "startYear": 2023,
-      "stateCode": "GA",
-      "stateName": "Georgia"
-    },
-    {
-      "chamber": "House of Representatives",
-      "congress": 119,
-      "district": 1,
-      "memberType": "Representative",
-      "startYear": 2025,
-      "stateCode": "GA",
-      "stateName": "Georgia"
+      "url": "https://api.congress.gov/v3/member/C001103?format=json",
+      "retrieved": "2026-12-13T15:30:01.668Z",
+      "sha256": "c7fb588c907bb3c9b8734ae3528a11b2fe3f4730d7b262217217dec4b7ed31ce"
     }
   ],
-  "updateDate": "2025-09-24T07:40:14Z",
-  "id": {
-    "bioguide": "C001103",
-    "fec": [
-      "H4GA01039",
-      "S6GA00374"
-    ],
+  "firstName": "Earl",
+  "district": 1,
+  "officialWebsiteUrl": "https://buddycarter.house.gov/",
+  "ids": {
+    "fec": "H4GA01039,S6GA00374",
     "govtrack": 412622,
     "opensecrets": "N00035346",
     "thomas": "02236",
@@ -137,34 +57,11 @@
     "cspan": 76158,
     "icpsr": 21513,
     "ballotpedia": "Earl \"Buddy\" Carter",
-    "pictorial": 13010,
+    "pictorial": 13010
+  },
+  "social": {
     "twitter": "RepBuddyCarter",
     "facebook": "congressmanbuddycarter",
-    "twitter_id": 2973870195,
-    "youtube_id": "UCHQm49T6ikD_ioMAt50AwKQ",
     "instagram": "repbuddycarter"
-  },
-  "name": {
-    "first": "Earl",
-    "middle": "L.",
-    "nickname": "Buddy",
-    "last": "Carter",
-    "official_full": "Earl L. \"Buddy\" Carter"
-  },
-  "bio": {
-    "gender": "M",
-    "birthday": "1957-09-06"
-  },
-  "latest_term": {
-    "type": "rep",
-    "start": "2025-01-03",
-    "end": "2027-01-03",
-    "state": "GA",
-    "district": 1,
-    "party": "Republican",
-    "url": "https://buddycarter.house.gov",
-    "address": "2432 Rayburn House Office Building Washington DC 20515-1001",
-    "office": "2432 Rayburn House Office Building",
-    "phone": "202-225-5831"
   }
 }

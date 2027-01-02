@@ -1,0 +1,157 @@
+{
+  "id": "119-s-71",
+  "congress": 119,
+  "type": "s",
+  "number": 71,
+  "title": "Baby Changing on Board Act",
+  "titles": [
+    {
+      "title": "Baby Changing on Board Act",
+      "titleType": "Display Title"
+    },
+    {
+      "title": "Baby Changing on Board Act",
+      "titleType": "Short Title(s) as Passed Senate",
+      "chamberName": "Senate",
+      "billTextVersionCode": "ES"
+    },
+    {
+      "title": "Baby Changing on Board Act",
+      "titleType": "Short Title(s) as Reported to Senate",
+      "chamberName": "Senate",
+      "billTextVersionCode": "RS"
+    },
+    {
+      "title": "Baby Changing on Board Act",
+      "titleType": "Short Title(s) as Introduced",
+      "billTextVersionCode": "IS"
+    },
+    {
+      "title": "A bill to require Amtrak to install baby changing tables in bathrooms on passenger rail cars.",
+      "titleType": "Official Title as Introduced",
+      "billTextVersionCode": "IS"
+    }
+  ],
+  "crsSummaries": [
+    {
+      "actionDate": "2025-01-13",
+      "actionDesc": "Introduced in Senate",
+      "text": "<p><strong>Baby Changing on Board Act</strong></p><p>This bill requires Amtrak passenger rail trains to have a baby changing table in at least one restroom in each car,&nbsp;including in an Americans with Disabilities Act of 1990-compliant&nbsp;restroom.&nbsp;The bill applies to passenger rail trains that are (1) owned and operated by Amtrak, and (2) solicited for purchase after the bill's enactment&nbsp;for use by Amtrak.</p>",
+      "updateDate": "2025-02-12T19:26:53Z",
+      "versionCode": "00"
+    }
+  ],
+  "relatedBills": [
+    {
+      "id": "119-hr-9821",
+      "relationships": [
+        {
+          "identifiedBy": "CRS",
+          "type": "Related bill"
+        }
+      ]
+    }
+  ],
+  "laws": [],
+  "status": "inProgress",
+  "timeline": [
+    {
+      "actionDate": "2025-01-13",
+      "actor": null,
+      "text": "Introduced in Senate",
+      "voteIds": []
+    },
+    {
+      "actionDate": "2025-01-13",
+      "actor": "Senate",
+      "text": "Read twice and referred to the Committee on Commerce, Science, and Transportation.",
+      "voteIds": []
+    },
+    {
+      "actionDate": "2026-02-12",
+      "actor": "Senate",
+      "text": "Committee on Commerce, Science, and Transportation. Ordered to be reported with an amendment in the nature of a substitute favorably.",
+      "voteIds": []
+    },
+    {
+      "actionDate": "2026-04-22",
+      "actor": "Senate",
+      "text": "Committee on Commerce, Science, and Transportation. Reported by Senator Cruz with an amendment in the nature of a substitute. With written report No. 119-118.",
+      "voteIds": []
+    },
+    {
+      "actionDate": "2026-04-22",
+      "actor": "Senate",
+      "text": "Placed on Senate Legislative Calendar under General Orders. Calendar No. 378.",
+      "voteIds": []
+    },
+    {
+      "actionDate": "2026-05-11",
+      "actor": "Senate",
+      "text": "Passed Senate with an amendment by Unanimous Consent. (consideration: CR S2204; text: CR S2204)",
+      "voteIds": [
+        "119-s-20260511-s71-uc"
+      ]
+    },
+    {
+      "actionDate": "2026-05-12",
+      "actor": "Senate",
+      "text": "Message on Senate action sent to the House.",
+      "voteIds": []
+    },
+    {
+      "actionDate": "2026-05-12",
+      "actor": "House",
+      "text": "Received in the House.",
+      "voteIds": [],
+      "actionTime": "15:06:00"
+    },
+    {
+      "actionDate": "2026-05-12",
+      "actor": "House",
+      "text": "Held at the desk.",
+      "voteIds": [],
+      "actionTime": "15:11:30"
+    }
+  ],
+  "finalVotes": {},
+  "voteIds": [
+    "119-s-20260511-s71-uc"
+  ],
+  "sources": [
+    {
+      "url": "https://api.congress.gov/v3/bill/119/s/71?format=json",
+      "retrieved": "2026-12-14T03:03:36.375Z",
+      "sha256": "ccd10e49f555d9201c40b010e921100a9f2d2033c2e066b0b3ea0a5ce99a9567"
+    },
+    {
+      "url": "https://api.congress.gov/v3/bill/119/s/71/actions?format=json&limit=250&offset=0",
+      "retrieved": "2026-12-14T03:03:35.623Z",
+      "sha256": "989f71a1105adae67d56c1ee7445ae71540c9eef17775fb4fd8af3ca79984445"
+    },
+    {
+      "url": "https://api.congress.gov/v3/bill/119/s/71/titles?format=json&limit=250",
+      "retrieved": "2026-12-14T03:03:39.368Z",
+      "sha256": "7fb4e1614cb2a93d7059f4a9704eda545e2882906c0b37f47b3b7848d1d09767"
+    },
+    {
+      "url": "https://api.congress.gov/v3/bill/119/s/71/summaries?format=json&limit=250&offset=0",
+      "retrieved": "2026-12-14T03:03:39.393Z",
+      "sha256": "b1a40e44ba4e842a48e17c91b83edd2acdfd6eff1929ef59d9ecbb1ed32cda7c"
+    },
+    {
+      "url": "https://api.congress.gov/v3/bill/119/s/71/relatedbills?format=json&limit=250&offset=0",
+      "retrieved": "2026-12-14T03:03:42.216Z",
+      "sha256": "6dbeeff1f6d63c1887b3dcb22502dcae40b0c710834eb15798f7e58aba67f6d1"
+    }
+  ],
+  "introducedDate": "2025-01-13",
+  "originChamber": "senate",
+  "sponsor": "W000800",
+  "policyArea": "Transportation and Public Works",
+  "latestAction": {
+    "actionDate": "2026-05-12",
+    "text": "Held at the desk."
+  },
+  "updateDate": "2026-12-12T01:09:50Z"
+}

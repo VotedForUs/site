@@ -1,0 +1,72 @@
+{
+  "id": "119-hamdt-25",
+  "congress": 119,
+  "type": "hamdt",
+  "number": 25,
+  "timeline": [
+    {
+      "actionDate": "2025-06-04",
+      "actor": null,
+      "text": "House Amendment Offered",
+      "voteIds": [],
+      "actionTime": "15:11:15"
+    },
+    {
+      "actionDate": "2025-06-04",
+      "actor": null,
+      "text": "Amendment (A003) offered by Ms. Pettersen. (consideration: CR H2454-2457; text: CR H2454)",
+      "voteIds": [],
+      "actionTime": "15:11:15"
+    },
+    {
+      "actionDate": "2025-06-04",
+      "actor": null,
+      "text": "Roll call votes on amendments in House",
+      "voteIds": [
+        "119-h-1-150"
+      ],
+      "actionTime": "17:01:20"
+    },
+    {
+      "actionDate": "2025-06-04",
+      "actor": null,
+      "text": "House amendment not agreed to: On agreeing to the Pettersen amendment (A003) Failed by recorded vote: 213 - 213 (Roll no. 150).",
+      "voteIds": [
+        "119-h-1-150"
+      ],
+      "actionTime": "17:01:20"
+    },
+    {
+      "actionDate": "2025-06-04",
+      "actor": null,
+      "text": "On agreeing to the Pettersen amendment (A003) Failed by recorded vote: 213 - 213 (Roll no. 150).",
+      "voteIds": [
+        "119-h-1-150"
+      ],
+      "actionTime": "17:01:20"
+    }
+  ],
+  "voteIds": [
+    "119-h-1-150"
+  ],
+  "updateDate": "2025-07-15T08:09:13Z",
+  "sources": [
+    {
+      "url": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/hr/BILLSTATUS-119hr2483.xml",
+      "retrieved": "2026-12-14T02:24:09.184Z",
+      "sha256": "aa2c86651fd06f8e0b35144283b4d342c8d63b97b153ce178d60dbcf6468d7a3"
+    }
+  ],
+  "chamber": "house",
+  "purpose": "Amendment sought to codify Biden-era guidance to ensure that budget neutrality requirements for section 1115 waivers take into account downstream savings.",
+  "description": "An amendment numbered 3 printed in Part A of House Report 119-130 to codify Biden-era guidance to ensure that budget neutrality requirements for Section 1115 Waivers take into account downstream savings.",
+  "sponsor": "P000620",
+  "amends": {
+    "type": "bill",
+    "id": "119-hr-2483"
+  },
+  "latestAction": {
+    "actionDate": "2025-06-04",
+    "text": "On agreeing to the Pettersen amendment (A003) Failed by recorded vote: 213 - 213 (Roll no. 150)."
+  }
+}

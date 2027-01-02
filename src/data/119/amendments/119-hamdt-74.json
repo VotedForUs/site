@@ -1,0 +1,72 @@
+{
+  "id": "119-hamdt-74",
+  "congress": 119,
+  "type": "hamdt",
+  "number": 74,
+  "timeline": [
+    {
+      "actionDate": "2025-09-04",
+      "actor": null,
+      "text": "House Amendment Offered",
+      "voteIds": [],
+      "actionTime": "09:20:26"
+    },
+    {
+      "actionDate": "2025-09-04",
+      "actor": null,
+      "text": "Amendment (A012) offered by Mr. Perry. (consideration: CR H3835; text: CR H3835)",
+      "voteIds": [],
+      "actionTime": "09:20:26"
+    },
+    {
+      "actionDate": "2025-09-04",
+      "actor": null,
+      "text": "Roll call votes on amendments in House",
+      "voteIds": [
+        "119-h-1-235"
+      ],
+      "actionTime": "10:22:23"
+    },
+    {
+      "actionDate": "2025-09-04",
+      "actor": null,
+      "text": "House amendment not agreed to: On agreeing to the Perry amendment (A012) Failed by recorded vote: 120 - 302 (Roll no. 235).",
+      "voteIds": [
+        "119-h-1-235"
+      ],
+      "actionTime": "10:22:23"
+    },
+    {
+      "actionDate": "2025-09-04",
+      "actor": null,
+      "text": "On agreeing to the Perry amendment (A012) Failed by recorded vote: 120 - 302 (Roll no. 235).",
+      "voteIds": [
+        "119-h-1-235"
+      ],
+      "actionTime": "10:22:23"
+    }
+  ],
+  "voteIds": [
+    "119-h-1-235"
+  ],
+  "updateDate": "2026-01-12T09:09:12Z",
+  "sources": [
+    {
+      "url": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/hr/BILLSTATUS-119hr4553.xml",
+      "retrieved": "2026-12-14T02:24:09.184Z",
+      "sha256": "a9aa3c602858d3df1d49f337658a2e89b0894d622cd5eeab0e2a62c342327536"
+    }
+  ],
+  "chamber": "house",
+  "purpose": "Amendment sought to reduce the account for the Great Lakes Authority by $2,063,381 and apply the savings to the Spending Reduction Account by a similar amount.",
+  "description": "An amendment numbered 31 printed in House Report 119-232 to reduce funding for the Great Lakes Authority and transfer to the SRA.",
+  "sponsor": "P000605",
+  "amends": {
+    "type": "bill",
+    "id": "119-hr-4553"
+  },
+  "latestAction": {
+    "actionDate": "2025-09-04",
+    "text": "On agreeing to the Perry amendment (A012) Failed by recorded vote: 120 - 302 (Roll no. 235)."
+  }
+}

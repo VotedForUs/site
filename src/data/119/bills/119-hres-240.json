@@ -1,0 +1,92 @@
+{
+  "id": "119-hres-240",
+  "congress": 119,
+  "type": "hres",
+  "number": 240,
+  "title": "Expressing the profound sorrow of the House of Representatives on the death of the Honorable Raúl M. Grijalva.",
+  "titles": [
+    {
+      "title": "Expressing the profound sorrow of the House of Representatives on the death of the Honorable Raúl M. Grijalva.",
+      "titleType": "Display Title"
+    },
+    {
+      "title": "Expressing the profound sorrow of the House of Representatives on the death of the Honorable Raúl M. Grijalva.",
+      "titleType": "Official Title as Introduced"
+    }
+  ],
+  "crsSummaries": [],
+  "relatedBills": [],
+  "laws": [],
+  "status": "inProgress",
+  "timeline": [
+    {
+      "actionDate": "2025-03-24",
+      "actor": null,
+      "text": "Introduced in House",
+      "voteIds": []
+    },
+    {
+      "actionDate": "2025-03-24",
+      "actor": "House",
+      "text": "Considered as privileged matter. (consideration: CR H1216)",
+      "voteIds": [],
+      "actionTime": "19:13:49"
+    },
+    {
+      "actionDate": "2025-03-24",
+      "actor": "House",
+      "text": "On agreeing to the resolution Agreed to without objection. (text: CR H1216)",
+      "voteIds": [
+        "119-h-20250324-hres240-uc"
+      ],
+      "actionTime": "19:14:22"
+    },
+    {
+      "actionDate": "2025-03-24",
+      "actor": "House",
+      "text": "Motion to reconsider laid on the table Agreed to without objection.",
+      "voteIds": [],
+      "actionTime": "19:14:27"
+    }
+  ],
+  "finalVotes": {},
+  "voteIds": [
+    "119-h-20250324-hres240-uc"
+  ],
+  "sources": [
+    {
+      "url": "https://api.congress.gov/v3/bill/119/hres/240?format=json",
+      "retrieved": "2026-12-14T02:50:48.301Z",
+      "sha256": "dce07631e893ceea1c737d6d8712f419f80683e3e75b67bbec6a31b55ae074f5"
+    },
+    {
+      "url": "https://api.congress.gov/v3/bill/119/hres/240/actions?format=json&limit=250&offset=0",
+      "retrieved": "2026-12-14T02:50:47.327Z",
+      "sha256": "11772abc6baddfcf6acad76f31a640f64b06f1a8c91abdbbff9024d018fe70cf"
+    },
+    {
+      "url": "https://api.congress.gov/v3/bill/119/hres/240/titles?format=json&limit=250",
+      "retrieved": "2026-12-14T02:50:48.876Z",
+      "sha256": "50bcc058601e2a35cc4517766351e64ad4b2cfdc52862251563d13faa9171bad"
+    },
+    {
+      "url": "https://api.congress.gov/v3/bill/119/hres/240/summaries?format=json&limit=250&offset=0",
+      "retrieved": "2026-12-14T02:50:49.780Z",
+      "sha256": "6bb0c372620e0b04ccafd91146afb14521d96751b48bf118139b26096f8c85bf"
+    },
+    {
+      "url": "https://api.congress.gov/v3/bill/119/hres/240/relatedbills?format=json&limit=250&offset=0",
+      "retrieved": "2026-12-14T02:50:50.271Z",
+      "sha256": "8cba9e877843fb6efb5e36dce1485f64e0f96a600cf21da1cd4d4cf2c39bbb13"
+    }
+  ],
+  "introducedDate": "2025-03-24",
+  "originChamber": "house",
+  "sponsor": "S001211",
+  "policyArea": "Congress",
+  "latestAction": {
+    "actionDate": "2025-03-24",
+    "text": "Motion to reconsider laid on the table Agreed to without objection."
+  },
+  "updateDate": "2025-04-02T13:13:12Z"
+}

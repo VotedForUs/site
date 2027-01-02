@@ -1,0 +1,77 @@
+{
+  "id": "119-samdt-957",
+  "congress": 119,
+  "type": "samdt",
+  "number": 957,
+  "timeline": [
+    {
+      "actionDate": "2025-02-20",
+      "actor": null,
+      "text": "Senate amendment submitted",
+      "voteIds": []
+    },
+    {
+      "actionDate": "2025-02-21",
+      "actor": null,
+      "text": "Roll call votes on amendments in Senate: Amendment SA 957 not agreed to in Senate by Yea-Nay Vote. 47 - 53. Record Vote Number: 84.",
+      "voteIds": [
+        "119-s-1-84"
+      ]
+    },
+    {
+      "actionDate": "2025-02-21",
+      "actor": null,
+      "text": "Senate amendment not agreed to: Amendment SA 957 not agreed to in Senate by Yea-Nay Vote. 47 - 53. Record Vote Number: 84.",
+      "voteIds": [
+        "119-s-1-84"
+      ]
+    },
+    {
+      "actionDate": "2025-02-21",
+      "actor": null,
+      "text": "Senate amendment proposed (on the floor): Amendment SA 957 proposed by Senator Lujan.",
+      "voteIds": []
+    },
+    {
+      "actionDate": "2025-02-21",
+      "actor": "Senate",
+      "text": "Amendment SA 957 proposed by Senator Lujan. (consideration: CR S1115-1116) To strike reconciliation instructions requiring damaging cuts to programs critical to rural Americans and food assistance for American families.",
+      "voteIds": []
+    },
+    {
+      "actionDate": "2025-02-21",
+      "actor": "Senate",
+      "text": "Amendment SA 957 not agreed to in Senate by Yea-Nay Vote. 47 - 53. Record Vote Number: 84.",
+      "voteIds": [
+        "119-s-1-84"
+      ]
+    }
+  ],
+  "voteIds": [
+    "119-s-1-84"
+  ],
+  "updateDate": "2025-02-21T09:02:42Z",
+  "sources": [
+    {
+      "url": "https://api.congress.gov/v3/amendment/119/samdt/957?format=json",
+      "retrieved": "2026-12-14T03:06:33.134Z",
+      "sha256": "893e4fd26433c9d2ef4a07d8b0e1ec9a689459848a020de19f3bdd2eedce6776"
+    },
+    {
+      "url": "https://api.congress.gov/v3/amendment/119/samdt/957/actions?format=json&limit=250&offset=0",
+      "retrieved": "2026-12-14T03:06:32.200Z",
+      "sha256": "ec3c4853ac573747db407e7e8600a91c5fee04722dd66a90d4d08f6ece76a6a5"
+    }
+  ],
+  "chamber": "senate",
+  "purpose": "To strike reconciliation instructions requiring damaging cuts to programs critical to rural Americans and food assistance for American families.",
+  "sponsor": "L000570",
+  "amends": {
+    "type": "bill",
+    "id": "119-sconres-7"
+  },
+  "latestAction": {
+    "actionDate": "2025-02-21",
+    "text": "Amendment SA 957 not agreed to in Senate by Yea-Nay Vote. 47 - 53. Record Vote Number: 84."
+  }
+}

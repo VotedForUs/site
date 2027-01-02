@@ -1,0 +1,77 @@
+{
+  "id": "119-hamdt-154",
+  "congress": 119,
+  "type": "hamdt",
+  "number": 154,
+  "timeline": [
+    {
+      "actionDate": "2026-01-22",
+      "actor": null,
+      "text": "House Amendment Offered",
+      "voteIds": [],
+      "actionTime": "10:13:53"
+    },
+    {
+      "actionDate": "2026-01-22",
+      "actor": null,
+      "text": "Amendment (A001) offered by Ms. Foxx. (consideration: CR H1183-1185; text: CR H1183)",
+      "voteIds": [],
+      "actionTime": "10:13:53"
+    },
+    {
+      "actionDate": "2026-01-22",
+      "actor": null,
+      "text": "Roll call votes on amendments in House",
+      "voteIds": [
+        "119-h-2-40"
+      ],
+      "actionTime": "11:15:06"
+    },
+    {
+      "actionDate": "2026-01-22",
+      "actor": null,
+      "text": "House amendment agreed to: On agreeing to the Foxx amendment (A001) Agreed to by the Yeas and Nays: 427 - 0 (Roll no. 40).",
+      "voteIds": [
+        "119-h-2-40"
+      ],
+      "actionTime": "11:15:06"
+    },
+    {
+      "actionDate": "2026-01-22",
+      "actor": null,
+      "text": "On agreeing to the Foxx amendment (A001) Agreed to by the Yeas and Nays: 427 - 0 (Roll no. 40).",
+      "voteIds": [
+        "119-h-2-40"
+      ],
+      "actionTime": "11:15:06"
+    }
+  ],
+  "voteIds": [
+    "119-h-2-40"
+  ],
+  "updateDate": "2026-07-03T08:09:20Z",
+  "sources": [
+    {
+      "url": "https://api.congress.gov/v3/amendment/119/hamdt/154?format=json",
+      "retrieved": "2026-12-14T02:25:09.395Z",
+      "sha256": "dd5d5a5c5d6a5edea099881aa3869d70835c8734d418131497d606f954af2aa3"
+    },
+    {
+      "url": "https://api.congress.gov/v3/amendment/119/hamdt/154/actions?format=json&limit=250&offset=0",
+      "retrieved": "2026-12-14T02:25:06.852Z",
+      "sha256": "ff85d90146a257d13cd2b7ee55c3fdd5b69088e96f6f684b1d8c2d0ee9b2b753"
+    }
+  ],
+  "chamber": "house",
+  "purpose": "Amendment repeals section 213 of title II of Division C of the Continuing Appropriations, Agriculture, Legislative Branch, Military Construction and Veterans Affairs, and Extensions Act, 2026.",
+  "description": "An amendment to repeal section 213 of title II of Division C of the Continuing Appropriations, Agriculture, Legislative Branch, Military Construction and Veterans Affairs, and Extensions Act, 2026, and the amendments made by such section.",
+  "sponsor": "F000450",
+  "amends": {
+    "type": "bill",
+    "id": "119-hres-1014"
+  },
+  "latestAction": {
+    "actionDate": "2026-01-22",
+    "text": "On agreeing to the Foxx amendment (A001) Agreed to by the Yeas and Nays: 427 - 0 (Roll no. 40)."
+  }
+}

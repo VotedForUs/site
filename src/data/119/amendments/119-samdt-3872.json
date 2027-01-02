@@ -1,0 +1,77 @@
+{
+  "id": "119-samdt-3872",
+  "congress": 119,
+  "type": "samdt",
+  "number": 3872,
+  "timeline": [
+    {
+      "actionDate": "2025-09-10",
+      "actor": null,
+      "text": "Senate amendment submitted",
+      "voteIds": []
+    },
+    {
+      "actionDate": "2025-10-09",
+      "actor": null,
+      "text": "Roll call votes on amendments in Senate: Amendment SA 3872, under the order of 10/9/2025, not having achieved 60 votes in the affirmative, not agreed to in Senate by Yea-Nay Vote. 47 - 50. Record Vote Number: 566.",
+      "voteIds": [
+        "119-s-1-566"
+      ]
+    },
+    {
+      "actionDate": "2025-10-09",
+      "actor": null,
+      "text": "Senate amendment not agreed to: Amendment SA 3872, under the order of 10/9/2025, not having achieved 60 votes in the affirmative, not agreed to in Senate by Yea-Nay Vote. 47 - 50. Record Vote Number: 566.",
+      "voteIds": [
+        "119-s-1-566"
+      ]
+    },
+    {
+      "actionDate": "2025-10-09",
+      "actor": null,
+      "text": "Senate amendment proposed (on the floor): Amendment SA 3872 proposed by Senator Van Hollen to Amendment SA 3748.",
+      "voteIds": []
+    },
+    {
+      "actionDate": "2025-10-09",
+      "actor": "Senate",
+      "text": "Amendment SA 3872 proposed by Senator Van Hollen to Amendment SA 3748. (consideration: CR S7071-7072)",
+      "voteIds": []
+    },
+    {
+      "actionDate": "2025-10-09",
+      "actor": "Senate",
+      "text": "Amendment SA 3872, under the order of 10/9/2025, not having achieved 60 votes in the affirmative, not agreed to in Senate by Yea-Nay Vote. 47 - 50. Record Vote Number: 566.",
+      "voteIds": [
+        "119-s-1-566"
+      ]
+    }
+  ],
+  "voteIds": [
+    "119-s-1-566"
+  ],
+  "updateDate": "2026-06-17T11:08:29Z",
+  "sources": [
+    {
+      "url": "https://api.congress.gov/v3/amendment/119/samdt/3872?format=json",
+      "retrieved": "2026-12-14T03:06:09.066Z",
+      "sha256": "060177940727a7f488e172f8e50332aea0d7b0ca4aa6b6847d0220bb45bc89f7"
+    },
+    {
+      "url": "https://api.congress.gov/v3/amendment/119/samdt/3872/actions?format=json&limit=250&offset=0",
+      "retrieved": "2026-12-14T03:06:08.188Z",
+      "sha256": "72d7cdca0f311f30e729db11ab83863c8aa2d912bd0dcfab3171bb5a4915d025"
+    }
+  ],
+  "chamber": "senate",
+  "purpose": "To amend title 32, United States Code, to clarify certain limitations on full-time National Guard duty performed in a State, Territory, or the District of Columbia.",
+  "sponsor": "V000128",
+  "amends": {
+    "type": "amendment",
+    "id": "119-samdt-3748"
+  },
+  "latestAction": {
+    "actionDate": "2025-10-09",
+    "text": "Amendment SA 3872, under the order of 10/9/2025, not having achieved 60 votes in the affirmative, not agreed to in Senate by Yea-Nay Vote. 47 - 50. Record Vote Number: 566."
+  }
+}

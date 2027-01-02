@@ -1,0 +1,77 @@
+{
+  "id": "119-samdt-2382",
+  "congress": 119,
+  "type": "samdt",
+  "number": 2382,
+  "timeline": [
+    {
+      "actionDate": "2025-06-29",
+      "actor": null,
+      "text": "Senate amendment submitted",
+      "voteIds": []
+    },
+    {
+      "actionDate": "2025-07-01",
+      "actor": null,
+      "text": "Roll call votes on amendments in Senate: Amendment SA 2382 not agreed to in Senate by Yea-Nay Vote. 50 - 50. Record Vote Number: 358.",
+      "voteIds": [
+        "119-s-1-358"
+      ]
+    },
+    {
+      "actionDate": "2025-07-01",
+      "actor": null,
+      "text": "Senate amendment not agreed to: Amendment SA 2382 not agreed to in Senate by Yea-Nay Vote. 50 - 50. Record Vote Number: 358.",
+      "voteIds": [
+        "119-s-1-358"
+      ]
+    },
+    {
+      "actionDate": "2025-07-01",
+      "actor": null,
+      "text": "Senate amendment proposed (on the floor): Amendment SA 2382 proposed by Senator Hirono to Amendment SA 2360.",
+      "voteIds": []
+    },
+    {
+      "actionDate": "2025-07-01",
+      "actor": "Senate",
+      "text": "Amendment SA 2382 proposed by Senator Hirono to Amendment SA 2360. (consideration: CR S4063) To eliminate a program of qualified elementary and secondary education scholarships for public, private, or religious schools.",
+      "voteIds": []
+    },
+    {
+      "actionDate": "2025-07-01",
+      "actor": "Senate",
+      "text": "Amendment SA 2382 not agreed to in Senate by Yea-Nay Vote. 50 - 50. Record Vote Number: 358.",
+      "voteIds": [
+        "119-s-1-358"
+      ]
+    }
+  ],
+  "voteIds": [
+    "119-s-1-358"
+  ],
+  "updateDate": "2026-03-12T15:06:51Z",
+  "sources": [
+    {
+      "url": "https://api.congress.gov/v3/amendment/119/samdt/2382?format=json",
+      "retrieved": "2026-12-14T03:05:02.141Z",
+      "sha256": "eb8f2fc980522086359bb5c69214346bd570042bbf88d3a108794044c5ebd29c"
+    },
+    {
+      "url": "https://api.congress.gov/v3/amendment/119/samdt/2382/actions?format=json&limit=250&offset=0",
+      "retrieved": "2026-12-14T03:05:01.368Z",
+      "sha256": "e1fc6bc3be2ae49deb9dc8093361bd93ede3a1c6eaa6f4f8adfbaef4d15206a3"
+    }
+  ],
+  "chamber": "senate",
+  "purpose": "To eliminate a program of qualified elementary and secondary education scholarships for public, private, or religious schools.",
+  "sponsor": "H001042",
+  "amends": {
+    "type": "amendment",
+    "id": "119-samdt-2360"
+  },
+  "latestAction": {
+    "actionDate": "2025-07-01",
+    "text": "Amendment SA 2382 not agreed to in Senate by Yea-Nay Vote. 50 - 50. Record Vote Number: 358."
+  }
+}

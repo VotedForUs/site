@@ -1,0 +1,77 @@
+{
+  "id": "119-samdt-473",
+  "congress": 119,
+  "type": "samdt",
+  "number": 473,
+  "timeline": [
+    {
+      "actionDate": "2025-02-20",
+      "actor": null,
+      "text": "Senate amendment submitted",
+      "voteIds": []
+    },
+    {
+      "actionDate": "2025-02-20",
+      "actor": null,
+      "text": "Roll call votes on amendments in Senate: Amendment SA 473 not agreed to in Senate by Yea-Nay Vote. 48 - 52. Record Vote Number: 64.",
+      "voteIds": [
+        "119-s-1-64"
+      ]
+    },
+    {
+      "actionDate": "2025-02-20",
+      "actor": null,
+      "text": "Senate amendment not agreed to: Amendment SA 473 not agreed to in Senate by Yea-Nay Vote. 48 - 52. Record Vote Number: 64.",
+      "voteIds": [
+        "119-s-1-64"
+      ]
+    },
+    {
+      "actionDate": "2025-02-20",
+      "actor": null,
+      "text": "Senate amendment proposed (on the floor): Amendment SA 473 proposed by Senator Merkley.",
+      "voteIds": []
+    },
+    {
+      "actionDate": "2025-02-20",
+      "actor": "Senate",
+      "text": "Amendment SA 473 proposed by Senator Merkley. (consideration: CR S1100-1101) To establish a deficit-neutral reserve fund relating to the impacts of hedge fund ownership of single-family homes and rent prices.",
+      "voteIds": []
+    },
+    {
+      "actionDate": "2025-02-20",
+      "actor": "Senate",
+      "text": "Amendment SA 473 not agreed to in Senate by Yea-Nay Vote. 48 - 52. Record Vote Number: 64.",
+      "voteIds": [
+        "119-s-1-64"
+      ]
+    }
+  ],
+  "voteIds": [
+    "119-s-1-64"
+  ],
+  "updateDate": "2026-03-12T15:02:48Z",
+  "sources": [
+    {
+      "url": "https://api.congress.gov/v3/amendment/119/samdt/473?format=json",
+      "retrieved": "2026-12-14T03:06:16.582Z",
+      "sha256": "3f7684aaa920d859258856372d81c8912c8f715cd54c57795e445e84e57b623e"
+    },
+    {
+      "url": "https://api.congress.gov/v3/amendment/119/samdt/473/actions?format=json&limit=250&offset=0",
+      "retrieved": "2026-12-14T03:06:15.678Z",
+      "sha256": "df1eec9818c36fb8037842290283b912414ca2450f56f25e264116428cad10e7"
+    }
+  ],
+  "chamber": "senate",
+  "purpose": "To establish a deficit-neutral reserve fund relating to the impacts of hedge fund ownership of single-family homes and rent prices.",
+  "sponsor": "M001176",
+  "amends": {
+    "type": "bill",
+    "id": "119-sconres-7"
+  },
+  "latestAction": {
+    "actionDate": "2025-02-20",
+    "text": "Amendment SA 473 not agreed to in Senate by Yea-Nay Vote. 48 - 52. Record Vote Number: 64."
+  }
+}

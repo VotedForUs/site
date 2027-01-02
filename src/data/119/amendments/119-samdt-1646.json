@@ -1,0 +1,77 @@
+{
+  "id": "119-samdt-1646",
+  "congress": 119,
+  "type": "samdt",
+  "number": 1646,
+  "timeline": [
+    {
+      "actionDate": "2025-04-03",
+      "actor": null,
+      "text": "Senate amendment submitted",
+      "voteIds": []
+    },
+    {
+      "actionDate": "2025-04-04",
+      "actor": null,
+      "text": "Roll call votes on amendments in Senate: Amendment SA 1646 not agreed to in Senate by Yea-Nay Vote. 48 - 51. Record Vote Number: 178.",
+      "voteIds": [
+        "119-s-1-178"
+      ]
+    },
+    {
+      "actionDate": "2025-04-04",
+      "actor": null,
+      "text": "Senate amendment not agreed to: Amendment SA 1646 not agreed to in Senate by Yea-Nay Vote. 48 - 51. Record Vote Number: 178.",
+      "voteIds": [
+        "119-s-1-178"
+      ]
+    },
+    {
+      "actionDate": "2025-04-04",
+      "actor": null,
+      "text": "Senate amendment proposed (on the floor): Amendment SA 1646 proposed by Senator Bennet to Amendment SA 1717.",
+      "voteIds": []
+    },
+    {
+      "actionDate": "2025-04-04",
+      "actor": "Senate",
+      "text": "Amendment SA 1646 proposed by Senator Bennet to Amendment SA 1717. (consideration: CR S2350-2351) To prevent any disruption in security assistance to Ukraine.",
+      "voteIds": []
+    },
+    {
+      "actionDate": "2025-04-04",
+      "actor": "Senate",
+      "text": "Amendment SA 1646 not agreed to in Senate by Yea-Nay Vote. 48 - 51. Record Vote Number: 178.",
+      "voteIds": [
+        "119-s-1-178"
+      ]
+    }
+  ],
+  "voteIds": [
+    "119-s-1-178"
+  ],
+  "updateDate": "2026-03-12T15:04:57Z",
+  "sources": [
+    {
+      "url": "https://api.congress.gov/v3/amendment/119/samdt/1646?format=json",
+      "retrieved": "2026-12-14T03:04:31.489Z",
+      "sha256": "950b1c4e02cbef55b2ed0093f4ae79ee028ced24df077044c251bbbb9c20930a"
+    },
+    {
+      "url": "https://api.congress.gov/v3/amendment/119/samdt/1646/actions?format=json&limit=250&offset=0",
+      "retrieved": "2026-12-14T03:04:30.756Z",
+      "sha256": "e4ce29617a75150c4a46a401fba8e8c56182236fa3869af873e7f95303903991"
+    }
+  ],
+  "chamber": "senate",
+  "purpose": "To prevent any disruption in security assistance to Ukraine.",
+  "sponsor": "B001267",
+  "amends": {
+    "type": "amendment",
+    "id": "119-samdt-1717"
+  },
+  "latestAction": {
+    "actionDate": "2025-04-04",
+    "text": "Amendment SA 1646 not agreed to in Senate by Yea-Nay Vote. 48 - 51. Record Vote Number: 178."
+  }
+}

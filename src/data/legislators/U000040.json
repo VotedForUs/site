@@ -1,125 +1,51 @@
 {
-  "addressInformation": {
-    "city": "Washington",
-    "district": "DC",
-    "officeAddress": "2228 Rayburn House Office Building",
-    "phoneNumber": "(202) 225-2976",
-    "zipCode": 20515
-  },
-  "bioguideId": "U000040",
-  "birthYear": "1986",
-  "cosponsoredLegislation": {
-    "count": 1046,
-    "url": "https://api.congress.gov/v3/member/U000040/cosponsored-legislation"
-  },
-  "currentMember": true,
-  "depiction": {
-    "attribution": "Image courtesy of the Member",
-    "imageUrl": "/images/legislators/U000040.jpg"
-  },
-  "directOrderName": "Lauren Underwood",
-  "district": 14,
-  "firstName": "Lauren",
-  "honorificName": "Ms.",
-  "invertedOrderName": "Underwood, Lauren",
+  "bioguide": "U000040",
+  "displayName": "Lauren Underwood",
   "lastName": "Underwood",
-  "officialWebsiteUrl": "https://underwood.house.gov/",
+  "sortName": "underwood lauren",
+  "knownAs": [],
+  "chamber": "house",
+  "state": "IL",
+  "party": "D",
   "partyHistory": [
     {
-      "partyAbbreviation": "D",
-      "partyName": "Democratic",
-      "startYear": 2019
+      "party": "D",
+      "start": "2019-01-03"
     }
   ],
-  "previousNames": [
-    {
-      "directOrderName": "Lauren Underwood",
-      "endDate": "2024-06-03T03:59:59Z",
-      "firstName": "Lauren",
-      "honorificName": "Ms.",
-      "invertedOrderName": "Underwood, Lauren",
-      "lastName": "Underwood",
-      "startDate": "2023-06-01T04:00:00Z"
-    },
-    {
-      "directOrderName": "Lauren Underwood",
-      "endDate": "2023-06-01T03:59:59Z",
-      "firstName": "Lauren",
-      "honorificName": "Ms.",
-      "invertedOrderName": "Underwood, Lauren",
-      "lastName": "Underwood",
-      "startDate": "2019-01-03T05:00:00Z"
-    },
-    {
-      "directOrderName": "Lauren Underwood",
-      "endDate": "2025-01-17T04:59:59Z",
-      "firstName": "Lauren",
-      "honorificName": "Ms.",
-      "invertedOrderName": "Underwood, Lauren",
-      "lastName": "Underwood",
-      "startDate": "2024-06-03T04:00:00Z"
-    },
-    {
-      "directOrderName": "Lauren Underwood",
-      "firstName": "Lauren",
-      "honorificName": "Ms.",
-      "invertedOrderName": "Underwood, Lauren",
-      "lastName": "Underwood",
-      "startDate": "2025-01-17T05:00:00Z"
-    }
-  ],
-  "sponsoredLegislation": {
-    "count": 119,
-    "url": "https://api.congress.gov/v3/member/U000040/sponsored-legislation"
+  "current": true,
+  "portrait": {
+    "file": "portraits/U000040.jpg",
+    "sourceUrl": "https://www.congress.gov/img/member/u000040_200.jpg",
+    "attribution": "Image courtesy of the Member"
   },
-  "state": "Illinois",
-  "terms": [
+  "sources": [
     {
-      "chamber": "House of Representatives",
-      "congress": 116,
-      "district": 14,
-      "endYear": 2021,
-      "memberType": "Representative",
-      "startYear": 2019,
-      "stateCode": "IL",
-      "stateName": "Illinois"
+      "url": "https://raw.githubusercontent.com/unitedstates/congress-legislators/main/legislators-historical.yaml",
+      "retrieved": "2026-12-14T02:22:17.006Z",
+      "sha256": "1f0363d15fe61482002cc34bfeec629d5bfda6e1cf51ed911b0dfeeb2e6e7170"
     },
     {
-      "chamber": "House of Representatives",
-      "congress": 117,
-      "district": 14,
-      "endYear": 2023,
-      "memberType": "Representative",
-      "startYear": 2021,
-      "stateCode": "IL",
-      "stateName": "Illinois"
+      "url": "https://raw.githubusercontent.com/unitedstates/congress-legislators/main/legislators-current.yaml",
+      "retrieved": "2026-12-14T02:22:16.533Z",
+      "sha256": "1758d2f9070b812a31430b92f5bf7f1f4ee67781a9200a65332af40cfebfc06e"
     },
     {
-      "chamber": "House of Representatives",
-      "congress": 118,
-      "district": 14,
-      "endYear": 2025,
-      "memberType": "Representative",
-      "startYear": 2023,
-      "stateCode": "IL",
-      "stateName": "Illinois"
+      "url": "https://raw.githubusercontent.com/unitedstates/congress-legislators/main/legislators-social-media.yaml",
+      "retrieved": "2026-12-14T02:22:16.496Z",
+      "sha256": "b469a0f3641099f473f08c2c505aa2dc7307fa16064924893c56cc10c4829bb6"
     },
     {
-      "chamber": "House of Representatives",
-      "congress": 119,
-      "district": 14,
-      "memberType": "Representative",
-      "startYear": 2025,
-      "stateCode": "IL",
-      "stateName": "Illinois"
+      "url": "https://api.congress.gov/v3/member/U000040?format=json",
+      "retrieved": "2026-12-13T15:35:41.559Z",
+      "sha256": "4f867808ceacd7235a469cd9371d265960583eab629df9e15a8b9219c88ef63b"
     }
   ],
-  "updateDate": "2025-09-24T07:40:15Z",
-  "id": {
-    "bioguide": "U000040",
-    "fec": [
-      "H8IL14174"
-    ],
+  "firstName": "Lauren",
+  "district": 14,
+  "officialWebsiteUrl": "https://underwood.house.gov/",
+  "ids": {
+    "fec": "H8IL14174",
     "govtrack": 412776,
     "wikipedia": "Lauren Underwood",
     "wikidata": "Q48471874",
@@ -128,30 +54,9 @@
     "icpsr": 21979,
     "google_entity_id": "kg:/g/11gfm73_1z",
     "pictorial": 13046,
-    "ballotpedia": "Lauren Underwood",
-    "twitter": "RepUnderwood",
-    "twitter_id": 1080539438508400600,
-    "bluesky": "underwood.house.gov"
+    "ballotpedia": "Lauren Underwood"
   },
-  "name": {
-    "first": "Lauren",
-    "last": "Underwood",
-    "official_full": "Lauren Underwood"
-  },
-  "bio": {
-    "gender": "F",
-    "birthday": "1986-10-04"
-  },
-  "latest_term": {
-    "type": "rep",
-    "start": "2025-01-03",
-    "end": "2027-01-03",
-    "state": "IL",
-    "district": 14,
-    "party": "Democrat",
-    "url": "https://underwood.house.gov",
-    "address": "2228 Rayburn House Office Building Washington DC 20515-1314",
-    "office": "2228 Rayburn House Office Building",
-    "phone": "202-225-2976"
+  "social": {
+    "twitter": "RepUnderwood"
   }
 }

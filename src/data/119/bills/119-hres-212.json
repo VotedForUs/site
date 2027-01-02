@@ -1,0 +1,111 @@
+{
+  "id": "119-hres-212",
+  "congress": 119,
+  "type": "hres",
+  "number": 212,
+  "title": "Returning Senate Joint Resolution 3 to the Senate.",
+  "titles": [
+    {
+      "title": "Returning Senate Joint Resolution 3 to the Senate.",
+      "titleType": "Display Title"
+    },
+    {
+      "title": "Returning Senate Joint Resolution 3 to the Senate.",
+      "titleType": "Official Title from EH (Engrossed in House) bill text",
+      "chamberName": "House",
+      "billTextVersionCode": "EH"
+    },
+    {
+      "title": "Returning Senate Joint Resolution 3 to the Senate.",
+      "titleType": "Official Title as Introduced"
+    }
+  ],
+  "crsSummaries": [],
+  "relatedBills": [
+    {
+      "id": "119-hjres-25",
+      "relationships": [
+        {
+          "identifiedBy": "CRS",
+          "type": "Contained in public law"
+        }
+      ]
+    },
+    {
+      "id": "119-sjres-3",
+      "relationships": [
+        {
+          "identifiedBy": "House",
+          "type": "Related bill"
+        }
+      ]
+    }
+  ],
+  "laws": [],
+  "status": "inProgress",
+  "timeline": [
+    {
+      "actionDate": "2025-03-11",
+      "actor": "House",
+      "text": "Considered as privileged matter. (consideration: CR H1093)",
+      "voteIds": [],
+      "actionTime": "14:14:47"
+    },
+    {
+      "actionDate": "2025-03-11",
+      "actor": "House",
+      "text": "On agreeing to the resolution Agreed to without objection. (text: CR H1093)",
+      "voteIds": [
+        "119-h-20250311-hres212-uc"
+      ],
+      "actionTime": "14:15:47"
+    },
+    {
+      "actionDate": "2025-03-11",
+      "actor": "House",
+      "text": "Motion to reconsider laid on the table Agreed to without objection.",
+      "voteIds": [],
+      "actionTime": "14:15:53"
+    }
+  ],
+  "finalVotes": {},
+  "voteIds": [
+    "119-h-20250311-hres212-uc"
+  ],
+  "sources": [
+    {
+      "url": "https://api.congress.gov/v3/bill/119/hres/212?format=json",
+      "retrieved": "2026-12-14T02:50:36.946Z",
+      "sha256": "f12716339692cd60b92dde090c5d62c198fcb90162bc03984cf110235b24f84a"
+    },
+    {
+      "url": "https://api.congress.gov/v3/bill/119/hres/212/actions?format=json&limit=250&offset=0",
+      "retrieved": "2026-12-14T02:50:36.498Z",
+      "sha256": "c55892547c9bbb0aed0db9059a5a2920c83d495ee21a0cb06b554b2ab5a1b952"
+    },
+    {
+      "url": "https://api.congress.gov/v3/bill/119/hres/212/titles?format=json&limit=250",
+      "retrieved": "2026-12-14T02:50:37.526Z",
+      "sha256": "b9697c64445f7113ea33387c0e41779b0b7e7176bbd2c7737cb5399f475eb87c"
+    },
+    {
+      "url": "https://api.congress.gov/v3/bill/119/hres/212/summaries?format=json&limit=250&offset=0",
+      "retrieved": "2026-12-14T02:50:38.269Z",
+      "sha256": "aa4bf82e71c5689ad98a5cbd31ae553ffdf48d2a9d70471c2402cd73fd63725b"
+    },
+    {
+      "url": "https://api.congress.gov/v3/bill/119/hres/212/relatedbills?format=json&limit=250&offset=0",
+      "retrieved": "2026-12-14T02:50:39.137Z",
+      "sha256": "6b226e465dfd7928f462e7dabb1f1af71410625b889f276c809412a19be8b639"
+    }
+  ],
+  "introducedDate": "2025-03-11",
+  "originChamber": "house",
+  "sponsor": "S001195",
+  "policyArea": "Taxation",
+  "latestAction": {
+    "actionDate": "2025-03-11",
+    "text": "Motion to reconsider laid on the table Agreed to without objection."
+  },
+  "updateDate": "2026-07-11T21:24:28Z"
+}

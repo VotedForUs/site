@@ -68,6 +68,28 @@ export function formatMemberSubtitle(
 }
 
 /**
+ * A member's office, as schema.org `jobTitle` names it.
+ *
+ * @param chamber - `sen` or `rep`
+ * @returns "U.S. Senator" or "U.S. Representative"
+ */
+export function memberOffice(chamber: 'sen' | 'rep'): string {
+  return chamber === 'sen' ? 'U.S. Senator' : 'U.S. Representative';
+}
+
+/**
+ * The seat a member holds, as schema.org `workLocation` names it.
+ *
+ * @param state - Two-letter state or territory
+ * @param district - House district; 0 is an at-large seat; none for a senator
+ * @returns "AL-4", "VT at large", or a senator's "VT"
+ */
+export function memberSeat(state: string, district?: number): string {
+  if (district) return `${state}-${district}`;
+  return district === 0 ? `${state} at large` : state;
+}
+
+/**
  * Label above the vote cast line.
  *
  * @param proc - Procedural kind, or null for a recorded vote.
@@ -77,6 +99,26 @@ export function voteVerbLabel(proc: ProceduralVoteCastKind | null): string {
   if (proc === 'unanimous-consent') return 'joined';
   if (proc === 'voice-vote') return 'joined a';
   return 'voted';
+}
+
+/**
+ * The tag for one member's cast, and the kind of vote it came from.
+ *
+ * A vote with no roll call has no per-member position on the record, but every
+ * member could have demanded one, so not demanding it is consent: the tag reads
+ * Yea. That is only defensible while the kind is named with it, so `kind` is
+ * non-null exactly when the caller must render it beside the tag. The stored
+ * `UC` and `vv` never come back out.
+ *
+ * @param voteCast - Raw or display cast (`Yea`, or leftover `UC` / `vv`).
+ * @param recordType - Package `recordType` when the caller has it.
+ * @returns The tag to render, and the kind that has to accompany it.
+ */
+export function castTag(voteCast: string, recordType?: string): { label: string; kind: string | null } {
+  const proc = proceduralVoteCastKind(voteCast, recordType);
+  return proc
+    ? { label: 'Yea', kind: actionOptionLabel(voteCast, proc) }
+    : { label: voteCast, kind: null };
 }
 
 /** Precomputed display strings for a legislator vote view. */

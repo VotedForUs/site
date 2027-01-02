@@ -1,0 +1,77 @@
+{
+  "id": "119-samdt-3109",
+  "congress": 119,
+  "type": "samdt",
+  "number": 3109,
+  "timeline": [
+    {
+      "actionDate": "2025-07-29",
+      "actor": null,
+      "text": "Senate amendment submitted",
+      "voteIds": []
+    },
+    {
+      "actionDate": "2025-10-09",
+      "actor": null,
+      "text": "Roll call votes on amendments in Senate: Amendment SA 3109, under the order of 10/9/2025, not having achieved 60 votes in the affirmative, not agreed to in Senate by Yea-Nay Vote. 46 - 50. Record Vote Number: 565.",
+      "voteIds": [
+        "119-s-1-565"
+      ]
+    },
+    {
+      "actionDate": "2025-10-09",
+      "actor": null,
+      "text": "Senate amendment not agreed to: Amendment SA 3109, under the order of 10/9/2025, not having achieved 60 votes in the affirmative, not agreed to in Senate by Yea-Nay Vote. 46 - 50. Record Vote Number: 565.",
+      "voteIds": [
+        "119-s-1-565"
+      ]
+    },
+    {
+      "actionDate": "2025-10-09",
+      "actor": null,
+      "text": "Senate amendment proposed (on the floor): Amendment SA 3109 proposed by Senator Schumer to Amendment SA 3748.",
+      "voteIds": []
+    },
+    {
+      "actionDate": "2025-10-09",
+      "actor": "Senate",
+      "text": "Amendment SA 3109 proposed by Senator Schumer to Amendment SA 3748. (consideration: CR S7070-7071)",
+      "voteIds": []
+    },
+    {
+      "actionDate": "2025-10-09",
+      "actor": "Senate",
+      "text": "Amendment SA 3109, under the order of 10/9/2025, not having achieved 60 votes in the affirmative, not agreed to in Senate by Yea-Nay Vote. 46 - 50. Record Vote Number: 565.",
+      "voteIds": [
+        "119-s-1-565"
+      ]
+    }
+  ],
+  "voteIds": [
+    "119-s-1-565"
+  ],
+  "updateDate": "2026-06-17T11:08:29Z",
+  "sources": [
+    {
+      "url": "https://api.congress.gov/v3/amendment/119/samdt/3109?format=json",
+      "retrieved": "2026-12-14T03:05:56.945Z",
+      "sha256": "3e25c3bf44d8f8be5595e48dfb94dd5c8458c401a4f21d280785c560a73385bb"
+    },
+    {
+      "url": "https://api.congress.gov/v3/amendment/119/samdt/3109/actions?format=json&limit=250&offset=0",
+      "retrieved": "2026-12-14T03:05:56.396Z",
+      "sha256": "e33ebf43852d0d87e2b69fd6ec76f8be467e0fe7bcca014543f731853e24ff65"
+    }
+  ],
+  "chamber": "senate",
+  "purpose": "To prohibit the use of funds to procure or modify foreign aircraft for presidential airlift.",
+  "sponsor": "S000148",
+  "amends": {
+    "type": "amendment",
+    "id": "119-samdt-3748"
+  },
+  "latestAction": {
+    "actionDate": "2025-10-09",
+    "text": "Amendment SA 3109, under the order of 10/9/2025, not having achieved 60 votes in the affirmative, not agreed to in Senate by Yea-Nay Vote. 46 - 50. Record Vote Number: 565."
+  }
+}

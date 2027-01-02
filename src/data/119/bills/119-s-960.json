@@ -1,0 +1,121 @@
+{
+  "id": "119-s-960",
+  "congress": 119,
+  "type": "s",
+  "number": 960,
+  "title": "Justice for Murder Victims Act",
+  "titles": [
+    {
+      "title": "Justice for Murder Victims Act",
+      "titleType": "Display Title"
+    },
+    {
+      "title": "Justice for Murder Victims Act",
+      "titleType": "Short Title(s) as Passed Senate",
+      "chamberName": "Senate",
+      "billTextVersionCode": "ES"
+    },
+    {
+      "title": "A bill to ensure that homicides can be prosecuted under Federal law without regard to the time elapsed between the act or omission that caused the death of the victim and the death itself.",
+      "titleType": "Official Title as Introduced"
+    }
+  ],
+  "crsSummaries": [
+    {
+      "actionDate": "2025-03-11",
+      "actionDesc": "Passed Senate",
+      "text": "<p><b>Justice for Murder Victims Act</b></p> <p>This bill allows a prosecution to be instituted for any federal homicide offense without regard to the time that elapsed between the act or omission that caused the death of the victim and the death of the victim. </p>",
+      "updateDate": "2026-04-07T19:59:01Z",
+      "versionCode": "55"
+    }
+  ],
+  "relatedBills": [
+    {
+      "id": "119-hr-1353",
+      "relationships": [
+        {
+          "identifiedBy": "CRS",
+          "type": "Related bill"
+        }
+      ]
+    }
+  ],
+  "laws": [],
+  "status": "inProgress",
+  "timeline": [
+    {
+      "actionDate": "2025-03-11",
+      "actor": null,
+      "text": "Introduced in Senate",
+      "voteIds": []
+    },
+    {
+      "actionDate": "2025-03-11",
+      "actor": "Senate",
+      "text": "Introduced in the Senate, read twice, considered, read the third time, and passed without amendment by Unanimous Consent. (consideration: CR S1675-1676; text: CR S1676)",
+      "voteIds": [
+        "119-s-20250311-s960-uc"
+      ]
+    },
+    {
+      "actionDate": "2025-03-12",
+      "actor": "Senate",
+      "text": "Message on Senate action sent to the House.",
+      "voteIds": []
+    },
+    {
+      "actionDate": "2025-03-14",
+      "actor": "House",
+      "text": "Received in the House.",
+      "voteIds": [],
+      "actionTime": "09:03:20"
+    },
+    {
+      "actionDate": "2025-03-14",
+      "actor": "House",
+      "text": "Held at the desk.",
+      "voteIds": [],
+      "actionTime": "09:03:30"
+    }
+  ],
+  "finalVotes": {},
+  "voteIds": [
+    "119-s-20250311-s960-uc"
+  ],
+  "sources": [
+    {
+      "url": "https://api.congress.gov/v3/bill/119/s/960?format=json",
+      "retrieved": "2026-12-14T03:04:10.299Z",
+      "sha256": "3f59859b73604a0ebe33f4dcdee1294c1bea84b26e5af96fb4b6533630955149"
+    },
+    {
+      "url": "https://api.congress.gov/v3/bill/119/s/960/actions?format=json&limit=250&offset=0",
+      "retrieved": "2026-12-14T03:04:09.553Z",
+      "sha256": "10a4286fa39a27397dddce6c7314a0cbbe027570323c40f2b052e8840bbe4e2c"
+    },
+    {
+      "url": "https://api.congress.gov/v3/bill/119/s/960/titles?format=json&limit=250",
+      "retrieved": "2026-12-14T03:04:11.853Z",
+      "sha256": "03cdce2d3d4149091ebc2dbb9631db41c4887256dc2fb1536719842dd5ab9848"
+    },
+    {
+      "url": "https://api.congress.gov/v3/bill/119/s/960/summaries?format=json&limit=250&offset=0",
+      "retrieved": "2026-12-14T03:04:12.506Z",
+      "sha256": "ebb894a2abd93fb2d4a9d499ceb72c7be1fdbd8144b1dc95b33c19430a25177d"
+    },
+    {
+      "url": "https://api.congress.gov/v3/bill/119/s/960/relatedbills?format=json&limit=250&offset=0",
+      "retrieved": "2026-12-14T03:04:13.085Z",
+      "sha256": "d7ae1838df7c25b8d2f19fd9df3aca91ab7dd6c0c91159792e5d0dc54828f13f"
+    }
+  ],
+  "introducedDate": "2025-03-11",
+  "originChamber": "senate",
+  "sponsor": "G000386",
+  "policyArea": "Crime and Law Enforcement",
+  "latestAction": {
+    "actionDate": "2025-03-14",
+    "text": "Held at the desk."
+  },
+  "updateDate": "2026-04-07T19:59:20Z"
+}

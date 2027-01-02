@@ -1,132 +1,64 @@
 {
-  "addressInformation": {
-    "city": "Washington",
-    "district": "DC",
-    "officeAddress": "1620 Longworth House Office Building",
-    "phoneNumber": "(202) 225-6416",
-    "zipCode": 20515
-  },
-  "bioguideId": "H001094",
-  "birthYear": "1964",
-  "cosponsoredLegislation": {
-    "count": 567,
-    "url": "https://api.congress.gov/v3/member/H001094/cosponsored-legislation"
-  },
-  "currentMember": true,
-  "depiction": {
-    "attribution": "Image courtesy of the Member",
-    "imageUrl": "/images/legislators/H001094.jpg"
-  },
-  "directOrderName": "Val T. Hoyle",
-  "district": 4,
-  "firstName": "Val",
-  "honorificName": "Ms.",
-  "invertedOrderName": "Hoyle, Val T.",
+  "bioguide": "H001094",
+  "displayName": "Val T. Hoyle",
   "lastName": "Hoyle",
-  "middleName": "T.",
-  "officialWebsiteUrl": "https://hoyle.house.gov",
+  "sortName": "hoyle valerie anne",
+  "knownAs": [
+    "Valerie"
+  ],
+  "chamber": "house",
+  "state": "OR",
+  "party": "D",
   "partyHistory": [
     {
-      "partyAbbreviation": "D",
-      "partyName": "Democratic",
-      "startYear": 2023
+      "party": "D",
+      "start": "2023-01-03"
     }
   ],
-  "previousNames": [
-    {
-      "directOrderName": "Val T. Hoyle",
-      "endDate": "2024-02-27T13:20:56Z",
-      "firstName": "Val",
-      "invertedOrderName": "Hoyle, Val T.",
-      "lastName": "Hoyle",
-      "middleName": "T.",
-      "startDate": "2023-01-03T17:00:00Z"
-    },
-    {
-      "directOrderName": "Val T. Hoyle",
-      "endDate": "2024-06-03T03:59:59Z",
-      "firstName": "Val",
-      "honorificName": "Ms.",
-      "invertedOrderName": "Hoyle, Val T.",
-      "lastName": "Hoyle",
-      "middleName": "T.",
-      "startDate": "2024-02-27T13:20:57Z"
-    },
-    {
-      "directOrderName": "Val T. Hoyle",
-      "firstName": "Val",
-      "honorificName": "Ms.",
-      "invertedOrderName": "Hoyle, Val T.",
-      "lastName": "Hoyle",
-      "middleName": "T.",
-      "startDate": "2024-06-03T04:00:00Z"
-    }
-  ],
-  "sponsoredLegislation": {
-    "count": 21,
-    "url": "https://api.congress.gov/v3/member/H001094/sponsored-legislation"
+  "current": true,
+  "portrait": {
+    "file": "portraits/H001094.jpg",
+    "sourceUrl": "https://www.congress.gov/img/member/h001094_200.jpg",
+    "attribution": "Image courtesy of the Member"
   },
-  "state": "Oregon",
-  "terms": [
+  "sources": [
     {
-      "chamber": "House of Representatives",
-      "congress": 118,
-      "district": 4,
-      "endYear": 2025,
-      "memberType": "Representative",
-      "startYear": 2023,
-      "stateCode": "OR",
-      "stateName": "Oregon"
+      "url": "https://raw.githubusercontent.com/unitedstates/congress-legislators/main/legislators-historical.yaml",
+      "retrieved": "2026-12-14T02:22:17.006Z",
+      "sha256": "1f0363d15fe61482002cc34bfeec629d5bfda6e1cf51ed911b0dfeeb2e6e7170"
     },
     {
-      "chamber": "House of Representatives",
-      "congress": 119,
-      "district": 4,
-      "memberType": "Representative",
-      "startYear": 2025,
-      "stateCode": "OR",
-      "stateName": "Oregon"
+      "url": "https://raw.githubusercontent.com/unitedstates/congress-legislators/main/legislators-current.yaml",
+      "retrieved": "2026-12-14T02:22:16.533Z",
+      "sha256": "1758d2f9070b812a31430b92f5bf7f1f4ee67781a9200a65332af40cfebfc06e"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/unitedstates/congress-legislators/main/legislators-social-media.yaml",
+      "retrieved": "2026-12-14T02:22:16.496Z",
+      "sha256": "b469a0f3641099f473f08c2c505aa2dc7307fa16064924893c56cc10c4829bb6"
+    },
+    {
+      "url": "https://api.congress.gov/v3/member/H001094?format=json",
+      "retrieved": "2026-12-13T15:32:08.314Z",
+      "sha256": "b9b589af2acfd2875c615e9e96f602b0a34823a4e35a60c3af508063cf899a4c"
     }
   ],
-  "updateDate": "2025-09-24T07:40:18Z",
-  "id": {
-    "bioguide": "H001094",
-    "fec": [
-      "H2OR04095"
-    ],
+  "firstName": "Valerie",
+  "district": 4,
+  "officialWebsiteUrl": "https://hoyle.house.gov",
+  "ids": {
+    "fec": "H2OR04095",
     "govtrack": 456932,
     "opensecrets": "N00049734",
     "wikidata": "Q7909103",
     "wikipedia": "Val Hoyle",
     "votesmart": 116336,
     "ballotpedia": "Val Hoyle",
-    "pictorial": 13218,
+    "pictorial": 13218
+  },
+  "social": {
     "twitter": "repvalhoyle",
-    "twitter_id": 1612865196489412600,
     "facebook": "repvalhoyle",
-    "instagram": "RepHoyle",
-    "bluesky": "repvalhoyle.bsky.social"
-  },
-  "name": {
-    "first": "Valerie",
-    "middle": "Anne",
-    "last": "Hoyle",
-    "official_full": "Val T. Hoyle"
-  },
-  "bio": {
-    "gender": "F",
-    "birthday": "1964-02-14"
-  },
-  "latest_term": {
-    "type": "rep",
-    "start": "2025-01-03",
-    "end": "2027-01-03",
-    "state": "OR",
-    "district": 4,
-    "party": "Democrat",
-    "url": "https://hoyle.house.gov",
-    "address": "1620 Longworth House Office Building Washington DC 20515-3704",
-    "office": "1620 Longworth House Office Building",
-    "phone": "202-225-6416"
+    "instagram": "RepHoyle"
   }
 }

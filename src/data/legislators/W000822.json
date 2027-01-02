@@ -1,127 +1,51 @@
 {
-  "addressInformation": {
-    "city": "Washington",
-    "district": "DC",
-    "officeAddress": "168 Cannon House Office Building",
-    "phoneNumber": "(202) 225-5801",
-    "zipCode": 20515
-  },
-  "bioguideId": "W000822",
-  "birthYear": "1945",
-  "cosponsoredLegislation": {
-    "count": 3978,
-    "url": "https://api.congress.gov/v3/member/W000822/cosponsored-legislation"
-  },
-  "currentMember": true,
-  "depiction": {
-    "attribution": "Image courtesy of the Member",
-    "imageUrl": "/images/legislators/W000822.jpg"
-  },
-  "directOrderName": "Bonnie Watson Coleman",
-  "district": 12,
-  "firstName": "Bonnie",
-  "honorificName": "Mrs.",
-  "invertedOrderName": "Watson Coleman, Bonnie",
+  "bioguide": "W000822",
+  "displayName": "Bonnie Watson Coleman",
   "lastName": "Watson Coleman",
-  "officialWebsiteUrl": "https://watsoncoleman.house.gov/",
+  "sortName": "watson coleman bonnie",
+  "knownAs": [],
+  "chamber": "house",
+  "state": "NJ",
+  "party": "D",
   "partyHistory": [
     {
-      "partyAbbreviation": "D",
-      "partyName": "Democratic",
-      "startYear": 2015
+      "party": "D",
+      "start": "2015-01-06"
     }
   ],
-  "previousNames": [
-    {
-      "directOrderName": "Bonnie Watson Coleman",
-      "endDate": "2024-06-03T03:59:59Z",
-      "firstName": "Bonnie",
-      "honorificName": "Mrs.",
-      "invertedOrderName": "Watson Coleman, Bonnie",
-      "lastName": "Watson Coleman",
-      "startDate": "2015-01-06T05:00:00Z"
-    },
-    {
-      "directOrderName": "Bonnie Watson Coleman",
-      "firstName": "Bonnie",
-      "honorificName": "Mrs.",
-      "invertedOrderName": "Watson Coleman, Bonnie",
-      "lastName": "Watson Coleman",
-      "startDate": "2024-06-03T04:00:00Z"
-    }
-  ],
-  "sponsoredLegislation": {
-    "count": 194,
-    "url": "https://api.congress.gov/v3/member/W000822/sponsored-legislation"
+  "current": true,
+  "portrait": {
+    "file": "portraits/W000822.jpg",
+    "sourceUrl": "https://www.congress.gov/img/member/w000822_200.jpg",
+    "attribution": "Image courtesy of the Member"
   },
-  "state": "New Jersey",
-  "terms": [
+  "sources": [
     {
-      "chamber": "House of Representatives",
-      "congress": 114,
-      "district": 12,
-      "endYear": 2017,
-      "memberType": "Representative",
-      "startYear": 2015,
-      "stateCode": "NJ",
-      "stateName": "New Jersey"
+      "url": "https://raw.githubusercontent.com/unitedstates/congress-legislators/main/legislators-historical.yaml",
+      "retrieved": "2026-12-14T02:22:17.006Z",
+      "sha256": "1f0363d15fe61482002cc34bfeec629d5bfda6e1cf51ed911b0dfeeb2e6e7170"
     },
     {
-      "chamber": "House of Representatives",
-      "congress": 115,
-      "district": 12,
-      "endYear": 2019,
-      "memberType": "Representative",
-      "startYear": 2017,
-      "stateCode": "NJ",
-      "stateName": "New Jersey"
+      "url": "https://raw.githubusercontent.com/unitedstates/congress-legislators/main/legislators-current.yaml",
+      "retrieved": "2026-12-14T02:22:16.533Z",
+      "sha256": "1758d2f9070b812a31430b92f5bf7f1f4ee67781a9200a65332af40cfebfc06e"
     },
     {
-      "chamber": "House of Representatives",
-      "congress": 116,
-      "district": 12,
-      "endYear": 2021,
-      "memberType": "Representative",
-      "startYear": 2019,
-      "stateCode": "NJ",
-      "stateName": "New Jersey"
+      "url": "https://raw.githubusercontent.com/unitedstates/congress-legislators/main/legislators-social-media.yaml",
+      "retrieved": "2026-12-14T02:22:16.496Z",
+      "sha256": "b469a0f3641099f473f08c2c505aa2dc7307fa16064924893c56cc10c4829bb6"
     },
     {
-      "chamber": "House of Representatives",
-      "congress": 117,
-      "district": 12,
-      "endYear": 2023,
-      "memberType": "Representative",
-      "startYear": 2021,
-      "stateCode": "NJ",
-      "stateName": "New Jersey"
-    },
-    {
-      "chamber": "House of Representatives",
-      "congress": 118,
-      "district": 12,
-      "endYear": 2025,
-      "memberType": "Representative",
-      "startYear": 2023,
-      "stateCode": "NJ",
-      "stateName": "New Jersey"
-    },
-    {
-      "chamber": "House of Representatives",
-      "congress": 119,
-      "district": 12,
-      "memberType": "Representative",
-      "startYear": 2025,
-      "stateCode": "NJ",
-      "stateName": "New Jersey"
+      "url": "https://api.congress.gov/v3/member/W000822?format=json",
+      "retrieved": "2026-12-13T15:36:06.323Z",
+      "sha256": "d087c709707f3b21192f1565135d0aa002ff5dc32e8810e21d2c036f1423e4b8"
     }
   ],
-  "updateDate": "2025-09-24T07:40:14Z",
-  "id": {
-    "bioguide": "W000822",
-    "fec": [
-      "H4NJ12149"
-    ],
+  "firstName": "Bonnie",
+  "district": 12,
+  "officialWebsiteUrl": "https://watsoncoleman.house.gov/",
+  "ids": {
+    "fec": "H4NJ12149",
     "govtrack": 412644,
     "opensecrets": "N00036158",
     "thomas": "02259",
@@ -134,33 +58,11 @@
     "cspan": 79091,
     "icpsr": 21538,
     "pictorial": 13161,
-    "ballotpedia": "Bonnie Watson Coleman",
+    "ballotpedia": "Bonnie Watson Coleman"
+  },
+  "social": {
     "twitter": "RepBonnie",
     "facebook": "RepBonnie",
-    "youtube_id": "UCrxEaX0VKZKwg3930du2D5A",
-    "twitter_id": 2968451607,
-    "instagram": "repbonnie",
-    "mastodon": "@RepBonnie@mastodon.social"
-  },
-  "name": {
-    "first": "Bonnie",
-    "last": "Watson Coleman",
-    "official_full": "Bonnie Watson Coleman"
-  },
-  "bio": {
-    "gender": "F",
-    "birthday": "1945-02-06"
-  },
-  "latest_term": {
-    "type": "rep",
-    "start": "2025-01-03",
-    "end": "2027-01-03",
-    "state": "NJ",
-    "district": 12,
-    "party": "Democrat",
-    "url": "https://watsoncoleman.house.gov",
-    "address": "168 Cannon House Office Building Washington DC 20515-3012",
-    "office": "168 Cannon House Office Building",
-    "phone": "202-225-5801"
+    "instagram": "repbonnie"
   }
 }

@@ -1,0 +1,77 @@
+{
+  "id": "119-hamdt-259",
+  "congress": 119,
+  "type": "hamdt",
+  "number": 259,
+  "timeline": [
+    {
+      "actionDate": "2026-07-22",
+      "actor": null,
+      "text": "House Amendment Offered",
+      "voteIds": [],
+      "actionTime": "11:31:41"
+    },
+    {
+      "actionDate": "2026-07-22",
+      "actor": null,
+      "text": "Amendment (A018) offered by Mr. Issa. (consideration: CR H5034-5036, H5154; text: CR H5034-5035)",
+      "voteIds": [],
+      "actionTime": "11:31:41"
+    },
+    {
+      "actionDate": "2026-07-22",
+      "actor": null,
+      "text": "Roll call votes on amendments in House",
+      "voteIds": [
+        "119-h-2-274"
+      ],
+      "actionTime": "16:15:48"
+    },
+    {
+      "actionDate": "2026-07-22",
+      "actor": null,
+      "text": "House amendment not agreed to: On agreeing to the Issa amendment (A018) Failed by recorded vote: 207 - 224 (Roll no. 274).",
+      "voteIds": [
+        "119-h-2-274"
+      ],
+      "actionTime": "16:15:48"
+    },
+    {
+      "actionDate": "2026-07-22",
+      "actor": null,
+      "text": "On agreeing to the Issa amendment (A018) Failed by recorded vote: 207 - 224 (Roll no. 274).",
+      "voteIds": [
+        "119-h-2-274"
+      ],
+      "actionTime": "16:15:48"
+    }
+  ],
+  "voteIds": [
+    "119-h-2-274"
+  ],
+  "updateDate": "2026-09-01T08:09:18Z",
+  "sources": [
+    {
+      "url": "https://api.congress.gov/v3/amendment/119/hamdt/259?format=json",
+      "retrieved": "2026-12-14T02:25:49.132Z",
+      "sha256": "04985e1633b715f81db2793cb721a28ef9c7215c3c1aaabf5a74c5e135d2c406"
+    },
+    {
+      "url": "https://api.congress.gov/v3/amendment/119/hamdt/259/actions?format=json&limit=250&offset=0",
+      "retrieved": "2026-12-14T02:25:48.768Z",
+      "sha256": "81e5597335d23f6dfb9ba7b2878c97da9621f7fbbbd4e11e7bb2f7e4b4da8f38"
+    }
+  ],
+  "chamber": "house",
+  "purpose": "Amendment sought to authorize the Secretary to approve any eligible investor and cleared investment professional who meets the program's statutory and regulatory requirements to assess potential investment opportunities that match with the Department of War's requirements or potential requirements. It sought to make clear that the program is not capped, allowing an unlimited number of qualified investors, cleared personnel, and covered companies to participate at the discretion of the Secretary of War.",
+  "description": "An amendment numbered 30 printed in Part A of House Report 119-755 to authorize the Secretary to approve any eligible investor and cleared investment professional who meets the program's statutory and regulatory requirements to assess potential investment opportunities that match with the Department of War's requirements or potential requirements. It also makes clear that the program is not capped, allowing an unlimited number of qualified investors, cleared personnel, and covered companies to participate at the discretion of the Secretary of War.",
+  "sponsor": "I000056",
+  "amends": {
+    "type": "bill",
+    "id": "119-hr-8800"
+  },
+  "latestAction": {
+    "actionDate": "2026-07-22",
+    "text": "On agreeing to the Issa amendment (A018) Failed by recorded vote: 207 - 224 (Roll no. 274)."
+  }
+}

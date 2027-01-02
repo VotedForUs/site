@@ -1,188 +1,73 @@
 {
-  "addressInformation": {
-    "city": "Washington",
-    "district": "DC",
-    "officeAddress": "1026 Longworth House Office Building",
-    "phoneNumber": "(202) 225-2906",
-    "zipCode": 20515
-  },
-  "bioguideId": "P000607",
-  "birthYear": "1964",
-  "cosponsoredLegislation": {
-    "count": 4669,
-    "url": "https://api.congress.gov/v3/member/P000607/cosponsored-legislation"
-  },
-  "currentMember": true,
-  "depiction": {
-    "attribution": "Image courtesy of the Member",
-    "imageUrl": "/images/legislators/P000607.jpg"
-  },
-  "directOrderName": "Mark Pocan",
-  "district": 2,
-  "firstName": "Mark",
-  "honorificName": "Mr.",
-  "invertedOrderName": "Pocan, Mark",
+  "bioguide": "P000607",
+  "displayName": "Mark Pocan",
   "lastName": "Pocan",
-  "officialWebsiteUrl": "https://pocan.house.gov",
+  "sortName": "pocan mark",
+  "knownAs": [],
+  "chamber": "house",
+  "state": "WI",
+  "party": "D",
   "partyHistory": [
     {
-      "partyAbbreviation": "D",
-      "partyName": "Democratic",
-      "startYear": 2013
-    }
-  ],
-  "previousNames": [
-    {
-      "directOrderName": "Mark Pocan",
-      "endDate": "2023-06-01T03:59:59Z",
-      "firstName": "Mark",
-      "honorificName": "Mr.",
-      "invertedOrderName": "Pocan, Mark",
-      "lastName": "Pocan",
-      "startDate": "2013-01-03T05:00:00Z"
+      "party": "D",
+      "start": "2013-01-03",
+      "end": "2015-01-03"
     },
     {
-      "directOrderName": "Mark Pocan",
-      "endDate": "2024-06-03T03:59:59Z",
-      "firstName": "Mark",
-      "honorificName": "Mr.",
-      "invertedOrderName": "Pocan, Mark",
-      "lastName": "Pocan",
-      "startDate": "2023-06-01T04:00:00Z"
-    },
-    {
-      "directOrderName": "Mark Pocan",
-      "firstName": "Mark",
-      "honorificName": "Mr.",
-      "invertedOrderName": "Pocan, Mark",
-      "lastName": "Pocan",
-      "startDate": "2024-06-03T04:00:00Z"
+      "party": "D",
+      "start": "2015-01-06"
     }
   ],
-  "sponsoredLegislation": {
-    "count": 168,
-    "url": "https://api.congress.gov/v3/member/P000607/sponsored-legislation"
+  "current": true,
+  "portrait": {
+    "file": "portraits/P000607.jpg",
+    "sourceUrl": "https://www.congress.gov/img/member/p000607_200.jpg",
+    "attribution": "Image courtesy of the Member"
   },
-  "state": "Wisconsin",
-  "terms": [
+  "sources": [
     {
-      "chamber": "House of Representatives",
-      "congress": 113,
-      "district": 2,
-      "endYear": 2015,
-      "memberType": "Representative",
-      "startYear": 2013,
-      "stateCode": "WI",
-      "stateName": "Wisconsin"
+      "url": "https://raw.githubusercontent.com/unitedstates/congress-legislators/main/legislators-historical.yaml",
+      "retrieved": "2026-12-14T02:22:17.006Z",
+      "sha256": "1f0363d15fe61482002cc34bfeec629d5bfda6e1cf51ed911b0dfeeb2e6e7170"
     },
     {
-      "chamber": "House of Representatives",
-      "congress": 114,
-      "district": 2,
-      "endYear": 2017,
-      "memberType": "Representative",
-      "startYear": 2015,
-      "stateCode": "WI",
-      "stateName": "Wisconsin"
+      "url": "https://raw.githubusercontent.com/unitedstates/congress-legislators/main/legislators-current.yaml",
+      "retrieved": "2026-12-14T02:22:16.533Z",
+      "sha256": "1758d2f9070b812a31430b92f5bf7f1f4ee67781a9200a65332af40cfebfc06e"
     },
     {
-      "chamber": "House of Representatives",
-      "congress": 115,
-      "district": 2,
-      "endYear": 2019,
-      "memberType": "Representative",
-      "startYear": 2017,
-      "stateCode": "WI",
-      "stateName": "Wisconsin"
+      "url": "https://raw.githubusercontent.com/unitedstates/congress-legislators/main/legislators-social-media.yaml",
+      "retrieved": "2026-12-14T02:22:16.496Z",
+      "sha256": "b469a0f3641099f473f08c2c505aa2dc7307fa16064924893c56cc10c4829bb6"
     },
     {
-      "chamber": "House of Representatives",
-      "congress": 116,
-      "district": 2,
-      "endYear": 2021,
-      "memberType": "Representative",
-      "startYear": 2019,
-      "stateCode": "WI",
-      "stateName": "Wisconsin"
-    },
-    {
-      "chamber": "House of Representatives",
-      "congress": 117,
-      "district": 2,
-      "endYear": 2023,
-      "memberType": "Representative",
-      "startYear": 2021,
-      "stateCode": "WI",
-      "stateName": "Wisconsin"
-    },
-    {
-      "chamber": "House of Representatives",
-      "congress": 118,
-      "district": 2,
-      "endYear": 2025,
-      "memberType": "Representative",
-      "startYear": 2023,
-      "stateCode": "WI",
-      "stateName": "Wisconsin"
-    },
-    {
-      "chamber": "House of Representatives",
-      "congress": 119,
-      "district": 2,
-      "memberType": "Representative",
-      "startYear": 2025,
-      "stateCode": "WI",
-      "stateName": "Wisconsin"
+      "url": "https://api.congress.gov/v3/member/P000607?format=json",
+      "retrieved": "2026-12-13T15:34:16.741Z",
+      "sha256": "aa2f62da4cde4c3d87712721661cb04876bb0b6dcb10dfa969605bd0a563159c"
     }
   ],
-  "updateDate": "2025-09-24T07:40:13Z",
-  "id": {
+  "firstName": "Mark",
+  "district": 2,
+  "officialWebsiteUrl": "https://pocan.house.gov",
+  "ids": {
     "govtrack": 412585,
-    "bioguide": "P000607",
     "thomas": "02171",
     "cspan": 79688,
     "votesmart": 26238,
     "wikipedia": "Mark Pocan",
-    "fec": [
-      "H2WI02124"
-    ],
+    "fec": "H2WI02124",
     "opensecrets": "N00033549",
     "ballotpedia": "Mark Pocan",
     "maplight": 1809,
     "icpsr": 21370,
     "wikidata": "Q1900355",
     "google_entity_id": "kg:/m/0gyhpz",
-    "pictorial": 13323,
-    "facebook": "repmarkpocan",
+    "pictorial": 13323
+  },
+  "social": {
     "twitter": "RepMarkPocan",
-    "youtube_id": "UCz5b47WER_u3dUGV_Zi70dQ",
+    "facebook": "repmarkpocan",
     "youtube": "repmarkpocan",
-    "instagram": "repmarkpocan",
-    "instagram_id": 1422301608,
-    "twitter_id": 1206227149,
-    "bluesky": "pocan.house.gov",
-    "tiktok": "repmarkpocan"
-  },
-  "name": {
-    "first": "Mark",
-    "last": "Pocan",
-    "official_full": "Mark Pocan"
-  },
-  "bio": {
-    "gender": "M",
-    "birthday": "1964-08-14"
-  },
-  "latest_term": {
-    "type": "rep",
-    "start": "2025-01-03",
-    "end": "2027-01-03",
-    "state": "WI",
-    "district": 2,
-    "party": "Democrat",
-    "url": "https://pocan.house.gov",
-    "rss_url": "http://pocan.house.gov/rss.xml",
-    "address": "1026 Longworth House Office Building Washington DC 20515-4902",
-    "office": "1026 Longworth House Office Building",
-    "phone": "202-225-2906"
+    "instagram": "repmarkpocan"
   }
 }

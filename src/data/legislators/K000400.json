@@ -1,129 +1,62 @@
 {
-  "addressInformation": {
-    "city": "Washington",
-    "district": "DC",
-    "officeAddress": "144 Cannon House Office Building",
-    "phoneNumber": "(202) 225-7084",
-    "zipCode": 20515
-  },
-  "bioguideId": "K000400",
-  "birthYear": "1972",
-  "cosponsoredLegislation": {
-    "count": 780,
-    "url": "https://api.congress.gov/v3/member/K000400/cosponsored-legislation"
-  },
-  "currentMember": true,
-  "depiction": {
-    "attribution": "Image courtesy of the Member",
-    "imageUrl": "/images/legislators/K000400.jpg"
-  },
-  "directOrderName": "Sydney Kamlager-Dove",
-  "district": 37,
-  "firstName": "Sydney",
-  "honorificName": "Ms.",
-  "invertedOrderName": "Kamlager-Dove, Sydney",
+  "bioguide": "K000400",
+  "displayName": "Sydney Kamlager-Dove",
   "lastName": "Kamlager-Dove",
-  "officialWebsiteUrl": "https://kamlager-dove.house.gov",
+  "sortName": "kamlager dove sydney kai",
+  "knownAs": [],
+  "chamber": "house",
+  "state": "CA",
+  "party": "D",
   "partyHistory": [
     {
-      "partyAbbreviation": "D",
-      "partyName": "Democratic",
-      "startYear": 2023
+      "party": "D",
+      "start": "2023-01-03"
     }
   ],
-  "previousNames": [
-    {
-      "directOrderName": "Sydney Kamlager-Dove",
-      "endDate": "2024-06-03T03:59:59Z",
-      "firstName": "Sydney",
-      "honorificName": "Ms.",
-      "invertedOrderName": "Kamlager-Dove, Sydney",
-      "lastName": "Kamlager-Dove",
-      "startDate": "2023-01-03T17:00:00Z"
-    },
-    {
-      "directOrderName": "Sydney Kamlager-Dove",
-      "endDate": "2025-01-17T04:59:59Z",
-      "firstName": "Sydney",
-      "honorificName": "Ms.",
-      "invertedOrderName": "Kamlager-Dove, Sydney",
-      "lastName": "Kamlager-Dove",
-      "startDate": "2024-06-03T04:00:00Z"
-    },
-    {
-      "directOrderName": "Sydney Kamlager-Dove",
-      "firstName": "Sydney",
-      "honorificName": "Ms.",
-      "invertedOrderName": "Kamlager-Dove, Sydney",
-      "lastName": "Kamlager-Dove",
-      "startDate": "2025-01-17T05:00:00Z"
-    }
-  ],
-  "sponsoredLegislation": {
-    "count": 56,
-    "url": "https://api.congress.gov/v3/member/K000400/sponsored-legislation"
+  "current": true,
+  "portrait": {
+    "file": "portraits/K000400.jpg",
+    "sourceUrl": "https://www.congress.gov/img/member/k000400_200.jpg",
+    "attribution": "Image courtesy of the Member"
   },
-  "state": "California",
-  "terms": [
+  "sources": [
     {
-      "chamber": "House of Representatives",
-      "congress": 118,
-      "district": 37,
-      "endYear": 2025,
-      "memberType": "Representative",
-      "startYear": 2023,
-      "stateCode": "CA",
-      "stateName": "California"
+      "url": "https://raw.githubusercontent.com/unitedstates/congress-legislators/main/legislators-historical.yaml",
+      "retrieved": "2026-12-14T02:22:17.006Z",
+      "sha256": "1f0363d15fe61482002cc34bfeec629d5bfda6e1cf51ed911b0dfeeb2e6e7170"
     },
     {
-      "chamber": "House of Representatives",
-      "congress": 119,
-      "district": 37,
-      "memberType": "Representative",
-      "startYear": 2025,
-      "stateCode": "CA",
-      "stateName": "California"
+      "url": "https://raw.githubusercontent.com/unitedstates/congress-legislators/main/legislators-current.yaml",
+      "retrieved": "2026-12-14T02:22:16.533Z",
+      "sha256": "1758d2f9070b812a31430b92f5bf7f1f4ee67781a9200a65332af40cfebfc06e"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/unitedstates/congress-legislators/main/legislators-social-media.yaml",
+      "retrieved": "2026-12-14T02:22:16.496Z",
+      "sha256": "b469a0f3641099f473f08c2c505aa2dc7307fa16064924893c56cc10c4829bb6"
+    },
+    {
+      "url": "https://api.congress.gov/v3/member/K000400?format=json",
+      "retrieved": "2026-12-13T15:32:42.604Z",
+      "sha256": "02e5e7d237b39710ac1cc35d1fc2cd4665a7040ae4e1191b60273cde3ee55bf8"
     }
   ],
-  "updateDate": "2025-09-24T07:40:17Z",
-  "id": {
-    "bioguide": "K000400",
-    "fec": [
-      "H2CA37304"
-    ],
+  "firstName": "Sydney",
+  "district": 37,
+  "officialWebsiteUrl": "https://kamlager-dove.house.gov",
+  "ids": {
+    "fec": "H2CA37304",
     "govtrack": 456884,
     "opensecrets": "N00049460",
     "wikidata": "Q20177418",
     "wikipedia": "Sydney Kamlager-Dove",
     "ballotpedia": "Sydney Kamlager-Dove",
     "votesmart": 178079,
-    "pictorial": 12951,
+    "pictorial": 12951
+  },
+  "social": {
     "twitter": "RepKamlagerDove",
     "facebook": "RepKamlagerDove",
-    "instagram": "rep_kamlagerdove",
-    "bluesky": "kamlager-dove.house.gov",
-    "threads": "rep_kamlagerdove"
-  },
-  "name": {
-    "first": "Sydney",
-    "middle": "Kai",
-    "last": "Kamlager-Dove",
-    "official_full": "Sydney Kamlager-Dove"
-  },
-  "bio": {
-    "gender": "F",
-    "birthday": "1972-07-20"
-  },
-  "latest_term": {
-    "type": "rep",
-    "start": "2025-01-03",
-    "end": "2027-01-03",
-    "state": "CA",
-    "district": 37,
-    "party": "Democrat",
-    "url": "https://kamlager-dove.house.gov",
-    "address": "144 Cannon House Office Building Washington DC 20515-0537",
-    "office": "144 Cannon House Office Building",
-    "phone": "202-225-7084"
+    "instagram": "rep_kamlagerdove"
   }
 }

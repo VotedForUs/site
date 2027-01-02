@@ -1,0 +1,77 @@
+{
+  "id": "119-hamdt-250",
+  "congress": 119,
+  "type": "hamdt",
+  "number": 250,
+  "timeline": [
+    {
+      "actionDate": "2026-07-21",
+      "actor": null,
+      "text": "House Amendment Offered",
+      "voteIds": [],
+      "actionTime": "18:30:15"
+    },
+    {
+      "actionDate": "2026-07-21",
+      "actor": null,
+      "text": "Amendment (A009) offered by Mr. Carter (GA). (consideration: CR H4995-4996, H5013; text: CR H4995)",
+      "voteIds": [],
+      "actionTime": "18:30:15"
+    },
+    {
+      "actionDate": "2026-07-21",
+      "actor": null,
+      "text": "Roll call votes on amendments in House",
+      "voteIds": [
+        "119-h-2-262"
+      ],
+      "actionTime": "21:32:32"
+    },
+    {
+      "actionDate": "2026-07-21",
+      "actor": null,
+      "text": "House amendment not agreed to: On agreeing to the Carter (GA) amendment (A009) Failed by recorded vote: 201 - 224 (Roll no. 262).",
+      "voteIds": [
+        "119-h-2-262"
+      ],
+      "actionTime": "21:32:32"
+    },
+    {
+      "actionDate": "2026-07-21",
+      "actor": null,
+      "text": "On agreeing to the Carter (GA) amendment (A009) Failed by recorded vote: 201 - 224 (Roll no. 262).",
+      "voteIds": [
+        "119-h-2-262"
+      ],
+      "actionTime": "21:32:32"
+    }
+  ],
+  "voteIds": [
+    "119-h-2-262"
+  ],
+  "updateDate": "2026-07-23T16:36:59Z",
+  "sources": [
+    {
+      "url": "https://api.congress.gov/v3/amendment/119/hamdt/250?format=json",
+      "retrieved": "2026-12-14T02:25:31.780Z",
+      "sha256": "065774f69cd70d9af951d7899857b53e5aacac4d3a8ef6143ff1fa90328a3b52"
+    },
+    {
+      "url": "https://api.congress.gov/v3/amendment/119/hamdt/250/actions?format=json&limit=250&offset=0",
+      "retrieved": "2026-12-14T02:25:30.855Z",
+      "sha256": "b8f3983219c0d5d69d9874284c3d014442dfd41f3e21f7b439a71f520323ceb3"
+    }
+  ],
+  "chamber": "house",
+  "purpose": "Amendment sought to preempt state and local laws that impose requirements different from federal standards on certain defense-related recycling, disposal, and materials recovery activities.",
+  "description": "An amendment numbered 9 printed in Part A of House Report 119-755 to preempt state and local laws that impose requirements different from federal standards on certain defense-related recycling, disposal, and materials recovery activities. Specifically, it targets the mechanical processing of scrap metal and the disposition or recycling of defense articles, including defense equipment, materials, and munitions subject to demilitarization or disposal, so long as state rules are not more stringent or different than the applicable federal framework.",
+  "sponsor": "C001103",
+  "amends": {
+    "type": "bill",
+    "id": "119-hr-8800"
+  },
+  "latestAction": {
+    "actionDate": "2026-07-21",
+    "text": "On agreeing to the Carter (GA) amendment (A009) Failed by recorded vote: 201 - 224 (Roll no. 262)."
+  }
+}

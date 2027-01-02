@@ -1,134 +1,62 @@
 {
-  "addressInformation": {
-    "city": "Washington",
-    "district": "DC",
-    "officeAddress": "1013 Longworth House Office Building",
-    "phoneNumber": "(202) 225-4711",
-    "zipCode": 20515
-  },
-  "bioguideId": "M001239",
-  "birthYear": "1968",
-  "cosponsoredLegislation": {
-    "count": 248,
-    "url": "https://api.congress.gov/v3/member/M001239/cosponsored-legislation"
-  },
-  "currentMember": true,
-  "depiction": {
-    "attribution": "Image courtesy of the Member",
-    "imageUrl": "/images/legislators/M001239.jpg"
-  },
-  "directOrderName": "John J. McGuire III",
-  "district": 5,
-  "firstName": "John",
-  "honorificName": "Mr.",
-  "invertedOrderName": "McGuire, John J.",
+  "bioguide": "M001239",
+  "displayName": "John J. McGuire III",
   "lastName": "McGuire",
-  "middleName": "J.",
-  "officialWebsiteUrl": "https://mcguire.house.gov/",
+  "sortName": "mcguire john j",
+  "knownAs": [],
+  "chamber": "house",
+  "state": "VA",
+  "party": "R",
   "partyHistory": [
     {
-      "partyAbbreviation": "R",
-      "partyName": "Republican",
-      "startYear": 2025
+      "party": "R",
+      "start": "2025-01-03"
     }
   ],
-  "previousNames": [
-    {
-      "directOrderName": "John McGuire",
-      "endDate": "2025-01-10T17:36:18Z",
-      "firstName": "John",
-      "honorificName": "Mr.",
-      "invertedOrderName": "McGuire, John",
-      "lastName": "McGuire",
-      "middleName": "J.",
-      "startDate": "2025-01-03T17:00:00Z"
-    },
-    {
-      "directOrderName": "John McGuire",
-      "endDate": "2025-01-17T04:59:59Z",
-      "firstName": "John",
-      "honorificName": "Mr.",
-      "invertedOrderName": "McGuire, John",
-      "lastName": "McGuire",
-      "middleName": "J.",
-      "startDate": "2025-01-10T17:36:19Z"
-    },
-    {
-      "directOrderName": "John McGuire",
-      "endDate": "2025-04-28T13:04:26Z",
-      "firstName": "John",
-      "honorificName": "Mr.",
-      "invertedOrderName": "McGuire, John",
-      "lastName": "McGuire",
-      "middleName": "J.",
-      "startDate": "2025-01-17T05:00:00Z"
-    },
-    {
-      "directOrderName": "John J. McGuire III",
-      "firstName": "John",
-      "honorificName": "Mr.",
-      "invertedOrderName": "McGuire, John J.",
-      "lastName": "McGuire",
-      "middleName": "J.",
-      "startDate": "2025-04-28T13:04:27Z"
-    }
-  ],
-  "sponsoredLegislation": {
-    "count": 18,
-    "url": "https://api.congress.gov/v3/member/M001239/sponsored-legislation"
+  "current": true,
+  "portrait": {
+    "file": "portraits/M001239.jpg",
+    "sourceUrl": "https://www.congress.gov/img/member/67744ba20b34857ecc909149_200.jpg",
+    "attribution": "Image courtesy of the Member"
   },
-  "state": "Virginia",
-  "suffixName": "III",
-  "terms": [
+  "sources": [
     {
-      "chamber": "House of Representatives",
-      "congress": 119,
-      "district": 5,
-      "memberType": "Representative",
-      "startYear": 2025,
-      "stateCode": "VA",
-      "stateName": "Virginia"
+      "url": "https://raw.githubusercontent.com/unitedstates/congress-legislators/main/legislators-historical.yaml",
+      "retrieved": "2026-12-14T02:22:17.006Z",
+      "sha256": "1f0363d15fe61482002cc34bfeec629d5bfda6e1cf51ed911b0dfeeb2e6e7170"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/unitedstates/congress-legislators/main/legislators-current.yaml",
+      "retrieved": "2026-12-14T02:22:16.533Z",
+      "sha256": "1758d2f9070b812a31430b92f5bf7f1f4ee67781a9200a65332af40cfebfc06e"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/unitedstates/congress-legislators/main/legislators-social-media.yaml",
+      "retrieved": "2026-12-14T02:22:16.496Z",
+      "sha256": "b469a0f3641099f473f08c2c505aa2dc7307fa16064924893c56cc10c4829bb6"
+    },
+    {
+      "url": "https://api.congress.gov/v3/member/M001239?format=json",
+      "retrieved": "2026-12-13T15:33:51.968Z",
+      "sha256": "50cb80944e5b8d6d60fb2bfbeb112e4fb1816e153eaa8a8b48f0527364bd51c8"
     }
   ],
-  "updateDate": "2025-09-24T07:40:20Z",
-  "id": {
-    "bioguide": "M001239",
-    "fec": [
-      "H2VA07196",
-      "H0VA07133"
-    ],
+  "firstName": "John",
+  "district": 5,
+  "officialWebsiteUrl": "https://mcguire.house.gov/",
+  "ids": {
+    "fec": "H2VA07196,H0VA07133",
     "govtrack": 457026,
     "opensecrets": "N00045930",
     "wikipedia": "John McGuire (Virginia politician)",
     "wikidata": "Q47545631",
     "votesmart": 176388,
     "ballotpedia": "John McGuire",
-    "google_entity_id": "kg:/g/11f3w6hjlp",
+    "google_entity_id": "kg:/g/11f3w6hjlp"
+  },
+  "social": {
     "twitter": "RepJohnMcGuire",
     "facebook": "RepJohnMcGuire",
     "instagram": "repjohnmcguire"
-  },
-  "name": {
-    "first": "John",
-    "middle": "J.",
-    "last": "McGuire",
-    "suffix": "III",
-    "official_full": "John J. McGuire III"
-  },
-  "bio": {
-    "gender": "M",
-    "birthday": "1968-08-24"
-  },
-  "latest_term": {
-    "type": "rep",
-    "start": "2025-01-03",
-    "end": "2027-01-03",
-    "state": "VA",
-    "district": 5,
-    "party": "Republican",
-    "address": "1013 Longworth House Office Building Washington DC 20515-4605",
-    "office": "1013 Longworth House Office Building",
-    "phone": "202-225-4711",
-    "url": "https://mcguire.house.gov"
   }
 }

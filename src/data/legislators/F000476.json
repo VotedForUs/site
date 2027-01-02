@@ -1,95 +1,51 @@
 {
-  "addressInformation": {
-    "city": "Washington",
-    "district": "DC",
-    "officeAddress": "1224 Longworth House Office Building",
-    "phoneNumber": "(202) 225-2176",
-    "zipCode": 20515
-  },
-  "bioguideId": "F000476",
-  "birthYear": "1997",
-  "cosponsoredLegislation": {
-    "count": 875,
-    "url": "https://api.congress.gov/v3/member/F000476/cosponsored-legislation"
-  },
-  "currentMember": true,
-  "depiction": {
-    "attribution": "Image courtesy of the Member",
-    "imageUrl": "/images/legislators/F000476.jpg"
-  },
-  "directOrderName": "Maxwell Frost",
-  "district": 10,
-  "firstName": "Maxwell",
-  "honorificName": "Mr.",
-  "invertedOrderName": "Frost, Maxwell",
+  "bioguide": "F000476",
+  "displayName": "Maxwell Frost",
   "lastName": "Frost",
-  "officialWebsiteUrl": "https://frost.house.gov",
+  "sortName": "frost maxwell alejandro",
+  "knownAs": [],
+  "chamber": "house",
+  "state": "FL",
+  "party": "D",
   "partyHistory": [
     {
-      "partyAbbreviation": "D",
-      "partyName": "Democratic",
-      "startYear": 2023
+      "party": "D",
+      "start": "2023-01-03"
     }
   ],
-  "previousNames": [
-    {
-      "directOrderName": "Maxwell Frost",
-      "endDate": "2024-06-03T03:59:59Z",
-      "firstName": "Maxwell",
-      "honorificName": "Mr.",
-      "invertedOrderName": "Frost, Maxwell",
-      "lastName": "Frost",
-      "startDate": "2024-02-27T13:20:50Z"
-    },
-    {
-      "directOrderName": "Maxwell Frost",
-      "endDate": "2024-02-27T13:20:49Z",
-      "firstName": "Maxwell",
-      "invertedOrderName": "Frost, Maxwell",
-      "lastName": "Frost",
-      "startDate": "2023-01-03T17:00:00Z"
-    },
-    {
-      "directOrderName": "Maxwell Frost",
-      "firstName": "Maxwell",
-      "honorificName": "Mr.",
-      "invertedOrderName": "Frost, Maxwell",
-      "lastName": "Frost",
-      "startDate": "2024-06-03T04:00:00Z"
-    }
-  ],
-  "sponsoredLegislation": {
-    "count": 39,
-    "url": "https://api.congress.gov/v3/member/F000476/sponsored-legislation"
+  "current": true,
+  "portrait": {
+    "file": "portraits/F000476.jpg",
+    "sourceUrl": "https://www.congress.gov/img/member/69a71e9a55f11d8282dde7a0_200.jpg",
+    "attribution": "Image courtesy of the Member"
   },
-  "state": "Florida",
-  "terms": [
+  "sources": [
     {
-      "chamber": "House of Representatives",
-      "congress": 118,
-      "district": 10,
-      "endYear": 2025,
-      "memberType": "Representative",
-      "startYear": 2023,
-      "stateCode": "FL",
-      "stateName": "Florida"
+      "url": "https://raw.githubusercontent.com/unitedstates/congress-legislators/main/legislators-historical.yaml",
+      "retrieved": "2026-12-14T02:22:17.006Z",
+      "sha256": "1f0363d15fe61482002cc34bfeec629d5bfda6e1cf51ed911b0dfeeb2e6e7170"
     },
     {
-      "chamber": "House of Representatives",
-      "congress": 119,
-      "district": 10,
-      "memberType": "Representative",
-      "startYear": 2025,
-      "stateCode": "FL",
-      "stateName": "Florida"
+      "url": "https://raw.githubusercontent.com/unitedstates/congress-legislators/main/legislators-current.yaml",
+      "retrieved": "2026-12-14T02:22:16.533Z",
+      "sha256": "1758d2f9070b812a31430b92f5bf7f1f4ee67781a9200a65332af40cfebfc06e"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/unitedstates/congress-legislators/main/legislators-social-media.yaml",
+      "retrieved": "2026-12-14T02:22:16.496Z",
+      "sha256": "b469a0f3641099f473f08c2c505aa2dc7307fa16064924893c56cc10c4829bb6"
+    },
+    {
+      "url": "https://api.congress.gov/v3/member/F000476?format=json",
+      "retrieved": "2026-12-13T15:31:10.499Z",
+      "sha256": "1f353dc0f6bc2ad621e6d006a38c58d9d3bf2786e5ae107bdb5debff4ae589b1"
     }
   ],
-  "updateDate": "2026-03-03T17:54:08Z",
-  "id": {
-    "bioguide": "F000476",
-    "fec": [
-      "H2FL10259"
-    ],
+  "firstName": "Maxwell",
+  "district": 10,
+  "officialWebsiteUrl": "https://frost.house.gov",
+  "ids": {
+    "fec": "H2FL10259",
     "govtrack": 456890,
     "opensecrets": "N00049075",
     "wikidata": "Q113587724",
@@ -97,34 +53,11 @@
     "google_entity_id": "kg:/g/11p01k7h4b",
     "votesmart": 209096,
     "pictorial": 12991,
-    "ballotpedia": "Maxwell Alejandro Frost",
+    "ballotpedia": "Maxwell Alejandro Frost"
+  },
+  "social": {
     "twitter": "RepMaxwellFrost",
-    "twitter_id": 1608494113174823000,
     "facebook": "RepMaxwellFrost",
-    "instagram": "RepMaxwellFrost",
-    "bluesky": "frost.house.gov",
-    "threads": "repmaxwellfrost"
-  },
-  "name": {
-    "first": "Maxwell",
-    "middle": "Alejandro",
-    "last": "Frost",
-    "official_full": "Maxwell Frost"
-  },
-  "bio": {
-    "gender": "M",
-    "birthday": "1997-01-17"
-  },
-  "latest_term": {
-    "type": "rep",
-    "start": "2025-01-03",
-    "end": "2027-01-03",
-    "state": "FL",
-    "district": 10,
-    "party": "Democrat",
-    "url": "https://frost.house.gov",
-    "address": "1224 Longworth House Office Building Washington DC 20515-0910",
-    "office": "1224 Longworth House Office Building",
-    "phone": "202-225-2176"
+    "instagram": "RepMaxwellFrost"
   }
 }

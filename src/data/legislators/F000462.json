@@ -1,143 +1,61 @@
 {
-  "addressInformation": {
-    "city": "Washington",
-    "district": "DC",
-    "officeAddress": "2305 Rayburn House Office Building",
-    "phoneNumber": "(202) 225-9890",
-    "zipCode": 20515
-  },
-  "bioguideId": "F000462",
-  "birthYear": "1948",
-  "cosponsoredLegislation": {
-    "count": 2222,
-    "url": "https://api.congress.gov/v3/member/F000462/cosponsored-legislation"
-  },
-  "currentMember": true,
-  "depiction": {
-    "attribution": "Image courtesy of the Member",
-    "imageUrl": "/images/legislators/F000462.jpg"
-  },
-  "directOrderName": "Lois Frankel",
-  "district": 22,
-  "firstName": "Lois",
-  "honorificName": "Ms.",
-  "invertedOrderName": "Frankel, Lois",
+  "bioguide": "F000462",
+  "displayName": "Lois Frankel",
   "lastName": "Frankel",
-  "officialWebsiteUrl": "https://frankel.house.gov",
+  "sortName": "frankel lois",
+  "knownAs": [],
+  "chamber": "house",
+  "state": "FL",
+  "party": "D",
   "partyHistory": [
     {
-      "partyAbbreviation": "D",
-      "partyName": "Democratic",
-      "startYear": 2013
-    }
-  ],
-  "previousNames": [
-    {
-      "directOrderName": "Lois Frankel",
-      "endDate": "2024-06-03T03:59:59Z",
-      "firstName": "Lois",
-      "honorificName": "Ms.",
-      "invertedOrderName": "Frankel, Lois",
-      "lastName": "Frankel",
-      "startDate": "2013-01-03T05:00:00Z"
+      "party": "D",
+      "start": "2013-01-03",
+      "end": "2015-01-03"
     },
     {
-      "directOrderName": "Lois Frankel",
-      "firstName": "Lois",
-      "honorificName": "Ms.",
-      "invertedOrderName": "Frankel, Lois",
-      "lastName": "Frankel",
-      "startDate": "2024-06-03T04:00:00Z"
+      "party": "D",
+      "start": "2015-01-06"
     }
   ],
-  "sponsoredLegislation": {
-    "count": 97,
-    "url": "https://api.congress.gov/v3/member/F000462/sponsored-legislation"
+  "current": true,
+  "portrait": {
+    "file": "portraits/F000462.jpg",
+    "sourceUrl": "https://www.congress.gov/img/member/f000462_200.jpg",
+    "attribution": "Image courtesy of the Member"
   },
-  "state": "Florida",
-  "terms": [
+  "sources": [
     {
-      "chamber": "House of Representatives",
-      "congress": 113,
-      "district": 22,
-      "endYear": 2015,
-      "memberType": "Representative",
-      "startYear": 2013,
-      "stateCode": "FL",
-      "stateName": "Florida"
+      "url": "https://raw.githubusercontent.com/unitedstates/congress-legislators/main/legislators-historical.yaml",
+      "retrieved": "2026-12-14T02:22:17.006Z",
+      "sha256": "1f0363d15fe61482002cc34bfeec629d5bfda6e1cf51ed911b0dfeeb2e6e7170"
     },
     {
-      "chamber": "House of Representatives",
-      "congress": 114,
-      "district": 22,
-      "endYear": 2017,
-      "memberType": "Representative",
-      "startYear": 2015,
-      "stateCode": "FL",
-      "stateName": "Florida"
+      "url": "https://raw.githubusercontent.com/unitedstates/congress-legislators/main/legislators-current.yaml",
+      "retrieved": "2026-12-14T02:22:16.533Z",
+      "sha256": "1758d2f9070b812a31430b92f5bf7f1f4ee67781a9200a65332af40cfebfc06e"
     },
     {
-      "chamber": "House of Representatives",
-      "congress": 115,
-      "district": 21,
-      "endYear": 2019,
-      "memberType": "Representative",
-      "startYear": 2017,
-      "stateCode": "FL",
-      "stateName": "Florida"
+      "url": "https://raw.githubusercontent.com/unitedstates/congress-legislators/main/legislators-social-media.yaml",
+      "retrieved": "2026-12-14T02:22:16.496Z",
+      "sha256": "b469a0f3641099f473f08c2c505aa2dc7307fa16064924893c56cc10c4829bb6"
     },
     {
-      "chamber": "House of Representatives",
-      "congress": 116,
-      "district": 21,
-      "endYear": 2021,
-      "memberType": "Representative",
-      "startYear": 2019,
-      "stateCode": "FL",
-      "stateName": "Florida"
-    },
-    {
-      "chamber": "House of Representatives",
-      "congress": 117,
-      "district": 21,
-      "endYear": 2023,
-      "memberType": "Representative",
-      "startYear": 2021,
-      "stateCode": "FL",
-      "stateName": "Florida"
-    },
-    {
-      "chamber": "House of Representatives",
-      "congress": 118,
-      "district": 22,
-      "endYear": 2025,
-      "memberType": "Representative",
-      "startYear": 2023,
-      "stateCode": "FL",
-      "stateName": "Florida"
-    },
-    {
-      "chamber": "House of Representatives",
-      "congress": 119,
-      "district": 22,
-      "memberType": "Representative",
-      "startYear": 2025,
-      "stateCode": "FL",
-      "stateName": "Florida"
+      "url": "https://api.congress.gov/v3/member/F000462?format=json",
+      "retrieved": "2026-12-13T15:31:02.994Z",
+      "sha256": "f496e92730c1bdd4a2b72f41a745d89bd89ef493969c4390f54c33c53f232e29"
     }
   ],
-  "updateDate": "2025-09-24T07:40:18Z",
-  "id": {
+  "firstName": "Lois",
+  "district": 22,
+  "officialWebsiteUrl": "https://frankel.house.gov",
+  "ids": {
     "govtrack": 412529,
-    "bioguide": "F000462",
     "thomas": "02119",
     "cspan": 623714,
     "votesmart": 8102,
     "wikipedia": "Lois Frankel",
-    "fec": [
-      "H2FL14053",
-      "H2FL22080"
-    ],
+    "fec": "H2FL14053,H2FL22080",
     "opensecrets": "N00002893",
     "ballotpedia": "Lois Frankel",
     "maplight": 1753,
@@ -145,35 +63,12 @@
     "house_history": 15032387115,
     "wikidata": "Q3182451",
     "google_entity_id": "kg:/m/0gjdw8_",
-    "pictorial": 13003,
+    "pictorial": 13003
+  },
+  "social": {
     "twitter": "RepLoisFrankel",
     "facebook": "RepLoisFrankel",
-    "youtube_id": "UCEk5viAhxaW_2OK20-yBwzQ",
     "youtube": "reploisfrankel",
-    "twitter_id": 1077121945,
-    "instagram": "reploisfrankel",
-    "bluesky": "frankel.house.gov"
-  },
-  "name": {
-    "first": "Lois",
-    "last": "Frankel",
-    "official_full": "Lois Frankel"
-  },
-  "bio": {
-    "gender": "F",
-    "birthday": "1948-05-16"
-  },
-  "latest_term": {
-    "type": "rep",
-    "start": "2025-01-03",
-    "end": "2027-01-03",
-    "state": "FL",
-    "district": 22,
-    "party": "Democrat",
-    "url": "https://frankel.house.gov",
-    "rss_url": "http://frankel.house.gov/rss.xml",
-    "address": "2305 Rayburn House Office Building Washington DC 20515-0922",
-    "office": "2305 Rayburn House Office Building",
-    "phone": "202-225-9890"
+    "instagram": "reploisfrankel"
   }
 }

@@ -1,0 +1,72 @@
+{
+  "id": "119-hamdt-156",
+  "congress": 119,
+  "type": "hamdt",
+  "number": 156,
+  "timeline": [
+    {
+      "actionDate": "2026-01-22",
+      "actor": null,
+      "text": "House Amendment Offered",
+      "voteIds": [],
+      "actionTime": "13:10:50"
+    },
+    {
+      "actionDate": "2026-01-22",
+      "actor": null,
+      "text": "Amendment (A002) offered by Mr. Norman. (consideration: CR H1298-1299, H1331-1332; text: CR H1298)",
+      "voteIds": [],
+      "actionTime": "13:10:50"
+    },
+    {
+      "actionDate": "2026-01-22",
+      "actor": null,
+      "text": "House amendment not agreed to: On agreeing to the Norman amendment (A002) Failed by recorded vote: 136 - 291 (Roll no. 44).",
+      "voteIds": [
+        "119-h-2-44"
+      ],
+      "actionTime": "16:51:50"
+    },
+    {
+      "actionDate": "2026-01-22",
+      "actor": null,
+      "text": "Roll call votes on amendments in House",
+      "voteIds": [
+        "119-h-2-44"
+      ],
+      "actionTime": "16:51:50"
+    },
+    {
+      "actionDate": "2026-01-22",
+      "actor": null,
+      "text": "On agreeing to the Norman amendment (A002) Failed by recorded vote: 136 - 291 (Roll no. 44).",
+      "voteIds": [
+        "119-h-2-44"
+      ],
+      "actionTime": "16:51:50"
+    }
+  ],
+  "voteIds": [
+    "119-h-2-44"
+  ],
+  "updateDate": "2026-07-04T04:09:19Z",
+  "sources": [
+    {
+      "url": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/hr/BILLSTATUS-119hr7148.xml",
+      "retrieved": "2026-12-14T02:24:09.184Z",
+      "sha256": "0f61d374526686c46b06541f1c2123acae1e38381a9819a69e31d0c933dd4eb6"
+    }
+  ],
+  "chamber": "house",
+  "purpose": "Amendment sought to prohibit the use of funds for certain community funding projects.",
+  "description": "An amendment numbered 2 printed in Part B of House Report 119-462 to prohibit the use of funds for certain community funding projects.",
+  "sponsor": "N000190",
+  "amends": {
+    "type": "bill",
+    "id": "119-hr-7148"
+  },
+  "latestAction": {
+    "actionDate": "2026-01-22",
+    "text": "On agreeing to the Norman amendment (A002) Failed by recorded vote: 136 - 291 (Roll no. 44)."
+  }
+}

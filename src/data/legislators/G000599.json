@@ -1,99 +1,51 @@
 {
-  "addressInformation": {
-    "city": "Washington",
-    "district": "DC",
-    "officeAddress": "245 Cannon House Office Building",
-    "phoneNumber": "(202) 225-7944",
-    "zipCode": 20515
-  },
-  "bioguideId": "G000599",
-  "birthYear": "1976",
-  "cosponsoredLegislation": {
-    "count": 1241,
-    "url": "https://api.congress.gov/v3/member/G000599/cosponsored-legislation"
-  },
-  "currentMember": true,
-  "depiction": {
-    "attribution": "Image courtesy of the Member",
-    "imageUrl": "/images/legislators/G000599.jpg"
-  },
-  "directOrderName": "Daniel S. Goldman",
-  "district": 10,
-  "firstName": "Daniel",
-  "honorificName": "Mr.",
-  "invertedOrderName": "Goldman, Daniel S.",
+  "bioguide": "G000599",
+  "displayName": "Daniel S. Goldman",
   "lastName": "Goldman",
-  "middleName": "S.",
-  "officialWebsiteUrl": "https://goldman.house.gov",
+  "sortName": "goldman dan sachs",
+  "knownAs": [],
+  "chamber": "house",
+  "state": "NY",
+  "party": "D",
   "partyHistory": [
     {
-      "partyAbbreviation": "D",
-      "partyName": "Democratic",
-      "startYear": 2023
+      "party": "D",
+      "start": "2023-01-03"
     }
   ],
-  "previousNames": [
-    {
-      "directOrderName": "Daniel S. Goldman",
-      "endDate": "2024-06-03T03:59:59Z",
-      "firstName": "Daniel",
-      "honorificName": "Mr.",
-      "invertedOrderName": "Goldman, Daniel S.",
-      "lastName": "Goldman",
-      "middleName": "S.",
-      "startDate": "2024-02-27T13:20:56Z"
-    },
-    {
-      "directOrderName": "Daniel S. Goldman",
-      "endDate": "2024-02-27T13:20:55Z",
-      "firstName": "Daniel",
-      "invertedOrderName": "Goldman, Daniel S.",
-      "lastName": "Goldman",
-      "middleName": "S.",
-      "startDate": "2023-01-03T17:00:00Z"
-    },
-    {
-      "directOrderName": "Daniel S. Goldman",
-      "firstName": "Daniel",
-      "honorificName": "Mr.",
-      "invertedOrderName": "Goldman, Daniel S.",
-      "lastName": "Goldman",
-      "middleName": "S.",
-      "startDate": "2024-06-03T04:00:00Z"
-    }
-  ],
-  "sponsoredLegislation": {
-    "count": 53,
-    "url": "https://api.congress.gov/v3/member/G000599/sponsored-legislation"
+  "current": true,
+  "portrait": {
+    "file": "portraits/G000599.jpg",
+    "sourceUrl": "https://www.congress.gov/img/member/g000599_200.jpg",
+    "attribution": "Image courtesy of the Member"
   },
-  "state": "New York",
-  "terms": [
+  "sources": [
     {
-      "chamber": "House of Representatives",
-      "congress": 118,
-      "district": 10,
-      "endYear": 2025,
-      "memberType": "Representative",
-      "startYear": 2023,
-      "stateCode": "NY",
-      "stateName": "New York"
+      "url": "https://raw.githubusercontent.com/unitedstates/congress-legislators/main/legislators-historical.yaml",
+      "retrieved": "2026-12-14T02:22:17.006Z",
+      "sha256": "1f0363d15fe61482002cc34bfeec629d5bfda6e1cf51ed911b0dfeeb2e6e7170"
     },
     {
-      "chamber": "House of Representatives",
-      "congress": 119,
-      "district": 10,
-      "memberType": "Representative",
-      "startYear": 2025,
-      "stateCode": "NY",
-      "stateName": "New York"
+      "url": "https://raw.githubusercontent.com/unitedstates/congress-legislators/main/legislators-current.yaml",
+      "retrieved": "2026-12-14T02:22:16.533Z",
+      "sha256": "1758d2f9070b812a31430b92f5bf7f1f4ee67781a9200a65332af40cfebfc06e"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/unitedstates/congress-legislators/main/legislators-social-media.yaml",
+      "retrieved": "2026-12-14T02:22:16.496Z",
+      "sha256": "b469a0f3641099f473f08c2c505aa2dc7307fa16064924893c56cc10c4829bb6"
+    },
+    {
+      "url": "https://api.congress.gov/v3/member/G000599?format=json",
+      "retrieved": "2026-12-13T15:31:42.563Z",
+      "sha256": "afd29906e138704b702e42455894fe23ac925e8565dd86ae324a53bd014222f4"
     }
   ],
-  "updateDate": "2025-09-24T07:40:18Z",
-  "id": {
-    "bioguide": "G000599",
-    "fec": [
-      "H2NY10308"
-    ],
+  "firstName": "Dan",
+  "district": 10,
+  "officialWebsiteUrl": "https://goldman.house.gov",
+  "ids": {
+    "fec": "H2NY10308",
     "govtrack": 456923,
     "opensecrets": "N00051424",
     "wikidata": "Q74849175",
@@ -101,34 +53,11 @@
     "google_entity_id": "kg:/g/11j0y32d4c",
     "votesmart": 208627,
     "pictorial": 13178,
-    "ballotpedia": "Daniel Goldman",
+    "ballotpedia": "Daniel Goldman"
+  },
+  "social": {
     "twitter": "RepDanGoldman",
-    "twitter_id": 1610019555371372500,
     "facebook": "RepDanGoldman",
-    "instagram": "repdangoldman",
-    "bluesky": "repdangoldman.bsky.social",
-    "threads": "repdangoldman"
-  },
-  "name": {
-    "first": "Dan",
-    "middle": "Sachs",
-    "last": "Goldman",
-    "official_full": "Daniel S. Goldman"
-  },
-  "bio": {
-    "gender": "M",
-    "birthday": "1976-02-26"
-  },
-  "latest_term": {
-    "type": "rep",
-    "start": "2025-01-03",
-    "end": "2027-01-03",
-    "state": "NY",
-    "district": 10,
-    "party": "Democrat",
-    "url": "https://goldman.house.gov",
-    "address": "245 Cannon House Office Building Washington DC 20515-3210",
-    "office": "245 Cannon House Office Building",
-    "phone": "202-225-7944"
+    "instagram": "repdangoldman"
   }
 }

@@ -1,0 +1,129 @@
+{
+  "id": "119-hconres-128",
+  "congress": 119,
+  "type": "hconres",
+  "number": 128,
+  "title": "Providing for corrections in the enrollment of H.R. 1520.",
+  "titles": [
+    {
+      "title": "Providing for corrections in the enrollment of H.R. 1520.",
+      "titleType": "Display Title"
+    },
+    {
+      "title": "Providing for corrections in the enrollment of H.R. 1520.",
+      "titleType": "Official Title from EH (Engrossed in House) bill text",
+      "chamberName": "House",
+      "billTextVersionCode": "EH"
+    },
+    {
+      "title": "Providing for corrections in the enrollment of H.R. 1520.",
+      "titleType": "Official Title as Introduced"
+    }
+  ],
+  "crsSummaries": [],
+  "relatedBills": [
+    {
+      "id": "119-hr-1520",
+      "relationships": [
+        {
+          "identifiedBy": "House",
+          "type": "Related bill"
+        }
+      ]
+    }
+  ],
+  "laws": [],
+  "status": "inProgress",
+  "timeline": [
+    {
+      "actionDate": "2026-12-10",
+      "actor": "Senate",
+      "text": "Received in the Senate.",
+      "voteIds": []
+    },
+    {
+      "actionDate": "2026-12-10",
+      "actor": "House",
+      "text": "Considered by unanimous consent. (consideration: CR H6849-6850)",
+      "voteIds": [],
+      "actionTime": "17:41:18"
+    },
+    {
+      "actionDate": "2026-12-10",
+      "actor": "House",
+      "text": "Mr. Newhouse asked unanimous consent to consider as introduced.",
+      "voteIds": [],
+      "actionTime": "17:41:18"
+    },
+    {
+      "actionDate": "2026-12-10",
+      "actor": "House",
+      "text": "On agreeing to the resolution Agreed to without objection. (text: CR H6849-6850)",
+      "voteIds": [
+        "119-h-20261210-hconres128-uc"
+      ],
+      "actionTime": "17:41:36"
+    },
+    {
+      "actionDate": "2026-12-10",
+      "actor": "House",
+      "text": "Motion to reconsider laid on the table Agreed to without objection.",
+      "voteIds": [],
+      "actionTime": "17:41:37"
+    },
+    {
+      "actionDate": "2026-12-11",
+      "actor": "Senate",
+      "text": "Resolution agreed to in Senate without amendment by Unanimous Consent.",
+      "voteIds": [
+        "119-s-20261211-hconres128-uc"
+      ]
+    },
+    {
+      "actionDate": "2026-12-11",
+      "actor": "Senate",
+      "text": "Message on Senate action sent to the House.",
+      "voteIds": []
+    }
+  ],
+  "finalVotes": {},
+  "voteIds": [
+    "119-h-20261210-hconres128-uc",
+    "119-s-20261211-hconres128-uc"
+  ],
+  "sources": [
+    {
+      "url": "https://api.congress.gov/v3/bill/119/hconres/128?format=json",
+      "retrieved": "2026-12-14T02:26:19.377Z",
+      "sha256": "9fa05b7049e2a59f2abdba3585713ff463a171208e9340680ca1d17600f911c7"
+    },
+    {
+      "url": "https://api.congress.gov/v3/bill/119/hconres/128/actions?format=json&limit=250&offset=0",
+      "retrieved": "2026-12-14T02:26:18.624Z",
+      "sha256": "38e6334960790ea5c6d812a3c231cfb65046a3ca64cc60f44f80789983fa4cd9"
+    },
+    {
+      "url": "https://api.congress.gov/v3/bill/119/hconres/128/titles?format=json&limit=250",
+      "retrieved": "2026-12-14T02:26:20.415Z",
+      "sha256": "439cd360514fd077c57244ac846fad202169763bc36f4e6a32f42e1cd7ed21a0"
+    },
+    {
+      "url": "https://api.congress.gov/v3/bill/119/hconres/128/summaries?format=json&limit=250&offset=0",
+      "retrieved": "2026-12-14T02:26:20.876Z",
+      "sha256": "20303fd8187f16d97efbb12fd550dc2023630a3336dc8cd9f9a33b03acccf41d"
+    },
+    {
+      "url": "https://api.congress.gov/v3/bill/119/hconres/128/relatedbills?format=json&limit=250&offset=0",
+      "retrieved": "2026-12-14T02:26:21.626Z",
+      "sha256": "f3250ae353fc4f078c9d87928475678d6f43f40ac64f45d559da6fb1612c515b"
+    }
+  ],
+  "introducedDate": "2026-12-10",
+  "originChamber": "house",
+  "sponsor": "N000189",
+  "latestAction": {
+    "actionDate": "2026-12-11",
+    "text": "Message on Senate action sent to the House."
+  },
+  "updateDate": "2026-12-12T11:56:32Z"
+}

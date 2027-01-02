@@ -1,130 +1,63 @@
 {
-  "addressInformation": {
-    "city": "Washington",
-    "district": "DC",
-    "officeAddress": "345 Cannon House Office Building",
-    "phoneNumber": "(202) 225-9895",
-    "zipCode": 20515
-  },
-  "bioguideId": "F000478",
-  "birthYear": "1985",
-  "cosponsoredLegislation": {
-    "count": 366,
-    "url": "https://api.congress.gov/v3/member/F000478/cosponsored-legislation"
-  },
-  "currentMember": true,
-  "depiction": {
-    "attribution": "Image courtesy of the Member",
-    "imageUrl": "/images/legislators/F000478.jpg"
-  },
-  "directOrderName": "Russell Fry",
-  "district": 7,
-  "firstName": "Russell",
-  "honorificName": "Mr.",
-  "invertedOrderName": "Fry, Russell",
+  "bioguide": "F000478",
+  "displayName": "Russell Fry",
   "lastName": "Fry",
-  "officialWebsiteUrl": "https://fry.house.gov",
+  "sortName": "fry russell william",
+  "knownAs": [],
+  "chamber": "house",
+  "state": "SC",
+  "party": "R",
   "partyHistory": [
     {
-      "partyAbbreviation": "R",
-      "partyName": "Republican",
-      "startYear": 2023
+      "party": "R",
+      "start": "2023-01-03"
     }
   ],
-  "previousNames": [
-    {
-      "directOrderName": "Russell Fry",
-      "endDate": "2024-06-03T03:59:59Z",
-      "firstName": "Russell",
-      "honorificName": "Mr.",
-      "invertedOrderName": "Fry, Russell",
-      "lastName": "Fry",
-      "startDate": "2023-01-03T17:00:00Z"
-    },
-    {
-      "directOrderName": "Russell Fry",
-      "endDate": "2025-01-17T04:59:59Z",
-      "firstName": "Russell",
-      "honorificName": "Mr.",
-      "invertedOrderName": "Fry, Russell",
-      "lastName": "Fry",
-      "startDate": "2024-06-03T04:00:00Z"
-    },
-    {
-      "directOrderName": "Russell Fry",
-      "firstName": "Russell",
-      "honorificName": "Mr.",
-      "invertedOrderName": "Fry, Russell",
-      "lastName": "Fry",
-      "startDate": "2025-01-17T05:00:00Z"
-    }
-  ],
-  "sponsoredLegislation": {
-    "count": 29,
-    "url": "https://api.congress.gov/v3/member/F000478/sponsored-legislation"
+  "current": true,
+  "portrait": {
+    "file": "portraits/F000478.jpg",
+    "sourceUrl": "https://www.congress.gov/img/member/f000478_200.jpg",
+    "attribution": "Image courtesy of the Member"
   },
-  "state": "South Carolina",
-  "terms": [
+  "sources": [
     {
-      "chamber": "House of Representatives",
-      "congress": 118,
-      "district": 7,
-      "endYear": 2025,
-      "memberType": "Representative",
-      "startYear": 2023,
-      "stateCode": "SC",
-      "stateName": "South Carolina"
+      "url": "https://raw.githubusercontent.com/unitedstates/congress-legislators/main/legislators-historical.yaml",
+      "retrieved": "2026-12-14T02:22:17.006Z",
+      "sha256": "1f0363d15fe61482002cc34bfeec629d5bfda6e1cf51ed911b0dfeeb2e6e7170"
     },
     {
-      "chamber": "House of Representatives",
-      "congress": 119,
-      "district": 7,
-      "memberType": "Representative",
-      "startYear": 2025,
-      "stateCode": "SC",
-      "stateName": "South Carolina"
+      "url": "https://raw.githubusercontent.com/unitedstates/congress-legislators/main/legislators-current.yaml",
+      "retrieved": "2026-12-14T02:22:16.533Z",
+      "sha256": "1758d2f9070b812a31430b92f5bf7f1f4ee67781a9200a65332af40cfebfc06e"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/unitedstates/congress-legislators/main/legislators-social-media.yaml",
+      "retrieved": "2026-12-14T02:22:16.496Z",
+      "sha256": "b469a0f3641099f473f08c2c505aa2dc7307fa16064924893c56cc10c4829bb6"
+    },
+    {
+      "url": "https://api.congress.gov/v3/member/F000478?format=json",
+      "retrieved": "2026-12-13T15:31:11.999Z",
+      "sha256": "47feb6f75789e2c321e1b0dbea2d6da3e045eaf99acf3e1e86fe9a914e76fc54"
     }
   ],
-  "updateDate": "2025-09-24T07:40:19Z",
-  "id": {
-    "bioguide": "F000478",
-    "fec": [
-      "H2SC07280",
-      "S6SC04403"
-    ],
+  "firstName": "Russell",
+  "district": 7,
+  "officialWebsiteUrl": "https://fry.house.gov",
+  "ids": {
+    "fec": "H2SC07280,S6SC04403",
     "govtrack": 456938,
     "opensecrets": "N00049165",
     "wikidata": "Q96015883",
     "wikipedia": "Russell Fry",
     "google_entity_id": "kg:/g/11f0r9q6_r",
     "votesmart": 157265,
-    "pictorial": 13247,
+    "pictorial": 13247
+  },
+  "social": {
     "twitter": "RepRussellFry",
-    "twitter_id": 1603514304354984000,
     "facebook": "reprussellfry",
-    "instagram": "reprussellfry",
-    "youtube": "reprussellfry"
-  },
-  "name": {
-    "first": "Russell",
-    "middle": "William",
-    "last": "Fry",
-    "official_full": "Russell Fry"
-  },
-  "bio": {
-    "gender": "M",
-    "birthday": "1985-01-31"
-  },
-  "latest_term": {
-    "type": "rep",
-    "start": "2025-01-03",
-    "end": "2027-01-03",
-    "state": "SC",
-    "district": 7,
-    "party": "Republican",
-    "url": "https://fry.house.gov",
-    "address": "345 Cannon House Office Building Washington DC 20515-4007",
-    "office": "345 Cannon House Office Building",
-    "phone": "202-225-9895"
+    "youtube": "reprussellfry",
+    "instagram": "reprussellfry"
   }
 }

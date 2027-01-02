@@ -1,139 +1,64 @@
 {
-  "addressInformation": {
-    "city": "Washington",
-    "district": "DC",
-    "officeAddress": "2416 Rayburn House Office Building",
-    "phoneNumber": "(202) 225-6673",
-    "zipCode": 20515
-  },
-  "bioguideId": "F000246",
-  "birthYear": "1967",
-  "cosponsoredLegislation": {
-    "count": 652,
-    "url": "https://api.congress.gov/v3/member/F000246/cosponsored-legislation"
-  },
-  "currentMember": true,
-  "depiction": {
-    "attribution": "Image courtesy of the Member",
-    "imageUrl": "/images/legislators/F000246.jpg"
-  },
-  "directOrderName": "Pat Fallon",
-  "district": 4,
-  "firstName": "Pat",
-  "honorificName": "Mr.",
-  "invertedOrderName": "Fallon, Pat",
+  "bioguide": "F000246",
+  "displayName": "Pat Fallon",
   "lastName": "Fallon",
-  "officialWebsiteUrl": "https://fallon.house.gov",
+  "sortName": "fallon patrick edward",
+  "knownAs": [
+    "Patrick"
+  ],
+  "chamber": "house",
+  "state": "TX",
+  "party": "R",
   "partyHistory": [
     {
-      "partyAbbreviation": "R",
-      "partyName": "Republican",
-      "startYear": 2021
+      "party": "R",
+      "start": "2021-01-03"
     }
   ],
-  "previousNames": [
-    {
-      "directOrderName": "Pat Fallon",
-      "endDate": "2023-06-01T03:59:59Z",
-      "firstName": "Pat",
-      "honorificName": "Mr.",
-      "invertedOrderName": "Fallon, Pat",
-      "lastName": "Fallon",
-      "startDate": "2021-01-03T17:00:00Z"
-    },
-    {
-      "directOrderName": "Pat Fallon",
-      "endDate": "2024-06-03T03:59:59Z",
-      "firstName": "Pat",
-      "honorificName": "Mr.",
-      "invertedOrderName": "Fallon, Pat",
-      "lastName": "Fallon",
-      "startDate": "2023-06-01T04:00:00Z"
-    },
-    {
-      "directOrderName": "Pat Fallon",
-      "firstName": "Pat",
-      "honorificName": "Mr.",
-      "invertedOrderName": "Fallon, Pat",
-      "lastName": "Fallon",
-      "startDate": "2024-06-03T04:00:00Z"
-    }
-  ],
-  "sponsoredLegislation": {
-    "count": 60,
-    "url": "https://api.congress.gov/v3/member/F000246/sponsored-legislation"
+  "current": true,
+  "portrait": {
+    "file": "portraits/F000246.jpg",
+    "sourceUrl": "https://www.congress.gov/img/member/f000246_200.jpg",
+    "attribution": "Image courtesy of the Member"
   },
-  "state": "Texas",
-  "terms": [
+  "sources": [
     {
-      "chamber": "House of Representatives",
-      "congress": 117,
-      "district": 4,
-      "endYear": 2023,
-      "memberType": "Representative",
-      "startYear": 2021,
-      "stateCode": "TX",
-      "stateName": "Texas"
+      "url": "https://raw.githubusercontent.com/unitedstates/congress-legislators/main/legislators-historical.yaml",
+      "retrieved": "2026-12-14T02:22:17.006Z",
+      "sha256": "1f0363d15fe61482002cc34bfeec629d5bfda6e1cf51ed911b0dfeeb2e6e7170"
     },
     {
-      "chamber": "House of Representatives",
-      "congress": 118,
-      "district": 4,
-      "endYear": 2025,
-      "memberType": "Representative",
-      "startYear": 2023,
-      "stateCode": "TX",
-      "stateName": "Texas"
+      "url": "https://raw.githubusercontent.com/unitedstates/congress-legislators/main/legislators-current.yaml",
+      "retrieved": "2026-12-14T02:22:16.533Z",
+      "sha256": "1758d2f9070b812a31430b92f5bf7f1f4ee67781a9200a65332af40cfebfc06e"
     },
     {
-      "chamber": "House of Representatives",
-      "congress": 119,
-      "district": 4,
-      "memberType": "Representative",
-      "startYear": 2025,
-      "stateCode": "TX",
-      "stateName": "Texas"
+      "url": "https://raw.githubusercontent.com/unitedstates/congress-legislators/main/legislators-social-media.yaml",
+      "retrieved": "2026-12-14T02:22:16.496Z",
+      "sha256": "b469a0f3641099f473f08c2c505aa2dc7307fa16064924893c56cc10c4829bb6"
+    },
+    {
+      "url": "https://api.congress.gov/v3/member/F000246?format=json",
+      "retrieved": "2026-12-13T15:30:49.592Z",
+      "sha256": "6bedb7f3f170ca8f45515bde2fb5f5f63b709186092debd60c817cac88e2ce26"
     }
   ],
-  "updateDate": "2025-09-24T07:40:16Z",
-  "id": {
-    "bioguide": "F000246",
-    "fec": [
-      "H0TX04219"
-    ],
+  "firstName": "Patrick",
+  "district": 4,
+  "officialWebsiteUrl": "https://fallon.house.gov",
+  "ids": {
+    "fec": "H0TX04219",
     "opensecrets": "N00047264",
     "govtrack": 456845,
     "wikidata": "Q16196923",
     "wikipedia": "Pat Fallon",
     "google_entity_id": "kg:/m/0100nvdw",
-    "pictorial": 13261,
+    "pictorial": 13261
+  },
+  "social": {
     "twitter": "RepPatFallon",
-    "twitter_id": 1343258042704527400,
     "facebook": "RepPatFallon",
-    "instagram": "RepPatFallon",
-    "youtube": "RepPatFallon"
-  },
-  "name": {
-    "first": "Patrick",
-    "middle": "Edward",
-    "nickname": "Pat",
-    "last": "Fallon",
-    "official_full": "Pat Fallon"
-  },
-  "bio": {
-    "gender": "M",
-    "birthday": "1967-12-19"
-  },
-  "latest_term": {
-    "type": "rep",
-    "start": "2025-01-03",
-    "end": "2027-01-03",
-    "state": "TX",
-    "district": 4,
-    "party": "Republican",
-    "url": "https://fallon.house.gov",
-    "address": "2416 Rayburn House Office Building Washington DC 20515-4304",
-    "office": "2416 Rayburn House Office Building",
-    "phone": "202-225-6673"
+    "youtube": "RepPatFallon",
+    "instagram": "RepPatFallon"
   }
 }

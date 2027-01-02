@@ -1,0 +1,77 @@
+{
+  "id": "119-samdt-1758",
+  "congress": 119,
+  "type": "samdt",
+  "number": 1758,
+  "timeline": [
+    {
+      "actionDate": "2025-04-04",
+      "actor": null,
+      "text": "Roll call votes on amendments in Senate: Amendment SA 1758 not agreed to in Senate by Yea-Nay Vote. 46 - 53. Record Vote Number: 171.",
+      "voteIds": [
+        "119-s-1-171"
+      ]
+    },
+    {
+      "actionDate": "2025-04-04",
+      "actor": null,
+      "text": "Senate amendment not agreed to: Amendment SA 1758 not agreed to in Senate by Yea-Nay Vote. 46 - 53. Record Vote Number: 171.",
+      "voteIds": [
+        "119-s-1-171"
+      ]
+    },
+    {
+      "actionDate": "2025-04-04",
+      "actor": null,
+      "text": "Senate amendment submitted",
+      "voteIds": []
+    },
+    {
+      "actionDate": "2025-04-04",
+      "actor": null,
+      "text": "Senate amendment proposed (on the floor): Amendment SA 1758 proposed by Senator Merkley to Amendment SA 1717.",
+      "voteIds": []
+    },
+    {
+      "actionDate": "2025-04-04",
+      "actor": "Senate",
+      "text": "Amendment SA 1758 proposed by Senator Merkley to Amendment SA 1717. (consideration: CR S2343-2344) To create a point of order against legislation that would create more debt over a 30-year period than has accumulated over the past 249 years.",
+      "voteIds": []
+    },
+    {
+      "actionDate": "2025-04-04",
+      "actor": "Senate",
+      "text": "Amendment SA 1758 not agreed to in Senate by Yea-Nay Vote. 46 - 53. Record Vote Number: 171.",
+      "voteIds": [
+        "119-s-1-171"
+      ]
+    }
+  ],
+  "voteIds": [
+    "119-s-1-171"
+  ],
+  "updateDate": "2026-03-12T15:05:01Z",
+  "sources": [
+    {
+      "url": "https://api.congress.gov/v3/amendment/119/samdt/1758?format=json",
+      "retrieved": "2026-12-14T03:04:39.979Z",
+      "sha256": "dcd52f5c02197d813177456c107c293cd657ef5f7664b6b5b049accad9d952fa"
+    },
+    {
+      "url": "https://api.congress.gov/v3/amendment/119/samdt/1758/actions?format=json&limit=250&offset=0",
+      "retrieved": "2026-12-14T03:04:39.287Z",
+      "sha256": "22fc5cff0c6057fae8bd7028315c78dd5eab59f0bf6a17cf43b9c0472faa3d6f"
+    }
+  ],
+  "chamber": "senate",
+  "purpose": "To create a point of order against legislation that would create more debt over a 30-year period than has accumulated over the past 249 years.",
+  "sponsor": "M001176",
+  "amends": {
+    "type": "amendment",
+    "id": "119-samdt-1717"
+  },
+  "latestAction": {
+    "actionDate": "2025-04-04",
+    "text": "Amendment SA 1758 not agreed to in Senate by Yea-Nay Vote. 46 - 53. Record Vote Number: 171."
+  }
+}

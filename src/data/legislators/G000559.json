@@ -1,170 +1,65 @@
 {
-  "addressInformation": {
-    "city": "Washington",
-    "district": "DC",
-    "officeAddress": "2428 Rayburn House Office Building",
-    "phoneNumber": "(202) 225-1880",
-    "zipCode": 20515
-  },
-  "bioguideId": "G000559",
-  "birthYear": "1945",
-  "cosponsoredLegislation": {
-    "count": 3672,
-    "url": "https://api.congress.gov/v3/member/G000559/cosponsored-legislation"
-  },
-  "currentMember": true,
-  "depiction": {
-    "attribution": "Image courtesy of the Member",
-    "imageUrl": "/images/legislators/G000559.jpg"
-  },
-  "directOrderName": "John Garamendi",
-  "district": 8,
-  "firstName": "John",
-  "honorificName": "Mr.",
-  "invertedOrderName": "Garamendi, John",
+  "bioguide": "G000559",
+  "displayName": "John Garamendi",
   "lastName": "Garamendi",
-  "officialWebsiteUrl": "https://garamendi.house.gov/",
+  "sortName": "garamendi john",
+  "knownAs": [],
+  "chamber": "house",
+  "state": "CA",
+  "party": "D",
   "partyHistory": [
     {
-      "partyAbbreviation": "D",
-      "partyName": "Democratic",
-      "startYear": 2009
-    }
-  ],
-  "previousNames": [
-    {
-      "directOrderName": "John Garamendi",
-      "endDate": "2024-06-03T03:59:59Z",
-      "firstName": "John",
-      "honorificName": "Mr.",
-      "invertedOrderName": "Garamendi, John",
-      "lastName": "Garamendi",
-      "startDate": "2009-11-05T00:00:00Z"
+      "party": "D",
+      "start": "2009-11-03",
+      "end": "2011-01-03"
     },
     {
-      "directOrderName": "John Garamendi",
-      "endDate": "2025-01-17T04:59:59Z",
-      "firstName": "John",
-      "honorificName": "Mr.",
-      "invertedOrderName": "Garamendi, John",
-      "lastName": "Garamendi",
-      "startDate": "2024-06-03T04:00:00Z"
+      "party": "D",
+      "start": "2011-01-05",
+      "end": "2015-01-03"
     },
     {
-      "directOrderName": "John Garamendi",
-      "firstName": "John",
-      "honorificName": "Mr.",
-      "invertedOrderName": "Garamendi, John",
-      "lastName": "Garamendi",
-      "startDate": "2025-01-17T05:00:00Z"
+      "party": "D",
+      "start": "2015-01-06"
     }
   ],
-  "sponsoredLegislation": {
-    "count": 237,
-    "url": "https://api.congress.gov/v3/member/G000559/sponsored-legislation"
+  "current": true,
+  "portrait": {
+    "file": "portraits/G000559.jpg",
+    "sourceUrl": "https://www.congress.gov/img/member/g000559_200.jpg",
+    "attribution": "Image courtesy of the Member"
   },
-  "state": "California",
-  "terms": [
+  "sources": [
     {
-      "chamber": "House of Representatives",
-      "congress": 111,
-      "district": 10,
-      "endYear": 2011,
-      "memberType": "Representative",
-      "startYear": 2009,
-      "stateCode": "CA",
-      "stateName": "California"
+      "url": "https://raw.githubusercontent.com/unitedstates/congress-legislators/main/legislators-historical.yaml",
+      "retrieved": "2026-12-14T02:22:17.006Z",
+      "sha256": "1f0363d15fe61482002cc34bfeec629d5bfda6e1cf51ed911b0dfeeb2e6e7170"
     },
     {
-      "chamber": "House of Representatives",
-      "congress": 112,
-      "district": 10,
-      "endYear": 2013,
-      "memberType": "Representative",
-      "startYear": 2011,
-      "stateCode": "CA",
-      "stateName": "California"
+      "url": "https://raw.githubusercontent.com/unitedstates/congress-legislators/main/legislators-current.yaml",
+      "retrieved": "2026-12-14T02:22:16.533Z",
+      "sha256": "1758d2f9070b812a31430b92f5bf7f1f4ee67781a9200a65332af40cfebfc06e"
     },
     {
-      "chamber": "House of Representatives",
-      "congress": 113,
-      "district": 3,
-      "endYear": 2015,
-      "memberType": "Representative",
-      "startYear": 2013,
-      "stateCode": "CA",
-      "stateName": "California"
+      "url": "https://raw.githubusercontent.com/unitedstates/congress-legislators/main/legislators-social-media.yaml",
+      "retrieved": "2026-12-14T02:22:16.496Z",
+      "sha256": "b469a0f3641099f473f08c2c505aa2dc7307fa16064924893c56cc10c4829bb6"
     },
     {
-      "chamber": "House of Representatives",
-      "congress": 114,
-      "district": 3,
-      "endYear": 2017,
-      "memberType": "Representative",
-      "startYear": 2015,
-      "stateCode": "CA",
-      "stateName": "California"
-    },
-    {
-      "chamber": "House of Representatives",
-      "congress": 115,
-      "district": 3,
-      "endYear": 2019,
-      "memberType": "Representative",
-      "startYear": 2017,
-      "stateCode": "CA",
-      "stateName": "California"
-    },
-    {
-      "chamber": "House of Representatives",
-      "congress": 116,
-      "district": 3,
-      "endYear": 2021,
-      "memberType": "Representative",
-      "startYear": 2019,
-      "stateCode": "CA",
-      "stateName": "California"
-    },
-    {
-      "chamber": "House of Representatives",
-      "congress": 117,
-      "district": 3,
-      "endYear": 2023,
-      "memberType": "Representative",
-      "startYear": 2021,
-      "stateCode": "CA",
-      "stateName": "California"
-    },
-    {
-      "chamber": "House of Representatives",
-      "congress": 118,
-      "district": 8,
-      "endYear": 2025,
-      "memberType": "Representative",
-      "startYear": 2023,
-      "stateCode": "CA",
-      "stateName": "California"
-    },
-    {
-      "chamber": "House of Representatives",
-      "congress": 119,
-      "district": 8,
-      "memberType": "Representative",
-      "startYear": 2025,
-      "stateCode": "CA",
-      "stateName": "California"
+      "url": "https://api.congress.gov/v3/member/G000559?format=json",
+      "retrieved": "2026-12-13T15:31:26.948Z",
+      "sha256": "cf3000aa8bf68793b84266d0c9377f1bdd5b11f52c51f899b5f603db80e3408a"
     }
   ],
-  "updateDate": "2025-09-24T07:40:17Z",
-  "id": {
-    "bioguide": "G000559",
+  "firstName": "John",
+  "district": 8,
+  "officialWebsiteUrl": "https://garamendi.house.gov/",
+  "ids": {
     "thomas": "01973",
     "govtrack": 412382,
     "opensecrets": "N00030856",
     "votesmart": 29664,
-    "fec": [
-      "H0CA10149"
-    ],
+    "fec": "H0CA10149",
     "cspan": 18413,
     "wikipedia": "John Garamendi",
     "house_history": 14276,
@@ -173,35 +68,12 @@
     "wikidata": "Q1340268",
     "google_entity_id": "kg:/m/05fvls",
     "ballotpedia": "John Garamendi",
-    "pictorial": 12922,
+    "pictorial": 12922
+  },
+  "social": {
     "twitter": "RepGaramendi",
     "facebook": "repgaramendi",
     "youtube": "garamendiCA10",
-    "youtube_id": "UCRym1qsO72C39gX6pBu4icg",
-    "twitter_id": 88806753,
-    "instagram": "repgaramendi",
-    "bluesky": "repgaramendi.bsky.social"
-  },
-  "name": {
-    "first": "John",
-    "last": "Garamendi",
-    "official_full": "John Garamendi"
-  },
-  "bio": {
-    "birthday": "1945-01-24",
-    "gender": "M"
-  },
-  "latest_term": {
-    "type": "rep",
-    "start": "2025-01-03",
-    "end": "2027-01-03",
-    "state": "CA",
-    "district": 8,
-    "party": "Democrat",
-    "url": "https://garamendi.house.gov",
-    "rss_url": "http://garamendi.house.gov/rss.xml",
-    "address": "2428 Rayburn House Office Building Washington DC 20515-0508",
-    "office": "2428 Rayburn House Office Building",
-    "phone": "202-225-1880"
+    "instagram": "repgaramendi"
   }
 }

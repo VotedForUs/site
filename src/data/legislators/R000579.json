@@ -1,124 +1,51 @@
 {
-  "addressInformation": {
-    "city": "Washington",
-    "district": "DC",
-    "officeAddress": "1708 Longworth House Office Building",
-    "phoneNumber": "(202) 225-5614",
-    "zipCode": 20515
-  },
-  "bioguideId": "R000579",
-  "birthYear": "1982",
-  "cosponsoredLegislation": {
-    "count": 567,
-    "url": "https://api.congress.gov/v3/member/R000579/cosponsored-legislation"
-  },
-  "currentMember": true,
-  "depiction": {
-    "attribution": "Image courtesy of the Member",
-    "imageUrl": "/images/legislators/R000579.jpg"
-  },
-  "directOrderName": "Patrick Ryan",
-  "district": 18,
-  "firstName": "Patrick",
-  "honorificName": "Mr.",
-  "invertedOrderName": "Ryan, Patrick",
+  "bioguide": "R000579",
+  "displayName": "Patrick Ryan",
   "lastName": "Ryan",
-  "officialWebsiteUrl": "https://patryan.house.gov/",
+  "sortName": "ryan patrick",
+  "knownAs": [],
+  "chamber": "house",
+  "state": "NY",
+  "party": "D",
   "partyHistory": [
     {
-      "partyAbbreviation": "D",
-      "partyName": "Democratic",
-      "startYear": 2022
+      "party": "D",
+      "start": "2022-09-13"
     }
   ],
-  "previousNames": [
-    {
-      "directOrderName": "Patrick Ryan",
-      "endDate": "2024-06-03T03:59:59Z",
-      "firstName": "Patrick",
-      "honorificName": "Mr.",
-      "invertedOrderName": "Ryan, Patrick",
-      "lastName": "Ryan",
-      "startDate": "2024-02-27T13:20:56Z"
-    },
-    {
-      "directOrderName": "Patrick Ryan",
-      "endDate": "2023-06-01T03:59:59Z",
-      "firstName": "Patrick",
-      "honorificName": "Mr.",
-      "invertedOrderName": "Ryan, Patrick",
-      "lastName": "Ryan",
-      "startDate": "2022-09-13T16:00:00Z"
-    },
-    {
-      "directOrderName": "Patrick Ryan",
-      "endDate": "2024-02-27T13:20:55Z",
-      "firstName": "Patrick",
-      "honorificName": "Mr.",
-      "invertedOrderName": "Ryan, Patrick",
-      "lastName": "Ryan",
-      "startDate": "2023-06-01T04:00:00Z"
-    },
-    {
-      "directOrderName": "Patrick Ryan",
-      "endDate": "2025-01-17T04:59:59Z",
-      "firstName": "Patrick",
-      "honorificName": "Mr.",
-      "invertedOrderName": "Ryan, Patrick",
-      "lastName": "Ryan",
-      "startDate": "2024-06-03T04:00:00Z"
-    },
-    {
-      "directOrderName": "Patrick Ryan",
-      "firstName": "Patrick",
-      "honorificName": "Mr.",
-      "invertedOrderName": "Ryan, Patrick",
-      "lastName": "Ryan",
-      "startDate": "2025-01-17T05:00:00Z"
-    }
-  ],
-  "sponsoredLegislation": {
-    "count": 37,
-    "url": "https://api.congress.gov/v3/member/R000579/sponsored-legislation"
+  "current": true,
+  "portrait": {
+    "file": "portraits/R000579.jpg",
+    "sourceUrl": "https://www.congress.gov/img/member/r000579_200.jpg",
+    "attribution": "Image courtesy of the Member"
   },
-  "state": "New York",
-  "terms": [
+  "sources": [
     {
-      "chamber": "House of Representatives",
-      "congress": 117,
-      "district": 19,
-      "endYear": 2023,
-      "memberType": "Representative",
-      "startYear": 2022,
-      "stateCode": "NY",
-      "stateName": "New York"
+      "url": "https://raw.githubusercontent.com/unitedstates/congress-legislators/main/legislators-historical.yaml",
+      "retrieved": "2026-12-14T02:22:17.006Z",
+      "sha256": "1f0363d15fe61482002cc34bfeec629d5bfda6e1cf51ed911b0dfeeb2e6e7170"
     },
     {
-      "chamber": "House of Representatives",
-      "congress": 118,
-      "district": 18,
-      "endYear": 2025,
-      "memberType": "Representative",
-      "startYear": 2023,
-      "stateCode": "NY",
-      "stateName": "New York"
+      "url": "https://raw.githubusercontent.com/unitedstates/congress-legislators/main/legislators-current.yaml",
+      "retrieved": "2026-12-14T02:22:16.533Z",
+      "sha256": "1758d2f9070b812a31430b92f5bf7f1f4ee67781a9200a65332af40cfebfc06e"
     },
     {
-      "chamber": "House of Representatives",
-      "congress": 119,
-      "district": 18,
-      "memberType": "Representative",
-      "startYear": 2025,
-      "stateCode": "NY",
-      "stateName": "New York"
+      "url": "https://raw.githubusercontent.com/unitedstates/congress-legislators/main/legislators-social-media.yaml",
+      "retrieved": "2026-12-14T02:22:16.496Z",
+      "sha256": "b469a0f3641099f473f08c2c505aa2dc7307fa16064924893c56cc10c4829bb6"
+    },
+    {
+      "url": "https://api.congress.gov/v3/member/R000579?format=json",
+      "retrieved": "2026-12-13T15:34:28.001Z",
+      "sha256": "ab72b5aa14935a82a37b024226d536bb0565b80dac10e1afbae1c2d6abb5c3bf"
     }
   ],
-  "updateDate": "2025-09-24T07:40:18Z",
-  "id": {
-    "bioguide": "R000579",
-    "fec": [
-      "H8NY19223"
-    ],
+  "firstName": "Patrick",
+  "district": 18,
+  "officialWebsiteUrl": "https://patryan.house.gov/",
+  "ids": {
+    "fec": "H8NY19223",
     "govtrack": 456871,
     "opensecrets": "N00041165",
     "wikipedia": "Pat Ryan (politician)",
@@ -126,29 +53,9 @@
     "ballotpedia": "Pat Ryan (New York)",
     "google_entity_id": "kg:/g/11f892sjry",
     "votesmart": 180314,
-    "pictorial": 13186,
-    "twitter": "RepPatRyanNY",
-    "twitter_id": 1569400849130049500
+    "pictorial": 13186
   },
-  "name": {
-    "first": "Patrick",
-    "last": "Ryan",
-    "official_full": "Patrick Ryan"
-  },
-  "bio": {
-    "gender": "M",
-    "birthday": "1982-03-28"
-  },
-  "latest_term": {
-    "type": "rep",
-    "start": "2025-01-03",
-    "end": "2027-01-03",
-    "state": "NY",
-    "district": 18,
-    "party": "Democrat",
-    "url": "https://patryan.house.gov",
-    "address": "1708 Longworth House Office Building Washington DC 20515-3218",
-    "office": "1708 Longworth House Office Building",
-    "phone": "202-225-5614"
+  "social": {
+    "twitter": "RepPatRyanNY"
   }
 }

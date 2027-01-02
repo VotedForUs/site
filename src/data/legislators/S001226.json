@@ -1,96 +1,51 @@
 {
-  "addressInformation": {
-    "city": "Washington",
-    "district": "DC",
-    "officeAddress": "403 Cannon House Office Building",
-    "phoneNumber": "(202) 225-5643",
-    "zipCode": 20515
-  },
-  "bioguideId": "S001226",
-  "birthYear": "1969",
-  "cosponsoredLegislation": {
-    "count": 1120,
-    "url": "https://api.congress.gov/v3/member/S001226/cosponsored-legislation"
-  },
-  "currentMember": true,
-  "depiction": {
-    "attribution": "Image courtesy of the Member",
-    "imageUrl": "/images/legislators/S001226.jpg"
-  },
-  "directOrderName": "Andrea Salinas",
-  "district": 6,
-  "firstName": "Andrea",
-  "honorificName": "Ms.",
-  "invertedOrderName": "Salinas, Andrea",
+  "bioguide": "S001226",
+  "displayName": "Andrea Salinas",
   "lastName": "Salinas",
-  "officialWebsiteUrl": "https://salinas.house.gov",
+  "sortName": "salinas andrea rose",
+  "knownAs": [],
+  "chamber": "house",
+  "state": "OR",
+  "party": "D",
   "partyHistory": [
     {
-      "partyAbbreviation": "D",
-      "partyName": "Democratic",
-      "startYear": 2023
+      "party": "D",
+      "start": "2023-01-03"
     }
   ],
-  "previousNames": [
-    {
-      "directOrderName": "Andrea Salinas",
-      "endDate": "2024-06-03T03:59:59Z",
-      "firstName": "Andrea",
-      "honorificName": "Ms.",
-      "invertedOrderName": "Salinas, Andrea",
-      "lastName": "Salinas",
-      "startDate": "2023-01-03T17:00:00Z"
-    },
-    {
-      "directOrderName": "Andrea Salinas",
-      "endDate": "2025-01-17T04:59:59Z",
-      "firstName": "Andrea",
-      "honorificName": "Ms.",
-      "invertedOrderName": "Salinas, Andrea",
-      "lastName": "Salinas",
-      "startDate": "2024-06-03T04:00:00Z"
-    },
-    {
-      "directOrderName": "Andrea Salinas",
-      "firstName": "Andrea",
-      "honorificName": "Ms.",
-      "invertedOrderName": "Salinas, Andrea",
-      "lastName": "Salinas",
-      "startDate": "2025-01-17T05:00:00Z"
-    }
-  ],
-  "sponsoredLegislation": {
-    "count": 52,
-    "url": "https://api.congress.gov/v3/member/S001226/sponsored-legislation"
+  "current": true,
+  "portrait": {
+    "file": "portraits/S001226.jpg",
+    "sourceUrl": "https://www.congress.gov/img/member/s001226_200.jpg",
+    "attribution": "Image courtesy of the Member"
   },
-  "state": "Oregon",
-  "terms": [
+  "sources": [
     {
-      "chamber": "House of Representatives",
-      "congress": 118,
-      "district": 6,
-      "endYear": 2025,
-      "memberType": "Representative",
-      "startYear": 2023,
-      "stateCode": "OR",
-      "stateName": "Oregon"
+      "url": "https://raw.githubusercontent.com/unitedstates/congress-legislators/main/legislators-historical.yaml",
+      "retrieved": "2026-12-14T02:22:17.006Z",
+      "sha256": "1f0363d15fe61482002cc34bfeec629d5bfda6e1cf51ed911b0dfeeb2e6e7170"
     },
     {
-      "chamber": "House of Representatives",
-      "congress": 119,
-      "district": 6,
-      "memberType": "Representative",
-      "startYear": 2025,
-      "stateCode": "OR",
-      "stateName": "Oregon"
+      "url": "https://raw.githubusercontent.com/unitedstates/congress-legislators/main/legislators-current.yaml",
+      "retrieved": "2026-12-14T02:22:16.533Z",
+      "sha256": "1758d2f9070b812a31430b92f5bf7f1f4ee67781a9200a65332af40cfebfc06e"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/unitedstates/congress-legislators/main/legislators-social-media.yaml",
+      "retrieved": "2026-12-14T02:22:16.496Z",
+      "sha256": "b469a0f3641099f473f08c2c505aa2dc7307fa16064924893c56cc10c4829bb6"
+    },
+    {
+      "url": "https://api.congress.gov/v3/member/S001226?format=json",
+      "retrieved": "2026-12-13T15:35:19.039Z",
+      "sha256": "315565ee1bc60b6b0e3c2e0ce7ab2968959a5efac33547318a50b8e54a13c94b"
     }
   ],
-  "updateDate": "2025-09-24T07:40:18Z",
-  "id": {
-    "bioguide": "S001226",
-    "fec": [
-      "H2OR06066"
-    ],
+  "firstName": "Andrea",
+  "district": 6,
+  "officialWebsiteUrl": "https://salinas.house.gov",
+  "ids": {
+    "fec": "H2OR06066",
     "govtrack": 456934,
     "opensecrets": "N00049738",
     "wikidata": "Q39791512",
@@ -98,32 +53,11 @@
     "google_entity_id": "kg:/g/11fyzcn4zd",
     "votesmart": 178196,
     "pictorial": 13220,
-    "ballotpedia": "Andrea Salinas",
+    "ballotpedia": "Andrea Salinas"
+  },
+  "social": {
     "twitter": "repsalinas",
     "facebook": "RepSalinas",
-    "instagram": "repsalinas",
-    "bluesky": "salinas.house.gov"
-  },
-  "name": {
-    "first": "Andrea",
-    "middle": "Rose",
-    "last": "Salinas",
-    "official_full": "Andrea Salinas"
-  },
-  "bio": {
-    "gender": "F",
-    "birthday": "1969-12-06"
-  },
-  "latest_term": {
-    "type": "rep",
-    "start": "2025-01-03",
-    "end": "2027-01-03",
-    "state": "OR",
-    "district": 6,
-    "party": "Democrat",
-    "url": "https://salinas.house.gov",
-    "address": "403 Cannon House Office Building Washington DC 20515-0001",
-    "office": "403 Cannon House Office Building",
-    "phone": "202-225-5643"
+    "instagram": "repsalinas"
   }
 }

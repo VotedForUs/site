@@ -1,0 +1,99 @@
+{
+  "id": "119-hres-1048",
+  "congress": 119,
+  "type": "hres",
+  "number": 1048,
+  "title": "Electing a Member to a certain standing committee of the House of Representatives.",
+  "titles": [
+    {
+      "title": "Electing a Member to a certain standing committee of the House of Representatives.",
+      "titleType": "Display Title"
+    },
+    {
+      "title": "Electing a Member to a certain standing committee of the House of Representatives.",
+      "titleType": "Official Title from EH (Engrossed in House) bill text",
+      "chamberName": "House",
+      "billTextVersionCode": "EH"
+    },
+    {
+      "title": "Electing a Member to a certain standing committee of the House of Representatives.",
+      "titleType": "Official Title as Introduced"
+    }
+  ],
+  "crsSummaries": [],
+  "relatedBills": [],
+  "laws": [],
+  "status": "inProgress",
+  "timeline": [
+    {
+      "actionDate": "2026-02-10",
+      "actor": null,
+      "text": "Submitted in House",
+      "voteIds": [],
+      "actionTime": "00:00:00"
+    },
+    {
+      "actionDate": "2026-02-10",
+      "actor": "House",
+      "text": "Considered as privileged matter. (consideration: CR H2115)",
+      "voteIds": [],
+      "actionTime": "13:24:14"
+    },
+    {
+      "actionDate": "2026-02-10",
+      "actor": "House",
+      "text": "On agreeing to the resolution Agreed to without objection. (text: CR H2115)",
+      "voteIds": [
+        "119-h-20260210-hres1048-uc"
+      ],
+      "actionTime": "13:24:37"
+    },
+    {
+      "actionDate": "2026-02-10",
+      "actor": "House",
+      "text": "Motion to reconsider laid on the table Agreed to without objection.",
+      "voteIds": [],
+      "actionTime": "13:24:40"
+    }
+  ],
+  "finalVotes": {},
+  "voteIds": [
+    "119-h-20260210-hres1048-uc"
+  ],
+  "sources": [
+    {
+      "url": "https://api.congress.gov/v3/bill/119/hres/1048?format=json",
+      "retrieved": "2026-12-14T02:49:11.793Z",
+      "sha256": "d53e0af903f274d6a52a31cb790d03f0b4545fc0251af7a13df3a5e15d2b2a5c"
+    },
+    {
+      "url": "https://api.congress.gov/v3/bill/119/hres/1048/actions?format=json&limit=250&offset=0",
+      "retrieved": "2026-12-14T02:49:11.307Z",
+      "sha256": "c3e07cad4dbf992f101c5d2ee48ecc320ac681e528298be44aa8a8ff9fb82823"
+    },
+    {
+      "url": "https://api.congress.gov/v3/bill/119/hres/1048/titles?format=json&limit=250",
+      "retrieved": "2026-12-14T02:49:12.546Z",
+      "sha256": "11691d3626373b20b2d15d3a3e4ecf99bc0fee14e728be81805a41766fe5e54c"
+    },
+    {
+      "url": "https://api.congress.gov/v3/bill/119/hres/1048/summaries?format=json&limit=250&offset=0",
+      "retrieved": "2026-12-14T02:49:13.454Z",
+      "sha256": "9fde8752ab37be169ddb136c61c287d4b09a5621d5e4c247238bc7cc9d09b68c"
+    },
+    {
+      "url": "https://api.congress.gov/v3/bill/119/hres/1048/relatedbills?format=json&limit=250&offset=0",
+      "retrieved": "2026-12-14T02:49:14.292Z",
+      "sha256": "1518b64147a3888874fa9ccc889894685b32d530cbc1865cb13de4c1b5dca537"
+    }
+  ],
+  "introducedDate": "2026-02-10",
+  "originChamber": "house",
+  "sponsor": "A000371",
+  "policyArea": "Congress",
+  "latestAction": {
+    "actionDate": "2026-02-10",
+    "text": "Motion to reconsider laid on the table Agreed to without objection."
+  },
+  "updateDate": "2026-07-11T22:09:34Z"
+}

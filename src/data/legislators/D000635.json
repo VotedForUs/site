@@ -1,118 +1,62 @@
 {
-  "addressInformation": {
-    "city": "Washington",
-    "district": "DC",
-    "officeAddress": "1207 Longworth House Office Building",
-    "phoneNumber": "(202) 225-4811",
-    "zipCode": 20515
-  },
-  "bioguideId": "D000635",
-  "birthYear": "1972",
-  "cosponsoredLegislation": {
-    "count": 261,
-    "url": "https://api.congress.gov/v3/member/D000635/cosponsored-legislation"
-  },
-  "currentMember": true,
-  "depiction": {
-    "attribution": "Image courtesy of the Member",
-    "imageUrl": "/images/legislators/D000635.jpg"
-  },
-  "directOrderName": "Maxine Dexter",
-  "district": 3,
-  "firstName": "Maxine",
-  "honorificName": "Ms.",
-  "invertedOrderName": "Dexter, Maxine",
+  "bioguide": "D000635",
+  "displayName": "Maxine Dexter",
   "lastName": "Dexter",
-  "officialWebsiteUrl": "https://dexter.house.gov/",
+  "sortName": "dexter maxine elizabeth",
+  "knownAs": [],
+  "chamber": "house",
+  "state": "OR",
+  "party": "D",
   "partyHistory": [
     {
-      "partyAbbreviation": "D",
-      "partyName": "Democratic",
-      "startYear": 2025
+      "party": "D",
+      "start": "2025-01-03"
     }
   ],
-  "previousNames": [
-    {
-      "directOrderName": "Maxine Dexter",
-      "endDate": "2025-01-10T17:36:18Z",
-      "firstName": "Maxine",
-      "honorificName": "Ms.",
-      "invertedOrderName": "Dexter, Maxine",
-      "lastName": "Dexter",
-      "startDate": "2025-01-03T17:00:00Z"
-    },
-    {
-      "directOrderName": "Maxine Dexter",
-      "endDate": "2025-01-17T04:59:59Z",
-      "firstName": "Maxine",
-      "honorificName": "Ms.",
-      "invertedOrderName": "Dexter, Maxine",
-      "lastName": "Dexter",
-      "startDate": "2025-01-10T17:36:19Z"
-    },
-    {
-      "directOrderName": "Maxine Dexter",
-      "firstName": "Maxine",
-      "honorificName": "Ms.",
-      "invertedOrderName": "Dexter, Maxine",
-      "lastName": "Dexter",
-      "startDate": "2025-01-17T05:00:00Z"
-    }
-  ],
-  "sponsoredLegislation": {
-    "count": 9,
-    "url": "https://api.congress.gov/v3/member/D000635/sponsored-legislation"
+  "current": true,
+  "portrait": {
+    "file": "portraits/D000635.jpg",
+    "sourceUrl": "https://www.congress.gov/img/member/677425260b34857ecc90907d_200.jpg",
+    "attribution": "Image courtesy of the Member"
   },
-  "state": "Oregon",
-  "terms": [
+  "sources": [
     {
-      "chamber": "House of Representatives",
-      "congress": 119,
-      "district": 3,
-      "memberType": "Representative",
-      "startYear": 2025,
-      "stateCode": "OR",
-      "stateName": "Oregon"
+      "url": "https://raw.githubusercontent.com/unitedstates/congress-legislators/main/legislators-historical.yaml",
+      "retrieved": "2026-12-14T02:22:17.006Z",
+      "sha256": "1f0363d15fe61482002cc34bfeec629d5bfda6e1cf51ed911b0dfeeb2e6e7170"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/unitedstates/congress-legislators/main/legislators-current.yaml",
+      "retrieved": "2026-12-14T02:22:16.533Z",
+      "sha256": "1758d2f9070b812a31430b92f5bf7f1f4ee67781a9200a65332af40cfebfc06e"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/unitedstates/congress-legislators/main/legislators-social-media.yaml",
+      "retrieved": "2026-12-14T02:22:16.496Z",
+      "sha256": "b469a0f3641099f473f08c2c505aa2dc7307fa16064924893c56cc10c4829bb6"
+    },
+    {
+      "url": "https://api.congress.gov/v3/member/D000635?format=json",
+      "retrieved": "2026-12-13T15:30:39.841Z",
+      "sha256": "c15180934f107accede86eddbac2d5019eb34a714418b7c229a3b2188ea3310e"
     }
   ],
-  "updateDate": "2025-09-24T07:40:20Z",
-  "id": {
-    "bioguide": "D000635",
-    "fec": [
-      "H4OR03192"
-    ],
+  "firstName": "Maxine",
+  "district": 3,
+  "officialWebsiteUrl": "https://dexter.house.gov/",
+  "ids": {
+    "fec": "H4OR03192",
     "govtrack": 457015,
     "opensecrets": "N00054144",
     "wikipedia": "Maxine Dexter",
     "wikidata": "Q96777172",
     "votesmart": 190844,
     "ballotpedia": "Maxine Dexter",
-    "google_entity_id": "kg:/g/11f0x2q9dn",
+    "google_entity_id": "kg:/g/11f0x2q9dn"
+  },
+  "social": {
     "twitter": "RepDexterOR",
     "facebook": "RepDexterOR",
-    "instagram": "repdexteror",
-    "bluesky": "repdexteror.bsky.social"
-  },
-  "name": {
-    "first": "Maxine",
-    "middle": "Elizabeth",
-    "last": "Dexter",
-    "official_full": "Maxine Dexter"
-  },
-  "bio": {
-    "gender": "F",
-    "birthday": "1972-12-05"
-  },
-  "latest_term": {
-    "type": "rep",
-    "start": "2025-01-03",
-    "end": "2027-01-03",
-    "state": "OR",
-    "district": 3,
-    "party": "Democrat",
-    "address": "1207 Longworth House Office Building Washington DC 20515-3703",
-    "office": "1207 Longworth House Office Building",
-    "phone": "202-225-4811",
-    "url": "https://dexter.house.gov"
+    "instagram": "repdexteror"
   }
 }

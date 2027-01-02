@@ -1,150 +1,61 @@
 {
-  "addressInformation": {
-    "city": "Washington",
-    "district": "DC",
-    "officeAddress": "142 Russell Senate Office Building  Washington, DC 20510",
-    "phoneNumber": "(202) 224-4254",
-    "zipCode": 20510
-  },
-  "bioguideId": "F000479",
-  "birthYear": "1969",
-  "cosponsoredLegislation": {
-    "count": 783,
-    "url": "https://api.congress.gov/v3/member/F000479/cosponsored-legislation"
-  },
-  "currentMember": true,
-  "depiction": {
-    "attribution": "Official U.S. Senate Photo",
-    "imageUrl": "/images/legislators/F000479.jpg"
-  },
-  "directOrderName": "John Fetterman",
-  "firstName": "John",
-  "honorificName": "Mr.",
-  "invertedOrderName": "Fetterman, John",
+  "bioguide": "F000479",
+  "displayName": "John Fetterman",
   "lastName": "Fetterman",
-  "middleName": "K.",
-  "officialWebsiteUrl": "https://www.fetterman.senate.gov/",
+  "sortName": "fetterman john karl",
+  "knownAs": [],
+  "chamber": "senate",
+  "state": "PA",
+  "party": "D",
   "partyHistory": [
     {
-      "partyAbbreviation": "D",
-      "partyName": "Democratic",
-      "startYear": 2023
+      "party": "D",
+      "start": "2023-01-03"
     }
   ],
-  "previousNames": [
-    {
-      "directOrderName": "John Fetterman",
-      "firstName": "John",
-      "honorificName": "Mr.",
-      "invertedOrderName": "Fetterman, John",
-      "lastName": "Fetterman",
-      "middleName": "K.",
-      "startDate": "2023-05-06T06:35:00Z"
-    },
-    {
-      "directOrderName": "John Fetterman",
-      "endDate": "2023-01-04T07:34:59Z",
-      "firstName": "John",
-      "invertedOrderName": "Fetterman, John",
-      "lastName": "Fetterman",
-      "middleName": "Karl",
-      "startDate": "2023-01-03T17:00:00Z"
-    },
-    {
-      "directOrderName": "John Fetterman",
-      "endDate": "2023-05-06T06:34:59Z",
-      "firstName": "John",
-      "honorificName": "Mr.",
-      "invertedOrderName": "Fetterman, John",
-      "lastName": "Fetterman",
-      "middleName": "K.",
-      "startDate": "2023-01-04T07:35:00Z"
-    }
-  ],
-  "sponsoredLegislation": {
-    "count": 71,
-    "url": "https://api.congress.gov/v3/member/F000479/sponsored-legislation"
+  "current": true,
+  "portrait": {
+    "file": "portraits/F000479.jpg",
+    "sourceUrl": "https://www.congress.gov/img/member/f000479_200.jpg",
+    "attribution": "Official U.S. Senate Photo"
   },
-  "state": "Pennsylvania",
-  "terms": [
+  "sources": [
     {
-      "chamber": "Senate",
-      "congress": 118,
-      "endYear": 2025,
-      "memberType": "Senator",
-      "startYear": 2023,
-      "stateCode": "PA",
-      "stateName": "Pennsylvania"
+      "url": "https://raw.githubusercontent.com/unitedstates/congress-legislators/main/legislators-historical.yaml",
+      "retrieved": "2026-12-14T02:22:17.006Z",
+      "sha256": "1f0363d15fe61482002cc34bfeec629d5bfda6e1cf51ed911b0dfeeb2e6e7170"
     },
     {
-      "chamber": "Senate",
-      "congress": 119,
-      "memberType": "Senator",
-      "startYear": 2025,
-      "stateCode": "PA",
-      "stateName": "Pennsylvania"
+      "url": "https://raw.githubusercontent.com/unitedstates/congress-legislators/main/legislators-current.yaml",
+      "retrieved": "2026-12-14T02:22:16.533Z",
+      "sha256": "1758d2f9070b812a31430b92f5bf7f1f4ee67781a9200a65332af40cfebfc06e"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/unitedstates/congress-legislators/main/legislators-social-media.yaml",
+      "retrieved": "2026-12-14T02:22:16.496Z",
+      "sha256": "b469a0f3641099f473f08c2c505aa2dc7307fa16064924893c56cc10c4829bb6"
+    },
+    {
+      "url": "https://api.congress.gov/v3/member/F000479?format=json",
+      "retrieved": "2026-12-13T15:31:12.749Z",
+      "sha256": "1a71694fd4ebca8360af82e707cffb2764a72329e78bd20dd67987b8e7ff373c"
     }
   ],
-  "updateDate": "2026-03-08T10:31:11Z",
-  "id": {
-    "bioguide": "F000479",
-    "lis": "S418",
-    "fec": [
-      "S6PA00274"
-    ],
+  "firstName": "John",
+  "lis": "S418",
+  "officialWebsiteUrl": "https://www.fetterman.senate.gov/",
+  "ids": {
+    "fec": "S6PA00274",
     "govtrack": 456877,
     "opensecrets": "N00038201",
     "wikidata": "Q3181500",
     "wikipedia": "John Fetterman",
     "votesmart": 166286,
     "ballotpedia": "John Fetterman",
-    "pictorial": 13366,
+    "pictorial": 13366
+  },
+  "social": {
     "facebook": "SenFettermanPA",
-    "instagram": "senfettermanpa",
-    "bluesky": "fetterman.senate.gov",
-    "threads": "senfettermanpa"
-  },
-  "name": {
-    "first": "John",
-    "middle": "Karl",
-    "last": "Fetterman",
-    "official_full": "John Fetterman"
-  },
-  "bio": {
-    "gender": "M",
-    "birthday": "1969-08-15"
-  },
-  "latest_term": {
-    "type": "sen",
-    "start": "2023-01-03",
-    "end": "2029-01-03",
-    "state": "PA",
-    "class": 3,
-    "state_rank": "senior",
-    "party": "Democrat",
-    "url": "https://www.fetterman.senate.gov",
-    "contact_form": "https://www.fetterman.senate.gov/contact/",
-    "address": "142 Russell Senate Office Building Washington DC 20510",
-    "office": "142 Russell Senate Office Building",
-    "phone": "202-224-4254"
-  },
-  "lis_member_id": "S418",
-  "committees": [
-    {
-      "name": "Commission on Security and Cooperation in Europe",
-      "code": "JCSE00"
-    },
-    {
-      "name": "Committee on Commerce, Science, and Transportation",
-      "code": "SSCM00"
-    },
-    {
-      "name": "Committee on Agriculture, Nutrition, and Forestry",
-      "code": "SSAF00"
-    },
-    {
-      "name": "Committee on Homeland Security and Governmental Affairs",
-      "code": "SSGA00"
-    }
-  ]
+    "instagram": "senfettermanpa"
+  }
 }

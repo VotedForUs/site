@@ -1,104 +1,51 @@
 {
-  "addressInformation": {
-    "city": "Washington",
-    "district": "DC",
-    "officeAddress": "307 Cannon House Office Building",
-    "phoneNumber": "(202) 225-3361",
-    "zipCode": 20515
-  },
-  "bioguideId": "C001132",
-  "birthYear": "1980",
-  "cosponsoredLegislation": {
-    "count": 970,
-    "url": "https://api.congress.gov/v3/member/C001132/cosponsored-legislation"
-  },
-  "currentMember": true,
-  "depiction": {
-    "attribution": "Image courtesy of the Member",
-    "imageUrl": "/images/legislators/C001132.jpg"
-  },
-  "directOrderName": "Elijah Crane",
-  "district": 2,
-  "firstName": "Elijah",
-  "honorificName": "Mr.",
-  "invertedOrderName": "Crane, Elijah",
+  "bioguide": "C001132",
+  "displayName": "Elijah Crane",
   "lastName": "Crane",
-  "officialWebsiteUrl": "https://crane.house.gov",
+  "sortName": "crane eli",
+  "knownAs": [],
+  "chamber": "house",
+  "state": "AZ",
+  "party": "R",
   "partyHistory": [
     {
-      "partyAbbreviation": "R",
-      "partyName": "Republican",
-      "startYear": 2023
+      "party": "R",
+      "start": "2023-01-03"
     }
   ],
-  "previousNames": [
-    {
-      "directOrderName": "Elijah Crane",
-      "endDate": "2024-06-03T03:59:59Z",
-      "firstName": "Elijah",
-      "honorificName": "Mr.",
-      "invertedOrderName": "Crane, Elijah",
-      "lastName": "Crane",
-      "startDate": "2024-02-27T13:20:47Z"
-    },
-    {
-      "directOrderName": "Elijah Crane",
-      "endDate": "2024-02-27T13:20:46Z",
-      "firstName": "Elijah",
-      "invertedOrderName": "Crane, Elijah",
-      "lastName": "Crane",
-      "startDate": "2023-01-03T17:00:00Z"
-    },
-    {
-      "directOrderName": "Elijah Crane",
-      "endDate": "2025-01-17T04:59:59Z",
-      "firstName": "Elijah",
-      "honorificName": "Mr.",
-      "invertedOrderName": "Crane, Elijah",
-      "lastName": "Crane",
-      "startDate": "2024-06-03T04:00:00Z"
-    },
-    {
-      "directOrderName": "Elijah Crane",
-      "firstName": "Elijah",
-      "honorificName": "Mr.",
-      "invertedOrderName": "Crane, Elijah",
-      "lastName": "Crane",
-      "startDate": "2025-01-17T05:00:00Z"
-    }
-  ],
-  "sponsoredLegislation": {
-    "count": 50,
-    "url": "https://api.congress.gov/v3/member/C001132/sponsored-legislation"
+  "current": true,
+  "portrait": {
+    "file": "portraits/C001132.jpg",
+    "sourceUrl": "https://www.congress.gov/img/member/c001132_200.jpg",
+    "attribution": "Image courtesy of the Member"
   },
-  "state": "Arizona",
-  "terms": [
+  "sources": [
     {
-      "chamber": "House of Representatives",
-      "congress": 118,
-      "district": 2,
-      "endYear": 2025,
-      "memberType": "Representative",
-      "startYear": 2023,
-      "stateCode": "AZ",
-      "stateName": "Arizona"
+      "url": "https://raw.githubusercontent.com/unitedstates/congress-legislators/main/legislators-historical.yaml",
+      "retrieved": "2026-12-14T02:22:17.006Z",
+      "sha256": "1f0363d15fe61482002cc34bfeec629d5bfda6e1cf51ed911b0dfeeb2e6e7170"
     },
     {
-      "chamber": "House of Representatives",
-      "congress": 119,
-      "district": 2,
-      "memberType": "Representative",
-      "startYear": 2025,
-      "stateCode": "AZ",
-      "stateName": "Arizona"
+      "url": "https://raw.githubusercontent.com/unitedstates/congress-legislators/main/legislators-current.yaml",
+      "retrieved": "2026-12-14T02:22:16.533Z",
+      "sha256": "1758d2f9070b812a31430b92f5bf7f1f4ee67781a9200a65332af40cfebfc06e"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/unitedstates/congress-legislators/main/legislators-social-media.yaml",
+      "retrieved": "2026-12-14T02:22:16.496Z",
+      "sha256": "b469a0f3641099f473f08c2c505aa2dc7307fa16064924893c56cc10c4829bb6"
+    },
+    {
+      "url": "https://api.congress.gov/v3/member/C001132?format=json",
+      "retrieved": "2026-12-13T15:30:17.865Z",
+      "sha256": "be5b3ae390f60e4bba2a8460d339691c91631a4bcaf25a63f3dd2cf2f67846fa"
     }
   ],
-  "updateDate": "2025-09-24T07:40:17Z",
-  "id": {
-    "bioguide": "C001132",
-    "fec": [
-      "H2AZ01354"
-    ],
+  "firstName": "Eli",
+  "district": 2,
+  "officialWebsiteUrl": "https://crane.house.gov",
+  "ids": {
+    "fec": "H2AZ01354",
     "govtrack": 456879,
     "opensecrets": "N00048953",
     "wikidata": "Q115155633",
@@ -106,31 +53,11 @@
     "ballotpedia": "Eli Crane",
     "votesmart": 205885,
     "pictorial": 12907,
-    "google_entity_id": "kg:/g/11q8yhkkg8",
+    "google_entity_id": "kg:/g/11q8yhkkg8"
+  },
+  "social": {
     "twitter": "RepEliCrane",
-    "twitter_id": 1608891205902794800,
     "facebook": "100088851021670",
     "youtube": "rep.elicrane"
-  },
-  "name": {
-    "first": "Eli",
-    "last": "Crane",
-    "official_full": "Elijah Crane"
-  },
-  "bio": {
-    "gender": "M",
-    "birthday": "1980-01-03"
-  },
-  "latest_term": {
-    "type": "rep",
-    "start": "2025-01-03",
-    "end": "2027-01-03",
-    "state": "AZ",
-    "district": 2,
-    "party": "Republican",
-    "url": "https://crane.house.gov",
-    "address": "307 Cannon House Office Building Washington DC 20515-0302",
-    "office": "307 Cannon House Office Building",
-    "phone": "202-225-3361"
   }
 }

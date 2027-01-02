@@ -1,0 +1,139 @@
+{
+  "id": "119-hconres-109",
+  "congress": 119,
+  "type": "hconres",
+  "number": 109,
+  "title": "Allowing Emancipation Hall to be used for a ceremony to dedicate the Semiquincentennial Congressional Time Capsule on Wednesday, June 24, 2026.",
+  "titles": [
+    {
+      "title": "Allowing Emancipation Hall to be used for a ceremony to dedicate the Semiquincentennial Congressional Time Capsule on Wednesday, June 24, 2026.",
+      "titleType": "Display Title"
+    },
+    {
+      "title": "Allowing Emancipation Hall to be used for a ceremony to dedicate the Semiquincentennial Congressional Time Capsule on Wednesday, June 24, 2026.",
+      "titleType": "Official Title from EH (Engrossed in House) bill text",
+      "chamberName": "House",
+      "billTextVersionCode": "EH"
+    },
+    {
+      "title": "Allowing Emancipation Hall to be used for a ceremony to dedicate the Semiquincentennial Congressional Time Capsule on Wednesday, June 24, 2026.",
+      "titleType": "Official Title as Introduced",
+      "billTextVersionCode": "IH"
+    }
+  ],
+  "crsSummaries": [],
+  "relatedBills": [],
+  "laws": [],
+  "status": "inProgress",
+  "timeline": [
+    {
+      "actionDate": "2026-06-09",
+      "actor": null,
+      "text": "Submitted in House",
+      "voteIds": []
+    },
+    {
+      "actionDate": "2026-06-09",
+      "actor": "House",
+      "text": "Referred to the House Committee on House Administration.",
+      "voteIds": []
+    },
+    {
+      "actionDate": "2026-06-11",
+      "actor": "House",
+      "text": "Committee on House Administration discharged.",
+      "voteIds": []
+    },
+    {
+      "actionDate": "2026-06-11",
+      "actor": "Senate",
+      "text": "Received in the Senate.",
+      "voteIds": []
+    },
+    {
+      "actionDate": "2026-06-11",
+      "actor": "House",
+      "text": "Mrs. Bice asked unanimous consent to discharge from committee and consider.",
+      "voteIds": [],
+      "actionTime": "10:45:44"
+    },
+    {
+      "actionDate": "2026-06-11",
+      "actor": "House",
+      "text": "Considered by unanimous consent. (consideration: CR H4099-4100)",
+      "voteIds": [],
+      "actionTime": "10:46:06"
+    },
+    {
+      "actionDate": "2026-06-11",
+      "actor": "House",
+      "text": "On agreeing to the resolution Agreed to without objection. (text: CR H4099-4100)",
+      "voteIds": [
+        "119-h-20260611-hconres109-uc"
+      ],
+      "actionTime": "10:46:25"
+    },
+    {
+      "actionDate": "2026-06-11",
+      "actor": "House",
+      "text": "Motion to reconsider laid on the table Agreed to without objection.",
+      "voteIds": [],
+      "actionTime": "10:46:30"
+    },
+    {
+      "actionDate": "2026-06-16",
+      "actor": "Senate",
+      "text": "Resolution agreed to in Senate without amendment by Unanimous Consent. (consideration: CR S2816)",
+      "voteIds": [
+        "119-s-20260616-hconres109-uc"
+      ]
+    },
+    {
+      "actionDate": "2026-06-18",
+      "actor": "Senate",
+      "text": "Message on Senate action sent to the House.",
+      "voteIds": []
+    }
+  ],
+  "finalVotes": {},
+  "voteIds": [
+    "119-h-20260611-hconres109-uc",
+    "119-s-20260616-hconres109-uc"
+  ],
+  "sources": [
+    {
+      "url": "https://api.congress.gov/v3/bill/119/hconres/109?format=json",
+      "retrieved": "2026-12-14T02:26:08.345Z",
+      "sha256": "9df212c26e18afcab002fa8f41f6b89889ddc99492af717bc0fec2b06ce49e4c"
+    },
+    {
+      "url": "https://api.congress.gov/v3/bill/119/hconres/109/actions?format=json&limit=250&offset=0",
+      "retrieved": "2026-12-14T02:26:07.838Z",
+      "sha256": "2d79a8334da7be15fcc5911eb4ca6cd457823096c48e4b57effbd893092d09f8"
+    },
+    {
+      "url": "https://api.congress.gov/v3/bill/119/hconres/109/titles?format=json&limit=250",
+      "retrieved": "2026-12-14T02:26:09.185Z",
+      "sha256": "6878e274c3c5d7373c9b063ad90d0d925fe65925f7c5eea27857a0c10eeb82c7"
+    },
+    {
+      "url": "https://api.congress.gov/v3/bill/119/hconres/109/summaries?format=json&limit=250&offset=0",
+      "retrieved": "2026-12-14T02:26:09.767Z",
+      "sha256": "e00286df6c6eeca8268b5b18548e8a0d3c7d08835d5e04d9d9db11a75baf29f0"
+    },
+    {
+      "url": "https://api.congress.gov/v3/bill/119/hconres/109/relatedbills?format=json&limit=250&offset=0",
+      "retrieved": "2026-12-14T02:26:10.673Z",
+      "sha256": "8d0e36f92428900099a076c4b94a83238b9374700edf8b49654a1765ecfb484e"
+    }
+  ],
+  "introducedDate": "2026-06-09",
+  "originChamber": "house",
+  "sponsor": "S000168",
+  "policyArea": "Congress",
+  "latestAction": {
+    "actionDate": "2026-06-18",
+    "text": "Message on Senate action sent to the House."
+  },
+  "updateDate": "2026-07-01T14:45:23Z"
+}

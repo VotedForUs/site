@@ -1,0 +1,77 @@
+{
+  "id": "119-hamdt-245",
+  "congress": 119,
+  "type": "hamdt",
+  "number": 245,
+  "timeline": [
+    {
+      "actionDate": "2026-07-21",
+      "actor": null,
+      "text": "House Amendment Offered",
+      "voteIds": [],
+      "actionTime": "17:42:40"
+    },
+    {
+      "actionDate": "2026-07-21",
+      "actor": null,
+      "text": "Amendment (A004) offered by Ms. Boebert. (consideration: CR H4970, H5010-5011; text: CR H4970)",
+      "voteIds": [],
+      "actionTime": "17:42:40"
+    },
+    {
+      "actionDate": "2026-07-21",
+      "actor": null,
+      "text": "Roll call votes on amendments in House",
+      "voteIds": [
+        "119-h-2-258"
+      ],
+      "actionTime": "21:20:19"
+    },
+    {
+      "actionDate": "2026-07-21",
+      "actor": null,
+      "text": "House amendment agreed to: On agreeing to the Boebert amendment (A004) Agreed to by recorded vote: 265 - 161, 1 Present (Roll no. 258).",
+      "voteIds": [
+        "119-h-2-258"
+      ],
+      "actionTime": "21:20:19"
+    },
+    {
+      "actionDate": "2026-07-21",
+      "actor": null,
+      "text": "On agreeing to the Boebert amendment (A004) Agreed to by recorded vote: 265 - 161, 1 Present (Roll no. 258).",
+      "voteIds": [
+        "119-h-2-258"
+      ],
+      "actionTime": "21:20:19"
+    }
+  ],
+  "voteIds": [
+    "119-h-2-258"
+  ],
+  "updateDate": "2026-07-23T16:27:40Z",
+  "sources": [
+    {
+      "url": "https://api.congress.gov/v3/amendment/119/hamdt/245?format=json",
+      "retrieved": "2026-12-14T02:25:23.354Z",
+      "sha256": "c16b1d4854e94b5c35b3980e500b93243c97918f6bf8e45bdff1ac842fb30637"
+    },
+    {
+      "url": "https://api.congress.gov/v3/amendment/119/hamdt/245/actions?format=json&limit=250&offset=0",
+      "retrieved": "2026-12-14T02:25:22.538Z",
+      "sha256": "c57d4e1d87ab683f7ce3fdf8c8a9416ed28cdfe107a735eb873261ee5d51e1b2"
+    }
+  ],
+  "chamber": "house",
+  "purpose": "Amendment strikes section 518, relating to the pilot program on modernization of drug testing using voice-based risk assessment technology to identify servicemembers for drug testing.",
+  "description": "An amendment numbered 4 printed in Part A of House Report 119-755 to strike section 518, relating to the pilot program on modernization of drug testing using voice-based risk assessment technology to identify servicemembers for drug testing.",
+  "sponsor": "B000825",
+  "amends": {
+    "type": "bill",
+    "id": "119-hr-8800"
+  },
+  "latestAction": {
+    "actionDate": "2026-07-21",
+    "text": "On agreeing to the Boebert amendment (A004) Agreed to by recorded vote: 265 - 161, 1 Present (Roll no. 258)."
+  }
+}

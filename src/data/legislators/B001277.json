@@ -1,143 +1,55 @@
 {
-  "addressInformation": {
-    "city": "Washington",
-    "district": "DC",
-    "officeAddress": "503 Hart Senate Office Building  Washington, DC 20510",
-    "phoneNumber": "(202) 224-2823",
-    "zipCode": 20510
-  },
-  "bioguideId": "B001277",
-  "birthYear": "1946",
-  "cosponsoredLegislation": {
-    "count": 6093,
-    "url": "https://api.congress.gov/v3/member/B001277/cosponsored-legislation"
-  },
-  "currentMember": true,
-  "depiction": {
-    "attribution": "<a href=\"http://www.senate.gov/artandhistory/history/common/generic/Photo_Collection_of_the_Senate_Historical_Office.htm\">Courtesy U.S. Senate Historical Office</a>",
-    "imageUrl": "/images/legislators/B001277.jpg"
-  },
-  "directOrderName": "Richard Blumenthal",
-  "firstName": "Richard",
-  "honorificName": "Mr.",
-  "invertedOrderName": "Blumenthal, Richard",
+  "bioguide": "B001277",
+  "displayName": "Richard Blumenthal",
   "lastName": "Blumenthal",
-  "officialWebsiteUrl": "https://www.blumenthal.senate.gov",
+  "sortName": "blumenthal richard",
+  "knownAs": [],
+  "chamber": "senate",
+  "state": "CT",
+  "party": "D",
   "partyHistory": [
     {
-      "partyAbbreviation": "D",
-      "partyName": "Democratic",
-      "startYear": 2011
+      "party": "D",
+      "start": "2011-01-05"
     }
   ],
-  "previousNames": [
-    {
-      "directOrderName": "Richard Blumenthal",
-      "endDate": "2025-02-15T09:44:59Z",
-      "firstName": "Richard",
-      "honorificName": "Mr.",
-      "invertedOrderName": "Blumenthal, Richard",
-      "lastName": "Blumenthal",
-      "startDate": "2011-01-05T05:00:00Z"
-    },
-    {
-      "directOrderName": "Richard Blumenthal",
-      "firstName": "Richard",
-      "honorificName": "Mr.",
-      "invertedOrderName": "Blumenthal, Richard",
-      "lastName": "Blumenthal",
-      "startDate": "2025-02-15T09:45:00Z"
-    }
-  ],
-  "sponsoredLegislation": {
-    "count": 1060,
-    "url": "https://api.congress.gov/v3/member/B001277/sponsored-legislation"
+  "current": true,
+  "portrait": {
+    "file": "portraits/B001277.jpg",
+    "sourceUrl": "https://www.congress.gov/img/member/b001277_200.jpg",
+    "attribution": "<a href=\"http://www.senate.gov/artandhistory/history/common/generic/Photo_Collection_of_the_Senate_Historical_Office.htm\">Courtesy U.S. Senate Historical Office</a>"
   },
-  "state": "Connecticut",
-  "terms": [
+  "sources": [
     {
-      "chamber": "Senate",
-      "congress": 112,
-      "endYear": 2013,
-      "memberType": "Senator",
-      "startYear": 2011,
-      "stateCode": "CT",
-      "stateName": "Connecticut"
+      "url": "https://raw.githubusercontent.com/unitedstates/congress-legislators/main/legislators-historical.yaml",
+      "retrieved": "2026-12-14T02:22:17.006Z",
+      "sha256": "1f0363d15fe61482002cc34bfeec629d5bfda6e1cf51ed911b0dfeeb2e6e7170"
     },
     {
-      "chamber": "Senate",
-      "congress": 113,
-      "endYear": 2015,
-      "memberType": "Senator",
-      "startYear": 2013,
-      "stateCode": "CT",
-      "stateName": "Connecticut"
+      "url": "https://raw.githubusercontent.com/unitedstates/congress-legislators/main/legislators-current.yaml",
+      "retrieved": "2026-12-14T02:22:16.533Z",
+      "sha256": "1758d2f9070b812a31430b92f5bf7f1f4ee67781a9200a65332af40cfebfc06e"
     },
     {
-      "chamber": "Senate",
-      "congress": 114,
-      "endYear": 2017,
-      "memberType": "Senator",
-      "startYear": 2015,
-      "stateCode": "CT",
-      "stateName": "Connecticut"
+      "url": "https://raw.githubusercontent.com/unitedstates/congress-legislators/main/legislators-social-media.yaml",
+      "retrieved": "2026-12-14T02:22:16.496Z",
+      "sha256": "b469a0f3641099f473f08c2c505aa2dc7307fa16064924893c56cc10c4829bb6"
     },
     {
-      "chamber": "Senate",
-      "congress": 115,
-      "endYear": 2019,
-      "memberType": "Senator",
-      "startYear": 2017,
-      "stateCode": "CT",
-      "stateName": "Connecticut"
-    },
-    {
-      "chamber": "Senate",
-      "congress": 116,
-      "endYear": 2021,
-      "memberType": "Senator",
-      "startYear": 2019,
-      "stateCode": "CT",
-      "stateName": "Connecticut"
-    },
-    {
-      "chamber": "Senate",
-      "congress": 117,
-      "endYear": 2023,
-      "memberType": "Senator",
-      "startYear": 2021,
-      "stateCode": "CT",
-      "stateName": "Connecticut"
-    },
-    {
-      "chamber": "Senate",
-      "congress": 118,
-      "endYear": 2025,
-      "memberType": "Senator",
-      "startYear": 2023,
-      "stateCode": "CT",
-      "stateName": "Connecticut"
-    },
-    {
-      "chamber": "Senate",
-      "congress": 119,
-      "memberType": "Senator",
-      "startYear": 2025,
-      "stateCode": "CT",
-      "stateName": "Connecticut"
+      "url": "https://api.congress.gov/v3/member/B001277?format=json",
+      "retrieved": "2026-12-13T15:29:12.873Z",
+      "sha256": "94b6b1673214fd6aa644d82b5248a7f7faffab9a2b6f8565a79ab83ea0dab378"
     }
   ],
-  "updateDate": "2026-03-08T10:30:33Z",
-  "id": {
-    "bioguide": "B001277",
+  "firstName": "Richard",
+  "lis": "S341",
+  "officialWebsiteUrl": "https://www.blumenthal.senate.gov",
+  "ids": {
     "thomas": "02076",
-    "lis": "S341",
     "govtrack": 412490,
     "opensecrets": "N00031685",
     "votesmart": 1568,
-    "fec": [
-      "S0CT00177"
-    ],
+    "fec": "S0CT00177",
     "cspan": 21799,
     "wikipedia": "Richard Blumenthal",
     "ballotpedia": "Richard Blumenthal",
@@ -145,60 +57,12 @@
     "icpsr": 41101,
     "wikidata": "Q2023708",
     "google_entity_id": "kg:/m/03tg8m",
-    "pictorial": 13417,
+    "pictorial": 13417
+  },
+  "social": {
     "twitter": "SenBlumenthal",
     "facebook": "SenBlumenthal",
     "youtube": "SenatorBlumenthal",
-    "youtube_id": "UCHH-fn3_LVt0Q4od56rOi5g",
-    "twitter_id": 278124059,
-    "instagram": "senblumenthal",
-    "bluesky": "blumenthal.senate.gov"
-  },
-  "name": {
-    "first": "Richard",
-    "last": "Blumenthal",
-    "official_full": "Richard Blumenthal"
-  },
-  "bio": {
-    "birthday": "1946-02-13",
-    "gender": "M"
-  },
-  "latest_term": {
-    "type": "sen",
-    "start": "2023-01-03",
-    "end": "2029-01-03",
-    "state": "CT",
-    "class": 3,
-    "state_rank": "senior",
-    "party": "Democrat",
-    "url": "https://www.blumenthal.senate.gov",
-    "rss_url": "http://www.blumenthal.senate.gov/rss/feeds/?type=all",
-    "contact_form": "https://www.blumenthal.senate.gov/contact/",
-    "address": "503 Hart Senate Office Building Washington DC 20510",
-    "office": "503 Hart Senate Office Building",
-    "phone": "202-224-2823"
-  },
-  "lis_member_id": "S341",
-  "committees": [
-    {
-      "name": "United States Senate Caucus on International Narcotics Control",
-      "code": "SCNC00"
-    },
-    {
-      "name": "Committee on Armed Services",
-      "code": "SSAS00"
-    },
-    {
-      "name": "Committee on the Judiciary",
-      "code": "SSJU00"
-    },
-    {
-      "name": "Committee on Homeland Security and Governmental Affairs",
-      "code": "SSGA00"
-    },
-    {
-      "name": "Committee on Veterans' Affairs",
-      "code": "SSVA00"
-    }
-  ]
+    "instagram": "senblumenthal"
+  }
 }

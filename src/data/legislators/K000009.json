@@ -1,309 +1,96 @@
 {
-  "addressInformation": {
-    "city": "Washington",
-    "district": "DC",
-    "officeAddress": "2314 Rayburn House Office Building",
-    "phoneNumber": "(202) 225-4146",
-    "zipCode": 20515
-  },
-  "bioguideId": "K000009",
-  "birthYear": "1946",
-  "cosponsoredLegislation": {
-    "count": 10194,
-    "url": "https://api.congress.gov/v3/member/K000009/cosponsored-legislation"
-  },
-  "currentMember": true,
-  "depiction": {
-    "attribution": "Image courtesy of the Member",
-    "imageUrl": "/images/legislators/K000009.jpg"
-  },
-  "directOrderName": "Marcy Kaptur",
-  "district": 9,
-  "firstName": "Marcy",
-  "honorificName": "Ms.",
-  "invertedOrderName": "Kaptur, Marcy",
+  "bioguide": "K000009",
+  "displayName": "Marcy Kaptur",
   "lastName": "Kaptur",
-  "officialWebsiteUrl": "https://kaptur.house.gov/",
+  "sortName": "kaptur marcy",
+  "knownAs": [],
+  "chamber": "house",
+  "state": "OH",
+  "party": "D",
   "partyHistory": [
     {
-      "partyAbbreviation": "D",
-      "partyName": "Democratic",
-      "startYear": 1983
+      "party": "D",
+      "start": "1983-01-03",
+      "end": "1987-01-03"
+    },
+    {
+      "party": "D",
+      "start": "1987-01-06",
+      "end": "1993-01-03"
+    },
+    {
+      "party": "D",
+      "start": "1993-01-05",
+      "end": "1997-01-03"
+    },
+    {
+      "party": "D",
+      "start": "1997-01-07",
+      "end": "1999-01-03"
+    },
+    {
+      "party": "D",
+      "start": "1999-01-06",
+      "end": "2003-01-03"
+    },
+    {
+      "party": "D",
+      "start": "2003-01-07",
+      "end": "2009-01-03"
+    },
+    {
+      "party": "D",
+      "start": "2009-01-06",
+      "end": "2011-01-03"
+    },
+    {
+      "party": "D",
+      "start": "2011-01-05",
+      "end": "2015-01-03"
+    },
+    {
+      "party": "D",
+      "start": "2015-01-06"
     }
   ],
-  "previousNames": [
-    {
-      "directOrderName": "Marcy Kaptur",
-      "endDate": "2024-02-27T13:20:56Z",
-      "firstName": "MARCY",
-      "invertedOrderName": "Kaptur, Marcy",
-      "lastName": "KAPTUR",
-      "startDate": "1983-01-03T05:00:00Z"
-    },
-    {
-      "directOrderName": "Marcy Kaptur",
-      "endDate": "2024-06-03T03:59:59Z",
-      "firstName": "Marcy",
-      "honorificName": "Ms.",
-      "invertedOrderName": "Kaptur, Marcy",
-      "lastName": "Kaptur",
-      "startDate": "2024-02-27T13:20:57Z"
-    },
-    {
-      "directOrderName": "Marcy Kaptur",
-      "endDate": "2025-01-17T04:59:59Z",
-      "firstName": "Marcy",
-      "honorificName": "Ms.",
-      "invertedOrderName": "Kaptur, Marcy",
-      "lastName": "Kaptur",
-      "startDate": "2024-06-03T04:00:00Z"
-    },
-    {
-      "directOrderName": "Marcy Kaptur",
-      "firstName": "Marcy",
-      "honorificName": "Ms.",
-      "invertedOrderName": "Kaptur, Marcy",
-      "lastName": "Kaptur",
-      "startDate": "2025-01-17T05:00:00Z"
-    }
-  ],
-  "sponsoredLegislation": {
-    "count": 505,
-    "url": "https://api.congress.gov/v3/member/K000009/sponsored-legislation"
+  "current": true,
+  "portrait": {
+    "file": "portraits/K000009.jpg",
+    "sourceUrl": "https://www.congress.gov/img/member/k000009_200.jpg",
+    "attribution": "Image courtesy of the Member"
   },
-  "state": "Ohio",
-  "terms": [
+  "sources": [
     {
-      "chamber": "House of Representatives",
-      "congress": 98,
-      "district": 9,
-      "endYear": 1985,
-      "memberType": "Representative",
-      "startYear": 1983,
-      "stateCode": "OH",
-      "stateName": "Ohio"
+      "url": "https://raw.githubusercontent.com/unitedstates/congress-legislators/main/legislators-historical.yaml",
+      "retrieved": "2026-12-14T02:22:17.006Z",
+      "sha256": "1f0363d15fe61482002cc34bfeec629d5bfda6e1cf51ed911b0dfeeb2e6e7170"
     },
     {
-      "chamber": "House of Representatives",
-      "congress": 99,
-      "district": 9,
-      "endYear": 1987,
-      "memberType": "Representative",
-      "startYear": 1985,
-      "stateCode": "OH",
-      "stateName": "Ohio"
+      "url": "https://raw.githubusercontent.com/unitedstates/congress-legislators/main/legislators-current.yaml",
+      "retrieved": "2026-12-14T02:22:16.533Z",
+      "sha256": "1758d2f9070b812a31430b92f5bf7f1f4ee67781a9200a65332af40cfebfc06e"
     },
     {
-      "chamber": "House of Representatives",
-      "congress": 100,
-      "district": 9,
-      "endYear": 1989,
-      "memberType": "Representative",
-      "startYear": 1987,
-      "stateCode": "OH",
-      "stateName": "Ohio"
+      "url": "https://raw.githubusercontent.com/unitedstates/congress-legislators/main/legislators-social-media.yaml",
+      "retrieved": "2026-12-14T02:22:16.496Z",
+      "sha256": "b469a0f3641099f473f08c2c505aa2dc7307fa16064924893c56cc10c4829bb6"
     },
     {
-      "chamber": "House of Representatives",
-      "congress": 101,
-      "district": 9,
-      "endYear": 1991,
-      "memberType": "Representative",
-      "startYear": 1989,
-      "stateCode": "OH",
-      "stateName": "Ohio"
-    },
-    {
-      "chamber": "House of Representatives",
-      "congress": 102,
-      "district": 9,
-      "endYear": 1993,
-      "memberType": "Representative",
-      "startYear": 1991,
-      "stateCode": "OH",
-      "stateName": "Ohio"
-    },
-    {
-      "chamber": "House of Representatives",
-      "congress": 103,
-      "district": 9,
-      "endYear": 1995,
-      "memberType": "Representative",
-      "startYear": 1993,
-      "stateCode": "OH",
-      "stateName": "Ohio"
-    },
-    {
-      "chamber": "House of Representatives",
-      "congress": 104,
-      "district": 9,
-      "endYear": 1997,
-      "memberType": "Representative",
-      "startYear": 1995,
-      "stateCode": "OH",
-      "stateName": "Ohio"
-    },
-    {
-      "chamber": "House of Representatives",
-      "congress": 105,
-      "district": 9,
-      "endYear": 1999,
-      "memberType": "Representative",
-      "startYear": 1997,
-      "stateCode": "OH",
-      "stateName": "Ohio"
-    },
-    {
-      "chamber": "House of Representatives",
-      "congress": 106,
-      "district": 9,
-      "endYear": 2001,
-      "memberType": "Representative",
-      "startYear": 1999,
-      "stateCode": "OH",
-      "stateName": "Ohio"
-    },
-    {
-      "chamber": "House of Representatives",
-      "congress": 107,
-      "district": 9,
-      "endYear": 2003,
-      "memberType": "Representative",
-      "startYear": 2001,
-      "stateCode": "OH",
-      "stateName": "Ohio"
-    },
-    {
-      "chamber": "House of Representatives",
-      "congress": 108,
-      "district": 9,
-      "endYear": 2005,
-      "memberType": "Representative",
-      "startYear": 2003,
-      "stateCode": "OH",
-      "stateName": "Ohio"
-    },
-    {
-      "chamber": "House of Representatives",
-      "congress": 109,
-      "district": 9,
-      "endYear": 2007,
-      "memberType": "Representative",
-      "startYear": 2005,
-      "stateCode": "OH",
-      "stateName": "Ohio"
-    },
-    {
-      "chamber": "House of Representatives",
-      "congress": 110,
-      "district": 9,
-      "endYear": 2009,
-      "memberType": "Representative",
-      "startYear": 2007,
-      "stateCode": "OH",
-      "stateName": "Ohio"
-    },
-    {
-      "chamber": "House of Representatives",
-      "congress": 111,
-      "district": 9,
-      "endYear": 2011,
-      "memberType": "Representative",
-      "startYear": 2009,
-      "stateCode": "OH",
-      "stateName": "Ohio"
-    },
-    {
-      "chamber": "House of Representatives",
-      "congress": 112,
-      "district": 9,
-      "endYear": 2013,
-      "memberType": "Representative",
-      "startYear": 2011,
-      "stateCode": "OH",
-      "stateName": "Ohio"
-    },
-    {
-      "chamber": "House of Representatives",
-      "congress": 113,
-      "district": 9,
-      "endYear": 2015,
-      "memberType": "Representative",
-      "startYear": 2013,
-      "stateCode": "OH",
-      "stateName": "Ohio"
-    },
-    {
-      "chamber": "House of Representatives",
-      "congress": 114,
-      "district": 9,
-      "endYear": 2017,
-      "memberType": "Representative",
-      "startYear": 2015,
-      "stateCode": "OH",
-      "stateName": "Ohio"
-    },
-    {
-      "chamber": "House of Representatives",
-      "congress": 115,
-      "district": 9,
-      "endYear": 2019,
-      "memberType": "Representative",
-      "startYear": 2017,
-      "stateCode": "OH",
-      "stateName": "Ohio"
-    },
-    {
-      "chamber": "House of Representatives",
-      "congress": 116,
-      "district": 9,
-      "endYear": 2021,
-      "memberType": "Representative",
-      "startYear": 2019,
-      "stateCode": "OH",
-      "stateName": "Ohio"
-    },
-    {
-      "chamber": "House of Representatives",
-      "congress": 117,
-      "district": 9,
-      "endYear": 2023,
-      "memberType": "Representative",
-      "startYear": 2021,
-      "stateCode": "OH",
-      "stateName": "Ohio"
-    },
-    {
-      "chamber": "House of Representatives",
-      "congress": 118,
-      "district": 9,
-      "endYear": 2025,
-      "memberType": "Representative",
-      "startYear": 2023,
-      "stateCode": "OH",
-      "stateName": "Ohio"
-    },
-    {
-      "chamber": "House of Representatives",
-      "congress": 119,
-      "district": 9,
-      "memberType": "Representative",
-      "startYear": 2025,
-      "stateCode": "OH",
-      "stateName": "Ohio"
+      "url": "https://api.congress.gov/v3/member/K000009?format=json",
+      "retrieved": "2026-12-13T15:32:29.684Z",
+      "sha256": "ac1aef6a46e670468eb7533a8eb0abd6153a0865b84ea9f0372d438a56223e70"
     }
   ],
-  "updateDate": "2025-09-24T07:40:12Z",
-  "id": {
-    "bioguide": "K000009",
+  "firstName": "Marcy",
+  "district": 9,
+  "officialWebsiteUrl": "https://kaptur.house.gov/",
+  "ids": {
     "thomas": "00616",
     "govtrack": 400211,
     "opensecrets": "N00003522",
     "votesmart": 27016,
     "icpsr": 15029,
-    "fec": [
-      "H2OH09031"
-    ],
+    "fec": "H2OH09031",
     "cspan": 1458,
     "wikipedia": "Marcy Kaptur",
     "house_history": 16086,
@@ -311,36 +98,12 @@
     "wikidata": "Q436537",
     "google_entity_id": "kg:/m/039s3l",
     "ballotpedia": "Marcy Kaptur",
-    "pictorial": 13203,
+    "pictorial": 13203
+  },
+  "social": {
     "twitter": "RepMarcyKaptur",
     "facebook": "repmarcykaptur",
     "youtube": "USRepMarcyKaptur",
-    "youtube_id": "UCIJUNf22o09nO02oQPLKQ6w",
-    "twitter_id": 581141508,
-    "instagram": "repmarcykaptur",
-    "bluesky": "repmarcykaptur.bsky.social",
-    "medium": "RepMarcyKaptur"
-  },
-  "name": {
-    "first": "Marcy",
-    "last": "Kaptur",
-    "official_full": "Marcy Kaptur"
-  },
-  "bio": {
-    "birthday": "1946-06-17",
-    "gender": "F"
-  },
-  "latest_term": {
-    "type": "rep",
-    "start": "2025-01-03",
-    "end": "2027-01-03",
-    "state": "OH",
-    "district": 9,
-    "party": "Democrat",
-    "url": "https://kaptur.house.gov",
-    "rss_url": "http://kaptur.house.gov/index.php?format=feed&amp;type=rss",
-    "address": "2314 Rayburn House Office Building Washington DC 20515-3509",
-    "office": "2314 Rayburn House Office Building",
-    "phone": "202-225-4146"
+    "instagram": "repmarcykaptur"
   }
 }

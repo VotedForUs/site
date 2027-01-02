@@ -1,116 +1,61 @@
 {
-  "addressInformation": {
-    "city": "Washington",
-    "district": "DC",
-    "officeAddress": "1239 Longworth House Office Building",
-    "phoneNumber": "(202) 225-4531",
-    "zipCode": 20515
-  },
-  "bioguideId": "K000405",
-  "birthYear": "1986",
-  "cosponsoredLegislation": {
-    "count": 65,
-    "url": "https://api.congress.gov/v3/member/K000405/cosponsored-legislation"
-  },
-  "currentMember": true,
-  "depiction": {
-    "attribution": "Image courtesy of the Member",
-    "imageUrl": "/images/legislators/K000405.jpg"
-  },
-  "directOrderName": "Brad Knott",
-  "district": 13,
-  "firstName": "Brad",
-  "honorificName": "Mr.",
-  "invertedOrderName": "Knott, Brad",
+  "bioguide": "K000405",
+  "displayName": "Brad Knott",
   "lastName": "Knott",
-  "officialWebsiteUrl": "https://knott.house.gov/",
+  "sortName": "knott brad",
+  "knownAs": [],
+  "chamber": "house",
+  "state": "NC",
+  "party": "R",
   "partyHistory": [
     {
-      "partyAbbreviation": "R",
-      "partyName": "Republican",
-      "startYear": 2025
+      "party": "R",
+      "start": "2025-01-03"
     }
   ],
-  "previousNames": [
-    {
-      "directOrderName": "Brad Knott",
-      "endDate": "2025-01-10T17:36:18Z",
-      "firstName": "Brad",
-      "honorificName": "Mr.",
-      "invertedOrderName": "Knott, Brad",
-      "lastName": "Knott",
-      "startDate": "2025-01-03T17:00:00Z"
-    },
-    {
-      "directOrderName": "Brad Knott",
-      "endDate": "2025-01-17T04:59:59Z",
-      "firstName": "Brad",
-      "honorificName": "Mr.",
-      "invertedOrderName": "Knott, Brad",
-      "lastName": "Knott",
-      "startDate": "2025-01-10T17:36:19Z"
-    },
-    {
-      "directOrderName": "Brad Knott",
-      "firstName": "Brad",
-      "honorificName": "Mr.",
-      "invertedOrderName": "Knott, Brad",
-      "lastName": "Knott",
-      "startDate": "2025-01-17T05:00:00Z"
-    }
-  ],
-  "sponsoredLegislation": {
-    "count": 3,
-    "url": "https://api.congress.gov/v3/member/K000405/sponsored-legislation"
+  "current": true,
+  "portrait": {
+    "file": "portraits/K000405.jpg",
+    "sourceUrl": "https://www.congress.gov/img/member/67742fc60b34857ecc909101_200.jpg",
+    "attribution": "Image courtesy of the Member"
   },
-  "state": "North Carolina",
-  "terms": [
+  "sources": [
     {
-      "chamber": "House of Representatives",
-      "congress": 119,
-      "district": 13,
-      "memberType": "Representative",
-      "startYear": 2025,
-      "stateCode": "NC",
-      "stateName": "North Carolina"
+      "url": "https://raw.githubusercontent.com/unitedstates/congress-legislators/main/legislators-historical.yaml",
+      "retrieved": "2026-12-14T02:22:17.006Z",
+      "sha256": "1f0363d15fe61482002cc34bfeec629d5bfda6e1cf51ed911b0dfeeb2e6e7170"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/unitedstates/congress-legislators/main/legislators-current.yaml",
+      "retrieved": "2026-12-14T02:22:16.533Z",
+      "sha256": "1758d2f9070b812a31430b92f5bf7f1f4ee67781a9200a65332af40cfebfc06e"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/unitedstates/congress-legislators/main/legislators-social-media.yaml",
+      "retrieved": "2026-12-14T02:22:16.496Z",
+      "sha256": "b469a0f3641099f473f08c2c505aa2dc7307fa16064924893c56cc10c4829bb6"
+    },
+    {
+      "url": "https://api.congress.gov/v3/member/K000405?format=json",
+      "retrieved": "2026-12-13T15:32:46.671Z",
+      "sha256": "4e816104f99abed8715cc6d95b0cd290c7807b4c27a442156035444220a3709e"
     }
   ],
-  "updateDate": "2025-09-24T07:40:20Z",
-  "id": {
-    "bioguide": "K000405",
-    "fec": [
-      "H4NC13116"
-    ],
+  "firstName": "Brad",
+  "district": 13,
+  "officialWebsiteUrl": "https://knott.house.gov/",
+  "ids": {
+    "fec": "H4NC13116",
     "govtrack": 457004,
     "opensecrets": "N00053743",
     "wikipedia": "Brad Knott",
     "wikidata": "Q130979816",
     "votesmart": 213703,
-    "ballotpedia": "Brad Knott",
+    "ballotpedia": "Brad Knott"
+  },
+  "social": {
     "twitter": "RepKnott",
     "facebook": "61571474013264",
-    "instagram": "repknott",
-    "rumble": "RepKnott"
-  },
-  "name": {
-    "first": "Brad",
-    "last": "Knott",
-    "official_full": "Brad Knott"
-  },
-  "bio": {
-    "gender": "M",
-    "birthday": "1986-04-17"
-  },
-  "latest_term": {
-    "type": "rep",
-    "start": "2025-01-03",
-    "end": "2027-01-03",
-    "state": "NC",
-    "district": 13,
-    "party": "Republican",
-    "address": "1239 Longworth House Office Building Washington DC 20515-3313",
-    "office": "1239 Longworth House Office Building",
-    "phone": "202-225-4531",
-    "url": "https://knott.house.gov"
+    "instagram": "repknott"
   }
 }

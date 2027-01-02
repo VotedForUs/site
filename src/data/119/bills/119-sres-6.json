@@ -1,0 +1,85 @@
+{
+  "id": "119-sres-6",
+  "congress": 119,
+  "type": "sres",
+  "number": 6,
+  "title": "A resolution expressing the thanks of the Senate to the Honorable Patty Murray for her service as President Pro Tempore of the United States Senate and to designate Senator Murray as President Pro Tempore Emerita of the United States Senate.",
+  "titles": [
+    {
+      "title": "A resolution expressing the thanks of the Senate to the Honorable Patty Murray for her service as President Pro Tempore of the United States Senate and to designate Senator Murray as President Pro Tempore Emerita of the United States Senate.",
+      "titleType": "Display Title"
+    },
+    {
+      "title": "A resolution expressing the thanks of the Senate to the Honorable Patty Murray for her service as President Pro Tempore of the United States Senate and to designate Senator Murray as President Pro Tempore Emerita of the United States Senate.",
+      "titleType": "Official Title as Introduced"
+    }
+  ],
+  "crsSummaries": [
+    {
+      "actionDate": "2025-01-03",
+      "actionDesc": "Introduced in Senate",
+      "text": "<p>This resolution thanks Senator Patty Murray (of Washington) for her service as the President Pro Tempore of the Senate and designates her as President Pro Tempore Emerita.</p>",
+      "updateDate": "2025-01-30T22:47:05Z",
+      "versionCode": "00"
+    }
+  ],
+  "relatedBills": [],
+  "laws": [],
+  "status": "inProgress",
+  "timeline": [
+    {
+      "actionDate": "2025-01-03",
+      "actor": null,
+      "text": "Introduced in Senate",
+      "voteIds": []
+    },
+    {
+      "actionDate": "2025-01-03",
+      "actor": "Senate",
+      "text": "Submitted in the Senate, considered, and agreed to without amendment by Unanimous Consent. (consideration: CR S6-7; text: CR S6-7)",
+      "voteIds": [
+        "119-s-20250103-sres6-uc"
+      ]
+    }
+  ],
+  "finalVotes": {},
+  "voteIds": [
+    "119-s-20250103-sres6-uc"
+  ],
+  "sources": [
+    {
+      "url": "https://api.congress.gov/v3/bill/119/sres/6?format=json",
+      "retrieved": "2026-12-14T03:08:08.028Z",
+      "sha256": "864361355333cd435ee79a9211be2444ace4f06a2322ea4261db4d559b8bcf79"
+    },
+    {
+      "url": "https://api.congress.gov/v3/bill/119/sres/6/actions?format=json&limit=250&offset=0",
+      "retrieved": "2026-12-14T03:08:07.543Z",
+      "sha256": "a4804850daf311a064225cc94613fca3d000db5413d905752c695001ed1a67f0"
+    },
+    {
+      "url": "https://api.congress.gov/v3/bill/119/sres/6/titles?format=json&limit=250",
+      "retrieved": "2026-12-14T03:08:08.781Z",
+      "sha256": "6036d23591409b37f63337a16c75e65b904258ba90886baeebc9b5628ee00d3b"
+    },
+    {
+      "url": "https://api.congress.gov/v3/bill/119/sres/6/summaries?format=json&limit=250&offset=0",
+      "retrieved": "2026-12-14T03:08:09.718Z",
+      "sha256": "9dd829ef29cc3ea81bb6efade6681302aaca33f5de09de14f9400277119db8b0"
+    },
+    {
+      "url": "https://api.congress.gov/v3/bill/119/sres/6/relatedbills?format=json&limit=250&offset=0",
+      "retrieved": "2026-12-14T03:08:10.424Z",
+      "sha256": "494a2746933f0174e6e27e23a3525a68a9b4902bf89d225fccb41e34799f6cf7"
+    }
+  ],
+  "introducedDate": "2025-01-03",
+  "originChamber": "senate",
+  "sponsor": "S000148",
+  "policyArea": "Congress",
+  "latestAction": {
+    "actionDate": "2025-01-03",
+    "text": "Submitted in the Senate, considered, and agreed to without amendment by Unanimous Consent. (consideration: CR S6-7; text: CR S6-7)"
+  },
+  "updateDate": "2025-01-30T22:47:23Z"
+}

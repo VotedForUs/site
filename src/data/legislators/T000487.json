@@ -1,143 +1,62 @@
 {
-  "addressInformation": {
-    "city": "Washington",
-    "district": "DC",
-    "officeAddress": "1027 Longworth House Office Building",
-    "phoneNumber": "(202) 225-4906",
-    "zipCode": 20515
-  },
-  "bioguideId": "T000487",
-  "birthYear": "1976",
-  "cosponsoredLegislation": {
-    "count": 1599,
-    "url": "https://api.congress.gov/v3/member/T000487/cosponsored-legislation"
-  },
-  "currentMember": true,
-  "depiction": {
-    "attribution": "Image courtesy of the Member",
-    "imageUrl": "/images/legislators/T000487.jpg"
-  },
-  "directOrderName": "Jill N. Tokuda",
-  "district": 2,
-  "firstName": "Jill",
-  "honorificName": "Ms.",
-  "invertedOrderName": "Tokuda, Jill N.",
+  "bioguide": "T000487",
+  "displayName": "Jill N. Tokuda",
   "lastName": "Tokuda",
-  "middleName": "N.",
-  "officialWebsiteUrl": "https://tokuda.house.gov",
+  "sortName": "tokuda jill naomi",
+  "knownAs": [],
+  "chamber": "house",
+  "state": "HI",
+  "party": "D",
   "partyHistory": [
     {
-      "partyAbbreviation": "D",
-      "partyName": "Democratic",
-      "startYear": 2023
+      "party": "D",
+      "start": "2023-01-03"
     }
   ],
-  "previousNames": [
-    {
-      "directOrderName": "Jill N. Tokuda",
-      "endDate": "2024-02-27T13:20:50Z",
-      "firstName": "Jill",
-      "invertedOrderName": "Tokuda, Jill N.",
-      "lastName": "Tokuda",
-      "middleName": "N.",
-      "startDate": "2023-01-03T17:00:00Z"
-    },
-    {
-      "directOrderName": "Jill N. Tokuda",
-      "endDate": "2024-06-03T03:59:59Z",
-      "firstName": "Jill",
-      "honorificName": "Ms.",
-      "invertedOrderName": "Tokuda, Jill N.",
-      "lastName": "Tokuda",
-      "middleName": "N.",
-      "startDate": "2024-02-27T13:20:51Z"
-    },
-    {
-      "directOrderName": "Jill N. Tokuda",
-      "endDate": "2025-01-17T04:59:59Z",
-      "firstName": "Jill",
-      "honorificName": "Ms.",
-      "invertedOrderName": "Tokuda, Jill N.",
-      "lastName": "Tokuda",
-      "middleName": "N.",
-      "startDate": "2024-06-03T04:00:00Z"
-    },
-    {
-      "directOrderName": "Jill N. Tokuda",
-      "firstName": "Jill",
-      "honorificName": "Ms.",
-      "invertedOrderName": "Tokuda, Jill N.",
-      "lastName": "Tokuda",
-      "middleName": "N.",
-      "startDate": "2025-01-17T05:00:00Z"
-    }
-  ],
-  "sponsoredLegislation": {
-    "count": 68,
-    "url": "https://api.congress.gov/v3/member/T000487/sponsored-legislation"
+  "current": true,
+  "portrait": {
+    "file": "portraits/T000487.jpg",
+    "sourceUrl": "https://www.congress.gov/img/member/t000487_200.jpg",
+    "attribution": "Image courtesy of the Member"
   },
-  "state": "Hawaii",
-  "terms": [
+  "sources": [
     {
-      "chamber": "House of Representatives",
-      "congress": 118,
-      "district": 2,
-      "endYear": 2025,
-      "memberType": "Representative",
-      "startYear": 2023,
-      "stateCode": "HI",
-      "stateName": "Hawaii"
+      "url": "https://raw.githubusercontent.com/unitedstates/congress-legislators/main/legislators-historical.yaml",
+      "retrieved": "2026-12-14T02:22:17.006Z",
+      "sha256": "1f0363d15fe61482002cc34bfeec629d5bfda6e1cf51ed911b0dfeeb2e6e7170"
     },
     {
-      "chamber": "House of Representatives",
-      "congress": 119,
-      "district": 2,
-      "memberType": "Representative",
-      "startYear": 2025,
-      "stateCode": "HI",
-      "stateName": "Hawaii"
+      "url": "https://raw.githubusercontent.com/unitedstates/congress-legislators/main/legislators-current.yaml",
+      "retrieved": "2026-12-14T02:22:16.533Z",
+      "sha256": "1758d2f9070b812a31430b92f5bf7f1f4ee67781a9200a65332af40cfebfc06e"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/unitedstates/congress-legislators/main/legislators-social-media.yaml",
+      "retrieved": "2026-12-14T02:22:16.496Z",
+      "sha256": "b469a0f3641099f473f08c2c505aa2dc7307fa16064924893c56cc10c4829bb6"
+    },
+    {
+      "url": "https://api.congress.gov/v3/member/T000487?format=json",
+      "retrieved": "2026-12-13T15:35:37.051Z",
+      "sha256": "0698c81d551939114d6f1aefd0a604d284d81159fd8028460382b5adb3e42a07"
     }
   ],
-  "updateDate": "2025-09-24T07:40:18Z",
-  "id": {
-    "bioguide": "T000487",
-    "fec": [
-      "H2HI02581"
-    ],
+  "firstName": "Jill",
+  "district": 2,
+  "officialWebsiteUrl": "https://tokuda.house.gov",
+  "ids": {
+    "fec": "H2HI02581",
     "govtrack": 456897,
     "opensecrets": "N00051049",
     "wikidata": "Q13562293",
     "wikipedia": "Jill Tokuda",
     "votesmart": 68493,
     "pictorial": 13026,
-    "ballotpedia": "Jill Tokuda",
+    "ballotpedia": "Jill Tokuda"
+  },
+  "social": {
     "twitter": "RepJillTokuda",
-    "twitter_id": 1610730477563805700,
     "facebook": "RepJillTokuda",
-    "instagram": "repjilltokuda",
-    "youtube_id": "UCBXwZrEZWQiSXebInVuYuvw",
-    "bluesky": "tokuda.house.gov"
-  },
-  "name": {
-    "first": "Jill",
-    "middle": "Naomi",
-    "last": "Tokuda",
-    "official_full": "Jill N. Tokuda"
-  },
-  "bio": {
-    "gender": "F",
-    "birthday": "1976-03-28"
-  },
-  "latest_term": {
-    "type": "rep",
-    "start": "2025-01-03",
-    "end": "2027-01-03",
-    "state": "HI",
-    "district": 2,
-    "party": "Democrat",
-    "url": "https://tokuda.house.gov",
-    "address": "1027 Longworth House Office Building Washington DC 20515-1102",
-    "office": "1027 Longworth House Office Building",
-    "phone": "202-225-4906"
+    "instagram": "repjilltokuda"
   }
 }

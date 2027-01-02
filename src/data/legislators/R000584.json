@@ -1,145 +1,60 @@
 {
-  "addressInformation": {
-    "city": "Washington",
-    "district": "DC",
-    "officeAddress": "483 Russell Senate Office Building  Washington, DC 20510",
-    "phoneNumber": "(202) 224-2752",
-    "zipCode": 20510
-  },
-  "bioguideId": "R000584",
-  "birthYear": "1943",
-  "cosponsoredLegislation": {
-    "count": 2815,
-    "url": "https://api.congress.gov/v3/member/R000584/cosponsored-legislation"
-  },
-  "currentMember": true,
-  "depiction": {
-    "attribution": "<a href=\"http://www.senate.gov/artandhistory/history/common/generic/Photo_Collection_of_the_Senate_Historical_Office.htm\">Courtesy U.S. Senate Historical Office</a>",
-    "imageUrl": "/images/legislators/R000584.jpg"
-  },
-  "directOrderName": "James E. Risch",
-  "firstName": "James",
-  "honorificName": "Mr.",
-  "invertedOrderName": "Risch, James E.",
+  "bioguide": "R000584",
+  "displayName": "James E. Risch",
   "lastName": "Risch",
-  "middleName": "E.",
-  "officialWebsiteUrl": "https://www.risch.senate.gov",
+  "sortName": "risch james e",
+  "knownAs": [],
+  "chamber": "senate",
+  "state": "ID",
+  "party": "R",
   "partyHistory": [
     {
-      "partyAbbreviation": "R",
-      "partyName": "Republican",
-      "startYear": 2009
-    }
-  ],
-  "previousNames": [
+      "party": "R",
+      "start": "2009-01-06",
+      "end": "2015-01-03"
+    },
     {
-      "directOrderName": "James E. Risch",
-      "firstName": "James",
-      "honorificName": "Mr.",
-      "invertedOrderName": "Risch, James E.",
-      "lastName": "Risch",
-      "middleName": "E.",
-      "startDate": "2009-01-06T05:00:00Z"
+      "party": "R",
+      "start": "2015-01-06"
     }
   ],
-  "sponsoredLegislation": {
-    "count": 632,
-    "url": "https://api.congress.gov/v3/member/R000584/sponsored-legislation"
+  "current": true,
+  "portrait": {
+    "file": "portraits/R000584.jpg",
+    "sourceUrl": "https://www.congress.gov/img/member/r000584_200.jpg",
+    "attribution": "<a href=\"http://www.senate.gov/artandhistory/history/common/generic/Photo_Collection_of_the_Senate_Historical_Office.htm\">Courtesy U.S. Senate Historical Office</a>"
   },
-  "state": "Idaho",
-  "terms": [
+  "sources": [
     {
-      "chamber": "Senate",
-      "congress": 111,
-      "endYear": 2011,
-      "memberType": "Senator",
-      "startYear": 2009,
-      "stateCode": "ID",
-      "stateName": "Idaho"
+      "url": "https://raw.githubusercontent.com/unitedstates/congress-legislators/main/legislators-historical.yaml",
+      "retrieved": "2026-12-14T02:22:17.006Z",
+      "sha256": "1f0363d15fe61482002cc34bfeec629d5bfda6e1cf51ed911b0dfeeb2e6e7170"
     },
     {
-      "chamber": "Senate",
-      "congress": 112,
-      "endYear": 2013,
-      "memberType": "Senator",
-      "startYear": 2011,
-      "stateCode": "ID",
-      "stateName": "Idaho"
+      "url": "https://raw.githubusercontent.com/unitedstates/congress-legislators/main/legislators-current.yaml",
+      "retrieved": "2026-12-14T02:22:16.533Z",
+      "sha256": "1758d2f9070b812a31430b92f5bf7f1f4ee67781a9200a65332af40cfebfc06e"
     },
     {
-      "chamber": "Senate",
-      "congress": 113,
-      "endYear": 2015,
-      "memberType": "Senator",
-      "startYear": 2013,
-      "stateCode": "ID",
-      "stateName": "Idaho"
+      "url": "https://raw.githubusercontent.com/unitedstates/congress-legislators/main/legislators-social-media.yaml",
+      "retrieved": "2026-12-14T02:22:16.496Z",
+      "sha256": "b469a0f3641099f473f08c2c505aa2dc7307fa16064924893c56cc10c4829bb6"
     },
     {
-      "chamber": "Senate",
-      "congress": 114,
-      "endYear": 2017,
-      "memberType": "Senator",
-      "startYear": 2015,
-      "stateCode": "ID",
-      "stateName": "Idaho"
-    },
-    {
-      "chamber": "Senate",
-      "congress": 115,
-      "endYear": 2019,
-      "memberType": "Senator",
-      "startYear": 2017,
-      "stateCode": "ID",
-      "stateName": "Idaho"
-    },
-    {
-      "chamber": "Senate",
-      "congress": 116,
-      "endYear": 2021,
-      "memberType": "Senator",
-      "startYear": 2019,
-      "stateCode": "ID",
-      "stateName": "Idaho"
-    },
-    {
-      "chamber": "Senate",
-      "congress": 117,
-      "endYear": 2023,
-      "memberType": "Senator",
-      "startYear": 2021,
-      "stateCode": "ID",
-      "stateName": "Idaho"
-    },
-    {
-      "chamber": "Senate",
-      "congress": 118,
-      "endYear": 2025,
-      "memberType": "Senator",
-      "startYear": 2023,
-      "stateCode": "ID",
-      "stateName": "Idaho"
-    },
-    {
-      "chamber": "Senate",
-      "congress": 119,
-      "memberType": "Senator",
-      "startYear": 2025,
-      "stateCode": "ID",
-      "stateName": "Idaho"
+      "url": "https://api.congress.gov/v3/member/R000584?format=json",
+      "retrieved": "2026-12-13T15:34:28.748Z",
+      "sha256": "d9430cfa66512ac8a51372e33c4842773781cdee4e27aa7975ffab8be34a52f7"
     }
   ],
-  "updateDate": "2026-03-08T10:32:25Z",
-  "id": {
-    "bioguide": "R000584",
+  "firstName": "James",
+  "lis": "S323",
+  "officialWebsiteUrl": "https://www.risch.senate.gov",
+  "ids": {
     "thomas": "01896",
-    "lis": "S323",
     "govtrack": 412322,
     "opensecrets": "N00029441",
     "votesmart": 2919,
-    "fec": [
-      "S8ID00092"
-    ],
+    "fec": "S8ID00092",
     "cspan": 1020034,
     "wikipedia": "Jim Risch",
     "ballotpedia": "Jim Risch",
@@ -147,62 +62,11 @@
     "icpsr": 40902,
     "wikidata": "Q721871",
     "google_entity_id": "kg:/m/06y9p0",
-    "pictorial": 13383,
-    "youtube": "SenatorJamesRisch",
+    "pictorial": 13383
+  },
+  "social": {
     "twitter": "SenatorRisch",
-    "youtube_id": "UCncKW8xyT5UbPNO27YuQnBA",
-    "twitter_id": 1096059529,
-    "facebook": "senatorjimrisch"
-  },
-  "name": {
-    "first": "James",
-    "middle": "E.",
-    "last": "Risch",
-    "official_full": "James E. Risch"
-  },
-  "bio": {
-    "birthday": "1943-05-03",
-    "gender": "M"
-  },
-  "latest_term": {
-    "type": "sen",
-    "start": "2021-01-03",
-    "end": "2027-01-03",
-    "state": "ID",
-    "class": 2,
-    "state_rank": "junior",
-    "party": "Republican",
-    "url": "https://www.risch.senate.gov",
-    "contact_form": "https://www.risch.senate.gov/contact/",
-    "address": "483 Russell Senate Office Building Washington DC 20510",
-    "office": "483 Russell Senate Office Building",
-    "phone": "202-224-2752"
-  },
-  "lis_member_id": "S323",
-  "committees": [
-    {
-      "name": "Select Committee on Intelligence",
-      "code": "SLIN00"
-    },
-    {
-      "name": "Select Committee on Ethics",
-      "code": "SLET00"
-    },
-    {
-      "name": "United States Senate Caucus on International Narcotics Control",
-      "code": "SCNC00"
-    },
-    {
-      "name": "Committee on Energy and Natural Resources",
-      "code": "SSEG00"
-    },
-    {
-      "name": "Committee on Small Business and Entrepreneurship",
-      "code": "SSSB00"
-    },
-    {
-      "name": "Committee on Foreign Relations",
-      "code": "SSFR00"
-    }
-  ]
+    "facebook": "senatorjimrisch",
+    "youtube": "SenatorJamesRisch"
+  }
 }

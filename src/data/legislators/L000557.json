@@ -1,229 +1,75 @@
 {
-  "addressInformation": {
-    "city": "Washington",
-    "district": "DC",
-    "officeAddress": "1501 Longworth House Office Building",
-    "phoneNumber": "(202) 225-2265",
-    "zipCode": 20515
-  },
-  "bioguideId": "L000557",
-  "birthYear": "1948",
-  "cosponsoredLegislation": {
-    "count": 4274,
-    "url": "https://api.congress.gov/v3/member/L000557/cosponsored-legislation"
-  },
-  "currentMember": true,
-  "depiction": {
-    "attribution": "Image, Congressional Pictorial Directory, 109th.",
-    "imageUrl": "/images/legislators/L000557.jpg"
-  },
-  "directOrderName": "John B. Larson",
-  "district": 1,
-  "firstName": "John",
-  "honorificName": "Mr.",
-  "invertedOrderName": "Larson, John B.",
+  "bioguide": "L000557",
+  "displayName": "John B. Larson",
   "lastName": "Larson",
-  "leadership": [
-    {
-      "congress": 112,
-      "type": "Democratic Caucus Chairman"
-    }
-  ],
-  "middleName": "B.",
-  "officialWebsiteUrl": "https://larson.house.gov/",
+  "sortName": "larson john b",
+  "knownAs": [],
+  "chamber": "house",
+  "state": "CT",
+  "party": "D",
   "partyHistory": [
     {
-      "partyAbbreviation": "D",
-      "partyName": "Democratic",
-      "startYear": 1999
-    }
-  ],
-  "previousNames": [
-    {
-      "directOrderName": "John B. Larson",
-      "endDate": "2024-02-27T13:20:48Z",
-      "firstName": "JOHN",
-      "invertedOrderName": "Larson, John B.",
-      "lastName": "LARSON",
-      "middleName": "B.",
-      "startDate": "1999-01-06T05:00:00Z"
+      "party": "D",
+      "start": "1999-01-06",
+      "end": "2003-01-03"
     },
     {
-      "directOrderName": "John B. Larson",
-      "endDate": "2024-06-03T03:59:59Z",
-      "firstName": "John",
-      "honorificName": "Mr.",
-      "invertedOrderName": "Larson, John B.",
-      "lastName": "Larson",
-      "middleName": "B.",
-      "startDate": "2024-02-27T13:20:49Z"
+      "party": "D",
+      "start": "2003-01-07",
+      "end": "2009-01-03"
     },
     {
-      "directOrderName": "John B. Larson",
-      "firstName": "John",
-      "honorificName": "Mr.",
-      "invertedOrderName": "Larson, John B.",
-      "lastName": "Larson",
-      "middleName": "B.",
-      "startDate": "2024-06-03T04:00:00Z"
+      "party": "D",
+      "start": "2009-01-06",
+      "end": "2011-01-03"
+    },
+    {
+      "party": "D",
+      "start": "2011-01-05",
+      "end": "2015-01-03"
+    },
+    {
+      "party": "D",
+      "start": "2015-01-06"
     }
   ],
-  "sponsoredLegislation": {
-    "count": 255,
-    "url": "https://api.congress.gov/v3/member/L000557/sponsored-legislation"
+  "current": true,
+  "portrait": {
+    "file": "portraits/L000557.jpg",
+    "sourceUrl": "https://www.congress.gov/img/member/l000557_200.jpg",
+    "attribution": "Image, Congressional Pictorial Directory, 109th."
   },
-  "state": "Connecticut",
-  "terms": [
+  "sources": [
     {
-      "chamber": "House of Representatives",
-      "congress": 106,
-      "district": 1,
-      "endYear": 2001,
-      "memberType": "Representative",
-      "startYear": 1999,
-      "stateCode": "CT",
-      "stateName": "Connecticut"
+      "url": "https://raw.githubusercontent.com/unitedstates/congress-legislators/main/legislators-historical.yaml",
+      "retrieved": "2026-12-14T02:22:17.006Z",
+      "sha256": "1f0363d15fe61482002cc34bfeec629d5bfda6e1cf51ed911b0dfeeb2e6e7170"
     },
     {
-      "chamber": "House of Representatives",
-      "congress": 107,
-      "district": 1,
-      "endYear": 2003,
-      "memberType": "Representative",
-      "startYear": 2001,
-      "stateCode": "CT",
-      "stateName": "Connecticut"
+      "url": "https://raw.githubusercontent.com/unitedstates/congress-legislators/main/legislators-current.yaml",
+      "retrieved": "2026-12-14T02:22:16.533Z",
+      "sha256": "1758d2f9070b812a31430b92f5bf7f1f4ee67781a9200a65332af40cfebfc06e"
     },
     {
-      "chamber": "House of Representatives",
-      "congress": 108,
-      "district": 1,
-      "endYear": 2005,
-      "memberType": "Representative",
-      "startYear": 2003,
-      "stateCode": "CT",
-      "stateName": "Connecticut"
+      "url": "https://raw.githubusercontent.com/unitedstates/congress-legislators/main/legislators-social-media.yaml",
+      "retrieved": "2026-12-14T02:22:16.496Z",
+      "sha256": "b469a0f3641099f473f08c2c505aa2dc7307fa16064924893c56cc10c4829bb6"
     },
     {
-      "chamber": "House of Representatives",
-      "congress": 109,
-      "district": 1,
-      "endYear": 2007,
-      "memberType": "Representative",
-      "startYear": 2005,
-      "stateCode": "CT",
-      "stateName": "Connecticut"
-    },
-    {
-      "chamber": "House of Representatives",
-      "congress": 110,
-      "district": 1,
-      "endYear": 2009,
-      "memberType": "Representative",
-      "startYear": 2007,
-      "stateCode": "CT",
-      "stateName": "Connecticut"
-    },
-    {
-      "chamber": "House of Representatives",
-      "congress": 111,
-      "district": 1,
-      "endYear": 2011,
-      "memberType": "Representative",
-      "startYear": 2009,
-      "stateCode": "CT",
-      "stateName": "Connecticut"
-    },
-    {
-      "chamber": "House of Representatives",
-      "congress": 112,
-      "district": 1,
-      "endYear": 2013,
-      "memberType": "Representative",
-      "startYear": 2011,
-      "stateCode": "CT",
-      "stateName": "Connecticut"
-    },
-    {
-      "chamber": "House of Representatives",
-      "congress": 113,
-      "district": 1,
-      "endYear": 2015,
-      "memberType": "Representative",
-      "startYear": 2013,
-      "stateCode": "CT",
-      "stateName": "Connecticut"
-    },
-    {
-      "chamber": "House of Representatives",
-      "congress": 114,
-      "district": 1,
-      "endYear": 2017,
-      "memberType": "Representative",
-      "startYear": 2015,
-      "stateCode": "CT",
-      "stateName": "Connecticut"
-    },
-    {
-      "chamber": "House of Representatives",
-      "congress": 115,
-      "district": 1,
-      "endYear": 2019,
-      "memberType": "Representative",
-      "startYear": 2017,
-      "stateCode": "CT",
-      "stateName": "Connecticut"
-    },
-    {
-      "chamber": "House of Representatives",
-      "congress": 116,
-      "district": 1,
-      "endYear": 2021,
-      "memberType": "Representative",
-      "startYear": 2019,
-      "stateCode": "CT",
-      "stateName": "Connecticut"
-    },
-    {
-      "chamber": "House of Representatives",
-      "congress": 117,
-      "district": 1,
-      "endYear": 2023,
-      "memberType": "Representative",
-      "startYear": 2021,
-      "stateCode": "CT",
-      "stateName": "Connecticut"
-    },
-    {
-      "chamber": "House of Representatives",
-      "congress": 118,
-      "district": 1,
-      "endYear": 2025,
-      "memberType": "Representative",
-      "startYear": 2023,
-      "stateCode": "CT",
-      "stateName": "Connecticut"
-    },
-    {
-      "chamber": "House of Representatives",
-      "congress": 119,
-      "district": 1,
-      "memberType": "Representative",
-      "startYear": 2025,
-      "stateCode": "CT",
-      "stateName": "Connecticut"
+      "url": "https://api.congress.gov/v3/member/L000557?format=json",
+      "retrieved": "2026-12-13T15:32:49.683Z",
+      "sha256": "ac2f8f6ead93f6f0310da85c7d21f1d7110d5cf9b889f663586726fd3e7e851a"
     }
   ],
-  "updateDate": "2025-09-24T07:40:12Z",
-  "id": {
-    "bioguide": "L000557",
+  "firstName": "John",
+  "district": 1,
+  "officialWebsiteUrl": "https://larson.house.gov/",
+  "ids": {
     "thomas": "01583",
     "govtrack": 400233,
     "opensecrets": "N00000575",
     "votesmart": 17188,
-    "fec": [
-      "H8CT01046"
-    ],
+    "fec": "H8CT01046",
     "cspan": 36596,
     "wikipedia": "John B. Larson",
     "house_history": 17292,
@@ -232,35 +78,12 @@
     "icpsr": 29908,
     "wikidata": "Q357832",
     "google_entity_id": "kg:/m/024zl9",
-    "pictorial": 12975,
+    "pictorial": 12975
+  },
+  "social": {
     "twitter": "RepJohnLarson",
     "facebook": "RepJohnLarson",
     "youtube": "RepJohnLarson",
-    "youtube_id": "UCGPsvFF-9WfpdRSCcCrPLiQ",
-    "twitter_id": 50452197,
     "instagram": "RepJohnBLarson"
-  },
-  "name": {
-    "first": "John",
-    "middle": "B.",
-    "last": "Larson",
-    "official_full": "John B. Larson"
-  },
-  "bio": {
-    "birthday": "1948-07-22",
-    "gender": "M"
-  },
-  "latest_term": {
-    "type": "rep",
-    "start": "2025-01-03",
-    "end": "2027-01-03",
-    "state": "CT",
-    "district": 1,
-    "party": "Democrat",
-    "url": "https://larson.house.gov",
-    "rss_url": "http://www.larson.house.gov/index.php?format=feed&amp;type=rss",
-    "address": "1501 Longworth House Office Building Washington DC 20515-0701",
-    "office": "1501 Longworth House Office Building",
-    "phone": "202-225-2265"
   }
 }

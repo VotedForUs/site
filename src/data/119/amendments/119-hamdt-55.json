@@ -1,0 +1,77 @@
+{
+  "id": "119-hamdt-55",
+  "congress": 119,
+  "type": "hamdt",
+  "number": 55,
+  "timeline": [
+    {
+      "actionDate": "2025-07-17",
+      "actor": null,
+      "text": "House Amendment Offered",
+      "voteIds": [],
+      "actionTime": "13:48:04"
+    },
+    {
+      "actionDate": "2025-07-17",
+      "actor": null,
+      "text": "Amendment (A013) offered by Ms. Greene (GA). (consideration: CR H3441-3442, H3464; text: CR H3441)",
+      "voteIds": [],
+      "actionTime": "13:48:04"
+    },
+    {
+      "actionDate": "2025-07-18",
+      "actor": null,
+      "text": "Roll call votes on amendments in House",
+      "voteIds": [
+        "119-h-1-207"
+      ],
+      "actionTime": "00:21:07"
+    },
+    {
+      "actionDate": "2025-07-18",
+      "actor": null,
+      "text": "House amendment not agreed to: On agreeing to the Greene (GA) amendment (A013) Failed by recorded vote: 6 - 422 (Roll no. 207).",
+      "voteIds": [
+        "119-h-1-207"
+      ],
+      "actionTime": "00:21:07"
+    },
+    {
+      "actionDate": "2025-07-18",
+      "actor": null,
+      "text": "On agreeing to the Greene (GA) amendment (A013) Failed by recorded vote: 6 - 422 (Roll no. 207).",
+      "voteIds": [
+        "119-h-1-207"
+      ],
+      "actionTime": "00:21:07"
+    }
+  ],
+  "voteIds": [
+    "119-h-1-207"
+  ],
+  "updateDate": "2025-07-23T17:01:00Z",
+  "sources": [
+    {
+      "url": "https://api.congress.gov/v3/amendment/119/hamdt/55?format=json",
+      "retrieved": "2026-12-14T02:26:00.076Z",
+      "sha256": "94d182169fd0d78dac26cd89eb1fe357aeed3d0468f5b39d2db96b078d3535ea"
+    },
+    {
+      "url": "https://api.congress.gov/v3/amendment/119/hamdt/55/actions?format=json&limit=250&offset=0",
+      "retrieved": "2026-12-14T02:25:59.278Z",
+      "sha256": "24095a99f5fb4e53ce66d8ef4a1fae7b80dc65db84c9a062560fc7feb660a7bb"
+    }
+  ],
+  "chamber": "house",
+  "purpose": "Amendment sought to strike funding for the Israeli Cooperative Programs.",
+  "description": "An amendment numbered 114 printed in Part A of House Report 119-199 to strike funding for the Israeli Cooperative Programs.",
+  "sponsor": "G000596",
+  "amends": {
+    "type": "bill",
+    "id": "119-hr-4016"
+  },
+  "latestAction": {
+    "actionDate": "2025-07-18",
+    "text": "On agreeing to the Greene (GA) amendment (A013) Failed by recorded vote: 6 - 422 (Roll no. 207)."
+  }
+}

@@ -1,0 +1,52 @@
+---
+/**
+ * One type of bill in one congress that has a recorded vote.
+ * URL: /bills/[term]/[billType]
+ *
+ * The rows come from the finder index, so the list and the search field never
+ * disagree about what a bill is called or where it stands.
+ */
+import Layout from '../../../layouts/Layout.astro';
+import BillList from '../../../components/BillList.astro';
+import { builtBillIds } from '../../../buildConfig';
+import { readFinderIndex } from '../../../utils/finderIndex';
+import { billsOfTerm, typePrefix } from '../../../utils/billList.js';
+import { withBaseUrl } from '../../../utils/withBaseUrl';
+import { loadVotesData } from '../../../utils/votesData.js';
+
+export function getStaticPaths() {
+  const lists = new Set([...builtBillIds(loadVotesData())].map((id) => id.split('-').slice(0, 2).join('/')));
+  return [...lists].map((list) => {
+    const [term, billType] = list.split('/');
+    return { params: { term, billType } };
+  });
+}
+
+const { term, billType } = Astro.params;
+const congress = parseInt(term);
+const base = import.meta.env.BASE_URL;
+const termRows = billsOfTerm(readFinderIndex().bills ?? [], term);
+const rows = billsOfTerm(termRows, term, billType);
+const prefix = typePrefix(billType);
+---
+
+<Layout
+  title={`${prefix} bills — ${congress}th Congress`}
+  description={`${prefix} bills of the ${congress}th Congress that have a recorded vote.`}
+  breadcrumbLabels={{ [billType]: prefix }}
+>
+  <section class="section stack">
+    <h1>{prefix} — {congress}th Congress</h1>
+    {rows.length > 0 ? (
+      <Fragment>
+        <p>{rows.length} with a recorded vote, grouped by what happened to them. Newest action first.</p>
+        <BillList termRows={termRows} rows={rows} term={term} type={billType} />
+      </Fragment>
+    ) : (
+      <div class="form-actions">
+        <p>No {prefix} of the {congress}th has a recorded vote.</p>
+        <a href={withBaseUrl(`/bills/${term}`, base)}>All bills of the {congress}th</a>
+      </div>
+    )}
+  </section>
+</Layout>

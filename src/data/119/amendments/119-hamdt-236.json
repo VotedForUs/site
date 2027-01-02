@@ -1,0 +1,72 @@
+{
+  "id": "119-hamdt-236",
+  "congress": 119,
+  "type": "hamdt",
+  "number": 236,
+  "timeline": [
+    {
+      "actionDate": "2026-07-15",
+      "actor": null,
+      "text": "House Amendment Offered",
+      "voteIds": [],
+      "actionTime": "13:52:57"
+    },
+    {
+      "actionDate": "2026-07-15",
+      "actor": null,
+      "text": "Amendment (A006) offered by Mr. Massie. (consideration: CR H4520, H4526; text: CR H4520)",
+      "voteIds": [],
+      "actionTime": "13:52:57"
+    },
+    {
+      "actionDate": "2026-07-15",
+      "actor": null,
+      "text": "House amendment not agreed to: On agreeing to the Massie amendment (A006) Failed by recorded vote: 6 - 421 (Roll no. 244).",
+      "voteIds": [
+        "119-h-2-244"
+      ],
+      "actionTime": "16:47:56"
+    },
+    {
+      "actionDate": "2026-07-15",
+      "actor": null,
+      "text": "Roll call votes on amendments in House",
+      "voteIds": [
+        "119-h-2-244"
+      ],
+      "actionTime": "16:47:56"
+    },
+    {
+      "actionDate": "2026-07-15",
+      "actor": null,
+      "text": "On agreeing to the Massie amendment (A006) Failed by recorded vote: 6 - 421 (Roll no. 244).",
+      "voteIds": [
+        "119-h-2-244"
+      ],
+      "actionTime": "16:47:56"
+    }
+  ],
+  "voteIds": [
+    "119-h-2-244"
+  ],
+  "updateDate": "2026-07-17T11:11:16Z",
+  "sources": [
+    {
+      "url": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/hr/BILLSTATUS-119hr8595.xml",
+      "retrieved": "2026-12-14T02:24:09.184Z",
+      "sha256": "e0195d6514578a11b1cb0d0d282c571a5fe05ea7cb5ad8a8a2547ff7ddde0088"
+    }
+  ],
+  "chamber": "house",
+  "purpose": "Amendment sought to prohibit funds appropriated by the Act from being used for Jordan, and accordingly reduces the National Security Investment Programs, the Foreign Military Financing Program, the Global Health Programs, and other programs accounts, collectively, by $2,100,000,000.",
+  "description": "An amendment numbered 9 printed in Part A of House Report 119-749 to prohibit funds appropriated by the Act from being used for Jordan, and accordingly reduces the National Security Investment Programs, the Foreign Military Financing Program, the Global Health Programs, and other programs accounts, collectively, by $2,100,000,000.",
+  "sponsor": "M001184",
+  "amends": {
+    "type": "bill",
+    "id": "119-hr-8595"
+  },
+  "latestAction": {
+    "actionDate": "2026-07-15",
+    "text": "On agreeing to the Massie amendment (A006) Failed by recorded vote: 6 - 421 (Roll no. 244)."
+  }
+}

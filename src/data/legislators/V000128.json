@@ -1,186 +1,70 @@
 {
-  "addressInformation": {
-    "city": "Washington",
-    "district": "DC",
-    "officeAddress": "730 Hart Senate Office Building  Washington, DC 20510",
-    "phoneNumber": "(202) 224-4654",
-    "zipCode": 20515
-  },
-  "bioguideId": "V000128",
-  "birthYear": "1959",
-  "cosponsoredLegislation": {
-    "count": 6736,
-    "url": "https://api.congress.gov/v3/member/V000128/cosponsored-legislation"
-  },
-  "currentMember": true,
-  "depiction": {
-    "attribution": "Courtesy U.S. Senate Historical Office",
-    "imageUrl": "/images/legislators/V000128.jpg"
-  },
-  "directOrderName": "Chris Van Hollen",
-  "firstName": "Chris",
-  "honorificName": "Mr.",
-  "invertedOrderName": "Van Hollen, Chris",
+  "bioguide": "V000128",
+  "displayName": "Chris Van Hollen",
   "lastName": "Van Hollen",
-  "officialWebsiteUrl": "https://www.vanhollen.senate.gov",
+  "sortName": "van hollen chris",
+  "knownAs": [],
+  "chamber": "senate",
+  "state": "MD",
+  "party": "D",
   "partyHistory": [
     {
-      "partyAbbreviation": "D",
-      "partyName": "Democratic",
-      "startYear": 2003
-    }
-  ],
-  "previousNames": [
-    {
-      "directOrderName": "Chris Van Hollen",
-      "firstName": "Chris",
-      "honorificName": "Mr.",
-      "invertedOrderName": "Van Hollen, Chris",
-      "lastName": "Van Hollen",
-      "startDate": "2023-04-01T06:35:00Z"
+      "party": "D",
+      "start": "2003-01-07",
+      "end": "2009-01-03"
     },
     {
-      "directOrderName": "Chris Van Hollen",
-      "endDate": "2023-04-01T06:34:59Z",
-      "firstName": "Chris",
-      "honorificName": "Mr.",
-      "invertedOrderName": "Van Hollen, Chris",
-      "lastName": "Van Hollen",
-      "startDate": "2003-01-03T05:00:00Z"
+      "party": "D",
+      "start": "2009-01-06",
+      "end": "2011-01-03"
+    },
+    {
+      "party": "D",
+      "start": "2011-01-05",
+      "end": "2015-01-03"
+    },
+    {
+      "party": "D",
+      "start": "2015-01-06"
     }
   ],
-  "sponsoredLegislation": {
-    "count": 567,
-    "url": "https://api.congress.gov/v3/member/V000128/sponsored-legislation"
+  "current": true,
+  "portrait": {
+    "file": "portraits/V000128.jpg",
+    "sourceUrl": "https://www.congress.gov/img/member/bfd06b6d2baa5394bd0cf5ca0176014e_200.jpg",
+    "attribution": "Courtesy U.S. Senate Historical Office"
   },
-  "state": "Maryland",
-  "terms": [
+  "sources": [
     {
-      "chamber": "House of Representatives",
-      "congress": 108,
-      "district": 8,
-      "endYear": 2005,
-      "memberType": "Representative",
-      "startYear": 2003,
-      "stateCode": "MD",
-      "stateName": "Maryland"
+      "url": "https://raw.githubusercontent.com/unitedstates/congress-legislators/main/legislators-historical.yaml",
+      "retrieved": "2026-12-14T02:22:17.006Z",
+      "sha256": "1f0363d15fe61482002cc34bfeec629d5bfda6e1cf51ed911b0dfeeb2e6e7170"
     },
     {
-      "chamber": "House of Representatives",
-      "congress": 109,
-      "district": 8,
-      "endYear": 2007,
-      "memberType": "Representative",
-      "startYear": 2005,
-      "stateCode": "MD",
-      "stateName": "Maryland"
+      "url": "https://raw.githubusercontent.com/unitedstates/congress-legislators/main/legislators-current.yaml",
+      "retrieved": "2026-12-14T02:22:16.533Z",
+      "sha256": "1758d2f9070b812a31430b92f5bf7f1f4ee67781a9200a65332af40cfebfc06e"
     },
     {
-      "chamber": "House of Representatives",
-      "congress": 110,
-      "district": 8,
-      "endYear": 2009,
-      "memberType": "Representative",
-      "startYear": 2007,
-      "stateCode": "MD",
-      "stateName": "Maryland"
+      "url": "https://raw.githubusercontent.com/unitedstates/congress-legislators/main/legislators-social-media.yaml",
+      "retrieved": "2026-12-14T02:22:16.496Z",
+      "sha256": "b469a0f3641099f473f08c2c505aa2dc7307fa16064924893c56cc10c4829bb6"
     },
     {
-      "chamber": "House of Representatives",
-      "congress": 111,
-      "district": 8,
-      "endYear": 2011,
-      "memberType": "Representative",
-      "startYear": 2009,
-      "stateCode": "MD",
-      "stateName": "Maryland"
-    },
-    {
-      "chamber": "House of Representatives",
-      "congress": 112,
-      "district": 8,
-      "endYear": 2013,
-      "memberType": "Representative",
-      "startYear": 2011,
-      "stateCode": "MD",
-      "stateName": "Maryland"
-    },
-    {
-      "chamber": "House of Representatives",
-      "congress": 113,
-      "district": 8,
-      "endYear": 2015,
-      "memberType": "Representative",
-      "startYear": 2013,
-      "stateCode": "MD",
-      "stateName": "Maryland"
-    },
-    {
-      "chamber": "House of Representatives",
-      "congress": 114,
-      "district": 8,
-      "endYear": 2017,
-      "memberType": "Representative",
-      "startYear": 2015,
-      "stateCode": "MD",
-      "stateName": "Maryland"
-    },
-    {
-      "chamber": "Senate",
-      "congress": 115,
-      "endYear": 2019,
-      "memberType": "Senator",
-      "startYear": 2017,
-      "stateCode": "MD",
-      "stateName": "Maryland"
-    },
-    {
-      "chamber": "Senate",
-      "congress": 116,
-      "endYear": 2021,
-      "memberType": "Senator",
-      "startYear": 2019,
-      "stateCode": "MD",
-      "stateName": "Maryland"
-    },
-    {
-      "chamber": "Senate",
-      "congress": 117,
-      "endYear": 2023,
-      "memberType": "Senator",
-      "startYear": 2021,
-      "stateCode": "MD",
-      "stateName": "Maryland"
-    },
-    {
-      "chamber": "Senate",
-      "congress": 118,
-      "endYear": 2025,
-      "memberType": "Senator",
-      "startYear": 2023,
-      "stateCode": "MD",
-      "stateName": "Maryland"
-    },
-    {
-      "chamber": "Senate",
-      "congress": 119,
-      "memberType": "Senator",
-      "startYear": 2025,
-      "stateCode": "MD",
-      "stateName": "Maryland"
+      "url": "https://api.congress.gov/v3/member/V000128?format=json",
+      "retrieved": "2026-12-13T15:35:43.054Z",
+      "sha256": "2196b2e3e61a0ef9f9cdb45077dfbee4a89ff2550f460075104920dd8a9fc385"
     }
   ],
-  "updateDate": "2026-03-08T10:32:54Z",
-  "id": {
-    "bioguide": "V000128",
+  "firstName": "Chris",
+  "lis": "S390",
+  "officialWebsiteUrl": "https://www.vanhollen.senate.gov",
+  "ids": {
     "thomas": "01729",
     "govtrack": 400415,
     "opensecrets": "N00013820",
     "votesmart": 6098,
-    "fec": [
-      "H2MD08126",
-      "S6MD03441"
-    ],
+    "fec": "H2MD08126,S6MD03441",
     "cspan": 20756,
     "house_history": 21032,
     "wikipedia": "Chris Van Hollen",
@@ -188,58 +72,13 @@
     "icpsr": 20330,
     "wikidata": "Q1077819",
     "google_entity_id": "kg:/m/025kb5",
-    "lis": "S390",
     "ballotpedia": "Chris Van Hollen",
-    "pictorial": 13367,
+    "pictorial": 13367
+  },
+  "social": {
     "twitter": "ChrisVanHollen",
     "facebook": "chrisvanhollen",
     "youtube": "RepChrisVanHollen",
-    "youtube_id": "UCkpfJWu1N9Okd6PE_NidtBQ",
-    "instagram": "chrisvanhollen",
-    "instagram_id": 268595235,
-    "twitter_id": 18137749,
-    "bluesky": "vanhollen.senate.gov"
-  },
-  "name": {
-    "first": "Chris",
-    "last": "Van Hollen",
-    "official_full": "Chris Van Hollen"
-  },
-  "bio": {
-    "birthday": "1959-01-10",
-    "gender": "M"
-  },
-  "latest_term": {
-    "type": "sen",
-    "start": "2023-01-03",
-    "end": "2029-01-03",
-    "state": "MD",
-    "class": 3,
-    "state_rank": "senior",
-    "party": "Democrat",
-    "url": "https://www.vanhollen.senate.gov",
-    "contact_form": "https://www.vanhollen.senate.gov/contact/email",
-    "address": "730 Hart Senate Office Building Washington DC 20510",
-    "office": "730 Hart Senate Office Building",
-    "phone": "202-224-4654"
-  },
-  "lis_member_id": "S390",
-  "committees": [
-    {
-      "name": "Committee on Appropriations",
-      "code": "SSAP00"
-    },
-    {
-      "name": "Committee on the Budget",
-      "code": "SSBU00"
-    },
-    {
-      "name": "Committee on Foreign Relations",
-      "code": "SSFR00"
-    },
-    {
-      "name": "Committee on Banking, Housing, and Urban Affairs",
-      "code": "SSBK00"
-    }
-  ]
+    "instagram": "chrisvanhollen"
+  }
 }

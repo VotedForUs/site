@@ -1,140 +1,59 @@
 {
-  "addressInformation": {
-    "city": "Washington",
-    "district": "DC",
-    "officeAddress": "2350 Rayburn House Office Building",
-    "phoneNumber": "(202) 225-1621",
-    "zipCode": 20515
-  },
-  "bioguideId": "W000812",
-  "birthYear": "1962",
-  "cosponsoredLegislation": {
-    "count": 1594,
-    "url": "https://api.congress.gov/v3/member/W000812/cosponsored-legislation"
-  },
-  "currentMember": true,
-  "depiction": {
-    "attribution": "Image courtesy of the Member",
-    "imageUrl": "/images/legislators/W000812.jpg"
-  },
-  "directOrderName": "Ann Wagner",
-  "district": 2,
-  "firstName": "Ann",
-  "honorificName": "Mrs.",
-  "invertedOrderName": "Wagner, Ann",
+  "bioguide": "W000812",
+  "displayName": "Ann Wagner",
   "lastName": "Wagner",
-  "officialWebsiteUrl": "https://wagner.house.gov",
+  "sortName": "wagner ann",
+  "knownAs": [],
+  "chamber": "house",
+  "state": "MO",
+  "party": "R",
   "partyHistory": [
     {
-      "partyAbbreviation": "R",
-      "partyName": "Republican",
-      "startYear": 2013
-    }
-  ],
-  "previousNames": [
-    {
-      "directOrderName": "Ann Wagner",
-      "endDate": "2024-06-03T03:59:59Z",
-      "firstName": "Ann",
-      "honorificName": "Mrs.",
-      "invertedOrderName": "Wagner, Ann",
-      "lastName": "Wagner",
-      "startDate": "2013-01-03T05:00:00Z"
+      "party": "R",
+      "start": "2013-01-03",
+      "end": "2015-01-03"
     },
     {
-      "directOrderName": "Ann Wagner",
-      "firstName": "Ann",
-      "honorificName": "Mrs.",
-      "invertedOrderName": "Wagner, Ann",
-      "lastName": "Wagner",
-      "startDate": "2024-06-03T04:00:00Z"
+      "party": "R",
+      "start": "2015-01-06"
     }
   ],
-  "sponsoredLegislation": {
-    "count": 129,
-    "url": "https://api.congress.gov/v3/member/W000812/sponsored-legislation"
+  "current": true,
+  "portrait": {
+    "file": "portraits/W000812.jpg",
+    "sourceUrl": "https://www.congress.gov/img/member/695fc654ddd5f76cbbad2f67_200.jpg",
+    "attribution": "Image courtesy of the Member"
   },
-  "state": "Missouri",
-  "terms": [
+  "sources": [
     {
-      "chamber": "House of Representatives",
-      "congress": 113,
-      "district": 2,
-      "endYear": 2015,
-      "memberType": "Representative",
-      "startYear": 2013,
-      "stateCode": "MO",
-      "stateName": "Missouri"
+      "url": "https://raw.githubusercontent.com/unitedstates/congress-legislators/main/legislators-historical.yaml",
+      "retrieved": "2026-12-14T02:22:17.006Z",
+      "sha256": "1f0363d15fe61482002cc34bfeec629d5bfda6e1cf51ed911b0dfeeb2e6e7170"
     },
     {
-      "chamber": "House of Representatives",
-      "congress": 114,
-      "district": 2,
-      "endYear": 2017,
-      "memberType": "Representative",
-      "startYear": 2015,
-      "stateCode": "MO",
-      "stateName": "Missouri"
+      "url": "https://raw.githubusercontent.com/unitedstates/congress-legislators/main/legislators-current.yaml",
+      "retrieved": "2026-12-14T02:22:16.533Z",
+      "sha256": "1758d2f9070b812a31430b92f5bf7f1f4ee67781a9200a65332af40cfebfc06e"
     },
     {
-      "chamber": "House of Representatives",
-      "congress": 115,
-      "district": 2,
-      "endYear": 2019,
-      "memberType": "Representative",
-      "startYear": 2017,
-      "stateCode": "MO",
-      "stateName": "Missouri"
+      "url": "https://raw.githubusercontent.com/unitedstates/congress-legislators/main/legislators-social-media.yaml",
+      "retrieved": "2026-12-14T02:22:16.496Z",
+      "sha256": "b469a0f3641099f473f08c2c505aa2dc7307fa16064924893c56cc10c4829bb6"
     },
     {
-      "chamber": "House of Representatives",
-      "congress": 116,
-      "district": 2,
-      "endYear": 2021,
-      "memberType": "Representative",
-      "startYear": 2019,
-      "stateCode": "MO",
-      "stateName": "Missouri"
-    },
-    {
-      "chamber": "House of Representatives",
-      "congress": 117,
-      "district": 2,
-      "endYear": 2023,
-      "memberType": "Representative",
-      "startYear": 2021,
-      "stateCode": "MO",
-      "stateName": "Missouri"
-    },
-    {
-      "chamber": "House of Representatives",
-      "congress": 118,
-      "district": 2,
-      "endYear": 2025,
-      "memberType": "Representative",
-      "startYear": 2023,
-      "stateCode": "MO",
-      "stateName": "Missouri"
-    },
-    {
-      "chamber": "House of Representatives",
-      "congress": 119,
-      "district": 2,
-      "memberType": "Representative",
-      "startYear": 2025,
-      "stateCode": "MO",
-      "stateName": "Missouri"
+      "url": "https://api.congress.gov/v3/member/W000812?format=json",
+      "retrieved": "2026-12-13T15:36:02.571Z",
+      "sha256": "d2757496fca312e8da6ad8faf944c9c3e974214694f3441e7c52d651baff8323"
     }
   ],
-  "updateDate": "2026-01-08T19:47:12Z",
-  "id": {
+  "firstName": "Ann",
+  "district": 2,
+  "officialWebsiteUrl": "https://wagner.house.gov",
+  "ids": {
     "govtrack": 412548,
-    "bioguide": "W000812",
     "thomas": "02137",
     "cspan": 82702,
-    "fec": [
-      "H2MO02102"
-    ],
+    "fec": "H2MO02102",
     "wikipedia": "Ann Wagner",
     "votesmart": 136083,
     "opensecrets": "N00033106",
@@ -144,33 +63,11 @@
     "house_history": 15032387908,
     "wikidata": "Q3917251",
     "google_entity_id": "kg:/m/07q9w8",
-    "pictorial": 13116,
+    "pictorial": 13116
+  },
+  "social": {
     "twitter": "RepAnnWagner",
     "facebook": "RepAnnWagner",
-    "youtube_id": "UCy2v2DXXvQnbRc8Zx77Dnsg",
-    "twitter_id": 1051446626,
     "instagram": "repannwagner"
-  },
-  "name": {
-    "first": "Ann",
-    "last": "Wagner",
-    "official_full": "Ann Wagner"
-  },
-  "bio": {
-    "gender": "F",
-    "birthday": "1962-09-13"
-  },
-  "latest_term": {
-    "type": "rep",
-    "start": "2025-01-03",
-    "end": "2027-01-03",
-    "state": "MO",
-    "district": 2,
-    "party": "Republican",
-    "url": "https://wagner.house.gov",
-    "rss_url": "http://wagner.house.gov/rss.xml",
-    "address": "2350 Rayburn House Office Building Washington DC 20515-2502",
-    "office": "2350 Rayburn House Office Building",
-    "phone": "202-225-1621"
   }
 }

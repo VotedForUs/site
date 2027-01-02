@@ -1,239 +1,85 @@
 {
-  "addressInformation": {
-    "city": "Washington",
-    "district": "DC",
-    "officeAddress": "1401 Longworth House Office Building",
-    "phoneNumber": "(202) 225-3072",
-    "zipCode": 20515
-  },
-  "bioguideId": "L000397",
-  "birthYear": "1947",
-  "cosponsoredLegislation": {
-    "count": 8347,
-    "url": "https://api.congress.gov/v3/member/L000397/cosponsored-legislation"
-  },
-  "currentMember": true,
-  "depiction": {
-    "attribution": "Image courtesy of the Member",
-    "imageUrl": "/images/legislators/L000397.jpg"
-  },
-  "directOrderName": "Zoe Lofgren",
-  "district": 18,
-  "firstName": "Zoe",
-  "honorificName": "Ms.",
-  "invertedOrderName": "Lofgren, Zoe",
+  "bioguide": "L000397",
+  "displayName": "Zoe Lofgren",
   "lastName": "Lofgren",
-  "officialWebsiteUrl": "https://lofgren.house.gov/",
+  "sortName": "lofgren zoe",
+  "knownAs": [],
+  "chamber": "house",
+  "state": "CA",
+  "party": "D",
   "partyHistory": [
     {
-      "partyAbbreviation": "D",
-      "partyName": "Democratic",
-      "startYear": 1995
-    }
-  ],
-  "previousNames": [
-    {
-      "directOrderName": "Zoe Lofgren",
-      "endDate": "2024-02-27T13:20:47Z",
-      "firstName": "ZOE",
-      "invertedOrderName": "Lofgren, Zoe",
-      "lastName": "LOFGREN",
-      "startDate": "1995-01-03T05:00:00Z"
+      "party": "D",
+      "start": "1995-01-04",
+      "end": "1997-01-03"
     },
     {
-      "directOrderName": "Zoe Lofgren",
-      "endDate": "2024-06-03T03:59:59Z",
-      "firstName": "Zoe",
-      "honorificName": "Ms.",
-      "invertedOrderName": "Lofgren, Zoe",
-      "lastName": "Lofgren",
-      "startDate": "2024-02-27T13:20:48Z"
+      "party": "D",
+      "start": "1997-01-07",
+      "end": "1999-01-03"
     },
     {
-      "directOrderName": "Zoe Lofgren",
-      "firstName": "Zoe",
-      "honorificName": "Ms.",
-      "invertedOrderName": "Lofgren, Zoe",
-      "lastName": "Lofgren",
-      "startDate": "2024-06-03T04:00:00Z"
+      "party": "D",
+      "start": "1999-01-06",
+      "end": "2003-01-03"
+    },
+    {
+      "party": "D",
+      "start": "2003-01-07",
+      "end": "2009-01-03"
+    },
+    {
+      "party": "D",
+      "start": "2009-01-06",
+      "end": "2011-01-03"
+    },
+    {
+      "party": "D",
+      "start": "2011-01-05",
+      "end": "2015-01-03"
+    },
+    {
+      "party": "D",
+      "start": "2015-01-06"
     }
   ],
-  "sponsoredLegislation": {
-    "count": 367,
-    "url": "https://api.congress.gov/v3/member/L000397/sponsored-legislation"
+  "current": true,
+  "portrait": {
+    "file": "portraits/L000397.jpg",
+    "sourceUrl": "https://www.congress.gov/img/member/671024d7ec807bca66057fcb_200.jpg",
+    "attribution": "Image courtesy of the Member"
   },
-  "state": "California",
-  "terms": [
+  "sources": [
     {
-      "chamber": "House of Representatives",
-      "congress": 104,
-      "district": 16,
-      "endYear": 1997,
-      "memberType": "Representative",
-      "startYear": 1995,
-      "stateCode": "CA",
-      "stateName": "California"
+      "url": "https://raw.githubusercontent.com/unitedstates/congress-legislators/main/legislators-historical.yaml",
+      "retrieved": "2026-12-14T02:22:17.006Z",
+      "sha256": "1f0363d15fe61482002cc34bfeec629d5bfda6e1cf51ed911b0dfeeb2e6e7170"
     },
     {
-      "chamber": "House of Representatives",
-      "congress": 105,
-      "district": 16,
-      "endYear": 1999,
-      "memberType": "Representative",
-      "startYear": 1997,
-      "stateCode": "CA",
-      "stateName": "California"
+      "url": "https://raw.githubusercontent.com/unitedstates/congress-legislators/main/legislators-current.yaml",
+      "retrieved": "2026-12-14T02:22:16.533Z",
+      "sha256": "1758d2f9070b812a31430b92f5bf7f1f4ee67781a9200a65332af40cfebfc06e"
     },
     {
-      "chamber": "House of Representatives",
-      "congress": 106,
-      "district": 16,
-      "endYear": 2001,
-      "memberType": "Representative",
-      "startYear": 1999,
-      "stateCode": "CA",
-      "stateName": "California"
+      "url": "https://raw.githubusercontent.com/unitedstates/congress-legislators/main/legislators-social-media.yaml",
+      "retrieved": "2026-12-14T02:22:16.496Z",
+      "sha256": "b469a0f3641099f473f08c2c505aa2dc7307fa16064924893c56cc10c4829bb6"
     },
     {
-      "chamber": "House of Representatives",
-      "congress": 107,
-      "district": 16,
-      "endYear": 2003,
-      "memberType": "Representative",
-      "startYear": 2001,
-      "stateCode": "CA",
-      "stateName": "California"
-    },
-    {
-      "chamber": "House of Representatives",
-      "congress": 108,
-      "district": 16,
-      "endYear": 2005,
-      "memberType": "Representative",
-      "startYear": 2003,
-      "stateCode": "CA",
-      "stateName": "California"
-    },
-    {
-      "chamber": "House of Representatives",
-      "congress": 109,
-      "district": 16,
-      "endYear": 2007,
-      "memberType": "Representative",
-      "startYear": 2005,
-      "stateCode": "CA",
-      "stateName": "California"
-    },
-    {
-      "chamber": "House of Representatives",
-      "congress": 110,
-      "district": 16,
-      "endYear": 2009,
-      "memberType": "Representative",
-      "startYear": 2007,
-      "stateCode": "CA",
-      "stateName": "California"
-    },
-    {
-      "chamber": "House of Representatives",
-      "congress": 111,
-      "district": 16,
-      "endYear": 2011,
-      "memberType": "Representative",
-      "startYear": 2009,
-      "stateCode": "CA",
-      "stateName": "California"
-    },
-    {
-      "chamber": "House of Representatives",
-      "congress": 112,
-      "district": 16,
-      "endYear": 2013,
-      "memberType": "Representative",
-      "startYear": 2011,
-      "stateCode": "CA",
-      "stateName": "California"
-    },
-    {
-      "chamber": "House of Representatives",
-      "congress": 113,
-      "district": 19,
-      "endYear": 2015,
-      "memberType": "Representative",
-      "startYear": 2013,
-      "stateCode": "CA",
-      "stateName": "California"
-    },
-    {
-      "chamber": "House of Representatives",
-      "congress": 114,
-      "district": 19,
-      "endYear": 2017,
-      "memberType": "Representative",
-      "startYear": 2015,
-      "stateCode": "CA",
-      "stateName": "California"
-    },
-    {
-      "chamber": "House of Representatives",
-      "congress": 115,
-      "district": 19,
-      "endYear": 2019,
-      "memberType": "Representative",
-      "startYear": 2017,
-      "stateCode": "CA",
-      "stateName": "California"
-    },
-    {
-      "chamber": "House of Representatives",
-      "congress": 116,
-      "district": 19,
-      "endYear": 2021,
-      "memberType": "Representative",
-      "startYear": 2019,
-      "stateCode": "CA",
-      "stateName": "California"
-    },
-    {
-      "chamber": "House of Representatives",
-      "congress": 117,
-      "district": 19,
-      "endYear": 2023,
-      "memberType": "Representative",
-      "startYear": 2021,
-      "stateCode": "CA",
-      "stateName": "California"
-    },
-    {
-      "chamber": "House of Representatives",
-      "congress": 118,
-      "district": 18,
-      "endYear": 2025,
-      "memberType": "Representative",
-      "startYear": 2023,
-      "stateCode": "CA",
-      "stateName": "California"
-    },
-    {
-      "chamber": "House of Representatives",
-      "congress": 119,
-      "district": 18,
-      "memberType": "Representative",
-      "startYear": 2025,
-      "stateCode": "CA",
-      "stateName": "California"
+      "url": "https://api.congress.gov/v3/member/L000397?format=json",
+      "retrieved": "2026-12-13T15:32:48.177Z",
+      "sha256": "7f690fd77cb6a97c417358d079864e846e69e8b236dd85f3bc48be181c54cda5"
     }
   ],
-  "updateDate": "2025-09-24T07:40:17Z",
-  "id": {
-    "bioguide": "L000397",
+  "firstName": "Zoe",
+  "district": 18,
+  "officialWebsiteUrl": "https://lofgren.house.gov/",
+  "ids": {
     "thomas": "00701",
     "govtrack": 400245,
     "opensecrets": "N00007479",
     "votesmart": 21899,
-    "fec": [
-      "H4CA16049"
-    ],
+    "fec": "H4CA16049",
     "cspan": 36520,
     "wikipedia": "Zoe Lofgren",
     "house_history": 17087,
@@ -242,33 +88,11 @@
     "icpsr": 29504,
     "wikidata": "Q218217",
     "google_entity_id": "kg:/m/024t94",
-    "pictorial": 12932,
+    "pictorial": 12932
+  },
+  "social": {
     "twitter": "RepZoeLofgren",
     "facebook": "zoelofgren",
-    "youtube": "RepZoeLofgren",
-    "youtube_id": "UCOaQ79adORFcaTuJZoIFuZQ",
-    "twitter_id": 267938462
-  },
-  "name": {
-    "first": "Zoe",
-    "last": "Lofgren",
-    "official_full": "Zoe Lofgren"
-  },
-  "bio": {
-    "birthday": "1947-12-21",
-    "gender": "F"
-  },
-  "latest_term": {
-    "type": "rep",
-    "start": "2025-01-03",
-    "end": "2027-01-03",
-    "state": "CA",
-    "district": 18,
-    "party": "Democrat",
-    "url": "https://lofgren.house.gov",
-    "rss_url": "http://lofgren.house.gov/index.php?format=feed&amp;type=rss",
-    "address": "1401 Longworth House Office Building Washington DC 20515-0518",
-    "office": "1401 Longworth House Office Building",
-    "phone": "202-225-3072"
+    "youtube": "RepZoeLofgren"
   }
 }

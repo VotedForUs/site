@@ -1,127 +1,58 @@
 {
-  "addressInformation": {
-    "city": "Washington",
-    "district": "DC",
-    "officeAddress": "1716 Longworth House Office Building",
-    "phoneNumber": "(202) 225-5071",
-    "zipCode": 20515
-  },
-  "bioguideId": "G000601",
-  "birthYear": "1968",
-  "cosponsoredLegislation": {
-    "count": 182,
-    "url": "https://api.congress.gov/v3/member/G000601/cosponsored-legislation"
-  },
-  "currentMember": true,
-  "depiction": {
-    "imageUrl": "/images/legislators/G000601.jpg"
-  },
-  "directOrderName": "Craig A. Goldman",
-  "district": 12,
-  "firstName": "Craig",
-  "honorificName": "Mr.",
-  "invertedOrderName": "Goldman, Craig A.",
+  "bioguide": "G000601",
+  "displayName": "Craig A. Goldman",
   "lastName": "Goldman",
-  "middleName": "A.",
-  "officialWebsiteUrl": "https://craiggoldman.house.gov/",
+  "sortName": "goldman craig a",
+  "knownAs": [],
+  "chamber": "house",
+  "state": "TX",
+  "party": "R",
   "partyHistory": [
     {
-      "partyAbbreviation": "R",
-      "partyName": "Republican",
-      "startYear": 2025
+      "party": "R",
+      "start": "2025-01-03"
     }
   ],
-  "previousNames": [
-    {
-      "directOrderName": "Craig Goldman",
-      "endDate": "2025-01-10T17:36:18Z",
-      "firstName": "Craig",
-      "honorificName": "Mr.",
-      "invertedOrderName": "Goldman, Craig",
-      "lastName": "Goldman",
-      "middleName": "A.",
-      "startDate": "2025-01-03T17:00:00Z"
-    },
-    {
-      "directOrderName": "Craig Goldman",
-      "endDate": "2025-01-17T04:59:59Z",
-      "firstName": "Craig",
-      "honorificName": "Mr.",
-      "invertedOrderName": "Goldman, Craig",
-      "lastName": "Goldman",
-      "middleName": "A.",
-      "startDate": "2025-01-10T17:36:19Z"
-    },
-    {
-      "directOrderName": "Craig Goldman",
-      "endDate": "2025-04-28T13:04:25Z",
-      "firstName": "Craig",
-      "honorificName": "Mr.",
-      "invertedOrderName": "Goldman, Craig",
-      "lastName": "Goldman",
-      "middleName": "A.",
-      "startDate": "2025-01-17T05:00:00Z"
-    },
-    {
-      "directOrderName": "Craig A. Goldman",
-      "firstName": "Craig",
-      "honorificName": "Mr.",
-      "invertedOrderName": "Goldman, Craig A.",
-      "lastName": "Goldman",
-      "middleName": "A.",
-      "startDate": "2025-04-28T13:04:26Z"
-    }
-  ],
-  "sponsoredLegislation": {
-    "count": 8,
-    "url": "https://api.congress.gov/v3/member/G000601/sponsored-legislation"
+  "current": true,
+  "portrait": {
+    "file": "portraits/G000601.jpg",
+    "sourceUrl": "https://www.congress.gov/img/member/6774277d0b34857ecc9090a7_200.jpg"
   },
-  "state": "Texas",
-  "terms": [
+  "sources": [
     {
-      "chamber": "House of Representatives",
-      "congress": 119,
-      "district": 12,
-      "memberType": "Representative",
-      "startYear": 2025,
-      "stateCode": "TX",
-      "stateName": "Texas"
+      "url": "https://raw.githubusercontent.com/unitedstates/congress-legislators/main/legislators-historical.yaml",
+      "retrieved": "2026-12-14T02:22:17.006Z",
+      "sha256": "1f0363d15fe61482002cc34bfeec629d5bfda6e1cf51ed911b0dfeeb2e6e7170"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/unitedstates/congress-legislators/main/legislators-current.yaml",
+      "retrieved": "2026-12-14T02:22:16.533Z",
+      "sha256": "1758d2f9070b812a31430b92f5bf7f1f4ee67781a9200a65332af40cfebfc06e"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/unitedstates/congress-legislators/main/legislators-social-media.yaml",
+      "retrieved": "2026-12-14T02:22:16.496Z",
+      "sha256": "b469a0f3641099f473f08c2c505aa2dc7307fa16064924893c56cc10c4829bb6"
+    },
+    {
+      "url": "https://api.congress.gov/v3/member/G000601?format=json",
+      "retrieved": "2026-12-13T15:31:44.063Z",
+      "sha256": "c2ec426710f47232c83bfbee6f0a42402d4e7518da31735daa2b0213c517b4a0"
     }
   ],
-  "updateDate": "2025-09-24T07:40:20Z",
-  "id": {
-    "bioguide": "G000601",
-    "fec": [
-      "H4TX12065"
-    ],
+  "firstName": "Craig",
+  "district": 12,
+  "officialWebsiteUrl": "https://craiggoldman.house.gov/",
+  "ids": {
+    "fec": "H4TX12065",
     "govtrack": 457021,
     "opensecrets": "N00053861",
     "wikipedia": "Craig Goldman",
-    "wikidata": "Q16199453",
+    "wikidata": "Q16199453"
+  },
+  "social": {
     "twitter": "RepCraigGoldman",
     "facebook": "61571449239416",
     "instagram": "repcraiggoldman"
-  },
-  "name": {
-    "first": "Craig",
-    "middle": "A.",
-    "last": "Goldman",
-    "official_full": "Craig A. Goldman"
-  },
-  "bio": {
-    "gender": "M",
-    "birthday": "1968-10-03"
-  },
-  "latest_term": {
-    "type": "rep",
-    "start": "2025-01-03",
-    "end": "2027-01-03",
-    "state": "TX",
-    "district": 12,
-    "party": "Republican",
-    "address": "1716 Longworth House Office Building Washington DC 20515-4312",
-    "office": "1716 Longworth House Office Building",
-    "phone": "202-225-5071",
-    "url": "https://craiggoldman.house.gov"
   }
 }

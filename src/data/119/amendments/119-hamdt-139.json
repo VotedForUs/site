@@ -1,0 +1,72 @@
+{
+  "id": "119-hamdt-139",
+  "congress": 119,
+  "type": "hamdt",
+  "number": 139,
+  "timeline": [
+    {
+      "actionDate": "2025-12-18",
+      "actor": null,
+      "text": "House Amendment Offered",
+      "voteIds": [],
+      "actionTime": "10:40:04"
+    },
+    {
+      "actionDate": "2025-12-18",
+      "actor": null,
+      "text": "Amendment (A002) offered by Mr. Roy. (consideration: CR H6041-6042, H6066-6067; text: CR H6041)",
+      "voteIds": [],
+      "actionTime": "10:40:04"
+    },
+    {
+      "actionDate": "2025-12-18",
+      "actor": null,
+      "text": "Roll call votes on amendments in House",
+      "voteIds": [
+        "119-h-1-353"
+      ],
+      "actionTime": "14:32:21"
+    },
+    {
+      "actionDate": "2025-12-18",
+      "actor": null,
+      "text": "House amendment not agreed to: On agreeing to the Roy amendment (A002) Failed by recorded vote: 208 - 214 (Roll no. 353).",
+      "voteIds": [
+        "119-h-1-353"
+      ],
+      "actionTime": "14:32:21"
+    },
+    {
+      "actionDate": "2025-12-18",
+      "actor": null,
+      "text": "On agreeing to the Roy amendment (A002) Failed by recorded vote: 208 - 214 (Roll no. 353).",
+      "voteIds": [
+        "119-h-1-353"
+      ],
+      "actionTime": "14:32:21"
+    }
+  ],
+  "voteIds": [
+    "119-h-1-353"
+  ],
+  "updateDate": "2026-01-16T09:09:13Z",
+  "sources": [
+    {
+      "url": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/hr/BILLSTATUS-119hr4776.xml",
+      "retrieved": "2026-12-14T02:24:09.184Z",
+      "sha256": "7b040f588c39dabfa97d0016f41a42acb9d33178efc1a18105c4b58f4b8d451c"
+    }
+  ],
+  "chamber": "house",
+  "purpose": "Amendment sought to clarify that the National Environmental Policy Act reviews only apply to environmental impacts that the lead agency or cooperating federal agencies have the legal authority to regulate.",
+  "description": "An amendment numbered 5 printed in House Report 119-410 to revise the scope of review clause so the bill clarifies that NEPA review only applies to environmental impacts that the lead agency or cooperating federal agencies have the legal authority to regulate.",
+  "sponsor": "R000614",
+  "amends": {
+    "type": "bill",
+    "id": "119-hr-4776"
+  },
+  "latestAction": {
+    "actionDate": "2025-12-18",
+    "text": "On agreeing to the Roy amendment (A002) Failed by recorded vote: 208 - 214 (Roll no. 353)."
+  }
+}

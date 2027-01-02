@@ -1,0 +1,71 @@
+{
+  "id": "119-hamdt-67",
+  "congress": 119,
+  "type": "hamdt",
+  "number": 67,
+  "timeline": [
+    {
+      "actionDate": "2025-09-03",
+      "actor": null,
+      "text": "House Amendment Offered",
+      "voteIds": [],
+      "actionTime": "17:22:40"
+    },
+    {
+      "actionDate": "2025-09-03",
+      "actor": null,
+      "text": "Amendment (A005) offered by Mr. Perry. (consideration: CR H3812-3813, H3821-3822; text: CR H3796)",
+      "voteIds": [],
+      "actionTime": "17:22:40"
+    },
+    {
+      "actionDate": "2025-09-03",
+      "actor": null,
+      "text": "Roll call votes on amendments in House",
+      "voteIds": [
+        "119-h-1-228"
+      ],
+      "actionTime": "21:49:18"
+    },
+    {
+      "actionDate": "2025-09-03",
+      "actor": null,
+      "text": "House amendment not agreed to: On agreeing to the Perry amendment (A005) Failed by recorded vote: 143 - 285 (Roll no. 228).",
+      "voteIds": [
+        "119-h-1-228"
+      ],
+      "actionTime": "21:49:18"
+    },
+    {
+      "actionDate": "2025-09-03",
+      "actor": null,
+      "text": "On agreeing to the Perry amendment (A005) Failed by recorded vote: 143 - 285 (Roll no. 228).",
+      "voteIds": [
+        "119-h-1-228"
+      ],
+      "actionTime": "21:49:18"
+    }
+  ],
+  "voteIds": [
+    "119-h-1-228"
+  ],
+  "updateDate": "2025-09-24T17:26:45Z",
+  "sources": [
+    {
+      "url": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/hr/BILLSTATUS-119hr4553.xml",
+      "retrieved": "2026-12-14T02:24:09.184Z",
+      "sha256": "a9aa3c602858d3df1d49f337658a2e89b0894d622cd5eeab0e2a62c342327536"
+    }
+  ],
+  "chamber": "house",
+  "description": "An amendment numbered 24 printed in House Report 119-232 to prohibit funding for the Delaware River Basin Commission.",
+  "sponsor": "P000605",
+  "amends": {
+    "type": "bill",
+    "id": "119-hr-4553"
+  },
+  "latestAction": {
+    "actionDate": "2025-09-03",
+    "text": "On agreeing to the Perry amendment (A005) Failed by recorded vote: 143 - 285 (Roll no. 228)."
+  }
+}

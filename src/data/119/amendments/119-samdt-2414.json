@@ -1,0 +1,80 @@
+{
+  "id": "119-samdt-2414",
+  "congress": 119,
+  "type": "samdt",
+  "number": 2414,
+  "timeline": [
+    {
+      "actionDate": "2025-06-29",
+      "actor": null,
+      "text": "Senate amendment submitted",
+      "voteIds": []
+    },
+    {
+      "actionDate": "2025-06-30",
+      "actor": null,
+      "text": "Roll call votes on amendments in Senate: Motion to waive section 302(f) of the Congressional Budget Act with respect to amendment SA 2414, not having achieved 60 votes in the affirmative, rejected in Senate by Yea-Nay Vote. 47 - 53. Record Vote Number: 341.",
+      "voteIds": [
+        "119-s-1-341"
+      ]
+    },
+    {
+      "actionDate": "2025-06-30",
+      "actor": null,
+      "text": "Senate amendment proposed (on the floor): Amendment SA 2414 proposed by Senator Warren to Amendment SA 2360.",
+      "voteIds": []
+    },
+    {
+      "actionDate": "2025-06-30",
+      "actor": "Senate",
+      "text": "Amendment SA 2414 proposed by Senator Warren to Amendment SA 2360. (consideration: CR S4047-4048)",
+      "voteIds": []
+    },
+    {
+      "actionDate": "2025-06-30",
+      "actor": "Senate",
+      "text": "Point of order that the amendment violates section 302(f) of the Congressional Budget Act raised in Senate with respect to amendment SA 2414.",
+      "voteIds": []
+    },
+    {
+      "actionDate": "2025-06-30",
+      "actor": "Senate",
+      "text": "Motion to waive section 302(f) of the Congressional Budget Act with respect to amendment SA 2414, not having achieved 60 votes in the affirmative, rejected in Senate by Yea-Nay Vote. 47 - 53. Record Vote Number: 341.",
+      "voteIds": [
+        "119-s-1-341"
+      ]
+    },
+    {
+      "actionDate": "2025-06-30",
+      "actor": "Senate",
+      "text": "Amendment SA 2414 ruled out of order by the chair.",
+      "voteIds": []
+    }
+  ],
+  "voteIds": [
+    "119-s-1-341"
+  ],
+  "updateDate": "2025-06-29T19:51:06Z",
+  "sources": [
+    {
+      "url": "https://api.congress.gov/v3/amendment/119/samdt/2414?format=json",
+      "retrieved": "2026-12-14T03:05:05.378Z",
+      "sha256": "d675e0bb94acec55659e691b61882d1780daeeb40a0846a229aac1534cb56a53"
+    },
+    {
+      "url": "https://api.congress.gov/v3/amendment/119/samdt/2414/actions?format=json&limit=250&offset=0",
+      "retrieved": "2026-12-14T03:05:04.682Z",
+      "sha256": "f427749fc23f989b26d3f65cd3ec4af06bac1dbc91146f320e566301a241b754"
+    }
+  ],
+  "chamber": "senate",
+  "sponsor": "W000817",
+  "amends": {
+    "type": "amendment",
+    "id": "119-samdt-2360"
+  },
+  "latestAction": {
+    "actionDate": "2025-06-30",
+    "text": "Amendment SA 2414 ruled out of order by the chair."
+  }
+}

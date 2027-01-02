@@ -1,0 +1,139 @@
+{
+  "id": "119-s-129",
+  "congress": 119,
+  "type": "s",
+  "number": 129,
+  "title": "No Tax on Tips Act",
+  "titles": [
+    {
+      "title": "No Tax on Tips Act",
+      "titleType": "Display Title"
+    },
+    {
+      "title": "No Tax on Tips Act",
+      "titleType": "Short Title(s) as Passed Senate",
+      "chamberName": "Senate",
+      "billTextVersionCode": "ES"
+    },
+    {
+      "title": "No Tax on Tips Act",
+      "titleType": "Short Title(s) as Introduced",
+      "billTextVersionCode": "IS"
+    },
+    {
+      "title": "A bill to amend the Internal Revenue Code of 1986 to eliminate the application of the income tax on qualified tips through a deduction allowed to all individual taxpayers, and for other purposes.",
+      "titleType": "Official Title as Introduced",
+      "billTextVersionCode": "IS"
+    }
+  ],
+  "crsSummaries": [
+    {
+      "actionDate": "2025-01-16",
+      "actionDesc": "Introduced in Senate",
+      "text": "<p><strong>No Tax on Tips Act</strong></p><p>This bill establishes a new tax deduction of up to $25,000 for tips, subject to limitations. The bill also expands the business tax credit for the portion of payroll taxes an employer pays on certain tips to include payroll taxes paid on tips received in connection with certain beauty services.</p><p>Under the bill, the new tax deduction for tips is limited to cash tips (1) received by an employee during the course of employment in an occupation that customarily receives tips, and (2) reported by the employee to the employer for purposes of withholding payroll taxes. (Under current law, an employee is required to report tips exceeding $20 per month to their employer.)</p><p>Further, an employee with compensation exceeding a specified threshold ($160,000&nbsp;in 2025 and adjusted annually for inflation) in the prior tax year may not claim the new tax deduction for tips.</p><p>Finally, the bill expands the business tax credit for the portion of payroll taxes that an employer pays on certain tips to include payroll taxes paid on tips received in connection with barbering and hair care, nail care, esthetics, and body and spa treatments. (Under current law, an employer is allowed a business tax credit for the amount of payroll taxes paid on certain tips received by an employee in connection with providing, delivering, or serving food or beverages.)&nbsp;&nbsp;</p>",
+      "updateDate": "2025-03-17T18:06:31Z",
+      "versionCode": "00"
+    }
+  ],
+  "relatedBills": [
+    {
+      "id": "119-hr-482",
+      "relationships": [
+        {
+          "identifiedBy": "CRS",
+          "type": "Identical bill"
+        }
+      ]
+    }
+  ],
+  "laws": [],
+  "status": "inProgress",
+  "timeline": [
+    {
+      "actionDate": "2025-01-16",
+      "actor": null,
+      "text": "Introduced in Senate",
+      "voteIds": []
+    },
+    {
+      "actionDate": "2025-01-16",
+      "actor": "Senate",
+      "text": "Read twice and referred to the Committee on Finance.",
+      "voteIds": []
+    },
+    {
+      "actionDate": "2025-05-20",
+      "actor": "Senate",
+      "text": "Senate Committee on Finance discharged by Unanimous Consent.",
+      "voteIds": []
+    },
+    {
+      "actionDate": "2025-05-20",
+      "actor": "Senate",
+      "text": "Passed Senate without amendment by Unanimous Consent. (consideration: CR S2993-2995; text: CR S2993-2994)",
+      "voteIds": [
+        "119-s-20250520-s129-uc"
+      ]
+    },
+    {
+      "actionDate": "2025-05-23",
+      "actor": "Senate",
+      "text": "Message on Senate action sent to the House.",
+      "voteIds": []
+    },
+    {
+      "actionDate": "2025-05-26",
+      "actor": "House",
+      "text": "Received in the House.",
+      "voteIds": [],
+      "actionTime": "09:02:36"
+    },
+    {
+      "actionDate": "2025-05-26",
+      "actor": "House",
+      "text": "Held at the desk.",
+      "voteIds": [],
+      "actionTime": "09:16:09"
+    }
+  ],
+  "finalVotes": {},
+  "voteIds": [
+    "119-s-20250520-s129-uc"
+  ],
+  "sources": [
+    {
+      "url": "https://api.congress.gov/v3/bill/119/s/129?format=json",
+      "retrieved": "2026-12-14T02:55:28.806Z",
+      "sha256": "ff999c1240f6a6dd37f7648071cb9d6127e3e9b262a64d21dbcc382b58690b26"
+    },
+    {
+      "url": "https://api.congress.gov/v3/bill/119/s/129/actions?format=json&limit=250&offset=0",
+      "retrieved": "2026-12-14T02:55:28.053Z",
+      "sha256": "52b78059b37d1161b0f48b863a1f4110a12fb4429f006f61e5d99463bbe889e2"
+    },
+    {
+      "url": "https://api.congress.gov/v3/bill/119/s/129/titles?format=json&limit=250",
+      "retrieved": "2026-12-14T02:55:29.935Z",
+      "sha256": "d53e824508157dae7eeb2f6b554db52d9e56df828b8cc074ac6060a7ded60f4b"
+    },
+    {
+      "url": "https://api.congress.gov/v3/bill/119/s/129/summaries?format=json&limit=250&offset=0",
+      "retrieved": "2026-12-14T02:55:30.488Z",
+      "sha256": "771f902b30dbeb6e84d1ce57f4bb2ca33699752a49172ece03f8a9b2f569f0ee"
+    },
+    {
+      "url": "https://api.congress.gov/v3/bill/119/s/129/relatedbills?format=json&limit=250&offset=0",
+      "retrieved": "2026-12-14T02:55:31.246Z",
+      "sha256": "523bccd6e653ec739e8f81e594adb663017a4b5cd4c91c7f250eca444fcfd0f1"
+    }
+  ],
+  "introducedDate": "2025-01-16",
+  "originChamber": "senate",
+  "sponsor": "C001098",
+  "policyArea": "Taxation",
+  "latestAction": {
+    "actionDate": "2025-05-26",
+    "text": "Held at the desk."
+  },
+  "updateDate": "2025-05-27T08:05:17Z"
+}

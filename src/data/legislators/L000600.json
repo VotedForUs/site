@@ -1,109 +1,51 @@
 {
-  "addressInformation": {
-    "city": "Washington",
-    "district": "DC",
-    "officeAddress": "422 Cannon House Office Building",
-    "phoneNumber": "(202) 225-3161",
-    "zipCode": 20515
-  },
-  "bioguideId": "L000600",
-  "birthYear": "1981",
-  "cosponsoredLegislation": {
-    "count": 583,
-    "url": "https://api.congress.gov/v3/member/L000600/cosponsored-legislation"
-  },
-  "currentMember": true,
-  "depiction": {
-    "attribution": "Image courtesy of the Member",
-    "imageUrl": "/images/legislators/L000600.jpg"
-  },
-  "directOrderName": "Nicholas A. Langworthy",
-  "district": 23,
-  "firstName": "Nicholas",
-  "honorificName": "Mr.",
-  "invertedOrderName": "Langworthy, Nicholas A.",
+  "bioguide": "L000600",
+  "displayName": "Nicholas A. Langworthy",
   "lastName": "Langworthy",
-  "middleName": "A.",
-  "officialWebsiteUrl": "https://langworthy.house.gov",
+  "sortName": "langworthy nicholas a",
+  "knownAs": [],
+  "chamber": "house",
+  "state": "NY",
+  "party": "R",
   "partyHistory": [
     {
-      "partyAbbreviation": "R",
-      "partyName": "Republican",
-      "startYear": 2023
+      "party": "R",
+      "start": "2023-01-03"
     }
   ],
-  "previousNames": [
-    {
-      "directOrderName": "Nicholas A. Langworthy",
-      "endDate": "2024-06-03T03:59:59Z",
-      "firstName": "Nicholas",
-      "honorificName": "Mr.",
-      "invertedOrderName": "Langworthy, Nicholas A.",
-      "lastName": "Langworthy",
-      "middleName": "A.",
-      "startDate": "2024-02-27T13:20:57Z"
-    },
-    {
-      "directOrderName": "Nicholas A. Langworthy",
-      "endDate": "2024-02-27T13:20:56Z",
-      "firstName": "Nicholas",
-      "invertedOrderName": "Langworthy, Nicholas A.",
-      "lastName": "Langworthy",
-      "middleName": "A.",
-      "startDate": "2023-01-03T17:00:00Z"
-    },
-    {
-      "directOrderName": "Nicholas A. Langworthy",
-      "endDate": "2025-01-17T04:59:59Z",
-      "firstName": "Nicholas",
-      "honorificName": "Mr.",
-      "invertedOrderName": "Langworthy, Nicholas A.",
-      "lastName": "Langworthy",
-      "middleName": "A.",
-      "startDate": "2024-06-03T04:00:00Z"
-    },
-    {
-      "directOrderName": "Nicholas A. Langworthy",
-      "firstName": "Nicholas",
-      "honorificName": "Mr.",
-      "invertedOrderName": "Langworthy, Nicholas A.",
-      "lastName": "Langworthy",
-      "middleName": "A.",
-      "startDate": "2025-01-17T05:00:00Z"
-    }
-  ],
-  "sponsoredLegislation": {
-    "count": 73,
-    "url": "https://api.congress.gov/v3/member/L000600/sponsored-legislation"
+  "current": true,
+  "portrait": {
+    "file": "portraits/L000600.jpg",
+    "sourceUrl": "https://www.congress.gov/img/member/680901e76c2e6631263de716_200.jpg",
+    "attribution": "Image courtesy of the Member"
   },
-  "state": "New York",
-  "terms": [
+  "sources": [
     {
-      "chamber": "House of Representatives",
-      "congress": 118,
-      "district": 23,
-      "endYear": 2025,
-      "memberType": "Representative",
-      "startYear": 2023,
-      "stateCode": "NY",
-      "stateName": "New York"
+      "url": "https://raw.githubusercontent.com/unitedstates/congress-legislators/main/legislators-historical.yaml",
+      "retrieved": "2026-12-14T02:22:17.006Z",
+      "sha256": "1f0363d15fe61482002cc34bfeec629d5bfda6e1cf51ed911b0dfeeb2e6e7170"
     },
     {
-      "chamber": "House of Representatives",
-      "congress": 119,
-      "district": 23,
-      "memberType": "Representative",
-      "startYear": 2025,
-      "stateCode": "NY",
-      "stateName": "New York"
+      "url": "https://raw.githubusercontent.com/unitedstates/congress-legislators/main/legislators-current.yaml",
+      "retrieved": "2026-12-14T02:22:16.533Z",
+      "sha256": "1758d2f9070b812a31430b92f5bf7f1f4ee67781a9200a65332af40cfebfc06e"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/unitedstates/congress-legislators/main/legislators-social-media.yaml",
+      "retrieved": "2026-12-14T02:22:16.496Z",
+      "sha256": "b469a0f3641099f473f08c2c505aa2dc7307fa16064924893c56cc10c4829bb6"
+    },
+    {
+      "url": "https://api.congress.gov/v3/member/L000600?format=json",
+      "retrieved": "2026-12-13T15:33:03.932Z",
+      "sha256": "b4c968afd11abf03fb64df1f1ad2027cec77b065c6e20f7f07a91dafd0cb83aa"
     }
   ],
-  "updateDate": "2025-09-24T07:40:18Z",
-  "id": {
-    "bioguide": "L000600",
-    "fec": [
-      "H2NY23228"
-    ],
+  "firstName": "Nicholas",
+  "district": 23,
+  "officialWebsiteUrl": "https://langworthy.house.gov",
+  "ids": {
+    "fec": "H2NY23228",
     "govtrack": 456927,
     "opensecrets": "N00051431",
     "wikidata": "Q55356856",
@@ -111,31 +53,11 @@
     "google_entity_id": "kg:/g/11g119yyj8",
     "votesmart": 208663,
     "pictorial": 13191,
-    "ballotpedia": "Nick Langworthy",
+    "ballotpedia": "Nick Langworthy"
+  },
+  "social": {
     "twitter": "RepLangworthy",
     "facebook": "RepLangworthy",
     "instagram": "replangworthy"
-  },
-  "name": {
-    "first": "Nicholas",
-    "middle": "A.",
-    "last": "Langworthy",
-    "official_full": "Nicholas A. Langworthy"
-  },
-  "bio": {
-    "gender": "M",
-    "birthday": "1981-02-27"
-  },
-  "latest_term": {
-    "type": "rep",
-    "start": "2025-01-03",
-    "end": "2027-01-03",
-    "state": "NY",
-    "district": 23,
-    "party": "Republican",
-    "url": "https://langworthy.house.gov",
-    "address": "422 Cannon House Office Building Washington DC 20515-3223",
-    "office": "422 Cannon House Office Building",
-    "phone": "202-225-3161"
   }
 }

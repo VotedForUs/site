@@ -1,188 +1,66 @@
 {
-  "bioguideId": "G000551",
-  "birthYear": "1948",
-  "cosponsoredLegislation": {
-    "count": 10813,
-    "url": "https://api.congress.gov/v3/member/G000551/cosponsored-legislation"
-  },
-  "currentMember": false,
-  "deathYear": "2025",
-  "depiction": {
-    "attribution": "Image courtesy of the Member",
-    "imageUrl": "/images/legislators/G000551.jpg"
-  },
-  "directOrderName": "Raúl M. Grijalva",
-  "district": 7,
-  "firstName": "Raúl",
-  "honorificName": "Mr.",
-  "invertedOrderName": "Grijalva, Raúl M.",
+  "bioguide": "G000551",
+  "displayName": "Raúl M. Grijalva",
   "lastName": "Grijalva",
-  "middleName": "M.",
+  "sortName": "grijalva raul m",
+  "knownAs": [],
+  "chamber": "house",
+  "state": "AZ",
+  "party": "D",
   "partyHistory": [
     {
-      "partyAbbreviation": "D",
-      "partyName": "Democratic",
-      "startYear": 2003
-    }
-  ],
-  "previousNames": [
-    {
-      "directOrderName": "Raúl M. Grijalva",
-      "endDate": "2024-06-03T03:59:59Z",
-      "firstName": "Raúl",
-      "honorificName": "Mr.",
-      "invertedOrderName": "Grijalva, Raúl M.",
-      "lastName": "Grijalva",
-      "middleName": "M.",
-      "startDate": "2003-01-03T05:00:00Z"
+      "party": "D",
+      "start": "2003-01-07",
+      "end": "2009-01-03"
     },
     {
-      "directOrderName": "Raúl M. Grijalva",
-      "firstName": "Raúl",
-      "honorificName": "Mr.",
-      "invertedOrderName": "Grijalva, Raúl M.",
-      "lastName": "Grijalva",
-      "middleName": "M.",
-      "startDate": "2024-06-03T04:00:00Z"
+      "party": "D",
+      "start": "2009-01-06",
+      "end": "2011-01-03"
+    },
+    {
+      "party": "D",
+      "start": "2011-01-05",
+      "end": "2015-01-03"
+    },
+    {
+      "party": "D",
+      "start": "2015-01-06",
+      "end": "2025-03-13"
     }
   ],
-  "sponsoredLegislation": {
-    "count": 404,
-    "url": "https://api.congress.gov/v3/member/G000551/sponsored-legislation"
+  "current": false,
+  "portrait": {
+    "file": "portraits/G000551.jpg",
+    "sourceUrl": "https://www.congress.gov/img/member/g000551_200.jpg",
+    "attribution": "Image courtesy of the Member"
   },
-  "state": "Arizona",
-  "terms": [
+  "sources": [
     {
-      "chamber": "House of Representatives",
-      "congress": 108,
-      "district": 7,
-      "endYear": 2005,
-      "memberType": "Representative",
-      "startYear": 2003,
-      "stateCode": "AZ",
-      "stateName": "Arizona"
+      "url": "https://raw.githubusercontent.com/unitedstates/congress-legislators/main/legislators-historical.yaml",
+      "retrieved": "2026-12-14T02:22:17.006Z",
+      "sha256": "1f0363d15fe61482002cc34bfeec629d5bfda6e1cf51ed911b0dfeeb2e6e7170"
     },
     {
-      "chamber": "House of Representatives",
-      "congress": 109,
-      "district": 7,
-      "endYear": 2007,
-      "memberType": "Representative",
-      "startYear": 2005,
-      "stateCode": "AZ",
-      "stateName": "Arizona"
+      "url": "https://raw.githubusercontent.com/unitedstates/congress-legislators/main/legislators-current.yaml",
+      "retrieved": "2026-12-14T02:22:16.533Z",
+      "sha256": "1758d2f9070b812a31430b92f5bf7f1f4ee67781a9200a65332af40cfebfc06e"
     },
     {
-      "chamber": "House of Representatives",
-      "congress": 110,
-      "district": 7,
-      "endYear": 2009,
-      "memberType": "Representative",
-      "startYear": 2007,
-      "stateCode": "AZ",
-      "stateName": "Arizona"
-    },
-    {
-      "chamber": "House of Representatives",
-      "congress": 111,
-      "district": 7,
-      "endYear": 2011,
-      "memberType": "Representative",
-      "startYear": 2009,
-      "stateCode": "AZ",
-      "stateName": "Arizona"
-    },
-    {
-      "chamber": "House of Representatives",
-      "congress": 112,
-      "district": 7,
-      "endYear": 2013,
-      "memberType": "Representative",
-      "startYear": 2011,
-      "stateCode": "AZ",
-      "stateName": "Arizona"
-    },
-    {
-      "chamber": "House of Representatives",
-      "congress": 113,
-      "district": 3,
-      "endYear": 2015,
-      "memberType": "Representative",
-      "startYear": 2013,
-      "stateCode": "AZ",
-      "stateName": "Arizona"
-    },
-    {
-      "chamber": "House of Representatives",
-      "congress": 114,
-      "district": 3,
-      "endYear": 2017,
-      "memberType": "Representative",
-      "startYear": 2015,
-      "stateCode": "AZ",
-      "stateName": "Arizona"
-    },
-    {
-      "chamber": "House of Representatives",
-      "congress": 115,
-      "district": 3,
-      "endYear": 2019,
-      "memberType": "Representative",
-      "startYear": 2017,
-      "stateCode": "AZ",
-      "stateName": "Arizona"
-    },
-    {
-      "chamber": "House of Representatives",
-      "congress": 116,
-      "district": 3,
-      "endYear": 2021,
-      "memberType": "Representative",
-      "startYear": 2019,
-      "stateCode": "AZ",
-      "stateName": "Arizona"
-    },
-    {
-      "chamber": "House of Representatives",
-      "congress": 117,
-      "district": 3,
-      "endYear": 2023,
-      "memberType": "Representative",
-      "startYear": 2021,
-      "stateCode": "AZ",
-      "stateName": "Arizona"
-    },
-    {
-      "chamber": "House of Representatives",
-      "congress": 118,
-      "district": 7,
-      "endYear": 2025,
-      "memberType": "Representative",
-      "startYear": 2023,
-      "stateCode": "AZ",
-      "stateName": "Arizona"
-    },
-    {
-      "chamber": "House of Representatives",
-      "congress": 119,
-      "district": 7,
-      "endYear": 2025,
-      "memberType": "Representative",
-      "startYear": 2025,
-      "stateCode": "AZ",
-      "stateName": "Arizona"
+      "url": "https://api.congress.gov/v3/member/G000551?format=json",
+      "retrieved": "2026-12-13T15:31:22.188Z",
+      "sha256": "060334e26f403de891382e6e6b4e271bec84be709095403c2a4a5d3f81da1af2"
     }
   ],
-  "updateDate": "2025-03-28T15:05:08Z",
-  "id": {
-    "bioguide": "G000551",
+  "firstName": "Raúl",
+  "district": 7,
+  "officialWebsiteUrl": "https://grijalva.house.gov",
+  "ids": {
     "thomas": "01708",
     "govtrack": 400162,
     "opensecrets": "N00025284",
     "votesmart": 28253,
-    "fec": [
-      "H2AZ07070"
-    ],
+    "fec": "H2AZ07070",
     "cspan": 1003551,
     "wikipedia": "Raúl Grijalva",
     "house_history": 14261,
@@ -192,28 +70,5 @@
     "wikidata": "Q946606",
     "google_entity_id": "kg:/m/024s1z",
     "pictorial": 12912
-  },
-  "name": {
-    "first": "Raúl",
-    "middle": "M.",
-    "last": "Grijalva",
-    "official_full": "Raúl M. Grijalva"
-  },
-  "bio": {
-    "birthday": "1948-02-19",
-    "gender": "M"
-  },
-  "latest_term": {
-    "type": "rep",
-    "start": "2025-01-03",
-    "end": "2025-03-13",
-    "state": "AZ",
-    "district": 7,
-    "party": "Democrat",
-    "url": "https://grijalva.house.gov",
-    "rss_url": "http://grijalva.house.gov/common/rss/?rss=13",
-    "address": "1203 Longworth House Office Building Washington DC 20515-0307",
-    "office": "1203 Longworth House Office Building",
-    "phone": "202-225-2435"
   }
 }

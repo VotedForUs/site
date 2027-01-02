@@ -1,140 +1,51 @@
 {
-  "addressInformation": {
-    "city": "Washington",
-    "district": "DC",
-    "officeAddress": "462 Cannon House Office Building",
-    "phoneNumber": "(202) 225-2823",
-    "zipCode": 20515
-  },
-  "bioguideId": "A000372",
-  "birthYear": "1951",
-  "cosponsoredLegislation": {
-    "count": 1360,
-    "url": "https://api.congress.gov/v3/member/A000372/cosponsored-legislation"
-  },
-  "currentMember": true,
-  "depiction": {
-    "attribution": "Image courtesy of the Member",
-    "imageUrl": "/images/legislators/A000372.jpg"
-  },
-  "directOrderName": "Rick W. Allen",
-  "district": 12,
-  "firstName": "Rick",
-  "honorificName": "Mr.",
-  "invertedOrderName": "Allen, Rick W.",
+  "bioguide": "A000372",
+  "displayName": "Rick W. Allen",
   "lastName": "Allen",
-  "middleName": "W.",
-  "officialWebsiteUrl": "https://allen.house.gov",
+  "sortName": "allen rick w",
+  "knownAs": [],
+  "chamber": "house",
+  "state": "GA",
+  "party": "R",
   "partyHistory": [
     {
-      "partyAbbreviation": "R",
-      "partyName": "Republican",
-      "startYear": 2015
+      "party": "R",
+      "start": "2015-01-06"
     }
   ],
-  "previousNames": [
-    {
-      "directOrderName": "Rick W. Allen",
-      "endDate": "2024-06-03T03:59:59Z",
-      "firstName": "Rick",
-      "honorificName": "Mr.",
-      "invertedOrderName": "Allen, Rick W.",
-      "lastName": "Allen",
-      "middleName": "W.",
-      "startDate": "2023-06-01T04:00:00Z"
-    },
-    {
-      "directOrderName": "Rick W. Allen",
-      "endDate": "2023-06-01T03:59:59Z",
-      "firstName": "Rick",
-      "honorificName": "Mr.",
-      "invertedOrderName": "Allen, Rick W.",
-      "lastName": "Allen",
-      "middleName": "W.",
-      "startDate": "2015-01-06T05:00:00Z"
-    },
-    {
-      "directOrderName": "Rick W. Allen",
-      "firstName": "Rick",
-      "honorificName": "Mr.",
-      "invertedOrderName": "Allen, Rick W.",
-      "lastName": "Allen",
-      "middleName": "W.",
-      "startDate": "2024-06-03T04:00:00Z"
-    }
-  ],
-  "sponsoredLegislation": {
-    "count": 71,
-    "url": "https://api.congress.gov/v3/member/A000372/sponsored-legislation"
+  "current": true,
+  "portrait": {
+    "file": "portraits/A000372.jpg",
+    "sourceUrl": "https://www.congress.gov/img/member/a000372_200.jpg",
+    "attribution": "Image courtesy of the Member"
   },
-  "state": "Georgia",
-  "terms": [
+  "sources": [
     {
-      "chamber": "House of Representatives",
-      "congress": 114,
-      "district": 12,
-      "endYear": 2017,
-      "memberType": "Representative",
-      "startYear": 2015,
-      "stateCode": "GA",
-      "stateName": "Georgia"
+      "url": "https://raw.githubusercontent.com/unitedstates/congress-legislators/main/legislators-historical.yaml",
+      "retrieved": "2026-12-14T02:22:17.006Z",
+      "sha256": "1f0363d15fe61482002cc34bfeec629d5bfda6e1cf51ed911b0dfeeb2e6e7170"
     },
     {
-      "chamber": "House of Representatives",
-      "congress": 115,
-      "district": 12,
-      "endYear": 2019,
-      "memberType": "Representative",
-      "startYear": 2017,
-      "stateCode": "GA",
-      "stateName": "Georgia"
+      "url": "https://raw.githubusercontent.com/unitedstates/congress-legislators/main/legislators-current.yaml",
+      "retrieved": "2026-12-14T02:22:16.533Z",
+      "sha256": "1758d2f9070b812a31430b92f5bf7f1f4ee67781a9200a65332af40cfebfc06e"
     },
     {
-      "chamber": "House of Representatives",
-      "congress": 116,
-      "district": 12,
-      "endYear": 2021,
-      "memberType": "Representative",
-      "startYear": 2019,
-      "stateCode": "GA",
-      "stateName": "Georgia"
+      "url": "https://raw.githubusercontent.com/unitedstates/congress-legislators/main/legislators-social-media.yaml",
+      "retrieved": "2026-12-14T02:22:16.496Z",
+      "sha256": "b469a0f3641099f473f08c2c505aa2dc7307fa16064924893c56cc10c4829bb6"
     },
     {
-      "chamber": "House of Representatives",
-      "congress": 117,
-      "district": 12,
-      "endYear": 2023,
-      "memberType": "Representative",
-      "startYear": 2021,
-      "stateCode": "GA",
-      "stateName": "Georgia"
-    },
-    {
-      "chamber": "House of Representatives",
-      "congress": 118,
-      "district": 12,
-      "endYear": 2025,
-      "memberType": "Representative",
-      "startYear": 2023,
-      "stateCode": "GA",
-      "stateName": "Georgia"
-    },
-    {
-      "chamber": "House of Representatives",
-      "congress": 119,
-      "district": 12,
-      "memberType": "Representative",
-      "startYear": 2025,
-      "stateCode": "GA",
-      "stateName": "Georgia"
+      "url": "https://api.congress.gov/v3/member/A000372?format=json",
+      "retrieved": "2026-12-13T15:28:59.368Z",
+      "sha256": "d430244ee99d805b6fe00a7b721f135bc1eb0a88c64cfd71cb618d250397e2c5"
     }
   ],
-  "updateDate": "2025-09-24T07:40:14Z",
-  "id": {
-    "bioguide": "A000372",
-    "fec": [
-      "H2GA12121"
-    ],
+  "firstName": "Rick",
+  "district": 12,
+  "officialWebsiteUrl": "https://allen.house.gov",
+  "ids": {
+    "fec": "H2GA12121",
     "govtrack": 412625,
     "opensecrets": "N00033720",
     "thomas": "02239",
@@ -146,34 +57,11 @@
     "cspan": 62545,
     "icpsr": 21516,
     "ballotpedia": "Rick Allen",
-    "pictorial": 13021,
+    "pictorial": 13021
+  },
+  "social": {
     "twitter": "RepRickAllen",
-    "instagram": "Rep_RickAllen",
-    "instagram_id": 1666787116,
     "facebook": "CongressmanRickAllen",
-    "twitter_id": 2964287128,
-    "youtube_id": "UCZPoYXHFDAV17BGLMzGAmpg"
-  },
-  "name": {
-    "first": "Rick",
-    "middle": "W.",
-    "last": "Allen",
-    "official_full": "Rick W. Allen"
-  },
-  "bio": {
-    "gender": "M",
-    "birthday": "1951-11-07"
-  },
-  "latest_term": {
-    "type": "rep",
-    "start": "2025-01-03",
-    "end": "2027-01-03",
-    "state": "GA",
-    "district": 12,
-    "party": "Republican",
-    "url": "https://allen.house.gov",
-    "address": "462 Cannon House Office Building Washington DC 20515-1012",
-    "office": "462 Cannon House Office Building",
-    "phone": "202-225-2823"
+    "instagram": "Rep_RickAllen"
   }
 }

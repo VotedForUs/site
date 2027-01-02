@@ -1,143 +1,60 @@
 {
-  "addressInformation": {
-    "city": "Washington",
-    "district": "DC",
-    "officeAddress": "261 Russell Senate Office Building  Washington, DC 20510",
-    "phoneNumber": "(202) 224-5852",
-    "zipCode": 20510
-  },
-  "bioguideId": "B001267",
-  "birthYear": "1964",
-  "cosponsoredLegislation": {
-    "count": 3160,
-    "url": "https://api.congress.gov/v3/member/B001267/cosponsored-legislation"
-  },
-  "currentMember": true,
-  "depiction": {
-    "attribution": "<a href=\"http://www.senate.gov/artandhistory/history/common/generic/Photo_Collection_of_the_Senate_Historical_Office.htm\">Courtesy U.S. Senate Historical Office</a>",
-    "imageUrl": "/images/legislators/B001267.jpg"
-  },
-  "directOrderName": "Michael F. Bennet",
-  "firstName": "Michael",
-  "honorificName": "Mr.",
-  "invertedOrderName": "Bennet, Michael F.",
+  "bioguide": "B001267",
+  "displayName": "Michael F. Bennet",
   "lastName": "Bennet",
-  "officialWebsiteUrl": "https://www.bennet.senate.gov",
+  "sortName": "bennet michael f",
+  "knownAs": [],
+  "chamber": "senate",
+  "state": "CO",
+  "party": "D",
   "partyHistory": [
     {
-      "partyAbbreviation": "D",
-      "partyName": "Democratic",
-      "startYear": 2009
-    }
-  ],
-  "previousNames": [
+      "party": "D",
+      "start": "2009-01-22",
+      "end": "2011-01-03"
+    },
     {
-      "directOrderName": "Michael F. Bennet",
-      "firstName": "Michael",
-      "honorificName": "Mr.",
-      "invertedOrderName": "Bennet, Michael F.",
-      "lastName": "Bennet",
-      "startDate": "2009-01-22T00:00:00Z"
+      "party": "D",
+      "start": "2011-01-05"
     }
   ],
-  "sponsoredLegislation": {
-    "count": 864,
-    "url": "https://api.congress.gov/v3/member/B001267/sponsored-legislation"
+  "current": true,
+  "portrait": {
+    "file": "portraits/B001267.jpg",
+    "sourceUrl": "https://www.congress.gov/img/member/b001267_200.jpg",
+    "attribution": "<a href=\"http://www.senate.gov/artandhistory/history/common/generic/Photo_Collection_of_the_Senate_Historical_Office.htm\">Courtesy U.S. Senate Historical Office</a>"
   },
-  "state": "Colorado",
-  "terms": [
+  "sources": [
     {
-      "chamber": "Senate",
-      "congress": 111,
-      "endYear": 2011,
-      "memberType": "Senator",
-      "startYear": 2009,
-      "stateCode": "CO",
-      "stateName": "Colorado"
+      "url": "https://raw.githubusercontent.com/unitedstates/congress-legislators/main/legislators-historical.yaml",
+      "retrieved": "2026-12-14T02:22:17.006Z",
+      "sha256": "1f0363d15fe61482002cc34bfeec629d5bfda6e1cf51ed911b0dfeeb2e6e7170"
     },
     {
-      "chamber": "Senate",
-      "congress": 112,
-      "endYear": 2013,
-      "memberType": "Senator",
-      "startYear": 2011,
-      "stateCode": "CO",
-      "stateName": "Colorado"
+      "url": "https://raw.githubusercontent.com/unitedstates/congress-legislators/main/legislators-current.yaml",
+      "retrieved": "2026-12-14T02:22:16.533Z",
+      "sha256": "1758d2f9070b812a31430b92f5bf7f1f4ee67781a9200a65332af40cfebfc06e"
     },
     {
-      "chamber": "Senate",
-      "congress": 113,
-      "endYear": 2015,
-      "memberType": "Senator",
-      "startYear": 2013,
-      "stateCode": "CO",
-      "stateName": "Colorado"
+      "url": "https://raw.githubusercontent.com/unitedstates/congress-legislators/main/legislators-social-media.yaml",
+      "retrieved": "2026-12-14T02:22:16.496Z",
+      "sha256": "b469a0f3641099f473f08c2c505aa2dc7307fa16064924893c56cc10c4829bb6"
     },
     {
-      "chamber": "Senate",
-      "congress": 114,
-      "endYear": 2017,
-      "memberType": "Senator",
-      "startYear": 2015,
-      "stateCode": "CO",
-      "stateName": "Colorado"
-    },
-    {
-      "chamber": "Senate",
-      "congress": 115,
-      "endYear": 2019,
-      "memberType": "Senator",
-      "startYear": 2017,
-      "stateCode": "CO",
-      "stateName": "Colorado"
-    },
-    {
-      "chamber": "Senate",
-      "congress": 116,
-      "endYear": 2021,
-      "memberType": "Senator",
-      "startYear": 2019,
-      "stateCode": "CO",
-      "stateName": "Colorado"
-    },
-    {
-      "chamber": "Senate",
-      "congress": 117,
-      "endYear": 2023,
-      "memberType": "Senator",
-      "startYear": 2021,
-      "stateCode": "CO",
-      "stateName": "Colorado"
-    },
-    {
-      "chamber": "Senate",
-      "congress": 118,
-      "endYear": 2025,
-      "memberType": "Senator",
-      "startYear": 2023,
-      "stateCode": "CO",
-      "stateName": "Colorado"
-    },
-    {
-      "chamber": "Senate",
-      "congress": 119,
-      "memberType": "Senator",
-      "startYear": 2025,
-      "stateCode": "CO",
-      "stateName": "Colorado"
+      "url": "https://api.congress.gov/v3/member/B001267?format=json",
+      "retrieved": "2026-12-13T15:29:12.123Z",
+      "sha256": "8ad6681ca71f198b4c780a5866fd3aeeb742bdec806e0f038fa230aebb4c4bbb"
     }
   ],
-  "updateDate": "2026-03-08T10:30:30Z",
-  "id": {
-    "bioguide": "B001267",
+  "firstName": "Michael",
+  "lis": "S330",
+  "officialWebsiteUrl": "https://www.bennet.senate.gov",
+  "ids": {
     "thomas": "01965",
-    "lis": "S330",
     "govtrack": 412330,
     "opensecrets": "N00030608",
     "votesmart": 110942,
-    "fec": [
-      "S0CO00211"
-    ],
+    "fec": "S0CO00211",
     "cspan": 1031622,
     "wikipedia": "Michael Bennet",
     "ballotpedia": "Michael Bennet",
@@ -145,58 +62,12 @@
     "icpsr": 40910,
     "wikidata": "Q554792",
     "google_entity_id": "kg:/m/05b60qf",
-    "pictorial": 13409,
+    "pictorial": 13409
+  },
+  "social": {
+    "twitter": "SenatorBennet",
     "facebook": "senbennetco",
     "youtube": "SenatorBennet",
-    "youtube_id": "UCXB3cljpMwTyCUyLr2ZVLow",
-    "twitter": "SenatorBennet",
-    "twitter_id": 224285242,
-    "instagram": "SenBennetCO",
-    "bluesky": "bennet.senate.gov",
-    "threads": "senatorbennet"
-  },
-  "name": {
-    "first": "Michael",
-    "middle": "F.",
-    "last": "Bennet",
-    "official_full": "Michael F. Bennet"
-  },
-  "bio": {
-    "gender": "M",
-    "birthday": "1964-11-28"
-  },
-  "latest_term": {
-    "type": "sen",
-    "start": "2023-01-03",
-    "end": "2029-01-03",
-    "state": "CO",
-    "class": 3,
-    "state_rank": "senior",
-    "party": "Democrat",
-    "url": "https://www.bennet.senate.gov",
-    "rss_url": "http://www.bennet.senate.gov/rss/feeds/?type=news",
-    "contact_form": "https://www.bennet.senate.gov/public/index.cfm/contact",
-    "address": "261 Russell Senate Office Building Washington DC 20510",
-    "office": "261 Russell Senate Office Building",
-    "phone": "202-224-5852"
-  },
-  "lis_member_id": "S330",
-  "committees": [
-    {
-      "name": "Select Committee on Intelligence",
-      "code": "SLIN00"
-    },
-    {
-      "name": "Committee on Finance",
-      "code": "SSFI00"
-    },
-    {
-      "name": "Committee on Agriculture, Nutrition, and Forestry",
-      "code": "SSAF00"
-    },
-    {
-      "name": "Committee on Rules and Administration",
-      "code": "SSRA00"
-    }
-  ]
+    "instagram": "SenBennetCO"
+  }
 }

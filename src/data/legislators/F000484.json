@@ -1,129 +1,65 @@
 {
-  "addressInformation": {
-    "city": "Washington",
-    "district": "DC",
-    "officeAddress": "244 Cannon House Office Building",
-    "phoneNumber": "(202) 225-2706",
-    "zipCode": 20515
-  },
-  "bioguideId": "F000484",
-  "birthYear": "1974",
-  "cosponsoredLegislation": {
-    "count": 139,
-    "url": "https://api.congress.gov/v3/member/F000484/cosponsored-legislation"
-  },
-  "currentMember": true,
-  "depiction": {
-    "attribution": "Image courtesy of the Member",
-    "imageUrl": "/images/legislators/F000484.jpg"
-  },
-  "directOrderName": "Randy Fine",
-  "district": 6,
-  "firstName": "Randy",
-  "honorificName": "Mr.",
-  "invertedOrderName": "Fine, Randy",
+  "bioguide": "F000484",
+  "displayName": "Randy Fine",
   "lastName": "Fine",
-  "officialWebsiteUrl": "https://fine.house.gov/",
+  "sortName": "fine randall adam",
+  "knownAs": [
+    "Randall"
+  ],
+  "chamber": "house",
+  "state": "FL",
+  "party": "R",
   "partyHistory": [
     {
-      "partyAbbreviation": "R",
-      "partyName": "Republican",
-      "startYear": 2025
+      "party": "R",
+      "start": "2025-04-02"
     }
   ],
-  "previousNames": [
-    {
-      "directOrderName": "Randy Fine",
-      "endDate": "2025-04-28T13:04:16Z",
-      "firstName": "Randy",
-      "invertedOrderName": "Fine, Randy",
-      "lastName": "Fine",
-      "startDate": "2025-04-02T04:00:00Z"
-    },
-    {
-      "directOrderName": "Randy Fine",
-      "endDate": "2025-04-28T13:06:18Z",
-      "firstName": "Randy",
-      "honorificName": "Mr.",
-      "invertedOrderName": "Fine, Randy",
-      "lastName": "Fine",
-      "startDate": "2025-04-28T13:04:17Z"
-    },
-    {
-      "directOrderName": "Randy Fine",
-      "endDate": "2025-04-02T03:59:59Z",
-      "firstName": "Randy",
-      "honorificName": "Mr.",
-      "invertedOrderName": "Fine, Randy",
-      "lastName": "Fine",
-      "startDate": "2025-04-28T13:06:19Z"
-    },
-    {
-      "directOrderName": "Randy Fine",
-      "firstName": "Randy",
-      "honorificName": "Mr.",
-      "invertedOrderName": "Fine, Randy",
-      "lastName": "Fine",
-      "startDate": "2025-04-02T04:00:00Z"
-    }
-  ],
-  "sponsoredLegislation": {
-    "count": 26,
-    "url": "https://api.congress.gov/v3/member/F000484/sponsored-legislation"
+  "current": true,
+  "portrait": {
+    "file": "portraits/F000484.jpg",
+    "sourceUrl": "https://www.congress.gov/img/member/67efda8c1b05a5a598f7fde0_200.jpg",
+    "attribution": "Image courtesy of the Member"
   },
-  "state": "Florida",
-  "terms": [
+  "sources": [
     {
-      "chamber": "House of Representatives",
-      "congress": 119,
-      "district": 6,
-      "memberType": "Representative",
-      "startYear": 2025,
-      "stateCode": "FL",
-      "stateName": "Florida"
+      "url": "https://raw.githubusercontent.com/unitedstates/congress-legislators/main/legislators-historical.yaml",
+      "retrieved": "2026-12-14T02:22:17.006Z",
+      "sha256": "1f0363d15fe61482002cc34bfeec629d5bfda6e1cf51ed911b0dfeeb2e6e7170"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/unitedstates/congress-legislators/main/legislators-current.yaml",
+      "retrieved": "2026-12-14T02:22:16.533Z",
+      "sha256": "1758d2f9070b812a31430b92f5bf7f1f4ee67781a9200a65332af40cfebfc06e"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/unitedstates/congress-legislators/main/legislators-social-media.yaml",
+      "retrieved": "2026-12-14T02:22:16.496Z",
+      "sha256": "b469a0f3641099f473f08c2c505aa2dc7307fa16064924893c56cc10c4829bb6"
+    },
+    {
+      "url": "https://api.congress.gov/v3/member/F000484?format=json",
+      "retrieved": "2026-12-13T15:31:19.091Z",
+      "sha256": "55f5352e3c8cb381ae1bb596f2edff60934de4a2a9cd0d4e13fea38d616a9eab"
     }
   ],
-  "updateDate": "2025-09-24T07:40:21Z",
-  "id": {
-    "bioguide": "F000484",
-    "fec": [
-      "H6FL06258"
-    ],
+  "firstName": "Randall",
+  "district": 6,
+  "officialWebsiteUrl": "https://fine.house.gov/",
+  "ids": {
+    "fec": "H6FL06258",
     "votesmart": 172909,
     "wikipedia": "Randy Fine",
     "wikidata": "Q59240328",
     "govtrack": 457035,
     "ballotpedia": "Randy Fine",
     "house_history": 36507226672,
-    "google_entity_id": "kg:/g/11fhvxds1p",
+    "google_entity_id": "kg:/g/11fhvxds1p"
+  },
+  "social": {
     "twitter": "RepFine",
     "facebook": "CongressmanRandyFine",
-    "instagram": "repfine",
     "youtube": "RepFine",
-    "youtube_id": "UCEInpAi7hRegTWY-K66-h6w"
-  },
-  "name": {
-    "first": "Randall",
-    "middle": "Adam",
-    "nickname": "Randy",
-    "last": "Fine",
-    "official_full": "Randy Fine"
-  },
-  "bio": {
-    "gender": "M",
-    "birthday": "1974-04-20"
-  },
-  "latest_term": {
-    "type": "rep",
-    "start": "2025-04-02",
-    "end": "2027-01-03",
-    "state": "FL",
-    "district": 6,
-    "party": "Republican",
-    "url": "https://fine.house.gov",
-    "contact_form": "hhttps://fine.house.gov/address_authentication?form=/contact/email-me",
-    "address": "244 Cannon House Office Building Washington DC 20515-0906",
-    "office": "244 Cannon House Office Building",
-    "phone": "202-225-2706"
+    "instagram": "repfine"
   }
 }

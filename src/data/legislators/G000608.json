@@ -1,95 +1,47 @@
 {
-  "addressInformation": {
-    "city": "Washington",
-    "district": "DC",
-    "officeAddress": "B33 Russell Senate Office Building  Washington, DC 20510",
-    "phoneNumber": "(202) 224-5972",
-    "zipCode": 20510
-  },
-  "bioguideId": "G000608",
-  "currentMember": true,
-  "directOrderName": "Darline Graham",
-  "firstName": "Darline",
-  "honorificName": "Ms.",
-  "invertedOrderName": "Graham, Darline",
-  "lastName": "Graham",
-  "officialWebsiteUrl": "https://www.dgraham.senate.gov/",
+  "bioguide": "G000608",
+  "displayName": "Darline Graham",
+  "lastName": "Graham Nordone",
+  "sortName": "graham nordone darline",
+  "knownAs": [],
+  "chamber": "senate",
+  "state": "SC",
+  "party": "R",
   "partyHistory": [
     {
-      "partyAbbreviation": "R",
-      "partyName": "Republican",
-      "startYear": 2026
+      "party": "R",
+      "start": "2026-07-14"
     }
   ],
-  "previousNames": [
+  "current": true,
+  "portrait": {
+    "file": "portraits/G000608.jpg",
+    "sourceUrl": "https://www.congress.gov/img/member/6ab6df93aeae0a5cbbfbea84_200.jpg",
+    "attribution": "Official U.S. Senate Photo"
+  },
+  "sources": [
     {
-      "directOrderName": "Darline Graham",
-      "firstName": "Darline",
-      "honorificName": "Ms.",
-      "invertedOrderName": "Graham, Darline",
-      "lastName": "Graham",
-      "startDate": "2026-07-14T20:45:00Z"
-    }
-  ],
-  "state": "South Carolina",
-  "terms": [
+      "url": "https://raw.githubusercontent.com/unitedstates/congress-legislators/main/legislators-historical.yaml",
+      "retrieved": "2026-12-14T02:22:17.006Z",
+      "sha256": "1f0363d15fe61482002cc34bfeec629d5bfda6e1cf51ed911b0dfeeb2e6e7170"
+    },
     {
-      "chamber": "Senate",
-      "congress": 119,
-      "memberType": "Senator",
-      "startYear": 2026,
-      "stateCode": "SC",
-      "stateName": "South Carolina"
+      "url": "https://raw.githubusercontent.com/unitedstates/congress-legislators/main/legislators-current.yaml",
+      "retrieved": "2026-12-14T02:22:16.533Z",
+      "sha256": "1758d2f9070b812a31430b92f5bf7f1f4ee67781a9200a65332af40cfebfc06e"
+    },
+    {
+      "url": "https://api.congress.gov/v3/member/G000608?format=json",
+      "retrieved": "2026-12-13T15:31:49.318Z",
+      "sha256": "31d8a4a318703f947cc5b66fb3cbf692db554762acbef5033c8383336cef78dd"
     }
   ],
-  "updateDate": "2026-07-15T10:31:13Z",
-  "id": {
-    "bioguide": "G000608",
-    "lis": "S441",
+  "firstName": "Darline",
+  "lis": "S441",
+  "officialWebsiteUrl": "https://www.dgraham.senate.gov/",
+  "ids": {
     "govtrack": 457044,
     "wikipedia": "Darline Graham Nordone",
     "wikidata": "Q140537772"
-  },
-  "name": {
-    "first": "Darline",
-    "last": "Graham Nordone",
-    "official_full": "Darline Graham"
-  },
-  "bio": {
-    "gender": "F",
-    "birthday": "1964-06-12"
-  },
-  "latest_term": {
-    "type": "sen",
-    "start": "2026-07-14",
-    "end": "2027-01-03",
-    "how": "appointment",
-    "state": "SC",
-    "class": 2,
-    "state_rank": "junior",
-    "party": "Republican",
-    "address": "211 Russell Senate Office Building Washington DC 20510",
-    "office": "211 Russell Senate Office Building",
-    "phone": "202-224-5972",
-    "url": "https://www.dgraham.senate.gov"
-  },
-  "lis_member_id": "S441",
-  "committees": [
-    {
-      "name": "Committee on Appropriations",
-      "code": "SSAP00"
-    },
-    {
-      "name": "Committee on Environment and Public Works",
-      "code": "SSEV00"
-    },
-    {
-      "name": "Committee on the Budget",
-      "code": "SSBU00"
-    },
-    {
-      "name": "Committee on the Judiciary",
-      "code": "SSJU00"
-    }
-  ]
+  }
 }

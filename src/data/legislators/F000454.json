@@ -1,162 +1,70 @@
 {
-  "addressInformation": {
-    "city": "Washington",
-    "district": "DC",
-    "officeAddress": "2366 Rayburn House Office Building",
-    "phoneNumber": "(202) 225-3515",
-    "zipCode": 20515
-  },
-  "bioguideId": "F000454",
-  "birthYear": "1955",
-  "cosponsoredLegislation": {
-    "count": 2576,
-    "url": "https://api.congress.gov/v3/member/F000454/cosponsored-legislation"
-  },
-  "currentMember": true,
-  "depiction": {
-    "attribution": "Image courtesy of the Member",
-    "imageUrl": "/images/legislators/F000454.jpg"
-  },
-  "directOrderName": "Bill Foster",
-  "district": 11,
-  "firstName": "Bill",
-  "honorificName": "Mr.",
-  "invertedOrderName": "Foster, Bill",
+  "bioguide": "F000454",
+  "displayName": "Bill Foster",
   "lastName": "Foster",
-  "officialWebsiteUrl": "https://foster.house.gov",
+  "sortName": "foster bill",
+  "knownAs": [],
+  "chamber": "house",
+  "state": "IL",
+  "party": "D",
   "partyHistory": [
     {
-      "partyAbbreviation": "D",
-      "partyName": "Democratic",
-      "startYear": 2008
-    }
-  ],
-  "previousNames": [
-    {
-      "directOrderName": "Bill Foster",
-      "endDate": "2024-06-03T03:59:59Z",
-      "firstName": "Bill",
-      "honorificName": "Mr.",
-      "invertedOrderName": "Foster, Bill",
-      "lastName": "Foster",
-      "startDate": "2008-03-11T00:00:00Z"
+      "party": "D",
+      "start": "2008-03-08",
+      "end": "2009-01-03"
     },
     {
-      "directOrderName": "Bill Foster",
-      "firstName": "Bill",
-      "honorificName": "Mr.",
-      "invertedOrderName": "Foster, Bill",
-      "lastName": "Foster",
-      "startDate": "2024-06-03T04:00:00Z"
+      "party": "D",
+      "start": "2009-01-06",
+      "end": "2011-01-03"
+    },
+    {
+      "party": "D",
+      "start": "2013-01-03",
+      "end": "2015-01-03"
+    },
+    {
+      "party": "D",
+      "start": "2015-01-06"
     }
   ],
-  "sponsoredLegislation": {
-    "count": 271,
-    "url": "https://api.congress.gov/v3/member/F000454/sponsored-legislation"
+  "current": true,
+  "portrait": {
+    "file": "portraits/F000454.jpg",
+    "sourceUrl": "https://www.congress.gov/img/member/f000454_200.jpg",
+    "attribution": "Image courtesy of the Member"
   },
-  "state": "Illinois",
-  "terms": [
+  "sources": [
     {
-      "chamber": "House of Representatives",
-      "congress": 110,
-      "district": 14,
-      "endYear": 2009,
-      "memberType": "Representative",
-      "startYear": 2008,
-      "stateCode": "IL",
-      "stateName": "Illinois"
+      "url": "https://raw.githubusercontent.com/unitedstates/congress-legislators/main/legislators-historical.yaml",
+      "retrieved": "2026-12-14T02:22:17.006Z",
+      "sha256": "1f0363d15fe61482002cc34bfeec629d5bfda6e1cf51ed911b0dfeeb2e6e7170"
     },
     {
-      "chamber": "House of Representatives",
-      "congress": 111,
-      "district": 14,
-      "endYear": 2011,
-      "memberType": "Representative",
-      "startYear": 2009,
-      "stateCode": "IL",
-      "stateName": "Illinois"
+      "url": "https://raw.githubusercontent.com/unitedstates/congress-legislators/main/legislators-current.yaml",
+      "retrieved": "2026-12-14T02:22:16.533Z",
+      "sha256": "1758d2f9070b812a31430b92f5bf7f1f4ee67781a9200a65332af40cfebfc06e"
     },
     {
-      "chamber": "House of Representatives",
-      "congress": 113,
-      "district": 11,
-      "endYear": 2015,
-      "memberType": "Representative",
-      "startYear": 2013,
-      "stateCode": "IL",
-      "stateName": "Illinois"
+      "url": "https://raw.githubusercontent.com/unitedstates/congress-legislators/main/legislators-social-media.yaml",
+      "retrieved": "2026-12-14T02:22:16.496Z",
+      "sha256": "b469a0f3641099f473f08c2c505aa2dc7307fa16064924893c56cc10c4829bb6"
     },
     {
-      "chamber": "House of Representatives",
-      "congress": 114,
-      "district": 11,
-      "endYear": 2017,
-      "memberType": "Representative",
-      "startYear": 2015,
-      "stateCode": "IL",
-      "stateName": "Illinois"
-    },
-    {
-      "chamber": "House of Representatives",
-      "congress": 115,
-      "district": 11,
-      "endYear": 2019,
-      "memberType": "Representative",
-      "startYear": 2017,
-      "stateCode": "IL",
-      "stateName": "Illinois"
-    },
-    {
-      "chamber": "House of Representatives",
-      "congress": 116,
-      "district": 11,
-      "endYear": 2021,
-      "memberType": "Representative",
-      "startYear": 2019,
-      "stateCode": "IL",
-      "stateName": "Illinois"
-    },
-    {
-      "chamber": "House of Representatives",
-      "congress": 117,
-      "district": 11,
-      "endYear": 2023,
-      "memberType": "Representative",
-      "startYear": 2021,
-      "stateCode": "IL",
-      "stateName": "Illinois"
-    },
-    {
-      "chamber": "House of Representatives",
-      "congress": 118,
-      "district": 11,
-      "endYear": 2025,
-      "memberType": "Representative",
-      "startYear": 2023,
-      "stateCode": "IL",
-      "stateName": "Illinois"
-    },
-    {
-      "chamber": "House of Representatives",
-      "congress": 119,
-      "district": 11,
-      "memberType": "Representative",
-      "startYear": 2025,
-      "stateCode": "IL",
-      "stateName": "Illinois"
+      "url": "https://api.congress.gov/v3/member/F000454?format=json",
+      "retrieved": "2026-12-13T15:31:02.114Z",
+      "sha256": "1cc3f8cea011aeed15e1c9174eb4e9d5fe1213c2feac75f31b49f4c666f9f1c5"
     }
   ],
-  "updateDate": "2025-09-24T07:40:13Z",
-  "id": {
-    "bioguide": "F000454",
+  "firstName": "Bill",
+  "district": 11,
+  "officialWebsiteUrl": "https://foster.house.gov",
+  "ids": {
     "thomas": "01888",
     "govtrack": 412257,
     "opensecrets": "N00029139",
     "votesmart": 101632,
-    "fec": [
-      "H8IL14067",
-      "H2IL11124"
-    ],
+    "fec": "H8IL14067,H2IL11124",
     "cspan": 1027346,
     "wikipedia": "Bill Foster (politician)",
     "house_history": 13555,
@@ -165,34 +73,11 @@
     "icpsr": 20749,
     "wikidata": "Q2903389",
     "google_entity_id": "kg:/m/02rq8nc",
-    "pictorial": 13043,
+    "pictorial": 13043
+  },
+  "social": {
     "twitter": "RepBillFoster",
     "facebook": "CongressmanBillFoster",
-    "youtube": "RepBillFoster",
-    "youtube_id": "UCicixINQr_-3cFHI2bJzFpQ",
-    "twitter_id": 1080509366,
-    "bluesky": "repbillfoster.bsky.social"
-  },
-  "name": {
-    "first": "Bill",
-    "last": "Foster",
-    "official_full": "Bill Foster"
-  },
-  "bio": {
-    "birthday": "1955-10-07",
-    "gender": "M"
-  },
-  "latest_term": {
-    "type": "rep",
-    "start": "2025-01-03",
-    "end": "2027-01-03",
-    "state": "IL",
-    "district": 11,
-    "party": "Democrat",
-    "url": "https://foster.house.gov",
-    "rss_url": "http://foster.house.gov/rss.xml",
-    "address": "2366 Rayburn House Office Building Washington DC 20515-1311",
-    "office": "2366 Rayburn House Office Building",
-    "phone": "202-225-3515"
+    "youtube": "RepBillFoster"
   }
 }
